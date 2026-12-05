@@ -45,7 +45,7 @@ a{color:inherit;text-decoration:none}
 *:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
 
 /* ---------- hero ---------- */
-.hero{background:linear-gradient(135deg,#182430 0%,#1d2c33 45%,#2a2118 100%);border-bottom:1px solid var(--line);padding:56px 0 40px;position:relative;overflow:hidden;text-align:center}
+.hero{background:linear-gradient(135deg,#182430 0%,#1d2c33 45%,#2a2118 100%);border-bottom:1px solid var(--line);padding:36px 0 26px;position:relative;overflow:hidden;text-align:center}
 body.light .hero{background:linear-gradient(135deg,#f0e6d2 0%,#e6eee9 50%,#f5e3cf 100%)}
 .hero:after{content:"";position:absolute;right:-90px;top:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(229,172,99,.16),transparent 70%);pointer-events:none}
 .hero:before{content:"";position:absolute;left:-110px;bottom:-140px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(78,205,196,.12),transparent 70%);pointer-events:none}
@@ -60,26 +60,28 @@ body.light .hero{background:linear-gradient(135deg,#f0e6d2 0%,#e6eee9 50%,#f5e3c
 
 /* ---------- cards ---------- */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}.card.featured{grid-column:span 2}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.card.featured{grid-column:span 1}.hero{padding:28px 0 20px}.hero h1{font-size:30px}.section{padding:26px 0}}
 
 .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .18s,border-color .18s,box-shadow .18s;position:relative;overflow:hidden}
 .card:hover{transform:translateY(-3px);border-color:var(--line2);box-shadow:var(--shadow)}
 .card .ic{font-size:30px;margin-bottom:12px;line-height:1}
+.card .ic svg{width:1em;height:1em;display:block;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .card h3{margin:0 0 6px;font-size:17px;letter-spacing:-.2px}
 .card p{margin:0;color:var(--tx2);font-size:13.5px;flex-grow:1}
 .card .go{margin-top:14px;color:var(--gold);font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:4px}
 .card:hover .go{gap:8px}
 .card .go{transition:gap .18s}
+.cardlinks{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
+.cardlinks .go{margin-top:0}
 .card .tag{position:absolute;top:12px;right:12px;font-size:10px;letter-spacing:.1em;color:var(--tx3);background:var(--card2);padding:2px 8px;border-radius:20px;border:1px solid var(--line)}
 
 /* featured card spans 2 cols */
-.card.featured{grid-column:span 2;background:linear-gradient(135deg,var(--card) 0%,#241d12 100%);border-color:rgba(229,172,99,.35)}
+.card.featured{grid-column:span 3;background:linear-gradient(135deg,var(--card) 0%,#241d12 100%);border-color:rgba(229,172,99,.35)}
 .card.featured:hover{border-color:var(--gold)}
 .card.featured .ic{font-size:36px}
 .card.featured h3{font-size:20px}
 .card.featured .tag{color:var(--gold);border-color:rgba(229,172,99,.4);background:rgba(229,172,99,.1)}
-@media(max-width:560px){.card.featured{grid-column:span 1}}
 
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--tx3);font-size:12.5px;text-align:center}
@@ -112,7 +114,7 @@ footer .hint a{color:var(--gold);text-decoration:underline}
   <div class="grid">
     <a class="card featured" href="/itinerary.html">
       <span class="tag">可预订 · 已上线</span>
-      <div class="ic">🏛️</div>
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-4 7 4v11M9 21v-7h6v7"/></svg></div>
       <h3>土耳其 × 埃及 9 天</h3>
       <p>伊斯坦布尔老城 → 开罗金字塔 → 红海出海 → 卢克索神庙。36 家住宿备选、逐节点可点的机票/酒店/门票链接、预算即时重算。</p>
       <span class="go">打开行程手册 →</span>
@@ -123,42 +125,45 @@ footer .hint a{color:var(--gold);text-decoration:underline}
 <div class="wrap section" style="padding-top:0">
   <h2 class="sec-title">签证办理入口</h2>
   <div class="grid">
-    <a class="card" href="https://www.ustraveldocs.com/" target="_blank" rel="noopener noreferrer" aria-label="美国签证申请官方入口">
-      <div class="ic">🇺🇸</div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M3 13h18M3 17h18"/></svg></div>
       <h3>美国签证</h3>
-      <p>B1/B2 商务旅游签，在线填写 DS-160、预约面签。</p>
-      <span class="go">官方申请入口 →</span>
-    </a>
-    <a class="card" href="http://www.cn.emb-japan.go.jp/itprtop_zh/index.html" target="_blank" rel="noopener noreferrer" aria-label="日本签证信息 驻华大使馆">
-      <div class="ic">🇯🇵</div>
+      <p>B1/B2 商务旅游签：先在 DS-160 在线填表，再到美国签证申请中心选择「中国」预约面签。</p>
+      <div class="cardlinks">
+        <a class="go" href="https://ceac.state.gov/GenNIV/Default.aspx" target="_blank" rel="noopener noreferrer" aria-label="美国 DS-160 在线申请官方入口">填写 DS-160 →</a>
+        <a class="go" href="https://www.ustraveldocs.com/" target="_blank" rel="noopener noreferrer" aria-label="美国签证预约中心官方入口">预约面签 →</a>
+      </div>
+    </div>
+    <a class="card" href="https://www.cn.emb-japan.go.jp/itprtop_zh/index.html" target="_blank" rel="noopener noreferrer" aria-label="日本签证信息 驻华大使馆">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div>
       <h3>日本签证</h3>
       <p>旅游 / 商务签证，需通过指定旅行社代办，驻华使馆发布材料清单。</p>
       <span class="go">使馆信息 →</span>
     </a>
     <a class="card" href="https://www.visa.go.kr/" target="_blank" rel="noopener noreferrer" aria-label="韩国签证申请官方入口">
-      <div class="ic">🇰🇷</div>
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="4"/></svg></div>
       <h3>韩国签证</h3>
       <p>C-3 短期旅游签证，支持在线申请与进度查询。</p>
       <span class="go">官方申请入口 →</span>
     </a>
-    <a class="card" href="https://www.schengenvisainfo.com/zh/" target="_blank" rel="noopener noreferrer" aria-label="申根签证信息">
-      <div class="ic">🇪🇺</div>
+    <a class="card" href="https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en" target="_blank" rel="noopener noreferrer" aria-label="申根签证 欧盟委员会官方申请指南">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7l1.2 2.6 2.8.4-2 2 .5 2.8L12 13.8 9.5 14.8l.5-2.8-2-2 2.8-.4z"/></svg></div>
       <h3>申根签证</h3>
-      <p>26 国通用，按停留最长的主要目的地国申请。</p>
-      <span class="go">材料与流程 →</span>
+      <p>26 国通用，按停留最长的主要目的地国申请；费用、材料与审理时间以欧盟官方指南为准。</p>
+      <span class="go">欧盟官方指南 →</span>
     </a>
-    <a class="card" href="https://immi.homeaffairs.gov.au/" target="_blank" rel="noopener noreferrer" aria-label="澳大利亚签证 内政部官方入口">
-      <div class="ic">🇦🇺</div>
+    <a class="card" href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600" target="_blank" rel="noopener noreferrer" aria-label="澳大利亚访客签证 600 官方页面">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="9" r=".8"/><circle cx="12" cy="7" r=".8"/><circle cx="16" cy="10" r=".8"/><path d="M7 15c2 2 8 2 10-1"/></svg></div>
       <h3>澳大利亚签证</h3>
-      <p>Visitor visa，全线上申请、无需贴签。</p>
-      <span class="go">内政部入口 →</span>
+      <p>Visitor visa 600，全线上申请、无需贴签；官方页面按材料与审理时间分步说明。</p>
+      <span class="go">官方申请页 →</span>
     </a>
-    <a class="card" href="/itinerary.html" aria-label="更多行程与签证陆续上线">
-      <div class="ic">➕</div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></div>
       <h3>更多目的地</h3>
-      <p>英国、加拿大、新西兰、东南亚等签证入口与行程陆续上线。</p>
-      <span class="go">敬请期待 →</span>
-    </a>
+      <p>英国、加拿大、新西兰、东南亚等签证入口与行程正在整理，完成后会直接出现在这里。</p>
+      <span class="go">整理中</span>
+    </div>
   </div>
 </div>
 </main>
@@ -166,22 +171,20 @@ footer .hint a{color:var(--gold);text-decoration:underline}
 <footer>
   <div class="wrap">
     出行工具箱 · 所有外部链接均跳转到官方渠道，请以官方最新要求为准。<br>
-    <span class="hint">想自己增删卡片或改排版？告诉我，或用 <a href="https://v3.silex.me/" target="_blank" rel="noopener noreferrer">Silex 可视化编辑器</a> 改完发我上线。</span>
+    <span class="hint">需要增删目的地或改排版，直接告诉我即可。</span>
   </div>
 </footer>
 
 <script>
-function toggleTheme(){
-  const on=document.body.classList.toggle("light");
-  try{localStorage.setItem("trip_theme_v1",on?"light":"dark")}catch(e){}
-  const m=document.getElementById("themeColor");if(m)m.setAttribute("content",on?"#f6f4ef":"#0d1117");
+function applyTheme(t,persist){
+  const light=t==="light";
+  document.body.classList.toggle("light",light);
+  const m=document.getElementById("themeColor");
+  if(m)m.setAttribute("content",light?"#f6f4ef":"#0d1117");
+  if(persist){try{localStorage.setItem("trip_theme_v1",light?"light":"dark")}catch(e){}}
 }
-(function(){
-  try{
-    const t=localStorage.getItem("trip_theme_v1");
-    if(t==="light"){document.body.classList.add("light");document.getElementById("themeColor").setAttribute("content","#f6f4ef");}
-  }catch(e){}
-})();
+try{let t=localStorage.getItem("trip_theme_v1");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";applyTheme(t,false)}catch(e){}
+function toggleTheme(){const on=!document.body.classList.contains("light");applyTheme(on?"light":"dark",true);}
 </script>
 </body>
 </html>
