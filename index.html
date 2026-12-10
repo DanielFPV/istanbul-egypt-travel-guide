@@ -50,10 +50,8 @@ a{color:inherit}
 .hero:after{content:"ISTANBUL — CAIRO";position:absolute;right:28px;top:64px;font-family:var(--serif);font-size:11px;letter-spacing:.42em;color:var(--tx3);opacity:.55;pointer-events:none}
 body.light .hero:after{opacity:.4}
 .hero .wrap{padding-bottom:0}
-.eyebrow{font-size:11px;letter-spacing:.34em;color:var(--gold);text-transform:uppercase;font-weight:700;margin-bottom:18px}
-h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,64px);margin:0 0 14px;letter-spacing:.01em;line-height:1.12}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,64px);margin:0 0 26px;letter-spacing:.01em;line-height:1.12}
 h1 span{color:var(--gold);font-style:italic}
-.sub{color:var(--tx2);font-size:15px;margin:0 0 28px;max-width:760px;line-height:1.85}
 .route{display:flex;align-items:stretch;flex-wrap:wrap;gap:0;margin-bottom:32px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .route .node{background:transparent;border:none;border-right:1px solid var(--line);border-radius:0;padding:14px 18px 12px;font-size:13px;font-weight:600;white-space:nowrap;font-family:inherit;color:var(--tx);cursor:pointer;text-align:left;transition:background-color .15s}
 .route .node:last-child{border-right:none}
@@ -326,9 +324,7 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 
 <div class="hero">
   <div class="wrap">
-    <div class="eyebrow">Tailor-made · 13 Days · Fully Bookable</div>
     <h1>伊斯坦布尔 <span>×</span> 埃及 13 天</h1>
-    <p class="sub">伊斯坦布尔进、伊斯坦布尔出：D1 15:00 落地 IST，D2 上午老城散步、下午飞开罗；埃及按开罗（金字塔 + GEM + 洞穴教堂）→ 卢克索（3 晚：卡纳克、帝王谷、哈布城）→ 赫尔戈达（2 晚：红海出海）顺路走，D9 上午退房、白天直飞回伊斯坦布尔。结尾 D10、D11、D12 留三个完整整天，D13 15:00 从 IST 起飞——绝不赶飞机。每个要花钱的节点都配好了可直接点的预订入口；住宿按 5 段 × 3 档 × 3 家排布（返程伊斯坦布尔复用同 9 家），逐家写清位置、环境、安静程度与体验。2026-12-02 审订后另加 7 项几乎免费的当地文化体验：公共渡轮、清真寺、伊斯兰老城、尼罗河帆船、鱼市、苏菲舞与真贝都因村。</p>
     <div class="route" id="route"></div>
 
     <div class="panel">
@@ -347,7 +343,6 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
         <button onclick="window.print()">打印 / 存 PDF</button>
         <button onclick="resetChecks()">清空勾选记录</button>
       </div>
-      <p class="hint">页面不预设任何出发日期，请在上方的「出发日期（D1）」里选你自己的日期；选好后全部机票 / 酒店链接与预算会即时重算。<b>你现在人在境外</b>：出发城市直接选你所在的城市，或选「其他机场」手填 IATA 三字码，去程 / 回程机票链接会按这个机场重算；签证只看护照国籍，与从哪儿起飞无关。改任何一项，全部日期、机票 / 酒店链接和预算合计会即时重算。<b>「住宿方案」页</b>按当前档位高亮，每段每档 3 家共 45 个住宿位（返程伊斯坦布尔复用同 9 家），三档卡片始终全部可见、可以混搭，点档位按钮即可切换；每家都补了携程 / 同程 / 去哪儿按钮。<b>「携程可订」页</b>是 2026-12-04 在国内 OTA 上实测的另外 45 家（每个酒店 ID 都点开验证过），两边可以混着选。勾选状态与设置保存在本机浏览器里，关掉页面再打开还在。所有按钮都会新开标签页，不会打断这份手册。<br><b>关于下载 / 存 PDF</b>：内置预览面板与直接双击打开的 <code>file://</code> 页面属于「不透明源」，浏览器会拦截 blob 下载和打印对话框，这正是之前 .ics 与 PDF 存不下来的原因。现在 .ics 已改用 data: URI 兜底，并新增「复制 .ics 文本」；要完整使用打印 / 存 PDF，请用 <b>http://localhost</b> 地址在系统浏览器里打开（或用浏览器菜单「打印 → 存储为 PDF」）。</p>
     </div>
   </div>
 </div>
