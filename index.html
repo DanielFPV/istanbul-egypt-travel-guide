@@ -68,7 +68,7 @@ input,select{width:100%;min-width:0;max-width:100%;background:var(--bg);color:va
 input[type=date]{color-scheme:light;-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.35;min-height:40px}
 .datewrap{position:relative;display:block}
 .datewrap input[type=date]{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
-.dateph{position:relative;display:block;padding:8px 2px;font-size:15px;line-height:1.35;min-height:40px;box-sizing:border-box;color:var(--tx3);border-bottom:1px solid var(--line2);cursor:pointer;z-index:1;white-space:nowrap;user-select:none}
+.dateph{position:relative;display:block;padding:8px 2px;font-size:15px;line-height:1.35;min-height:40px;box-sizing:border-box;color:var(--tx3);border-bottom:1px solid var(--line2);white-space:nowrap;user-select:none;pointer-events:none}
 .datewrap.has .dateph{color:var(--tx)}
 .dateph::after{content:"▦";float:right;opacity:.55;font-size:14px}
 body.light input[type=date]{color-scheme:dark}
@@ -114,6 +114,10 @@ button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
 .it-main{min-width:0}
 .it-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
 .it-name{font-family:var(--serif);font-size:17px;font-weight:600}
+.it-loc{display:inline-flex;align-items:center;gap:8px;max-width:100%;margin:2px 0 7px;padding:4px 10px;border:1px solid var(--line2);border-radius:999px;background:var(--card2);font-size:12.5px;line-height:1.4;color:var(--tx2);text-decoration:none}
+.it-loc:hover{border-color:var(--gold);color:var(--gold)}
+.it-loc span[lang="local"]{font-weight:600;color:var(--tx)}
+.it-loc .loc-go{flex:0 0 auto;font-size:11px;color:var(--gold);white-space:nowrap}
 .badge{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap}
 .b-must{color:var(--coral);border-color:rgba(180,85,45,.45);background:transparent}
 .b-rec{color:var(--gold);border-color:rgba(154,107,47,.45);background:transparent}
@@ -288,10 +292,10 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
   .tools button{padding:9px 13px;font-size:12px}
   .tabs{flex-wrap:wrap;overflow-x:visible;row-gap:0}
   .tab{flex:1 1 25%;padding:11px 8px;font-size:12.5px;text-align:center}
-  .dayhead{padding:20px 18px 18px;gap:14px}
+  .dayhead{padding:20px 18px 18px;gap:14px;flex-wrap:wrap}
   .dnum{flex-basis:52px;height:52px}
   .dnum strong{font-size:21px}
-  .wchip{display:none}
+  .wchip{flex:1 1 100%;margin-left:66px;white-space:normal;font-size:11px}
   .daybody{padding:4px 18px 16px}
   .advice{margin:14px 18px 18px}
   .altbox{margin:14px 18px 18px;padding:14px}
@@ -667,15 +671,15 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    cost:c=>"当前「"+STAY_LABELS[C.tier]+"」3 家均价约 ¥"+stayAvg("ist",C.tier)+" / 间夜，1 晚；"+stayOf("ist",C.tier).length+" 家可选",
    links:c=>stayQuick("ist",c),
    dyn:c=>"当前档位 · "+STAY_LABELS[C.tier]+"："+stayOf("ist",C.tier).map(h=>h.cn+"（安静 "+h.q+"★）").join(" / ")+"。点「订」直达带入住日期与人数的查询页；想换档用顶部下拉框。"},
-  {t:"落地",name:"机场 → 老城 接送 / eSIM",badge:"建议",badgeC:"b-rec",
+  {t:"落地",name:"机场 → 老城 接送 / eSIM",loc:{l:"İstanbul Havalimanı (IST)",q:"Istanbul Airport (IST), Turkey"},badge:"建议",badgeC:"b-rec",
    desc:"IST 到老城约 45–60 分钟。提前订接送比落地议价稳；eSIM 建议覆盖土耳其 + 埃及两国。",
    cost:()=>"接送约 ¥180–260 / 车；两国 eSIM 约 ¥90–160",
    links:()=>[L("接送 · GetYourGuide","info",()=>gyg("Istanbul airport transfer Sultanahmet")),L("Airalo eSIM","info",()=>"https://www.airalo.com/"),L("Klook 中文","info",()=>klook("土耳其 埃及 eSIM"))]},
-  {t:"16:30",name:"苏丹艾哈迈德广场 + 蓝色清真寺",badge:"免费",badgeC:"b-free",
+  {t:"16:30",name:"苏丹艾哈迈德广场 + 蓝色清真寺",loc:{l:"Sultanahmet Meydanı · Sultan Ahmet Camii",q:"Sultanahmet Square, Istanbul, Turkey"},badge:"免费",badgeC:"b-free",
    desc:"先不进收费景点，倒时差当天走轻松的：广场、蓝色清真寺外观、喷泉、黄昏的清真寺剪影。进清真寺要遮肩遮膝、女士带头巾、脱鞋。",
    cost:()=>"免费；周五上午礼拜时段不接待游客",
    links:()=>[]},
-  {t:"18:30",name:"公共渡轮跨欧亚 · Kadıköy 本地晚餐（替换地下水宫）",badge:"免费 + 当地生活",badgeC:"b-rec",
+  {t:"18:30",name:"公共渡轮跨欧亚 · Kadıköy 本地晚餐（替换地下水宫）",loc:{l:"Eminönü İskelesi → Kadıköy İskelesi",q:"Eminonu Ferry Pier, Istanbul, Turkey"},badge:"免费 + 当地生活",badgeC:"b-rec",
    desc:"地下水宫已替换为当地人通勤的 Şehir Hatları 公共渡轮，Eminönü 码头 20–25 分钟到亚洲侧 Kadıköy：黄昏看老城天际线与少女塔，上岸逛鱼市、腌菜铺、旧书店，在 esnaf lokantası（本地商贩食堂）或 Güneşli Bahçe 小吃街吃晚饭，再坐船回来看夜景。这是伊斯坦布尔最便宜也最不「为游客搭建」的一小时。",
    cost:()=>"渡轮 65.21 TRY / 程（Istanbulkart，≈ ¥10）；İstanbulkart 卡费约 165 TRY；晚餐 150–400 TRY（≈ ¥25–65）",
    links:()=>[L("Şehir Hatları 官方时刻 / 票价","info",()=>"https://sehirhatlari.istanbul/"),L("Eminönü 渡轮码头地图","info",()=>mapsUrl("Eminönü Ferry Pier","Istanbul")),L("Kadıköy 半日步行团","tour",()=>gyg("Kadikoy Asian side Istanbul food walking tour")),L("Klook 亚洲侧美食","tour",()=>klook("伊斯坦布尔 亚洲区 美食"))],
@@ -683,11 +687,11 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  ],
  advice:"15:00 落地，出关 + 取行李 + 进城约 1 小时，今晚别排博物馆。只做「免费 + 走路能到」的事：广场 → 清真寺 → 公共渡轮 → 亚洲侧吃顿本地饭，把体力留给 D2。",
  opts:[
-  {stars:4,name:"下雨 / 出关晚 → 直接酒店 + 附近晚餐",
+  {stars:4,name:"下雨 / 出关晚 → 直接酒店 + 附近晚餐",loc:{l:"Sultanahmet（老城酒店区）",q:"Sultanahmet, Istanbul, Turkey"},
    when:"落地超过 16:30，或下雨、航班延误",
    why:"砍掉往返渡轮，只在酒店周边吃一顿；全程步行 10 分钟以内，第二天轻松。",
    cost:"少看一次海峡黄昏；无额外花费。"},
-  {stars:3,name:"Kadıköy 晚餐 → 苏丹艾哈迈德屋顶餐厅",
+  {stars:3,name:"Kadıköy 晚餐 → 苏丹艾哈迈德屋顶餐厅",loc:{l:"Sultanahmet Meydanı",q:"Sultanahmet Square, Istanbul, Turkey"},
    when:"不想再坐船往返，想拍亮灯清真寺",
    why:"保留夜景，但视角更游客、价格更高；适合体力差或天气不好。",
    cost:"约 ¥200–400 / 人，本地生活感下降。"}
@@ -702,7 +706,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    cost:()=>"eVisa 单次 $33（≈ ¥235，2027-01-01 起）；数字落地签 $36（≈ ¥260）",
    links:()=>[L("埃及内政部 eVisa 官方门户","visa",()=>"https://www.visa2egypt.gov.eg/"),L("eVisa 官方 FAQ（费用 / 名单）","visa",()=>"https://www.visa2egypt.gov.eg/eVisa/FAQ"),L("官方数字落地签 App 门户","visa",()=>"https://apps.visaonarrival.gov.eg/"),L("数字落地签浏览器版","visa",()=>"https://visaonarrival.gov.eg/"),L("中国驻埃及使馆 · 新规公告","info",()=>"https://eg.china-embassy.gov.cn/chn/lsfw/202608/t20260801_11996650.htm"),L("英国外交部入境要求（交叉核验）","info",()=>"https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements")],
    tip:"无论走哪条：护照剩余有效期 >6 个月 + 至少 1 页空白、往返 / 续程机票、英文酒店订单、行程单、可境外支付的 Visa / Mastercard，落地签通道另备约 USD 2,000 等值资金备查。eVisa 打印件 + 手机截图各留一份；若用数字落地签，务必在抵达前 7 天内生成 QR，别提前一个月办（会过期且不退）。",tipC:"gold"},
-  {t:"上午",name:"老城早餐 · 苏丹艾哈迈德外观散步",badge:"不进收费馆",badgeC:"b-free",
+  {t:"上午",name:"老城早餐 · 苏丹艾哈迈德外观散步",loc:{l:"Sultanahmet Meydanı",q:"Sultanahmet Square, Istanbul, Turkey"},badge:"不进收费馆",badgeC:"b-free",
    desc:"按你选的下午航班倒推：国际航班建议起飞前 2 小时到机场，老城到 IST 约 45–60 分钟。早上只在酒店附近吃早餐，看蓝色清真寺与圣索菲亚外观，别排队买票。圣索菲亚正在装修、内景不值票价，D10 上午会专门留 20–30 分钟在广场看外观拍照。",
    cost:()=>"早餐 150–300 TRY（≈ ¥25–50）；外观散步免费",
    links:()=>[L("苏丹艾哈迈德广场地图","info",()=>mapsUrl("Sultanahmet Square","Istanbul"))]},
@@ -711,7 +715,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    cost:c=>"实时票价以航司官网 / OTA 当日查询为准",
    links:c=>FLIGHT("ist","cai",2,"携程 · 伊斯坦布尔 → 开罗"),
    copy:c=>"IST → CAI，"+c.d(2)+"，选下午起飞班次，落地时间按实际班期为准"},
-  {t:"17:00",name:"伊斯兰老城 · Al-Muizz 街 + 爱资哈尔 + 哈利利",badge:"免费 + 当地生活",badgeC:"b-rec",
+  {t:"17:00",name:"伊斯兰老城 · Al-Muizz 街 + 爱资哈尔 + 哈利利",loc:{l:"شارع المعز لدين الله · الجامع الأزهر · سوق الخان الخليلي",q:"Al-Muizz Street, Islamic Cairo, Egypt"},badge:"免费 + 当地生活",badgeC:"b-rec",
    desc:"落地日最不该赶收费景点。从 Bab al-Futuh 沿 Al-Muizz 街往南走约 1 公里到 Bab Zuweila：这条法蒂玛王朝主街两侧密布马穆鲁克清真寺、经学院、商队驿站，1979 年就是世界遗产，今天仍是当地人买菜、喝茶、做礼拜的地方。街道、爱资哈尔清真寺、哈利利市场全免费；想进室内再买 220 EGP 的联票（Qalawun 建筑群等），Bab Zuweila 登塔另 100 EGP。傍晚灯亮起来、店还开着，是全程最有「一千零一夜」质感的一小时，且完全不依赖门票。",
    cost:()=>"街道 / 清真寺 / 集市免费；古迹联票 220 EGP（≈ ¥33）、登塔 100 EGP，均可选；小吃 + 薄荷茶 ¥30–60",
    links:()=>[L("官方景点票总目录","ticket",()=>"https://egymonuments.com/locations"),L("Al-Muizz 步行路线 / 票价说明","info",()=>"https://oldcairo.org/guides/al-muizz-street-khan-el-khalili"),L("老城中文 / 英文步行团","tour",()=>gyg("Islamic Cairo Al Muizz street walking tour")),L("Klook 开罗老城半日","tour",()=>klook("开罗 伊斯兰老城 半日游"))],
@@ -729,7 +733,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    why:"中午前落地，午后可直接去伊斯兰老城或埃及博物馆；代价是 D2 早上不再逛伊斯坦布尔。D10–D12 已留三个完整整天，这个替换不伤后面的体验。",
    cost:"少睡约 1 小时；开罗多出约 4 小时，机票价差以当日为准。",
    links:c=>[L("携程 · IST → CAI 查早班","flight",c=>ctrip("ist","cai",c.d(2)))]},
-  {stars:2,name:"改晚班机 · 换掉开罗傍晚老城",
+  {stars:2,name:"改晚班机 · 换掉开罗傍晚老城",loc:{l:"شارع المعز لدين الله",q:"Al-Muizz Street, Islamic Cairo, Egypt"},
    when:"非常想上午多留伊斯坦布尔，且能接受晚到",
    why:"天黑后才落地，Al-Muizz 街与哈利利最好的氛围打折，次日 07:00 金字塔也更累；第一次去不建议。",
    cost:"开罗老城夜逛体验下降；次日早起更辛苦。",
@@ -740,18 +744,18 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  desc:"07:00 开门进吉萨高原（人少、光线最好），中午到下午整块时间给 GEM。D4 上午改为洞穴教堂，法老线不再排萨卡拉。",
  w:"开罗 16–24°C · 博物馆需存包",
  items:[
-  {t:"07:00",name:"吉萨高原 + 狮身人面像（开门就进）",badge:"必看",badgeC:"b-must",
+  {t:"07:00",name:"吉萨高原 + 狮身人面像（开门就进）",loc:{l:"أهرام الجيزة · أبو الهول",q:"Giza Pyramid Complex, Giza, Egypt"},badge:"必看",badgeC:"b-must",
    desc:"官方票务页原文：全年 07:00 开、最后入园 16:00（斋月 08:00 / 15:30）——这正是把 D3 下午那班飞机后的金字塔挪走的原因。外国成人区域票 700 EGP（学生 350）可走到三座金字塔与狮身人面像跟前，不含金字塔内部。07:00 开门进（已核实 egymonuments 官方页：全年 07:00 开、16:00 停止入园，斋月 08:00），是全天光线最柔、团客最少、气温最舒服的两小时，10:00 前出来去 GEM 正好。",
    cost:()=>"区域票 700 EGP（≈ ¥105）；进胡夫另加 1,000–1,500 EGP，通道低窄闷热、里面是空的石室，第一次去不推荐",
    links:()=>[L("官方电子票 · 吉萨高原","ticket",()=>"https://egymonuments.com/details/Pyramids"),L("官方直接下单页","ticket",()=>"https://egymonuments.com/book-date/2"),L("官方购票首页","ticket",()=>"https://egymonuments.com/"),L("中文讲解 / 半日团","ticket",()=>klook("吉萨金字塔 中文讲解"))],
    tip:"景区已基本无现金化，售票口不收现金，随身带芯片 Visa / Mastercard。所谓「免费向导」「免费牵骆驼」最后都会要钱，直接说 no 并走开。2025 年起主入口改到 Fayoum 沙漠路的新门，园区内靠电动摆渡车串起各观景点。",tipC:"warn"},
-  {t:"12:00",name:"大埃及博物馆 GEM（提前订时段，给足 4–5 小时）",badge:"最容易踩坑",badgeC:"b-must",
+  {t:"12:00",name:"大埃及博物馆 GEM（提前订时段，给足 4–5 小时）",loc:{l:"المتحف المصري الكبير",q:"Grand Egyptian Museum, Giza, Egypt"},badge:"最容易踩坑",badgeC:"b-must",
    desc:"埃及旅游与文物部决定自 2026 年 11 月 1 日起外国成人票涨到 1,830 EGP（按埃镑计价、刷卡结算；美元与人民币换算随汇率浮动，以 tickets.gem.eg 结算页为准），外国学生 / 6–25 岁 920 EGP，6 岁以下免费；一票含图坦卡蒙展厅、大楼梯、胡夫太阳船、主展厅，不再单独加收图坦卡蒙。官方售票站首页明确写着「这是唯一官方售票网站，其他平台购票本馆概不负责」；自 2025 年 12 月 1 日起现场售票柜台已停售，必须提前网上选入场时段，热门时段会售罄。",
    cost:()=>"1,830 EGP / 外国成人（2026-11-01 起，按埃镑计价，以结算页为准）；学生 / 6–25 岁 920 EGP；6 岁以下免费",
    links:()=>[L("GEM 官方唯一售票站","ticket",()=>"https://tickets.gem.eg/"),L("GEM 博物馆官网（信息页）","info",()=>"https://visit-gem.com/"),L("官方涨价公告 · Ahram","info",()=>"https://english.ahram.org.eg/NewsClubWorldCup2025/2025/580158.aspx"),L("中文深度讲解（不含门票）","ticket",()=>klook("大埃及博物馆 中文讲解"))],
    tip:"官网开放时间：展厅 09:00 开始（建筑群 08:30），常规日展厅 18:00 关，周三 / 周六延长到 21:00（建筑群 22:00），闭馆前 1 小时停止入场。审订后订 12:00 或 13:00 的入场窗口，最晚 17:00 入场（常规日展厅 18:00 关、闭馆前 1 小时停止入场；周三 / 六展厅 21:00 关、20:00 停止入场）：图坦卡蒙展厅 + 大楼梯 + 主展厅 + 胡夫太阳船至少要 4 小时，原来 09:00 进、13:00 赶去萨卡拉是砍掉了半个馆。类别选 foreigners / 非埃及籍；只收 Visa / Mastercard，不接受 American Express；票不退不改、日期时段写死，别买错。警惕 visit-gem 之类仿冒售票域名，认准 tickets.gem.eg；外卡偶尔被拒，多试一张 Visa 或让持牌地接代订。",tipC:"gold",
    dyn:c=>!c.start?null:((weekday(c.d(3))===3||weekday(c.d(3))===6)?"小彩蛋：你的 D3 是周三 / 周六，GEM 展厅延长到 21:00、建筑群到 22:00（最后入场 20:00），可以从容待到傍晚看夜景外立面。":null)},
-  {t:"20:00",name:"固力宫 Tanoura 苏菲旋转舞（仅周三 / 周六）",badge:"可选 · 真文化",badgeC:"b-opt",
+  {t:"20:00",name:"固力宫 Tanoura 苏菲旋转舞（仅周三 / 周六）",loc:{l:"وكالة الغوري",q:"Wekalet El Ghouri, Cairo, Egypt"},badge:"可选 · 真文化",badgeC:"b-opt",
    desc:"Wekalet El Ghouri——16 世纪商队驿站改的石砌庭院里，埃及国家遗产舞蹈团现场奏乐、彩色裙摆连续旋转的 Tanoura，是苏菲传统在开罗最正宗也最便宜的现场。只有周三和周六晚演出，周二没有；20:00 前到场，官方票价外国人 90 EGP（≈ ¥11）/ 埃及人 15 EGP，现场现金购买、座位不对号，提前 45–60 分钟到。第三方含接送的打包票常报到 $15 以上，没必要。金字塔声光秀已直接取消，不再作为替换项。",
    cost:()=>"官方门票 90 EGP（≈ ¥11，现场现金）",
    links:()=>[L("文化发展基金 · 场次与官方票价","info",()=>"https://babmsr.com/en/events/heritage-tanoura-troupe-at-alghouri-3/"),L("固力宫演出指南 / 场次","info",()=>"https://pureniletours.com/tanoura-show-at-wekalet-el-ghouri-cairo-guide")],
@@ -760,12 +764,12 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  ],
  advice:"GEM 仍是整趟最容易「到了门口进不去」的一站，请当成和机票同等级的事来订，出发前 3–7 天就把 12:00 / 13:00 时段票买好并截屏；晚上按星期决定是否看 Tanoura。",
  opts:[
-  {stars:3,name:"GEM 只留 3 小时，下午回酒店休息",
+  {stars:3,name:"GEM 只留 3 小时，下午回酒店休息",loc:{l:"المتحف المصري الكبير",q:"Grand Egyptian Museum, Giza, Egypt"},
    when:"12:00 / 13:00 时段售罄，或对博物馆疲劳",
    why:"吉萨高原已看完实物，GEM 缩到 3 小时仍能看到核心馆藏；D4 一早要退房去洞穴教堂和机场，今晚早睡更值。",
    cost:"GEM 体验变浅；省下跨城车程。",
    links:()=>[L("官方购票首页","ticket",()=>"https://egymonuments.com/")]},
-  {stars:4,name:"Tanoura 无演出 → El Fishawy 老茶馆",
+  {stars:4,name:"Tanoura 无演出 → El Fishawy 老茶馆",loc:{l:"مقهى الفيشاوي · سوق الخان الخليلي",q:"El Fishawy Cafe, Khan el-Khalili, Cairo, Egypt"},
    when:"D3 不是周三 / 周六，或已经累得不想排队",
    why:"回 Al-Muizz 街喝薄荷茶、吃一份 koshary，免费或只花饭钱；比硬凑一场不存在的演出踏实。",
    cost:"约 ¥30–60 / 人；没有现场舞蹈。"}
@@ -779,7 +783,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    desc:"把大件行李寄存在吉萨酒店前台（通常免费，退房时确认取件时间），只带护照、钱包、手机、防晒和一件薄外套出门。洞穴教堂在开罗东南穆卡塔姆山，和吉萨 / 萨卡拉方向相反，轻装去最省事。",
    cost:()=>"行李寄存通常免费；给行李员小费 EGP 20–50 自定",
    links:()=>[]},
-  {t:"09:00–12:00",name:"洞穴教堂（圣西蒙修道院 · St. Simon the Tanner）",badge:"主线 · 真文化",badgeC:"b-must",
+  {t:"09:00–12:00",name:"洞穴教堂（圣西蒙修道院 · St. Simon the Tanner）",loc:{l:"كنيسة سمعان الخراز",q:"Cave Church St. Simon the Tanner, Cairo, Egypt"},badge:"主线 · 真文化",badgeC:"b-must",
    desc:"开罗东南穆卡塔姆山体里凿出的巨型教堂群，洞壁圣经浮雕、环形礼拜堂与山下科普特回收社区形成极大反差，是法老线里完全看不到的开罗。交通两条路：① 提前一天让酒店约司机包一上午（SUV / 商务车，约 ¥200–350 + 小费约 ¥14–27），回程再送你去机场最顺；② 提前在 Viator 订 2 小时私家团（产品号 d782-37291P480），按页面集合点对接。着装遮住肩膀和膝盖，别对着居民拍照，别独自钻小巷；开放口径各平台不一，周五礼拜与周末可能不开放，当天让酒店或司机电话确认。",
    cost:()=>"包车约 ¥200–350 + 小费约 ¥14–27；Viator 私家团以页面实时价为准；教堂多为免费或小额奉献",
    links:()=>[L("地图定位","info",()=>mapsUrl("The Cave Church St Simon the Tanner","Cairo")),L("Viator 2 小时私家团（产品号 d782-37291P480）","tour",()=>"https://www.viator.com/searchResults/all?text=d782-37291P480"),L("带讲解半日团","tour",()=>gyg("Cairo Cave Church Mokattam Garbage City tour"))],
@@ -794,7 +798,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    cost:c=>"当前「"+STAY_LABELS[C.tier]+"」3 家均价约 ¥"+stayAvg("lxr",C.tier)+" / 间夜，3 晚；"+stayOf("lxr",C.tier).length+" 家可选",
    links:c=>stayQuick("lxr",c),
    dyn:c=>"当前档位 · "+STAY_LABELS[C.tier]+"："+stayOf("lxr",C.tier).map(h=>h.cn+"（安静 "+h.q+"★）").join(" / ")+"。D7 上午退房坐大巴去赫尔戈达，住西岸要额外预留过河时间。"},
-  {t:"18:00–19:00",name:"卢克索神庙夜游（最后入园 19:00）",badge:"推荐",badgeC:"b-rec",
+  {t:"18:00–19:00",name:"卢克索神庙夜游（最后入园 19:00）",loc:{l:"معبد الأقصر",q:"Luxor Temple, Luxor, Egypt"},badge:"推荐",badgeC:"b-rec",
    desc:"官方票务站：卢克索神庙 06:00–20:00，最后入园 19:00。18:00 到场，留足 1 小时缓冲，灯光下的巨柱、方尖碑和庙里那座 800 年历史的 Abu Haggag 清真寺，比白天更有层次，凉快、人少。门票 500 EGP。",
    cost:()=>"500 EGP（≈ ¥75）",
    links:()=>[L("官方电子票 · 卢克索神庙","ticket",()=>"https://egymonuments.com/details/LuxorTemple"),L("官方景点票总目录","ticket",()=>"https://egymonuments.com/locations")],
@@ -802,11 +806,11 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  ],
  advice:"这天是「开罗另一面 + 转场」：上午洞穴教堂，下午飞卢克索，晚上神庙夜游。萨卡拉 / 孟菲斯 / NMEC 木乃伊厅都不进主线；行李寄存在吉萨酒店，取完直奔机场。",
  opts:[
-  {stars:3,name:"洞穴教堂 → 科普特老城三件套",
+  {stars:3,name:"洞穴教堂 → 科普特老城三件套",loc:{l:"الكنيسة المعلقة · المتحف القبطي",q:"Coptic Museum Old Cairo, Cairo, Egypt"},
    when:"对教堂开不开没把握，或想留在老城区少坐车",
    why:"悬空教堂 + 科普特博物馆（280 EGP）+ 本埃兹拉会堂步行串成一片，仍在开罗东侧，但少了穆卡塔姆山的洞窟反差。",
    cost:"少一次山城体验；博物馆门票 280 EGP。"},
-  {stars:3,name:"洞穴教堂 → 萨拉丁城堡",
+  {stars:3,name:"洞穴教堂 → 萨拉丁城堡",loc:{l:"قلعة صلاح الدين · جامع محمد علي",q:"Saladin Citadel, Cairo, Egypt"},
    when:"更想看奥斯曼清真寺与全城视野",
    why:"城堡在开罗东侧，与洞穴教堂同方向但可以二选一；雪花石清真寺与城市天际线是经典画面。",
    cost:"约 550 EGP；少看科普特社区这一层。",
@@ -817,25 +821,25 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  desc:"D4 晚已看过卢克索神庙夜游；D5 上午看卡纳克，下午不硬排西岸，把体力留给 D6 的热气球 + 帝王谷。",
  w:"卢克索 12–28°C · 昼夜温差大",
  items:[
-  {t:"09:00–12:00",name:"卡纳克神庙（上午进场，避开 16:00 停止入园）",badge:"必看",badgeC:"b-must",
+  {t:"09:00–12:00",name:"卡纳克神庙（上午进场，避开 16:00 停止入园）",loc:{l:"معبد الكرنك",q:"Karnak Temple, Luxor, Egypt"},badge:"必看",badgeC:"b-must",
    desc:"百柱大厅是整趟埃及最震得住人的一处。官方票务站：全年 06:00 开、16:00 停止入园（17:00 关）。上午光线斜、团客还没全到，留 2–3 小时慢慢走；不用像下午场那样卡截止线。",
    cost:()=>"600 EGP（≈ ¥90）",
    links:()=>[L("官方电子票 · 卡纳克","ticket",()=>"https://egymonuments.com/details/KarnakTemple"),L("官方景点票总目录","ticket",()=>"https://egymonuments.com/locations"),L("埃及学专家讲解","ticket",()=>gyg("Karnak Temple Egyptologist guided tour"))]},
-  {t:"13:30–16:00",name:"卢克索博物馆 / 酒店午休（二选一）",badge:"可选",badgeC:"b-opt",
+  {t:"13:30–16:00",name:"卢克索博物馆 / 酒店午休（二选一）",loc:{l:"متحف الأقصر",q:"Luxor Museum, Luxor, Egypt"},badge:"可选",badgeC:"b-opt",
    desc:"想补实物就去卢克索博物馆：帝王谷出土的原件和雕像在这里能近距离看，官方外国成人票 400 EGP；不想再走就回酒店泳池躺半天。D6 凌晨 04:30 接热气球，今天午休比多刷一个景点值。",
    cost:()=>"卢克索博物馆 400 EGP（≈ ¥60）；酒店休息免费",
    links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf"),L("地图定位","info",()=>mapsUrl("Luxor Museum","Luxor"))]},
-  {t:"晚上",name:"尼罗河岸散步 · 本地晚餐",badge:"免费",badgeC:"b-free",
+  {t:"晚上",name:"尼罗河岸散步 · 本地晚餐",loc:{l:"كورنيش النيل · الأقصر",q:"Nile Corniche, Luxor, Egypt"},badge:"免费",badgeC:"b-free",
    desc:"沿 Corniche 河边走一段，在 esnaf 风格小馆吃 koshary 或烤鱼，早点回酒店准备凌晨的热气球。",
    cost:()=>"晚餐 ¥60–120",links:()=>[]}
  ],
  advice:"卡纳克放在上午，下午刻意留白：D6 是全程最满的一天，今天省下的体力会用在帝王谷与哈布城。卢克索神庙夜游已在 D4 看完，不重复。",
  opts:[
-  {stars:4,name:"卡纳克 → 丹德拉神庙整日替换",
+  {stars:4,name:"卡纳克 → 丹德拉神庙整日替换",loc:{l:"معبد دندرة",q:"Temple of Dendera, Egypt"},
    when:"对托勒密神庙与天文浮雕更感兴趣，愿意放弃 D6 西岸",
    why:"丹德拉在卢克索以北，方向相反，必须整日替换；保存最完整的托勒密神庙之一，但会失去帝王谷 + 哈布城。",
    cost:"单程 1 小时以上包车；文化密度高，代价是西岸全套。"},
-  {stars:3,name:"卢克索博物馆 → 尼罗河 felucca 提前",
+  {stars:3,name:"卢克索博物馆 → 尼罗河 felucca 提前",loc:{l:"فلوكة على النيل · الأقصر",q:"Nile River, Luxor, Egypt"},
    when:"D6 天气预报大风可能停飞，想先锁定一次帆船",
    why:"把 felucca 从 D6 17:00 挪到今天傍晚，D6 专心走墓地；但会少一次午休。",
    cost:"约 400–600 EGP / 整船 / 小时。"}
@@ -845,22 +849,22 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  desc:"今天是全程强度最高的一天（04:30 起床），但卡纳克已挪到 D5，下午能多喘一口气。给了可砍项方案。",
  w:"凌晨 10–14°C · 带外套",
  items:[
-  {t:"04:30",name:"卢克索日出热气球",badge:"强烈推荐 · 强度高",badgeC:"b-rec",
+  {t:"04:30",name:"卢克索日出热气球",loc:{l:"الأقصر · الضفة الغربية",q:"Luxor West Bank, Egypt"},badge:"强烈推荐 · 强度高",badgeC:"b-rec",
    desc:"04:00–04:30 接人，渡尼罗河到西岸，日出升空约 45–60 分钟，从空中看帝王谷、哈特谢普苏特神庙、门农巨像。风大就整批取消，所以别把它排在最后一天。",
    cost:()=>"共享篮 USD 64–103（≈ ¥460–730）；小篮 / VIP USD 95–150",
    links:()=>[L("GetYourGuide 热气球","tour",()=>gyg("Luxor sunrise hot air balloon ride")),L("Klook 中文","tour",()=>klook("卢克索 热气球 日出")),L("Viator 比价","tour",()=>"https://www.viator.com/searchResults/all?text="+q("Luxor hot air balloon"))],
    tip:"订「可免费取消 + 风停自动改次日或全退」的。风大停飞时早上改为晚起，原定项目顺延，不必硬赶；确认运营商有 ECAA 执照、问清篮子里装多少人（20–32 人常见，20 人以内舒服很多）。",tipC:"gold"},
-  {t:"08:00",name:"帝王谷 + 哈特谢普苏特神庙 + 门农巨像（删 KV62）",badge:"必看",badgeC:"b-must",
+  {t:"08:00",name:"帝王谷 + 哈特谢普苏特神庙 + 门农巨像（删 KV62）",loc:{l:"وادي الملوك · معبد حتشبسوت · تمثالا ممنون",q:"Valley of the Kings, Luxor, Egypt"},badge:"必看",badgeC:"b-must",
    desc:"帝王谷票 750 EGP 含当天开放名单里任选 3 座墓。审订后删掉图坦卡蒙墓 KV62：另收 700 EGP、只逛 10–15 分钟、仅一间彩绘墓室，金银珍宝全已搬到 GEM（你 D4 刚看过）；它是全谷「最贵、最小」的一张票。同价更值的加项是拉美西斯五/六世墓 KV9（220 EGP、117 米长、完整天文天花板）。哈特谢普苏特神庙三层柱廊仍是卢克索最漂亮的建筑。",
    cost:()=>"帝王谷 750 + 哈特谢普苏特 440 + KV9 220 EGP ≈ ¥215（比原来含 KV62 省约 ¥105，看到的内容多得多）",
    links:()=>[L("官方票 · 帝王谷","ticket",()=>"https://egymonuments.com/details/ValleyOfKings"),L("官方 · 哈特谢普苏特神庙","ticket",()=>"https://egymonuments.com/details/HatshepsutTemple"),L("官方景点票总目录","ticket",()=>"https://egymonuments.com/locations"),L("中文讲解 / 西岸包车","ticket",()=>klook("帝王谷 中文讲解 卢克索"))],
    tip:"冬季帝王谷 06:00 开、16:00 停止入园，别把西岸拖到下午。墓室禁止拍照、单个墓轮流开放，进门先看当天公示名单再决定 3 座。想看 KV62 的彩绘可改去 Carter House 的等比例复制墓室（220 EGP，人少、能慢慢看）。午餐别回东岸，就近在 Marsam Hotel 花园餐厅或西岸屋顶小馆解决。",tipC:"gold"},
-  {t:"13:00",name:"哈布城 Medinet Habu（用 KV62 的钱换）",badge:"推荐 · 性价比王",badgeC:"b-rec",
+  {t:"13:00",name:"哈布城 Medinet Habu（用 KV62 的钱换）",loc:{l:"معبد مدينة حابو",q:"Medinet Habu, Luxor, Egypt"},badge:"推荐 · 性价比王",badgeC:"b-rec",
    desc:"原行程里它只是「可砍的加项」，审订后升级为必排：拉美西斯三世的葬祭庙，220 EGP（≈ ¥33）看 1–1.5 小时，第二庭院的天花板与柱头还留着整座卢克索最鲜艳的原色，外墙有已知最早的海战浮雕。几乎没旅行团，安静得能听见风。同样一笔钱，KV62 只给你 10 分钟空石室，这里给你一整座彩绘神庙。",
    cost:()=>"220 EGP（≈ ¥33）；冬季 06:00–17:00、16:00 停止入园",
    links:()=>[L("官方景点票总目录","ticket",()=>"https://egymonuments.com/locations"),L("哈布城官方票价 / 开放","info",()=>"https://egymonuments.com/"),L("西岸包车含哈布城","tour",()=>gyg("Luxor west bank Medinet Habu private tour"))],
    tip:"就在门农巨像往南 10 分钟车程，顺路不绕；下午斜光把深浮雕照得最清楚。旁边 Habou Garden / Maratonga 屋顶小馆可吃一顿便宜的本地午饭。",tipC:"gold"},
-  {t:"17:00",name:"尼罗河 felucca 日落 + 本地 koshary（卢克索版）",badge:"可选 · 累了可删",badgeC:"b-rec",
+  {t:"17:00",name:"尼罗河 felucca 日落 + 本地 koshary（卢克索版）",loc:{l:"فلوكة على النيل · الأقصر",q:"Nile River, Luxor, Egypt"},badge:"可选 · 累了可删",badgeC:"b-rec",
    desc:"从西岸码头坐传统三角帆木船 felucca 看一小时日落：这条船型几千年没变，河边是当地人下班散步、喝茶的地方，河面一安静，城市的喇叭声就退到很远。按「整条船 / 每小时」讲价，船长开价常 1,000–1,500 EGP，合理成交 400–600 EGP。上岸去本地小馆吃一碗 koshary（埃及国菜，米 + 扁豆 + 通心粉 + 辣番茄酱）或 ful medames、来杯现榨甘蔗汁。卡纳克已在 D5 看过，这里不重复。",
    cost:()=>"felucca 400–600 EGP / 整船 / 小时（2 人约 ¥30–45 / 人）；koshary 35–70 EGP；甘蔗汁 30–60 EGP",
    links:()=>[L("GetYourGuide 卢克索帆船","tour",()=>gyg("Luxor Nile felucca sunset sail")),L("Klook 中文帆船","tour",()=>klook("卢克索 尼罗河 帆船 日落"))],
@@ -868,19 +872,19 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  ],
  advice:"诚实说：热气球 + 西岸全套仍是全程最满的一天。审订后砍掉 KV62、把省下的钱和时间给哈布城。若当天体力不够，优先保「帝王谷 + 哈布城」，热气球是可免费取消的备选项。",
  opts:[
-  {stars:5,name:"取消热气球，07:00 起床走西岸",
+  {stars:5,name:"取消热气球，07:00 起床走西岸",loc:{l:"الأقصر · الضفة الغربية",q:"Luxor West Bank, Egypt"},
    when:"大风停飞、恐高，或 D5 已经很累",
    why:"这是最值得砍的一项：贵、早起、看天气，且卢克索的核心在墓地与神庙。省下的钱留给哈布城和导览。",
    cost:"少一次日出体验；换来睡眠和更从容的帝王谷。"},
-  {stars:5,name:"西岸三选二：帝王谷 + 哈布城优先",
+  {stars:5,name:"西岸三选二：帝王谷 + 哈布城优先",loc:{l:"وادي الملوك · مدينة حابو",q:"Valley of the Kings, Luxor, Egypt"},
    when:"上午 12:00 前还没走完帝王谷",
    why:"哈特谢普苏特神庙留到最后砍；帝王谷和哈布城的文化密度更高，门农巨像路过看一眼即可。",
    cost:"少一座女王神庙；不影响主线。"},
-  {stars:3,name:"felucca 日落 → 酒店休息 / 泳池",
+  {stars:3,name:"felucca 日落 → 酒店休息 / 泳池",loc:{l:"الأقصر",q:"Luxor, Egypt"},
    when:"气温高、尘土大，或已经晒了一天",
    why:"D7 上午要坐 4–5 小时大巴，早休息比再上船更划算。",
    cost:"少一次尼罗河日落，零额外花费。"},
-  {stars:5,name:"加工匠村 Deir el-Medina",
+  {stars:5,name:"加工匠村 Deir el-Medina",loc:{l:"دير المدينة",q:"Deir el-Medina, Luxor, Egypt"},
    when:"帝王谷 12:00 前走完，且对「谁修了这些墓」有兴趣",
    why:"西岸同区域，官方外国成人票约 100 EGP；彩色墓室和工匠住处是帝王谷最好的补充，比多刷一座神庙更有记忆点。",
    cost:"增加 45–60 分钟；若超时就砍 felucca，别砍帝王谷和哈布城。",
@@ -913,7 +917,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    why:"门到门约 4–5 小时，不用拖着行李去车站，到店时间更可控；内容是同一段沙漠公路，不增加景点。",
    cost:"约 $100–130 / 车，是大巴单人票的 5–8 倍；省的是折腾，不是钱。",
    links:()=>[L("包车搜索","bus",()=>gyg("Luxor to Hurghada private transfer"))]},
-  {stars:3,name:"想逛 El Dahar 老城 → 放到 D8 傍晚",
+  {stars:3,name:"想逛 El Dahar 老城 → 放到 D8 傍晚",loc:{l:"الدهر · الغردقة",q:"El Dahar, Hurghada, Egypt"},
    when:"非常想逛鱼市和老渔村，且 D8 出海提前回港",
    why:"D7 下午不排项目；真要去 El Dahar，就等 D8 船回港后打车去吃烤鱼，别破坏今天的休整。",
    cost:"多一程打车费；D8 晚上会更晚。",
@@ -924,7 +928,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  desc:"8 小时船程，橙湾 / 吉夫顿 / Magawish，午餐在船上。这是整趟最出片的一天。",
  w:"海况决定行程 · 留一天机动",
  items:[
-  {t:"08:00",name:"主推 · 三岛 + 海豚 + 浮潜全天游艇",badge:"必玩",badgeC:"b-must",
+  {t:"08:00",name:"主推 · 三岛 + 海豚 + 浮潜全天游艇",loc:{l:"ميناء الغردقة",q:"Hurghada Marina, Hurghada, Egypt"},badge:"必玩",badgeC:"b-must",
    desc:"8 小时，8,000+ 条评价、4.7 分。停靠橙湾 / 吉夫顿岛 / Magawish，含向导浮潜、船上自助午餐、酒店接送。第一次来红海，选这条最不容易出错。",
    cost:()=>"约 ¥324–412 / 人（平台常有折扣）",
    links:()=>[L("直达产品页 · GetYourGuide","tour",()=>"https://www.getyourguide.com/hurghada-l403/hurghada-yacht-cruise-dolphin-3-island-with-seafood-lunch-t888318/"),L("同类产品搜索","tour",()=>gyg("Hurghada 3 islands dolphins snorkel lunch")),L("Klook 中文比价","tour",()=>klook("赫尔戈达 三岛 海豚 浮潜"))],
@@ -940,12 +944,12 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  ],
  advice:"出海项目只建议提前 1–3 天订，且挑可免费取消的。晒一整天后别再排夜间项目，明天上午就退房去机场。",
  opts:[
-  {stars:4,name:"三岛游艇 → 橙湾豪华游轮",
+  {stars:4,name:"三岛游艇 → 橙湾豪华游轮",loc:{l:"خليج أورانج · الغردقة",q:"Orange Bay, Hurghada, Egypt"},
    when:"更想要白沙滩拍照、躺平发呆，浮潜只是点缀",
    why:"同为 8 小时上下、同价带午餐，橙湾船更偏休闲，海豚和浮潜比重低于主方案。别两条都买，同一片海。",
    cost:"约 ¥371–406 / 人，与主方案基本同价；失去部分浮潜时间。",
    links:()=>[L("橙湾游轮产品页","tour",()=>"https://www.getyourguide.com/hurghada-l403/hurghada-luxury-sailing-trip-to-orange-bay-with-lunch-t387390/")]},
-  {stars:3,name:"全天船 → 半日浮潜 + 下午休息",
+  {stars:3,name:"全天船 → 半日浮潜 + 下午休息",loc:{l:"ميناء الغردقة",q:"Hurghada Marina, Hurghada, Egypt"},
    when:"怕晒、晕船，或同行有人不想在船上待满 8 小时",
    why:"保留下水体验，把下午还给酒店泳池和午睡；第一次来红海仍能看到珊瑚礁，但岛屿数量会少。",
    cost:"价格通常更低；出片量和「一整天在海上」的满足感下降。"}
@@ -955,7 +959,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  desc:"D9 上午退房去机场，选白天直飞回伊斯坦布尔（上午出发、下午落地）；不要写死航班号、起降时间和价格。落地后住进欧洲侧老城，D10–D12 是三个完整整天。",
  w:"赫尔戈达 20–27°C · 伊斯坦布尔 8–14°C",
  items:[
-  {t:"08:30",name:"退房 + 前往赫尔戈达机场",badge:"必做",badgeC:"b-must",
+  {t:"08:30",name:"退房 + 前往赫尔戈达机场",loc:{l:"مطار الغردقة الدولي",q:"Hurghada International Airport, Egypt"},badge:"必做",badgeC:"b-must",
    desc:"早餐后退房，按酒店位置预留车程：市区到机场约 15–25 分钟，Makadi / Sahl Hasheesh 约 35–45 分钟。国际航班建议起飞前 2 小时到机场。",
    cost:()=>"接送约 ¥80–180 / 车（按酒店位置）",
    links:()=>[L("接送搜索","info",()=>gyg("Hurghada airport transfer"))]},
@@ -990,32 +994,32 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  desc:"三个完整整天的第一天，全部放在步行可达的老城与金角湾。圣索菲亚只看外观，不买内景票；托普卡帕是奥斯曼帝国真正的中枢。",
  w:"备伞 · 室外 8–14°C",
  items:[
-  {t:"09:00–09:30",name:"圣索菲亚大教堂 · 只看外观",badge:"免费",badgeC:"b-free",
+  {t:"09:00–09:30",name:"圣索菲亚大教堂 · 只看外观",loc:{l:"Ayasofya Camii",q:"Hagia Sophia, Istanbul, Turkey"},badge:"免费",badgeC:"b-free",
    desc:"在苏丹艾哈迈德广场免费看外观、拍照，20–30 分钟足够。大教堂正在装修，大厅里全是脚手架、穹顶封闭，€25（约 ¥210）一张票不值；不进内景，也不挂购票链接。",
    cost:()=>"外观参观免费",
    links:()=>[L("苏丹艾哈迈德广场地图","info",()=>mapsUrl("Sultanahmet Square","Istanbul"))]},
-  {t:"10:00–13:30",name:"托普卡帕宫（含后宫）",badge:"必看",badgeC:"b-must",
+  {t:"10:00–13:30",name:"托普卡帕宫（含后宫）",loc:{l:"Topkapı Sarayı",q:"Topkapi Palace, Istanbul, Turkey"},badge:"必看",badgeC:"b-must",
    desc:"奥斯曼帝国真正的中枢，后宫、宝库与会议室比海峡行宫更能撑起「帝国」这件事。外国游客联票 2,750 TRY（约 ¥360 / 人）；每周二闭馆，若你的 D10 是周二就把这一格与 D11 的多尔玛巴赫切对调。冬季可能 16:30 提前闭馆，上午 10:00 进场最稳。",
    cost:()=>"联票 2,750 TRY（约 ¥360 / 人）",
    links:()=>[L("官方购票 · muze.gov.tr","ticket",()=>"https://muze.gov.tr/"),L("官方参观信息","info",()=>"https://www.topkapisarayi.org/zh/visiting-info")],
    dyn:c=>{if(!c.start)return "固定规则：托普卡帕周二闭馆（11 月–3 月可能 16:30 提前闭馆，以 muze.gov.tr 为准）。选日期后自动判断你的 D10 是否撞上。";return weekday(c.d(10))===2?"注意：你的 D10 是周二，托普卡帕闭馆；请与 D11 上午的多尔玛巴赫切对调。":"你的 D10 不是周二，托普卡帕正常开放，按 10:00–13:30 参观。";}},
-  {t:"15:00–16:30",name:"苏莱曼尼耶清真寺",badge:"免费 + 当地生活",badgeC:"b-rec",
+  {t:"15:00–16:30",name:"苏莱曼尼耶清真寺",loc:{l:"Süleymaniye Camii",q:"Suleymaniye Mosque, Istanbul, Turkey"},badge:"免费 + 当地生活",badgeC:"b-rec",
    desc:"米马尔·锡南为苏莱曼大帝建的代表作，免费、不用预约，游客远少于蓝色清真寺，北露台是全城最好的免费金角湾观景台，庭院里还有苏莱曼与许蕾姆的陵墓。这是仍在使用的清真寺，看到的是当地人的宗教日常，不是布景。",
    cost:()=>"免费",
    links:()=>[L("参观须知","info",()=>"https://www.guideistanbul.com/?p=998"),L("地图定位","info",()=>mapsUrl("Süleymaniye Mosque","Istanbul"))],
    tip:"每天五次礼拜前后各关 30–45 分钟，周五上午主麻礼拜游客要 14:30 后才放行；遮肩遮膝、女士包头、脱鞋，门口可借头巾。",tipC:"warn"},
-  {t:"17:00–18:30",name:"加拉塔桥看日落 + 烤鱼三明治",badge:"免费 + 当地生活",badgeC:"b-rec",
+  {t:"17:00–18:30",name:"加拉塔桥看日落 + 烤鱼三明治",loc:{l:"Galata Köprüsü",q:"Galata Bridge, Istanbul, Turkey"},badge:"免费 + 当地生活",badgeC:"b-rec",
    desc:"桥上永远有人在甩竿，桥下是烤鱼船；买一个 balık ekmek 站在桥边吃完，看海峡从金到蓝。不登加拉塔塔——夜景从桥上看就够。",
    cost:()=>"烤鱼三明治 100–200 TRY（≈ ¥15–32）",links:()=>[]}
  ],
  advice:"三个完整整天的第一天全部在老城步行圈，不赶路。圣索菲亚只看外观，托普卡帕按周二闭馆规则动态对调，苏莱曼尼耶与加拉塔桥都是免费且高浓度的本地体验。",
  opts:[
-  {stars:4,name:"托普卡帕 → 伊斯坦布尔考古博物馆",
+  {stars:4,name:"托普卡帕 → 伊斯坦布尔考古博物馆",loc:{l:"İstanbul Arkeoloji Müzeleri",q:"Istanbul Archaeological Museums, Turkey"},
    when:"D10 是周二，或已看过托普卡帕",
    why:"考古博物馆能看到特洛伊与古代近东文物，和托普卡帕同在老城步行圈，周二开放情况按官网确认。",
    cost:"门票另计；少看奥斯曼后宫。",
    links:()=>[L("官方购票 · muze.gov.tr","ticket",()=>"https://muze.gov.tr/")]},
-  {stars:3,name:"加拉塔桥 → 苏丹艾哈迈德屋顶餐厅",
+  {stars:3,name:"加拉塔桥 → 苏丹艾哈迈德屋顶餐厅",loc:{l:"Sultanahmet Meydanı",q:"Sultanahmet Square, Istanbul, Turkey"},
    when:"下雨或风大，不想在桥上站着吃",
    why:"照样看亮灯清真寺与海峡，坐着吃饭更稳；代价是更游客化、价格更高。",
    cost:"约 ¥200–400 / 人。"}
@@ -1025,31 +1029,31 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  desc:"返程第二个完整整天：走海峡宫殿与亚洲侧街区，都是本地人日常的地方。多尔玛巴赫切周一闭馆（另有节日首日闭馆，以 millisaraylar.gov.tr 为准），若你的 D11 是周一就与 D12 对调。",
  w:"备伞 · 室外 8–14°C",
  items:[
-  {t:"09:00–11:30",name:"多尔玛巴赫切宫 + 钟楼",badge:"推荐",badgeC:"b-rec",
+  {t:"09:00–11:30",name:"多尔玛巴赫切宫 + 钟楼",loc:{l:"Dolmabahçe Sarayı",q:"Dolmabahce Palace, Istanbul, Turkey"},badge:"推荐",badgeC:"b-rec",
    desc:"奥斯曼末期的海峡行宫，紧邻博斯普鲁斯，装饰极尽奢华，和托普卡帕是完全不同的气质；隔着马路就是多尔玛巴赫切钟楼与海边步道。周一闭馆，D11 正常开放；票价 2,000 TRY（约 ¥262 / 人）。",
    cost:()=>"2,000 TRY（约 ¥262 / 人）",
    links:()=>[L("官方购票 · muze.gov.tr","ticket",()=>"https://muze.gov.tr/"),L("中文讲解","ticket",()=>klook("多尔玛巴赫切宫 门票"))],
    tip:"参观约 2–2.5 小时，需脱鞋套、女士不一定强制包头但建议带围巾；室内不让拍照。",tipC:"warn",
    dyn:c=>{if(!c.start)return "固定规则：多尔玛巴赫切周一闭馆（另有节日首日闭馆，以 millisaraylar.gov.tr 为准）。选日期后自动判断你的 D11 是否撞上。";return weekday(c.d(11))===1?"注意：你的 D11 是周一，多尔玛巴赫切闭馆；请把这一格与 D12 上午对调。":"你的 D11 不是周一，多尔玛巴赫切正常开放，按 09:00–11:30 参观。";}},
-  {t:"12:00",name:"奥塔科伊大桥 + 土耳其咖啡 / 贝果",badge:"免费",badgeC:"b-free",
+  {t:"12:00",name:"奥塔科伊大桥 + 土耳其咖啡 / 贝果",loc:{l:"Ortaköy Camii · Ortaköy Meydanı",q:"Ortakoy Mosque, Istanbul, Turkey"},badge:"免费",badgeC:"b-free",
    desc:"博斯普鲁斯大桥下的奥塔科伊清真寺，是明信片级的取景点；岸边小摊的 simit（芝麻贝果）配一杯土耳其咖啡，便宜又有当地味。",
    cost:()=>"simit 约 30–50 TRY；咖啡 80–150 TRY",links:()=>[]},
-  {t:"14:30",name:"公共渡轮去于斯屈达尔 + 米赫里玛苏丹清真寺",badge:"免费 + 当地生活",badgeC:"b-rec",
+  {t:"14:30",name:"公共渡轮去于斯屈达尔 + 米赫里玛苏丹清真寺",loc:{l:"Üsküdar İskelesi · Mihrimah Sultan Camii",q:"Uskudar Ferry Terminal, Istanbul, Turkey"},badge:"免费 + 当地生活",badgeC:"b-rec",
    desc:"从 Eminönü / Karaköy 坐 Şehir Hatları 公共渡轮 20 分钟到亚洲侧于斯屈达尔：锡南设计的米赫里玛苏丹清真寺临海而立，旁边是本地人下棋、喝茶的广场和鱼市。这不是景点，是伊斯坦布尔人的日常。",
    cost:()=>"渡轮 65.21 TRY / 程（Istanbulkart，≈ ¥10）",
    links:()=>[L("Şehir Hatları 官方时刻 / 票价","info",()=>"https://sehirhatlari.istanbul/"),L("于斯屈达尔码头地图","info",()=>mapsUrl("Üsküdar Ferry Pier","Istanbul"))]},
-  {t:"17:30",name:"独立大街 / 贝伊奥卢自由活动",badge:"可选",badgeC:"b-opt",
+  {t:"17:30",name:"独立大街 / 贝伊奥卢自由活动",loc:{l:"İstiklal Caddesi · Beyoğlu",q:"Istiklal Avenue, Istanbul, Turkey"},badge:"可选",badgeC:"b-opt",
    desc:"回欧洲侧后沿独立大街走走，或有轨电车 T2 到加拉塔桥；想补一段真正的奥斯曼生活仪式，把钱投给百年土耳其浴（Çemberlitaş 全套约 4,050 TRY ≈ ¥650）。",
    cost:()=>"散步免费；土耳其浴 ¥160–650 / 人（可跳过）",
    links:()=>[L("Çemberlitaş 土耳其浴官网","ticket",()=>"https://www.cemberlitashamami.com/")]}
  ],
  advice:"这一天刻意避开「再刷一遍蓝色清真寺」的重复感，改走海峡宫殿 + 亚洲侧本地街区。多尔玛巴赫切周一闭馆，按你选的出发日期自动判断；碰上周一就把 D11/D12 上午对调。",
  opts:[
-  {stars:4,name:"多尔玛巴赫切 → 鲁梅利堡垒",
+  {stars:4,name:"多尔玛巴赫切 → 鲁梅利堡垒",loc:{l:"Rumeli Hisarı",q:"Rumeli Fortress, Istanbul, Turkey"},
    when:"想看奥斯曼海峡前哨，或对宫殿兴趣一般",
    why:"城墙与塔楼完整，军事史爱好者会喜欢；离老城主线较远，要预留往返 1.5–2 小时。",
    cost:"门票另计；少看海峡行宫的奢华内饰。"},
-  {stars:3,name:"于斯屈达尔渡轮 → 短程海峡游船",
+  {stars:3,name:"于斯屈达尔渡轮 → 短程海峡游船",loc:{l:"Üsküdar İskelesi",q:"Uskudar Ferry Pier, Istanbul, Turkey"},
    when:"天气好、不想在亚洲侧多走路",
    why:"同样看两岸，坐船更省力；但少了本地街区、清真寺与市井早餐。",
    cost:"票价高于公共渡轮；本地生活感下降。"}
@@ -1059,15 +1063,15 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  desc:"返程第三个完整整天：不排死，前面漏掉的、想再去的今天补；什么都没漏就按这条线慢慢走。",
  w:"备伞 · 室外 8–14°C",
  items:[
-  {t:"09:30",name:"大巴扎 + 香料市场（慢逛版）",badge:"免费",badgeC:"b-free",
+  {t:"09:30",name:"大巴扎 + 香料市场（慢逛版）",loc:{l:"Kapalıçarşı · Mısır Çarşısı",q:"Grand Bazaar, Istanbul, Turkey"},badge:"免费",badgeC:"b-free",
    desc:"D2 为了赶下午航班只看了外观，今天有余裕慢慢逛：大巴扎 4,000 多家店，香料市场（埃及市场）闻起来像整个东方。砍价从对半开始，别被「免费茶」留住。",
    cost:()=>"免费；购物自定",
    links:()=>[L("大巴扎 + 香料市场步行团","tour",()=>gyg("Istanbul Grand Bazaar Spice Bazaar walking tour"))]},
-  {t:"12:00",name:"土耳其伊斯兰艺术博物馆 / 考古博物馆（二选一）",badge:"可选",badgeC:"b-opt",
+  {t:"12:00",name:"土耳其伊斯兰艺术博物馆 / 考古博物馆（二选一）",loc:{l:"Türk İslam Eserleri Müzesi · İstanbul Arkeoloji Müzeleri",q:"Istanbul Archaeological Museums, Turkey"},badge:"可选",badgeC:"b-opt",
    desc:"苏莱曼尼耶旁的伊斯兰艺术博物馆藏品极精；考古博物馆则能看到特洛伊与古代近东的文物。两者都在 Museum Pass 覆盖范围内，按兴趣挑一个，约 1–1.5 小时。",
    cost:()=>"约 250–350 TRY / 人（≈ ¥40–55）",
    links:()=>[L("官方购票 · muze.gov.tr","ticket",()=>"https://muze.gov.tr/")]},
-  {t:"14:30",name:"百年土耳其浴（可替换为社区浴场）",badge:"可选",badgeC:"b-opt",
+  {t:"14:30",name:"百年土耳其浴（可替换为社区浴场）",loc:{l:"Tarihi Hamam",q:"Historic Hammam, Sultanahmet, Istanbul"},badge:"可选",badgeC:"b-opt",
    desc:"想补一项真正的奥斯曼生活仪式：Çemberlitaş（1584 年、锡南设计）全套 kese 搓洗 + 泡沫约 4,050 TRY ≈ ¥650；想更「当地」就选 Mihrimah Sultan 这类社区浴场（约 1,000 TRY ≈ ¥160，环境朴素、少英文）。",
    cost:()=>"¥160–650 / 人（可跳过）",
    links:()=>[L("Çemberlitaş 土耳其浴官网","ticket",()=>"https://www.cemberlitashamami.com/"),L("Kılıç Ali Paşa 浴场官网","ticket",()=>"https://www.kilicalipasahamami.com/")]},
@@ -1077,16 +1081,16 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  ],
  advice:"这是留给伊斯坦布尔的第三个完整整天：所有因闭馆 / 星期冲突错过的项目都能今天补。别塞满——倒时差、洗个土耳其浴、在咖啡馆坐坐，比多刷一个景点值。",
  opts:[
-  {stars:4,name:"考古博物馆 → 科拉教堂 / 卡里耶清真寺",
+  {stars:4,name:"考古博物馆 → 科拉教堂 / 卡里耶清真寺",loc:{l:"Kariye Camii",q:"Chora Church Kariye, Istanbul, Turkey"},
    when:"对拜占庭马赛克更感兴趣",
    why:"基督生平镶嵌画保存极好，现已作为清真寺开放，参观规则按现场执行；离老城核心多 30–40 分钟车程。",
    cost:"多一程车；少看古代近东文物。",
    links:()=>[L("地图定位","info",()=>mapsUrl("Chora Church Kariye Istanbul","Istanbul"))]},
-  {stars:4,name:"百年土耳其浴 → 社区浴场 / 跳过",
+  {stars:4,name:"百年土耳其浴 → 社区浴场 / 跳过",loc:{l:"Tarihi Hamam",q:"Historic Hammam, Sultanahmet, Istanbul"},
    when:"预算优先，或不想被全套 SPA 式流程绑住",
    why:"Çemberlitaş 是体验，不是必需；Mihrimah Sultan 这类社区浴场更本地、更便宜，或直接跳过把下午留给咖啡馆。",
    cost:"社区浴场约 ¥160 / 人；跳过则省 ¥160–650。"},
-  {stars:3,name:"多尔玛巴赫切周一闭馆时对调",
+  {stars:3,name:"多尔玛巴赫切周一闭馆时对调",loc:{l:"Dolmabahçe Sarayı",q:"Dolmabahce Palace, Istanbul, Turkey"},
    when:"你的 D11 正好是周一",
    why:"把 D11 上午的多尔玛巴赫切挪到今天上午，今天上午的博物馆挪到 D11；其他不动。",
    cost:"只换顺序，不增加项目。"}
@@ -1102,7 +1106,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
   {t:"12:00",name:"退房 + 午餐",badge:"免费",badgeC:"b-free",
    desc:"把行李寄存在前台，吃顿简单的午饭；确认护照、签证文件、eVisa / 免签材料、酒店与机票订单都在随身包里。",
    cost:()=>"午餐 ¥50–120",links:()=>[]},
-  {t:"12:30",name:"酒店 → IST 机场（预留 1 小时车程）",badge:"建议",badgeC:"b-rec",
+  {t:"12:30",name:"酒店 → IST 机场（预留 1 小时车程）",loc:{l:"İstanbul Havalimanı (IST)",q:"Istanbul Airport (IST), Turkey"},badge:"建议",badgeC:"b-rec",
    desc:"IST 到老城约 45–60 分钟，15:00 起飞建议 12:30 前出发、13:30 前到机场，留够退税与安检时间。提前订接送比落地议价稳。",
    cost:()=>"接送约 ¥180–260 / 车",
    links:()=>[L("接送 · GetYourGuide","info",()=>gyg("Istanbul airport transfer Sultanahmet")),L("Havaist 机场巴士官网","info",()=>"https://www.hava.ist/")]},
@@ -1117,7 +1121,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  ],
  advice:"把起飞时间安排在 D13 15:00，是为了最后一天不赶：上午从容散步采购，中午前后出发去机场。因为 D9 就飞回伊斯坦布尔、D10–D12 留了三个完整整天，最后绝不会从埃及直接赶国际航班。",
  opts:[
-  {stars:4,name:"最后采购 → 古尔哈内公园 / 酒店咖啡",
+  {stars:4,name:"最后采购 → 古尔哈内公园 / 酒店咖啡",loc:{l:"Gülhane Parkı",q:"Gulhane Park, Istanbul, Turkey"},
    when:"不想拎着东西赶飞机，或已买够伴手礼",
    why:"公园和咖啡馆都在步行圈内，12:00 回酒店退房更稳；少买东西也少退税排队。",
    cost:"几乎零成本；失去最后扫货机会。"}
@@ -1245,26 +1249,26 @@ const SOURCES=[
 
 /* 值得去但没排进主线的景点：只列真有特色、且能说清代价的 */
 const EXTRAS=[
- {g:"开罗 / 吉萨",name:"科普特老城三件套",en:"Hanging Church · Coptic Museum · Ben Ezra Synagogue",stars:4,fit:"可顺路加",slot:"D2 傍晚 Al-Muizz 街，或 D3 下午 GEM 之前",swap:"插进老城步行片，不用换整天；D4 上午已是洞穴教堂",why:"悬空教堂建在罗马堡垒遗址上，科普特博物馆有 26 个展厅和 Nag Hammadi 抄本，本埃兹拉犹太会堂在同一片巷子里。宗教层级的开罗，和伊斯兰老城完全互补。",cost:"官方页：悬空教堂 09:00–16:00；科普特博物馆 09:00–16:30、16:00 停售，外国成人 280 EGP。三处步行 10 分钟内，1.5–2 小时可看完。",links:()=>[L("官方 · 悬空教堂","ticket",()=>"https://egymonuments.gov.eg/monuments/the-hanging-church"),L("官方 · 科普特博物馆","ticket",()=>"https://egymonuments.gov.eg/subportals-group/coptic-museum/coptic-museum-1-visit/"),L("地图定位","info",()=>mapsUrl("Coptic Museum Old Cairo","Cairo"))]},
- {g:"开罗 / 吉萨",name:"萨拉丁城堡 + 穆罕默德·阿里清真寺",en:"Saladin Citadel · Mosque of Muhammad Ali",stars:4,fit:"二选一",slot:"D3 下午 GEM 之后（有余力才去）",swap:"与科普特老城三选一；都在开罗东侧，别和 D4 洞穴教堂硬拼",why:"奥斯曼气息最浓的开罗制高点，雪花石清真寺与全城视野是经典画面。和 Al-Muizz 街的街道视角不同，适合看「城市_from above」。",cost:"官方票价表对外国成人约 550 EGP；含在 D4 机动格里。若去科普特老城就把这一格让出来。",links:()=>[L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations"),L("地图定位","info",()=>mapsUrl("Saladin Citadel Cairo","Cairo"))]},
- {g:"开罗 / 吉萨",name:"达舒尔 · 红金字塔与弯曲金字塔",en:"Dahshur · Red & Bent Pyramids",stars:4,fit:"二选一",slot:"D3 上午吉萨之后（需放弃 GEM）",swap:"和吉萨高原 / GEM 二选一，萨卡拉已不进主线",why:"吉萨之后最值得看的金字塔：弯曲金字塔中途改角度，红金字塔是真正光滑的完整金字塔。游客远少于吉萨，建筑演进一眼看懂。",cost:"比萨卡拉单程再远约 40–60 分钟；半日包车约 ¥250–450 / 人。",links:()=>[L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations"),L("半日团","tour",()=>gyg("Saqqara Memphis Dahshur half day tour from Cairo"))]},
- {g:"开罗 / 吉萨",name:"阿布西尔 · 太阳神庙",en:"Abu Sir · Sun Temple of Nyuserre",stars:3,fit:"可顺路加",slot:"D3 上午吉萨之后",swap:"吉萨 11:00 前结束且放弃 GEM 才加；否则不加",why:"金字塔时代的太阳神庙原址，方尖碑基座和节日庭院是理解「太阳崇拜」的实物；考古兴趣者会觉得很值，普通人可能只看到一片石头。",cost:"约 40–60 分钟，官方票价表内低价票；需要司机愿意绕路。",links:()=>[L("官方票价表 · 2024","info",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf"),L("地图定位","info",()=>mapsUrl("Sun Temple of Nyuserre Abu Sir","Cairo"))]},
- {g:"开罗 / 吉萨",name:"苏海米之家",en:"Bayt al-Suhaymi",stars:4,fit:"可顺路加",slot:"D2 傍晚 Al-Muizz 街",swap:"插进伊斯兰老城步行，不用换整天",why:"奥斯曼富商宅邸，近 370 年原貌保留下来：木格窗、内院、冬季厅和屋顶视野。比沿街看清真寺更能理解「住在老城是什么样」。",cost:"官方资料列为文化遗产中心；参观约 40–60 分钟，票价与开放时段以现场为准。",links:()=>[L("官方介绍 PDF · 旅游文物部","info",()=>"https://egymonuments.gov.eg/media/8973/bayt-al-suhaymi-en.pdf"),L("地图定位","info",()=>mapsUrl("Bayt al-Suhaymi Cairo","Cairo"))]},
- {g:"开罗 / 吉萨",name:"开罗塔 / 尼罗河晚餐游轮",en:"Cairo Tower · Nile dinner cruise",stars:3,fit:"天气备选",slot:"D3 晚，Tanoura 无演出时",swap:"替换固力宫苏菲舞，不影响白天",why:"看的是现代开罗天际线和尼罗河夜景，轻松、不用动脑；但文化浓度和性价比都低于老城茶馆 / 苏菲舞，所以当晚有演出就别换。",cost:"游轮含晚餐常 $25–50 / 人；开罗塔另买观景票。",links:()=>[L("尼罗河晚餐游轮搜索","tour",()=>gyg("Cairo Nile dinner cruise"))]},
- {g:"卢克索",name:"工匠村 Deir el-Medina",en:"Deir al-Medina · The Workmen's Village",stars:5,fit:"可顺路加",slot:"D6 西岸，哈特谢普苏特之后",swap:"若时间超了，先砍 felucca，不要砍帝王谷和哈布城",why:"建造帝王谷那批工匠真正住过的村子，彩色墓室、神庙和房屋地基连在一起，是「谁在给法老修墓」最直接的答案。比多刷一座神庙更有记忆点。",cost:"官方外国成人票约 100 EGP，西岸同区域，增加 45–60 分钟。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf"),L("地图定位","info",()=>mapsUrl("Deir el-Medina Luxor","Luxor"))]},
- {g:"卢克索",name:"拉美西斯二世纪念神庙",en:"The Ramesseum",stars:4,fit:"二选一",slot:"D6 西岸",swap:"与哈特谢普苏特、哈布城三选二",why:"拉美西斯二世的 mortuary temple，残柱、巨型雕像碎片和储粮仓都在；人比哈布城少，适合喜欢废墟质感的人。",cost:"官方外国成人票 220 EGP，增加约 45 分钟。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf")]},
- {g:"卢克索",name:"涅菲尔塔莉墓 KV66",en:"Tomb of Nefertari",stars:4,fit:"限量加项",slot:"D6 帝王谷",swap:"另买高价票，不占主线时间但占名额；只在开放且你真在乎壁画时加",why:"帝王谷保存最惊艳的王后墓，色彩和线条是埃及壁画巅峰；但票价远高于普通墓、且常轮换关闭保护。",cost:"外国成人票约 2,000 EGP 级别（以官方当日为准），需要现场确认是否开放。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf")]},
- {g:"卢克索",name:"卢克索博物馆",en:"Luxor Museum",stars:4,fit:"天气备选",slot:"D5 下午（与午休二选一），或 D6 午后",swap:"替换 felucca / 午休；下雨、沙尘、太热时尤其值",why:"馆藏不多但件件精，帝王谷出土的原件和雕像在这里能近距离看，不用在墓室里挤。",cost:"官方开放为 09:00–13:00、17:00–20:00 两段，外国成人 400 EGP。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf"),L("地图定位","info",()=>mapsUrl("Luxor Museum","Luxor"))]},
- {g:"卢克索",name:"丹德拉神庙",en:"Temple of Dendera",stars:4,fit:"整日替换",slot:"D5 或 D6",swap:"方向在卢克索以北，和西岸相反；必须放弃 D6 西岸或 D5 卡纳克半天",why:"埃及保存最完整的托勒密神庙之一，天花板天文浮雕和哈托尔柱头极上镜，和卢克索西岸的墓室气质完全不同。",cost:"单程约 1 小时以上，包车半日到一日；不要和西岸全套同天。",links:()=>[L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations"),L("地图定位","info",()=>mapsUrl("Temple of Dendera","Dendera"))]},
- {g:"卢克索",name:"伊斯纳神庙",en:"Temple of Esna",stars:3,fit:"可顺路加",slot:"与丹德拉同日北上",swap:"不单独跑一趟；只在去丹德拉路上停 1 小时",why:"规模小但柱头雕饰极密，是晚期埃及神庙的精致样本。作为丹德拉路上的加项很顺，不值得单独占半天。",cost:"约 45–60 分钟；官方票价表内低价票。",links:()=>[L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations")]},
- {g:"赫尔戈达 · 红海",name:"El Gouna 盐湖小镇",en:"El Gouna",stars:4,fit:"可顺路加",slot:"D8 出海二选一，或延住日",swap:"放弃 D8 出海才去；不要再订第二条船",why:"彩色房子、盐湖、画廊和码头咖啡馆，和 El Dahar 老渔村是两种埃及。想轻松拍照、少晒船，这个比再出海舒服。",cost:"从赫尔戈达市区北上约 20–30 分钟，打车往返可控。",links:()=>[L("地图定位","info",()=>mapsUrl("El Gouna","Hurghada"))]},
- {g:"赫尔戈达 · 红海",name:"圣安东尼修道院",en:"Monastery of St. Anthony",stars:4,fit:"整日替换",slot:"延住日，或整日替换 D8 出海",swap:"换掉出海；当天基本只做这一件事",why:"4 世纪沙漠修道传统的活样本，壁画、手稿与荒凉山谷的反差很强。对宗教史和沙漠旅行有兴趣就很值。",cost:"位于赫尔戈达往苏伊士方向，单程约 1.5–2 小时，往返 3–4 小时；出发前确认开放与参观规则。",links:()=>[L("地图定位","info",()=>mapsUrl("Monastery of Saint Anthony Egypt","Hurghada")),L("包车 / 一日团","tour",()=>gyg("Hurghada Saint Anthony Monastery day trip"))]},
- {g:"赫尔戈达 · 红海",name:"赫尔戈达大水族馆 / 博物馆",en:"Hurghada Grand Aquarium · Hurghada Museum",stars:3,fit:"天气备选",slot:"D8 风大停航时",swap:"替换出海；不是当地文化核心，别主动优先",why:"室内、不晒、适合停航或沙尘天。红海生态能看个大概，但和真的下水不是一回事。",cost:"官方票价表列外国成人约 100 EGP（水族馆）；博物馆另计。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf"),L("地图定位","info",()=>mapsUrl("Hurghada Grand Aquarium","Hurghada"))]},
- {g:"赫尔戈达 · 红海",name:"Makadi / Sahl Hasheesh 海湾日",en:"Makadi Bay · Sahl Hasheesh",stars:4,fit:"二选一",slot:"D8 出海替换项",swap:"与 El Gouna 方向相反（南 vs 北），别同天两个都跑",why:"更安静的海湾、沙滩和度假村日票，适合把第二个红海日彻底躺平；水下不如出海，但体感更舒服。",cost:"市区接送 + 日票 / 餐标另算；若酒店本来就在这两区，直接换掉 D8 出海即可。",links:()=>[L("地图定位","info",()=>mapsUrl("Sahl Hasheesh Hurghada","Hurghada"))]},
- {g:"赫尔戈达 · 红海",name:"真贝都因村文化体验（D8 出海替换项）",en:"Maaza Bedouin Village cultural experience",stars:4,fit:"二选一",slot:"D8（放弃出海才去）",swap:"与全天出海二选一，别同天两条都买；D9 已改为白天飞回伊斯坦布尔",why:"不带 ATV、不带舞台表演的 Maaza 部落文化团：4×4 进 Al Rada 村，看咖啡仪式、现烤面包、骆驼饲养与观星导航，听口述故事。比 ATV 表演团更接近真实社区。",cost:"参考 ¥200–400 / 人；失去一整天红海浮潜与三岛。",links:()=>[L("直达产品页 · 非舞台化贝都因村","tour",()=>"https://www.getyourguide.com/bedouin-village-l181097/hurghada-jeep-safari-bedouin-village-tour-with-breakfast-t1221553/")]},
- {g:"伊斯坦布尔",name:"科拉教堂 / 卡里耶清真寺",en:"Chora Church · Kariye",stars:4,fit:"二选一",slot:"D12",swap:"替换考古 / 伊斯兰艺术博物馆；离大巴扎有一程车",why:"拜占庭马赛克的巅峰，基督生平镶嵌画保存得极好。现已作为清真寺开放，参观节奏与规则按现场执行。",cost:"较老城核心多 30–40 分钟车程；拍照和入内规则以现场为准。",links:()=>[L("地图定位","info",()=>mapsUrl("Chora Church Kariye Istanbul","Istanbul"))]},
- {g:"伊斯坦布尔",name:"王子岛渡轮一日",en:"Princes' Islands ferry day",stars:3,fit:"整日替换",slot:"D11 或 D12",swap:"整天替换亚洲侧本地街区；不要和渡轮 + 宫殿硬拼",why:"无车小岛、海风、旧别墅和马车，是伊斯坦布尔最慢的一面。适合想彻底休息的人，不适合想多看古迹的人。",cost:"公共渡轮单程 1 小时以上，全天基本耗在岛上。",links:()=>[L("Şehir Hatları 官方时刻","info",()=>"https://sehirhatlari.istanbul/")]},
- {g:"伊斯坦布尔",name:"鲁梅利堡垒",en:"Rumeli Fortress",stars:3,fit:"二选一",slot:"D11",swap:"与多尔玛巴赫切 / 托普卡帕同一上午，只挑一个",why:"奥斯曼攻占君士坦丁堡前的海峡前哨，城墙和塔楼很完整。军事史爱好者会喜欢，但离老城主线较远。",cost:"从老城往返约 1.5–2 小时；参观 45–60 分钟。",links:()=>[L("地图定位","info",()=>mapsUrl("Rumeli Fortress Istanbul","Istanbul"))]}
+ {g:"开罗 / 吉萨",name:"科普特老城三件套",en:"Hanging Church · Coptic Museum · Ben Ezra Synagogue",loc:{l:"الكنيسة المعلقة · المتحف القبطي · كنيسة بني إسرائيل",q:"Coptic Museum Old Cairo, Cairo, Egypt"},stars:4,fit:"可顺路加",slot:"D2 傍晚 Al-Muizz 街，或 D3 下午 GEM 之前",swap:"插进老城步行片，不用换整天；D4 上午已是洞穴教堂",why:"悬空教堂建在罗马堡垒遗址上，科普特博物馆有 26 个展厅和 Nag Hammadi 抄本，本埃兹拉犹太会堂在同一片巷子里。宗教层级的开罗，和伊斯兰老城完全互补。",cost:"官方页：悬空教堂 09:00–16:00；科普特博物馆 09:00–16:30、16:00 停售，外国成人 280 EGP。三处步行 10 分钟内，1.5–2 小时可看完。",links:()=>[L("官方 · 悬空教堂","ticket",()=>"https://egymonuments.gov.eg/monuments/the-hanging-church"),L("官方 · 科普特博物馆","ticket",()=>"https://egymonuments.gov.eg/subportals-group/coptic-museum/coptic-museum-1-visit/"),L("地图定位","info",()=>mapsUrl("Coptic Museum Old Cairo","Cairo"))]},
+ {g:"开罗 / 吉萨",name:"萨拉丁城堡 + 穆罕默德·阿里清真寺",en:"Saladin Citadel · Mosque of Muhammad Ali",loc:{l:"قلعة صلاح الدين · جامع محمد علي",q:"Saladin Citadel, Cairo, Egypt"},stars:4,fit:"二选一",slot:"D3 下午 GEM 之后（有余力才去）",swap:"与科普特老城三选一；都在开罗东侧，别和 D4 洞穴教堂硬拼",why:"奥斯曼气息最浓的开罗制高点，雪花石清真寺与全城视野是经典画面。和 Al-Muizz 街的街道视角不同，适合看「城市_from above」。",cost:"官方票价表对外国成人约 550 EGP；含在 D4 机动格里。若去科普特老城就把这一格让出来。",links:()=>[L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations"),L("地图定位","info",()=>mapsUrl("Saladin Citadel Cairo","Cairo"))]},
+ {g:"开罗 / 吉萨",name:"达舒尔 · 红金字塔与弯曲金字塔",en:"Dahshur · Red & Bent Pyramids",loc:{l:"أهرام دهشور · الهرم الأحمر · الهرم الملتوي",q:"Dahshur Pyramids, Egypt"},stars:4,fit:"二选一",slot:"D3 上午吉萨之后（需放弃 GEM）",swap:"和吉萨高原 / GEM 二选一，萨卡拉已不进主线",why:"吉萨之后最值得看的金字塔：弯曲金字塔中途改角度，红金字塔是真正光滑的完整金字塔。游客远少于吉萨，建筑演进一眼看懂。",cost:"比萨卡拉单程再远约 40–60 分钟；半日包车约 ¥250–450 / 人。",links:()=>[L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations"),L("半日团","tour",()=>gyg("Saqqara Memphis Dahshur half day tour from Cairo"))]},
+ {g:"开罗 / 吉萨",name:"阿布西尔 · 太阳神庙",en:"Abu Sir · Sun Temple of Nyuserre",loc:{l:"أبو صير · معبد الشمس لنيوسيري",q:"Sun Temple of Nyuserre, Abu Sir, Egypt"},stars:3,fit:"可顺路加",slot:"D3 上午吉萨之后",swap:"吉萨 11:00 前结束且放弃 GEM 才加；否则不加",why:"金字塔时代的太阳神庙原址，方尖碑基座和节日庭院是理解「太阳崇拜」的实物；考古兴趣者会觉得很值，普通人可能只看到一片石头。",cost:"约 40–60 分钟，官方票价表内低价票；需要司机愿意绕路。",links:()=>[L("官方票价表 · 2024","info",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf"),L("地图定位","info",()=>mapsUrl("Sun Temple of Nyuserre Abu Sir","Cairo"))]},
+ {g:"开罗 / 吉萨",name:"苏海米之家",en:"Bayt al-Suhaymi",loc:{l:"بيت السحيمي",q:"Bayt al-Suhaymi, Cairo, Egypt"},stars:4,fit:"可顺路加",slot:"D2 傍晚 Al-Muizz 街",swap:"插进伊斯兰老城步行，不用换整天",why:"奥斯曼富商宅邸，近 370 年原貌保留下来：木格窗、内院、冬季厅和屋顶视野。比沿街看清真寺更能理解「住在老城是什么样」。",cost:"官方资料列为文化遗产中心；参观约 40–60 分钟，票价与开放时段以现场为准。",links:()=>[L("官方介绍 PDF · 旅游文物部","info",()=>"https://egymonuments.gov.eg/media/8973/bayt-al-suhaymi-en.pdf"),L("地图定位","info",()=>mapsUrl("Bayt al-Suhaymi Cairo","Cairo"))]},
+ {g:"开罗 / 吉萨",name:"开罗塔 / 尼罗河晚餐游轮",en:"Cairo Tower · Nile dinner cruise",loc:{l:"برج القاهرة · رحلة النيل",q:"Cairo Tower, Cairo, Egypt"},stars:3,fit:"天气备选",slot:"D3 晚，Tanoura 无演出时",swap:"替换固力宫苏菲舞，不影响白天",why:"看的是现代开罗天际线和尼罗河夜景，轻松、不用动脑；但文化浓度和性价比都低于老城茶馆 / 苏菲舞，所以当晚有演出就别换。",cost:"游轮含晚餐常 $25–50 / 人；开罗塔另买观景票。",links:()=>[L("尼罗河晚餐游轮搜索","tour",()=>gyg("Cairo Nile dinner cruise"))]},
+ {g:"卢克索",name:"工匠村 Deir el-Medina",en:"Deir al-Medina · The Workmen's Village",loc:{l:"دير المدينة · قرية العمال",q:"Deir el-Medina, Luxor, Egypt"},stars:5,fit:"可顺路加",slot:"D6 西岸，哈特谢普苏特之后",swap:"若时间超了，先砍 felucca，不要砍帝王谷和哈布城",why:"建造帝王谷那批工匠真正住过的村子，彩色墓室、神庙和房屋地基连在一起，是「谁在给法老修墓」最直接的答案。比多刷一座神庙更有记忆点。",cost:"官方外国成人票约 100 EGP，西岸同区域，增加 45–60 分钟。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf"),L("地图定位","info",()=>mapsUrl("Deir el-Medina Luxor","Luxor"))]},
+ {g:"卢克索",name:"拉美西斯二世纪念神庙",en:"The Ramesseum",loc:{l:"الرامسيوم · معبد رمسيس الثاني",q:"Ramesseum, Luxor, Egypt"},stars:4,fit:"二选一",slot:"D6 西岸",swap:"与哈特谢普苏特、哈布城三选二",why:"拉美西斯二世的 mortuary temple，残柱、巨型雕像碎片和储粮仓都在；人比哈布城少，适合喜欢废墟质感的人。",cost:"官方外国成人票 220 EGP，增加约 45 分钟。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf")]},
+ {g:"卢克索",name:"涅菲尔塔莉墓 KV66",en:"Tomb of Nefertari",loc:{l:"مقبرة نفرتاري KV66",q:"Tomb of Nefertari KV66, Luxor, Egypt"},stars:4,fit:"限量加项",slot:"D6 帝王谷",swap:"另买高价票，不占主线时间但占名额；只在开放且你真在乎壁画时加",why:"帝王谷保存最惊艳的王后墓，色彩和线条是埃及壁画巅峰；但票价远高于普通墓、且常轮换关闭保护。",cost:"外国成人票约 2,000 EGP 级别（以官方当日为准），需要现场确认是否开放。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf")]},
+ {g:"卢克索",name:"卢克索博物馆",en:"Luxor Museum",loc:{l:"متحف الأقصر",q:"Luxor Museum, Luxor, Egypt"},stars:4,fit:"天气备选",slot:"D5 下午（与午休二选一），或 D6 午后",swap:"替换 felucca / 午休；下雨、沙尘、太热时尤其值",why:"馆藏不多但件件精，帝王谷出土的原件和雕像在这里能近距离看，不用在墓室里挤。",cost:"官方开放为 09:00–13:00、17:00–20:00 两段，外国成人 400 EGP。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf"),L("地图定位","info",()=>mapsUrl("Luxor Museum","Luxor"))]},
+ {g:"卢克索",name:"丹德拉神庙",en:"Temple of Dendera",loc:{l:"معبد دندرة",q:"Temple of Dendera, Egypt"},stars:4,fit:"整日替换",slot:"D5 或 D6",swap:"方向在卢克索以北，和西岸相反；必须放弃 D6 西岸或 D5 卡纳克半天",why:"埃及保存最完整的托勒密神庙之一，天花板天文浮雕和哈托尔柱头极上镜，和卢克索西岸的墓室气质完全不同。",cost:"单程约 1 小时以上，包车半日到一日；不要和西岸全套同天。",links:()=>[L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations"),L("地图定位","info",()=>mapsUrl("Temple of Dendera","Dendera"))]},
+ {g:"卢克索",name:"伊斯纳神庙",en:"Temple of Esna",loc:{l:"معبد إسنا",q:"Temple of Esna, Egypt"},stars:3,fit:"可顺路加",slot:"与丹德拉同日北上",swap:"不单独跑一趟；只在去丹德拉路上停 1 小时",why:"规模小但柱头雕饰极密，是晚期埃及神庙的精致样本。作为丹德拉路上的加项很顺，不值得单独占半天。",cost:"约 45–60 分钟；官方票价表内低价票。",links:()=>[L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations")]},
+ {g:"赫尔戈达 · 红海",name:"El Gouna 盐湖小镇",en:"El Gouna",loc:{l:"الجونة",q:"El Gouna, Hurghada, Egypt"},stars:4,fit:"可顺路加",slot:"D8 出海二选一，或延住日",swap:"放弃 D8 出海才去；不要再订第二条船",why:"彩色房子、盐湖、画廊和码头咖啡馆，和 El Dahar 老渔村是两种埃及。想轻松拍照、少晒船，这个比再出海舒服。",cost:"从赫尔戈达市区北上约 20–30 分钟，打车往返可控。",links:()=>[L("地图定位","info",()=>mapsUrl("El Gouna","Hurghada"))]},
+ {g:"赫尔戈达 · 红海",name:"圣安东尼修道院",en:"Monastery of St. Anthony",loc:{l:"دير الأنبا أنطونيوس",q:"Monastery of Saint Anthony, Egypt"},stars:4,fit:"整日替换",slot:"延住日，或整日替换 D8 出海",swap:"换掉出海；当天基本只做这一件事",why:"4 世纪沙漠修道传统的活样本，壁画、手稿与荒凉山谷的反差很强。对宗教史和沙漠旅行有兴趣就很值。",cost:"位于赫尔戈达往苏伊士方向，单程约 1.5–2 小时，往返 3–4 小时；出发前确认开放与参观规则。",links:()=>[L("地图定位","info",()=>mapsUrl("Monastery of Saint Anthony Egypt","Hurghada")),L("包车 / 一日团","tour",()=>gyg("Hurghada Saint Anthony Monastery day trip"))]},
+ {g:"赫尔戈达 · 红海",name:"赫尔戈达大水族馆 / 博物馆",en:"Hurghada Grand Aquarium · Hurghada Museum",loc:{l:"أكواريوم الغردقة · متحف الغردقة",q:"Hurghada Grand Aquarium, Hurghada, Egypt"},stars:3,fit:"天气备选",slot:"D8 风大停航时",swap:"替换出海；不是当地文化核心，别主动优先",why:"室内、不晒、适合停航或沙尘天。红海生态能看个大概，但和真的下水不是一回事。",cost:"官方票价表列外国成人约 100 EGP（水族馆）；博物馆另计。",links:()=>[L("官方票价表 · 旅游文物部","ticket",()=>"https://mota.gov.eg/media/5a2ja2iu/ticket-english-5-11-2024-1.pdf"),L("地图定位","info",()=>mapsUrl("Hurghada Grand Aquarium","Hurghada"))]},
+ {g:"赫尔戈达 · 红海",name:"Makadi / Sahl Hasheesh 海湾日",en:"Makadi Bay · Sahl Hasheesh",loc:{l:"مكادي · سهل حشيش",q:"Sahl Hasheesh, Hurghada, Egypt"},stars:4,fit:"二选一",slot:"D8 出海替换项",swap:"与 El Gouna 方向相反（南 vs 北），别同天两个都跑",why:"更安静的海湾、沙滩和度假村日票，适合把第二个红海日彻底躺平；水下不如出海，但体感更舒服。",cost:"市区接送 + 日票 / 餐标另算；若酒店本来就在这两区，直接换掉 D8 出海即可。",links:()=>[L("地图定位","info",()=>mapsUrl("Sahl Hasheesh Hurghada","Hurghada"))]},
+ {g:"赫尔戈达 · 红海",name:"真贝都因村文化体验（D8 出海替换项）",en:"Maaza Bedouin Village cultural experience",loc:{l:"قرية البدو المازة",q:"Maaza Bedouin Village, Hurghada, Egypt"},stars:4,fit:"二选一",slot:"D8（放弃出海才去）",swap:"与全天出海二选一，别同天两条都买；D9 已改为白天飞回伊斯坦布尔",why:"不带 ATV、不带舞台表演的 Maaza 部落文化团：4×4 进 Al Rada 村，看咖啡仪式、现烤面包、骆驼饲养与观星导航，听口述故事。比 ATV 表演团更接近真实社区。",cost:"参考 ¥200–400 / 人；失去一整天红海浮潜与三岛。",links:()=>[L("直达产品页 · 非舞台化贝都因村","tour",()=>"https://www.getyourguide.com/bedouin-village-l181097/hurghada-jeep-safari-bedouin-village-tour-with-breakfast-t1221553/")]},
+ {g:"伊斯坦布尔",name:"科拉教堂 / 卡里耶清真寺",en:"Chora Church · Kariye",loc:{l:"Kariye Camii",q:"Chora Church Kariye, Istanbul, Turkey"},stars:4,fit:"二选一",slot:"D12",swap:"替换考古 / 伊斯兰艺术博物馆；离大巴扎有一程车",why:"拜占庭马赛克的巅峰，基督生平镶嵌画保存得极好。现已作为清真寺开放，参观节奏与规则按现场执行。",cost:"较老城核心多 30–40 分钟车程；拍照和入内规则以现场为准。",links:()=>[L("地图定位","info",()=>mapsUrl("Chora Church Kariye Istanbul","Istanbul"))]},
+ {g:"伊斯坦布尔",name:"王子岛渡轮一日",en:"Princes' Islands ferry day",loc:{l:"Adalar · Prens Adaları",q:"Princes' Islands Adalar, Istanbul, Turkey"},stars:3,fit:"整日替换",slot:"D11 或 D12",swap:"整天替换亚洲侧本地街区；不要和渡轮 + 宫殿硬拼",why:"无车小岛、海风、旧别墅和马车，是伊斯坦布尔最慢的一面。适合想彻底休息的人，不适合想多看古迹的人。",cost:"公共渡轮单程 1 小时以上，全天基本耗在岛上。",links:()=>[L("Şehir Hatları 官方时刻","info",()=>"https://sehirhatlari.istanbul/")]},
+ {g:"伊斯坦布尔",name:"鲁梅利堡垒",en:"Rumeli Fortress",loc:{l:"Rumeli Hisarı",q:"Rumeli Fortress, Istanbul, Turkey"},stars:3,fit:"二选一",slot:"D11",swap:"与多尔玛巴赫切 / 托普卡帕同一上午，只挑一个",why:"奥斯曼攻占君士坦丁堡前的海峡前哨，城墙和塔楼很完整。军事史爱好者会喜欢，但离老城主线较远。",cost:"从老城往返约 1.5–2 小时；参观 45–60 分钟。",links:()=>[L("地图定位","info",()=>mapsUrl("Rumeli Fortress Istanbul","Istanbul"))]}
 ];
 
 /* ============================================================
@@ -1538,9 +1542,10 @@ function renderDays(){
       try{links=(typeof it.links==="function"?it.links(c):(it.links||[]))}catch(e){links=[]}
       const lh=links.map(l=>linkHTML(l,c)).join("");
       const cpH=it.copy?`<button class="cp" data-copy="${esc(it.copy(c))}">复制搜索条件</button>`:"";
+      const locH=it.loc?`<a class="it-loc" href="${mapsUrl(it.loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="local"${/[\u0600-\u06FF]/.test(it.loc.l)?' dir="rtl"':''}>${esc(it.loc.l)}</span><span class="loc-go">📍 地图</span></a>`:"";
       return `<div class="item"><div class="it-time">${esc(it.t)}</div><div class="it-main">
         <div class="it-top"><span class="it-name">${esc(it.name)}</span>${badge}</div>
-        <p class="it-desc">${esc(it.desc)}</p>${costH}${tips}
+        ${locH}<p class="it-desc">${esc(it.desc)}</p>${costH}${tips}
         ${(lh||cpH)?`<div class="links">${lh}${cpH}</div>`:""}</div></div>`;
     }).join("");
     const alts=(D.opts||[]).map(o=>{
@@ -1553,7 +1558,8 @@ function renderDays(){
       if(o.why)txt+=`<p class="alt-text"><b>换什么 / 为什么：</b>${esc(o.why)}</p>`;
       if(o.cost)txt+=`<p class="alt-text"><b>代价：</b>${esc(o.cost)}</p>`;
       if(o.risk)txt+=`<p class="alt-text"><b>注意：</b>${esc(o.risk)}</p>`;
-      return `<div class="alt-row"><div class="alt-top"><span class="alt-name">${esc(o.name)}</span><span class="alt-stars" aria-label="推荐指数 ${stars} 星">${starH}</span></div>${txt}${lh?`<div class="links alt-links">${lh}</div>`:""}</div>`;
+      const locH=o.loc?`<a class="it-loc" href="${mapsUrl(o.loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="local"${/[\u0600-\u06FF]/.test(o.loc.l)?' dir="rtl"':''}>${esc(o.loc.l)}</span><span class="loc-go">📍 地图</span></a>`:"";
+      return `<div class="alt-row"><div class="alt-top"><span class="alt-name">${esc(o.name)}</span><span class="alt-stars" aria-label="推荐指数 ${stars} 星">${starH}</span></div>${locH}${txt}${lh?`<div class="links alt-links">${lh}</div>`:""}</div>`;
     }).join("");
     const altH=alts?`<div class="altbox"><div class="alt-head">弹性备选 · ★ 越多越推荐（按第一次去 / 同等预算体力排序，不是商家评分）</div>${alts}</div>`:"";
     return `<article class="day" id="day-${D.n}">
@@ -1620,9 +1626,10 @@ function renderExtras(){
     const fitCls=e.fit==="可顺路加"||e.fit==="天气备选"?"add":e.fit==="整日替换"?"day":"swap";
     let links=[];try{links=(typeof e.links==="function"?e.links(c):(e.links||[]))}catch(err){links=[]}
     const lh=links.map(l=>linkHTML(l,c)).join("");
+    const locH=e.loc?`<a class="it-loc" href="${mapsUrl(e.loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="local"${/[\u0600-\u06FF]/.test(e.loc.l)?' dir="rtl"':''}>${esc(e.loc.l)}</span><span class="loc-go">📍 地图</span></a>`:"";
     html+=`<article class="ex-card">
       <div class="ex-top"><span class="ex-name">${esc(e.name)}</span><span class="ex-en">${esc(e.en||"")}</span><span class="ex-stars" aria-label="推荐指数 ${stars} 星">${"★".repeat(stars)+"☆".repeat(5-stars)}</span><span class="ex-fit ${fitCls}">${esc(e.fit)}</span></div>
-      <p class="ex-line"><b>塞哪天：</b>${esc(e.slot)}</p>
+      ${locH}<p class="ex-line"><b>塞哪天：</b>${esc(e.slot)}</p>
       <p class="ex-line"><b>要换掉：</b>${esc(e.swap)}</p>
       <p class="ex-line"><b>为什么值得：</b>${esc(e.why)}</p>
       <p class="ex-line"><b>时间 / 钱 / 风险：</b>${esc(e.cost)}</p>
@@ -1732,7 +1739,6 @@ $("#fromCustom").value=C.custom||"";
 const syncCustom=()=>{$("#customFld").style.display=C.from==="custom"?"":"none";};
 syncCustom();
 $("#start").value=C.start;syncDatePh();
-$("#dateph").addEventListener("click",()=>{const i=$("#start");if(i.showPicker){try{i.showPicker();return;}catch(e){}}i.focus();});
 $("#start").addEventListener("input",syncDatePh);$("#start").addEventListener("change",syncDatePh);$("#start").addEventListener("blur",syncDatePh);
 $("#pax").value=C.pax;$("#tier").value=String(C.tier);
 ["start","from","fromCustom","pax","tier"].forEach(id=>$("#"+id).addEventListener("change",()=>{
