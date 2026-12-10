@@ -66,6 +66,11 @@ h1 span{color:var(--gold);font-style:italic}
 .fld label{display:block;font-size:10px;color:var(--tx3);letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px;font-weight:700}
 input,select{width:100%;min-width:0;max-width:100%;background:var(--bg);color:var(--tx);border:none;border-bottom:1px solid var(--line2);border-radius:0;padding:8px 2px;font-size:15px;font-family:inherit;outline:none}
 input[type=date]{color-scheme:light;-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.35;min-height:40px}
+.datewrap{position:relative;display:block}
+.datewrap input[type=date]{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.dateph{position:relative;display:block;padding:8px 2px;font-size:15px;line-height:1.35;min-height:40px;box-sizing:border-box;color:var(--tx3);border-bottom:1px solid var(--line2);cursor:pointer;z-index:1;white-space:nowrap;user-select:none}
+.datewrap.has .dateph{color:var(--tx)}
+.dateph::after{content:"▦";float:right;opacity:.55;font-size:14px}
 body.light input[type=date]{color-scheme:dark}
 input[type=date]::-webkit-datetime-edit{padding:0}
 input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.2em}
@@ -99,6 +104,9 @@ button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
 .dtitle{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 6px;letter-spacing:.01em;line-height:1.3}
 .ddesc{font-size:13.5px;color:var(--tx2);margin:0;line-height:1.8}
 .wchip{flex:0 0 auto;font-size:11px;color:var(--tx3);border:1px solid var(--line2);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.changelog{margin-top:22px;border:1px solid var(--line2);border-radius:10px;padding:12px 16px}
+.changelog summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--gold)}
+.changelog .log-body{margin-top:12px;font-size:13px;line-height:1.9;color:var(--tx2)}
 .daybody{padding:8px 30px 24px}
 .item{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
 .item:last-child{border-bottom:none}
@@ -329,7 +337,7 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 
     <div class="panel">
       <div class="controls">
-        <div class="fld"><label for="start">出发日期（D1）</label><input type="date" id="start" value=""></div>
+        <div class="fld"><label for="start">出发日期（D1）</label><div class="datewrap"><input type="date" id="start" value=""><span class="dateph" id="dateph">选择出发日期</span></div></div>
         <div class="fld"><label for="from">出发城市（当前所在地）</label><select id="from"></select></div>
         <div class="fld" id="customFld" style="display:none"><label for="fromCustom">自定义机场 · IATA 三字码</label><input type="text" id="fromCustom" maxlength="3" placeholder="如 DXB / LHR / SIN" autocomplete="off"></div>
         <div class="fld"><label for="pax">同行人数</label><input type="number" id="pax" min="1" max="12" value="2"></div>
@@ -359,7 +367,7 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
     <button class="tab" data-p="src">官方核验</button>
   </div>
 
-  <section class="pane on" id="p-it"><div id="days"></div></section>
+  <section class="pane on" id="p-it"><div id="ramadanTip" class="warnbox" style="display:none"></div><div id="days"></div></section>
 
   <section class="pane" id="p-ex">
     <h2 class="sec-h">备选景点 · 值得去，但不一定塞得进主线</h2>
@@ -369,9 +377,9 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 
   <section class="pane" id="p-st">
     <h2 class="sec-h">住宿方案 · 5 段 × 3 档 × 3 家</h2>
-    <p class="sec-p">共 <b>45 个住宿位</b>（5 段 × 3 档 × 3 家；返程伊斯坦布尔复用 D1 的同 9 家），每段每档给你 3 个备选，全部可直接点开查价。每家都写了位置、环境、安静程度、体验亮点和避坑提示；三档可以同时看，也能混搭，不必整趟都选同一档。想要一份可打印、带<b>门牌地址 / 坐标 / Google Maps 精准定位</b>的三档总表，点开同目录下的 <a href="土耳其埃及行程_酒店三档位置对照表.html" target="_blank" rel="noopener" style="color:var(--teal)">《酒店三档位置对照表》</a>（另有同名 .csv 可进 Excel）。</p>
+    <p class="sec-p">共 <b>36 家独立酒店</b>（5 段 × 3 档 × 3 家 = 45 个住宿位，返程伊斯坦布尔复用 D1 的同 9 家），每段每档给你 3 个备选，全部可直接点开查价。每家都写了位置、环境、安静程度、体验亮点和避坑提示；三档可以同时看，也能混搭，不必整趟都选同一档。想要一份可打印、带<b>门牌地址 / 坐标 / Google Maps 精准定位</b>的三档总表，点开同目录下的 <a href="土耳其埃及行程_酒店三档位置对照表.html" target="_blank" rel="noopener" style="color:var(--teal)">《酒店三档位置对照表》</a>（另有同名 .csv 可进 Excel）。</p>
     <div class="tierpick" id="tierpick"></div>
-    <div class="warnbox"><b>先说两个会影响选择的核实结果：</b>① 卢克索 <b>Winter Palace（原索菲特冬宫）2026 年初已停业全面修复</b>，2027 年 7 月才以 Mandarin Oriental Winter Palace 重开——旧攻略里把它当首选，现在订不到，本页已全部替换。② 吉萨 <b>Le Méridien Pyramids 仍在停业</b>、Marriott Mena House 宫殿翼 2026 年装修，别照旧清单订。安静度是按区位与住客反馈综合给的 1–5 星，不是实测分贝；浅眠的人请优先看「安静」那一行的噪音来源。</div>
+    <div class="warnbox"><b>先说两个会影响选择的核实结果：</b>① 卢克索 <b>Winter Palace（原索菲特冬宫）2026 年初已停业全面修复</b>，2027 年 7 月才以 Mandarin Oriental Winter Palace 重开——本页已全部剔除这两家。② 吉萨 <b>Le Méridien Pyramids 仍在停业</b>、Marriott Mena House 宫殿翼 2026 年装修，别照旧清单订。安静度是按区位与住客反馈综合给的 1–5 星，不是实测分贝；浅眠的人请优先看「安静」那一行的噪音来源。</div>
     <div id="stays"></div>
     <h2 class="sec-h" style="margin-top:26px">住宿信息核实口径</h2>
     <p class="sec-p">酒店名称、区位与营业状态按酒店集团官网、当地目的地指南与境外 OTA 交叉核对，核实日期 2026-11-16；价格是 2026 年冬季每间夜含税前的参考区间，会随日期、房型、餐标大幅浮动。</p>
@@ -380,12 +388,12 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 
   <section class="pane" id="p-ot">
     <h2 class="sec-h">国内 OTA 可订清单 · 携程实测</h2>
-    <p class="sec-p">2026-12-04 在携程酒店（桌面端城市页 + 移动端按星级页）按四城逐一检索，从在售房源里挑出 <b>5 段 × 3 档 × 3 家 = 45 家</b>（返程伊斯坦布尔复用同 9 家）。每家的携程酒店 ID 都逐个点开验证过，下面的按钮会带上你当前设置的入住 / 退房日期与人数，直接打开这家店的房型页。<b>和「住宿方案」那 45 个住宿位不是同一批</b>：那边偏小而美的精品店，这边偏房量大、国内 OTA 配额更稳的连锁与度假村，两边可以混着选。</p>
+    <p class="sec-p">2026-12-04 在携程酒店（桌面端城市页 + 移动端按星级页）按四城逐一检索，从在售房源里挑出 <b>5 段 × 3 档 × 3 家 = 45 家</b>（返程伊斯坦布尔复用同 9 家）。2026-12-04 查询时这些店均可订，下面的按钮会带上你当前设置的入住 / 退房日期与人数，直接打开这家店的房型页。<b>和「住宿方案」那 45 个住宿位不是同一批</b>：那边偏小而美的精品店，这边偏房量大、国内 OTA 配额更稳的连锁与度假村，两边可以混着选。</p>
     <div class="warnbox"><b>「仅剩 1–2 间」不是酒店快满了，更不是房间还没放出来。</b>Booking 官方合作伙伴后台写明客人最多可提前 16 个月预订、酒店自己决定日历开放多久；而「只剩 1 间」通常只指<b>该平台上、该房型、该价格档</b>的余量，携程同样在用「低价房仅剩 1 间」的话术。完整原因与下单顺序见下面第一张卡。</div>
     <div class="note-grid" id="otaGuide"></div>
     <div id="otaList"></div>
     <h2 class="sec-h" style="margin-top:26px">渠道库存实证 · 同一家店，不同平台结果不同</h2>
-    <p class="sec-p">下面这几家是「住宿方案」原清单里的店。携程移动端页面自己带 <code>isBookable</code> 字段：标「不可订」的店，在中国 OTA 上确实查不到房，但同一天在 Booking / Trip.com / 同程上仍可能挂着房。这就是你遇到「Booking 没房、携程有房」以及反过来情况的机制。</p>
+    <p class="sec-p">2026-12-04 查询时，以下店在携程显示不可订：它们在中国 OTA 上确实查不到房，但同一天在 Booking / Trip.com / 同程上仍可能挂着房。这就是「Booking 没房、携程有房」以及反过来情况的机制。</p>
     <div id="otaProof"></div>
     <h2 class="sec-h" style="margin-top:26px">携程 / 同程 / 去哪儿 · 城市入口</h2>
     <p class="sec-p">按当前日期与人数直达各城市的检索页。同程与去哪儿对境外酒店常需要登录或 App 内二次搜索，若没有自动带出城市，把酒店中文名粘进搜索框即可（每张卡都附「复制店名」）。</p>
@@ -394,14 +402,14 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 
   <section class="pane" id="p-bk">
     <h2 class="sec-h">出发前要订的东西</h2>
-    <p class="sec-p">按「越晚订越容易出事」排序。前 4 项建议这周就定下来，最后几项按天气灵活调整。</p>
+    <p class="sec-p">按「越晚订越容易出事」排序。前 4 项建议 2026-12-18 前定下，最后几项按天气灵活调整。</p>
     <div class="prog"><span>完成进度</span><div class="bar"><i id="barfill"></i></div><b id="progtxt">0 / 0</b></div>
     <div id="checklist"></div>
   </section>
 
   <section class="pane" id="p-bg">
     <h2 class="sec-h">人均预算估算</h2>
-    <p class="sec-p">单位为人民币，按当前人数与房间数分摊计算；机票与酒店为 2026 年 11 月查询区间的参考价，实际以下单日为准。酒店一行会随你选的档位和人数自动重算。</p>
+    <p class="sec-p">单位为人民币，按当前人数与房间数分摊计算；机票与酒店为 2026 年 11 月查询区间的参考价，实际以下单日为准。酒店一行会随你选的档位和人数自动重算。<b>三档拉开的主因</b>：机票（占比最大，淡旺季价差可达一倍）与酒店（档位差最大，四季 / 全包会显著上浮）；门票与大巴各档几乎相同，是固定成本。</p>
     <div id="budget"></div>
     <p class="hint" id="bgfoot"></p>
     <h2 class="sec-h" style="margin-top:26px">当前档位的住宿明细</h2>
@@ -411,13 +419,14 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 
   <section class="pane" id="p-nt">
     <h2 class="sec-h">出发前必读</h2>
-    <p class="sec-p">第一张卡是 2026-12-02 的行程审订记录（删了什么、加了什么、为什么）；后面是签证、门票无现金化、各景点停止入园时间等最容易踩坑的细节。</p>
+    <p class="sec-p">下面是签证、门票无现金化、各景点停止入园时间等最容易踩坑的细节；改动记录见本页末尾「更新日志」。</p>
     <div class="note-grid" id="notes"></div>
+    <details class="changelog"><summary>更新日志 · 2026-12-02 审订改了什么（点开查看）</summary><div class="log-body"><b>删：</b>地下水宫、加拉塔塔登塔、吉萨声光秀、帝王谷 KV62、萨卡拉 / 孟菲斯 / NMEC 木乃伊厅、D7 下午老城与鱼市、第二次橙湾游轮。<br><b>加：</b>Şehir Hatları 公共渡轮去 Kadıköy、苏莱曼尼耶清真寺 + esnaf lokantası、Al-Muizz 伊斯兰老城、固力宫 Tanoura、尼罗河 felucca 日落、Maaza 贝都因村；7 项几乎免费的当地文化体验。<br><b>路线：</b>D4 上午洞穴教堂下午飞卢克索；返程提前到 D9 白天直飞；D10–D12 留三个完整整天。<br><b>依据：</b>体验 / 性价比 / 当地真实文化重排，价格与政策按目的地本国官网复核。</div></details>
   </section>
 
   <section class="pane" id="p-src">
     <h2 class="sec-h">当地官网核验结果</h2>
-    <p class="sec-p">按你的要求，全部改用目的地本国政府 / 景区 / 承运方官网复核：初核 2026-11-16，行程审订补充核验 2026-12-02。下面是「常见转述」与「官网原文」不一致、且会影响行程的地方。</p>
+    <p class="sec-p">数据以目的地本国政府 / 景区 / 承运方官网为准：初核 2026-11-16，行程审订补充核验 2026-12-02。下面是「常见转述」与「官网原文」不一致、且会影响行程的地方。</p>
     <div class="cmp" id="compare"></div>
     <h2 class="sec-h" style="margin-top:26px">官方信息源清单</h2>
     <p class="sec-p">每一条都点开核对过，可直达原文。建议出行前一周按这里再刷一遍——政策、票价、班次都会变。</p>
@@ -447,6 +456,17 @@ const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
 const addDays=(s,n)=>{const d=new Date(s+"T12:00:00");d.setDate(d.getDate()+n);return d;};
 const fmt=(s,opt)=>s?new Intl.DateTimeFormat("zh-CN",opt||{month:"long",day:"numeric",weekday:"short"}).format(new Date(s+"T12:00:00")):"日期待选";
 const weekday=s=>s?new Date(s+"T12:00:00").getDay():-1; // 0=Sun；未选日期返回 -1
+/* 月均温（气候常年值，不是天气预报）：用于未选具体日期时按出发月份给量级 */
+const CLIMATE={
+ ist:[[4.2,9.6],[4.2,10.2],[5.5,12.4],[9.2,17.4],[13.6,22.3],[18.0,27.1],[20.5,29.7],[20.8,29.7],[17.6,25.9],[13.7,20.6],[9.9,16.1],[6.5,11.8]],
+ cai:[[9,19],[11,21],[13,24],[16,28],[20,32],[23,35],[25,36],[25,36],[23,33],[20,30],[15,25],[11,20]],
+ lxr:[[6,22],[8,25],[11,28],[16,34],[21,39],[25,42],[27,43],[27,43],[24,40],[20,35],[13,29],[8,24]],
+ hrg:[[14,22],[15,24],[18,27],[22,31],[26,35],[29,38],[31,40],[31,40],[28,36],[24,32],[20,28],[16,24]]
+};
+const monthTemp=(city,isoDate)=>{const m=Number((isoDate||"").slice(5,7));const a=CLIMATE[city];if(!a||!m)return null;const v=a[m-1];return v[0]+"–"+v[1]+"°C";};
+/* 斋月提示：2027 年斋月预计 2/8–3/8，开斋节 3/9–3/11（多来源推算，实际以观月为准） */
+const RAMADAN=[[2027,2,8,2027,3,8]];
+function inRamadan(s){if(!s)return false;const d=new Date(s+"T12:00:00");return RAMADAN.some(r=>{const a=new Date(r[0]+"-"+String(r[1]).padStart(2,"0")+"-"+String(r[2]).padStart(2,"0")+"T12:00:00");const b=new Date(r[3]+"-"+String(r[4]).padStart(2,"0")+"-"+String(r[5]).padStart(2,"0")+"T12:00:00");return d>=a&&d<=b;});}
 
 /* 出发日期留空：不预设、不写入任何示例日期，完全由使用者自己选择 */
 let C={from:"pvg",custom:"",pax:2,start:"",tier:2};
@@ -627,9 +647,9 @@ const stayQuick=(k,c)=>{
    ============================================================ */
 const ROUTE=[["D1","伊斯坦布尔",1],["D2–D3","开罗 / 吉萨",2],["D4–D6","卢克索",4],["D7–D8","赫尔戈达 · 红海",7],["D9–D12","伊斯坦布尔",9],["D13","返程",13]];
 
-const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title:"15:00 落地 IST，先把苏丹艾哈迈德走一圈",
- desc:"住老城 Sultanahmet / Sirkeci，出门就是清真寺和有轨电车 T1，落地这天不折腾。",
- w:"土耳其 8–14°C · 多雨",
+const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title:"15:00 落地，傍晚进老城，不赶景点",
+ desc:"住老城 Sultanahmet / Sirkeci，出门就是清真寺和有轨电车 T1，落地这天不折腾。落地时间为假设，以你订的航班为准。",
+ w:c=>c.start?("伊斯坦布尔 "+monthTemp("ist",c.start)+" · 多雨"):"选日期后显示天气",
  items:[
   {t:"出发前",name:"国际机票 · 去程",badge:"必订",badgeC:"b-must",
    desc:"这趟是伊斯坦布尔进、伊斯坦布尔出：去程所在地 → IST（D1 15:00 落地），回程 IST → 所在地（D13 15:00 起飞）。同一城市往返比开口票更好买、价格通常也更低，改签更直接；中间的埃及段单独买。免签按护照国籍判定，与从哪个机场起飞、是否持有第三国居留无关。",
@@ -656,7 +676,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    cost:()=>"免费；周五上午礼拜时段不接待游客",
    links:()=>[]},
   {t:"18:30",name:"公共渡轮跨欧亚 · Kadıköy 本地晚餐（替换地下水宫）",badge:"免费 + 当地生活",badgeC:"b-rec",
-   desc:"已按你的要求删掉地下水宫。改坐当地人通勤的 Şehir Hatları 公共渡轮，Eminönü 码头 20–25 分钟到亚洲侧 Kadıköy：黄昏看老城天际线与少女塔，上岸逛鱼市、腌菜铺、旧书店，在 esnaf lokantası（本地商贩食堂）或 Güneşli Bahçe 小吃街吃晚饭，再坐船回来看夜景。这是伊斯坦布尔最便宜也最不「为游客搭建」的一小时。",
+   desc:"地下水宫已替换为当地人通勤的 Şehir Hatları 公共渡轮，Eminönü 码头 20–25 分钟到亚洲侧 Kadıköy：黄昏看老城天际线与少女塔，上岸逛鱼市、腌菜铺、旧书店，在 esnaf lokantası（本地商贩食堂）或 Güneşli Bahçe 小吃街吃晚饭，再坐船回来看夜景。这是伊斯坦布尔最便宜也最不「为游客搭建」的一小时。",
    cost:()=>"渡轮 65.21 TRY / 程（Istanbulkart，≈ ¥10）；İstanbulkart 卡费约 165 TRY；晚餐 150–400 TRY（≈ ¥25–65）",
    links:()=>[L("Şehir Hatları 官方时刻 / 票价","info",()=>"https://sehirhatlari.istanbul/"),L("Eminönü 渡轮码头地图","info",()=>mapsUrl("Eminönü Ferry Pier","Istanbul")),L("Kadıköy 半日步行团","tour",()=>gyg("Kadikoy Asian side Istanbul food walking tour")),L("Klook 亚洲侧美食","tour",()=>klook("伊斯坦布尔 亚洲区 美食"))],
    tip:"一张 İstanbulkart 可连刷最多 5 人，电车上也能用；也可用非接触银行卡但单价更高。渡轮每 15–20 分钟一班，不用提前订。想看全景天际线就在回程坐上层甲板右侧。地下水宫 2026 年外国成人已涨到 1,950–2,250 TRY（≈ ¥310–360）、参观仅 30–40 分钟且不在 Museum Pass 内，这一换每人省约 ¥300。",tipC:"gold"}
@@ -721,22 +741,22 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  w:"开罗 16–24°C · 博物馆需存包",
  items:[
   {t:"07:00",name:"吉萨高原 + 狮身人面像（开门就进）",badge:"必看",badgeC:"b-must",
-   desc:"官方票务页原文：全年 07:00 开、最后入园 16:00（斋月 08:00 / 15:30）——这正是把 D3 下午那班飞机后的金字塔挪走的原因。外国成人区域票 700 EGP（学生 350）可走到三座金字塔与狮身人面像跟前，不含金字塔内部。07:00 开门进，是全天光线最柔、团客最少、气温最舒服的两小时，10:00 前出来去 GEM 正好。",
+   desc:"官方票务页原文：全年 07:00 开、最后入园 16:00（斋月 08:00 / 15:30）——这正是把 D3 下午那班飞机后的金字塔挪走的原因。外国成人区域票 700 EGP（学生 350）可走到三座金字塔与狮身人面像跟前，不含金字塔内部。07:00 开门进（已核实 egymonuments 官方页：全年 07:00 开、16:00 停止入园，斋月 08:00），是全天光线最柔、团客最少、气温最舒服的两小时，10:00 前出来去 GEM 正好。",
    cost:()=>"区域票 700 EGP（≈ ¥105）；进胡夫另加 1,000–1,500 EGP，通道低窄闷热、里面是空的石室，第一次去不推荐",
    links:()=>[L("官方电子票 · 吉萨高原","ticket",()=>"https://egymonuments.com/details/Pyramids"),L("官方直接下单页","ticket",()=>"https://egymonuments.com/book-date/2"),L("官方购票首页","ticket",()=>"https://egymonuments.com/"),L("中文讲解 / 半日团","ticket",()=>klook("吉萨金字塔 中文讲解"))],
    tip:"景区已基本无现金化，售票口不收现金，随身带芯片 Visa / Mastercard。所谓「免费向导」「免费牵骆驼」最后都会要钱，直接说 no 并走开。2025 年起主入口改到 Fayoum 沙漠路的新门，园区内靠电动摆渡车串起各观景点。",tipC:"warn"},
   {t:"12:00",name:"大埃及博物馆 GEM（提前订时段，给足 4–5 小时）",badge:"最容易踩坑",badgeC:"b-must",
-   desc:"埃及旅游与文物部决定自 2026 年 11 月 1 日起外国成人票涨到 1,830 EGP（≈ $35 / ¥275），外国学生 / 6–25 岁 920 EGP，6 岁以下免费；一票含图坦卡蒙展厅、大楼梯、胡夫太阳船、主展厅，不再单独加收图坦卡蒙。官方售票站首页明确写着「这是唯一官方售票网站，其他平台购票本馆概不负责」；自 2025 年 12 月 1 日起现场售票柜台已停售，必须提前网上选入场时段，热门时段会售罄。",
-   cost:()=>"1,830 EGP / 成人；学生 / 6–25 岁 920 EGP；6 岁以下免费",
+   desc:"埃及旅游与文物部决定自 2026 年 11 月 1 日起外国成人票涨到 1,830 EGP（按埃镑计价、刷卡结算；美元与人民币换算随汇率浮动，以 tickets.gem.eg 结算页为准），外国学生 / 6–25 岁 920 EGP，6 岁以下免费；一票含图坦卡蒙展厅、大楼梯、胡夫太阳船、主展厅，不再单独加收图坦卡蒙。官方售票站首页明确写着「这是唯一官方售票网站，其他平台购票本馆概不负责」；自 2025 年 12 月 1 日起现场售票柜台已停售，必须提前网上选入场时段，热门时段会售罄。",
+   cost:()=>"1,830 EGP / 外国成人（2026-11-01 起，按埃镑计价，以结算页为准）；学生 / 6–25 岁 920 EGP；6 岁以下免费",
    links:()=>[L("GEM 官方唯一售票站","ticket",()=>"https://tickets.gem.eg/"),L("GEM 博物馆官网（信息页）","info",()=>"https://visit-gem.com/"),L("官方涨价公告 · Ahram","info",()=>"https://english.ahram.org.eg/NewsClubWorldCup2025/2025/580158.aspx"),L("中文深度讲解（不含门票）","ticket",()=>klook("大埃及博物馆 中文讲解"))],
-   tip:"官网开放时间：展厅 09:00 开始（建筑群 08:30），常规日展厅 18:00 关，周三 / 周六延长到 21:00（建筑群 22:00），闭馆前 1 小时停止入场。审订后订 12:00 或 13:00 的入场窗口：图坦卡蒙展厅 + 大楼梯 + 主展厅 + 胡夫太阳船至少要 4 小时，原来 09:00 进、13:00 赶去萨卡拉是砍掉了半个馆。类别选 foreigners / 非埃及籍；只收 Visa / Mastercard，不接受 American Express；票不退不改、日期时段写死，别买错。警惕 visit-gem 之类仿冒售票域名，认准 tickets.gem.eg；外卡偶尔被拒，多试一张 Visa 或让持牌地接代订。",tipC:"gold",
+   tip:"官网开放时间：展厅 09:00 开始（建筑群 08:30），常规日展厅 18:00 关，周三 / 周六延长到 21:00（建筑群 22:00），闭馆前 1 小时停止入场。审订后订 12:00 或 13:00 的入场窗口，最晚 17:00 入场（常规日展厅 18:00 关、闭馆前 1 小时停止入场；周三 / 六展厅 21:00 关、20:00 停止入场）：图坦卡蒙展厅 + 大楼梯 + 主展厅 + 胡夫太阳船至少要 4 小时，原来 09:00 进、13:00 赶去萨卡拉是砍掉了半个馆。类别选 foreigners / 非埃及籍；只收 Visa / Mastercard，不接受 American Express；票不退不改、日期时段写死，别买错。警惕 visit-gem 之类仿冒售票域名，认准 tickets.gem.eg；外卡偶尔被拒，多试一张 Visa 或让持牌地接代订。",tipC:"gold",
    dyn:c=>!c.start?null:((weekday(c.d(3))===3||weekday(c.d(3))===6)?"小彩蛋：你的 D3 是周三 / 周六，GEM 展厅延长到 21:00、建筑群到 22:00（最后入场 20:00），可以从容待到傍晚看夜景外立面。":null)},
   {t:"20:00",name:"固力宫 Tanoura 苏菲旋转舞（仅周三 / 周六）",badge:"可选 · 真文化",badgeC:"b-opt",
    desc:"Wekalet El Ghouri——16 世纪商队驿站改的石砌庭院里，埃及国家遗产舞蹈团现场奏乐、彩色裙摆连续旋转的 Tanoura，是苏菲传统在开罗最正宗也最便宜的现场。只有周三和周六晚演出，周二没有；20:00 前到场，官方票价外国人 90 EGP（≈ ¥11）/ 埃及人 15 EGP，现场现金购买、座位不对号，提前 45–60 分钟到。第三方含接送的打包票常报到 $15 以上，没必要。金字塔声光秀已直接取消，不再作为替换项。",
    cost:()=>"官方门票 90 EGP（≈ ¥11，现场现金）",
    links:()=>[L("文化发展基金 · 场次与官方票价","info",()=>"https://babmsr.com/en/events/heritage-tanoura-troupe-at-alghouri-3/"),L("固力宫演出指南 / 场次","info",()=>"https://pureniletours.com/tanoura-show-at-wekalet-el-ghouri-cairo-guide")],
    tip:"若你的 D3 不是周三 / 周六，就别硬凑：改在 Al-Muizz 街的 El Fishawy 老茶馆喝薄荷茶、吃一份 koshary，或者回酒店早睡。",tipC:"warn",
-   dyn:c=>{if(!c.start)return "选择出发日期后，这里会自动判断 D3 是否赶上固力宫演出日（仅周三 / 周六）。";const w=weekday(c.d(3));return (w===3||w===6)?"好消息：你的 D3 是周三 / 周六，固力宫当晚有 Tanoura 演出，20:00 前到场占位。":"注意：你的 D3 不是周三 / 周六，固力宫当晚无演出，请执行下面「不硬凑」的替代方案。";}}
+   dyn:c=>{if(!c.start)return "固定规则（演出日待核）：固力宫 Tanoura 常见为周三 / 周六晚，也有官网列出周一；以 babmsr.com 当日场次为准。选日期后自动判断你的 D3。";const w=weekday(c.d(3));return (w===3||w===6)?"好消息：你的 D3 是周三 / 周六，固力宫当晚通常有 Tanoura 演出，20:00 前到场占位（出发前以官网核对当日场次）。":"注意：你的 D3 不是周三 / 周六，固力宫当晚通常无演出，请执行下面「不硬凑」的替代方案（演出日有不同口径，出发前以官网复核）。";}}
  ],
  advice:"GEM 仍是整趟最容易「到了门口进不去」的一站，请当成和机票同等级的事来订，出发前 3–7 天就把 12:00 / 13:00 时段票买好并截屏；晚上按星期决定是否看 Tanoura。",
  opts:[
@@ -822,14 +842,14 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  ]},
 
 {n:6,city:"卢克索",tag:"帝王谷 · 热气球",title:"日出热气球，然后走完法老的永生之地",
- desc:"今天是全程强度最高的一天，但卡纳克已挪到 D5，下午能多喘一口气。给了可砍项方案。",
+ desc:"今天是全程强度最高的一天（04:30 起床），但卡纳克已挪到 D5，下午能多喘一口气。给了可砍项方案。",
  w:"凌晨 10–14°C · 带外套",
  items:[
-  {t:"04:30",name:"卢克索日出热气球",badge:"强烈推荐",badgeC:"b-rec",
+  {t:"04:30",name:"卢克索日出热气球",badge:"强烈推荐 · 强度高",badgeC:"b-rec",
    desc:"04:00–04:30 接人，渡尼罗河到西岸，日出升空约 45–60 分钟，从空中看帝王谷、哈特谢普苏特神庙、门农巨像。风大就整批取消，所以别把它排在最后一天。",
    cost:()=>"共享篮 USD 64–103（≈ ¥460–730）；小篮 / VIP USD 95–150",
    links:()=>[L("GetYourGuide 热气球","tour",()=>gyg("Luxor sunrise hot air balloon ride")),L("Klook 中文","tour",()=>klook("卢克索 热气球 日出")),L("Viator 比价","tour",()=>"https://www.viator.com/searchResults/all?text="+q("Luxor hot air balloon"))],
-   tip:"订「可免费取消 + 风停自动改次日或全退」的。确认运营商有 ECAA 执照、问清篮子里装多少人（20–32 人常见，20 人以内舒服很多）。",tipC:"gold"},
+   tip:"订「可免费取消 + 风停自动改次日或全退」的。风大停飞时早上改为晚起，原定项目顺延，不必硬赶；确认运营商有 ECAA 执照、问清篮子里装多少人（20–32 人常见，20 人以内舒服很多）。",tipC:"gold"},
   {t:"08:00",name:"帝王谷 + 哈特谢普苏特神庙 + 门农巨像（删 KV62）",badge:"必看",badgeC:"b-must",
    desc:"帝王谷票 750 EGP 含当天开放名单里任选 3 座墓。审订后删掉图坦卡蒙墓 KV62：另收 700 EGP、只逛 10–15 分钟、仅一间彩绘墓室，金银珍宝全已搬到 GEM（你 D4 刚看过）；它是全谷「最贵、最小」的一张票。同价更值的加项是拉美西斯五/六世墓 KV9（220 EGP、117 米长、完整天文天花板）。哈特谢普苏特神庙三层柱廊仍是卢克索最漂亮的建筑。",
    cost:()=>"帝王谷 750 + 哈特谢普苏特 440 + KV9 220 EGP ≈ ¥215（比原来含 KV62 省约 ¥105，看到的内容多得多）",
@@ -840,7 +860,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    cost:()=>"220 EGP（≈ ¥33）；冬季 06:00–17:00、16:00 停止入园",
    links:()=>[L("官方景点票总目录","ticket",()=>"https://egymonuments.com/locations"),L("哈布城官方票价 / 开放","info",()=>"https://egymonuments.com/"),L("西岸包车含哈布城","tour",()=>gyg("Luxor west bank Medinet Habu private tour"))],
    tip:"就在门农巨像往南 10 分钟车程，顺路不绕；下午斜光把深浮雕照得最清楚。旁边 Habou Garden / Maratonga 屋顶小馆可吃一顿便宜的本地午饭。",tipC:"gold"},
-  {t:"17:00",name:"尼罗河 felucca 日落 + 本地 koshary（卢克索版）",badge:"免费感 + 当地生活",badgeC:"b-rec",
+  {t:"17:00",name:"尼罗河 felucca 日落 + 本地 koshary（卢克索版）",badge:"可选 · 累了可删",badgeC:"b-rec",
    desc:"从西岸码头坐传统三角帆木船 felucca 看一小时日落：这条船型几千年没变，河边是当地人下班散步、喝茶的地方，河面一安静，城市的喇叭声就退到很远。按「整条船 / 每小时」讲价，船长开价常 1,000–1,500 EGP，合理成交 400–600 EGP。上岸去本地小馆吃一碗 koshary（埃及国菜，米 + 扁豆 + 通心粉 + 辣番茄酱）或 ful medames、来杯现榨甘蔗汁。卡纳克已在 D5 看过，这里不重复。",
    cost:()=>"felucca 400–600 EGP / 整船 / 小时（2 人约 ¥30–45 / 人）；koshary 35–70 EGP；甘蔗汁 30–60 EGP",
    links:()=>[L("GetYourGuide 卢克索帆船","tour",()=>gyg("Luxor Nile felucca sunset sail")),L("Klook 中文帆船","tour",()=>klook("卢克索 尼罗河 帆船 日落"))],
@@ -978,7 +998,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    desc:"奥斯曼帝国真正的中枢，后宫、宝库与会议室比海峡行宫更能撑起「帝国」这件事。外国游客联票 2,750 TRY（约 ¥360 / 人）；每周二闭馆，若你的 D10 是周二就把这一格与 D11 的多尔玛巴赫切对调。冬季可能 16:30 提前闭馆，上午 10:00 进场最稳。",
    cost:()=>"联票 2,750 TRY（约 ¥360 / 人）",
    links:()=>[L("官方购票 · muze.gov.tr","ticket",()=>"https://muze.gov.tr/"),L("官方参观信息","info",()=>"https://www.topkapisarayi.org/zh/visiting-info")],
-   dyn:c=>{if(!c.start)return "选择出发日期后，这里会自动判断 D10 是否碰上托普卡帕周二闭馆。";return weekday(c.d(10))===2?"注意：你的 D10 是周二，托普卡帕闭馆；请与 D11 上午的多尔玛巴赫切对调。":"你的 D10 不是周二，托普卡帕正常开放，按 10:00–13:30 参观。";}},
+   dyn:c=>{if(!c.start)return "固定规则：托普卡帕周二闭馆（11 月–3 月可能 16:30 提前闭馆，以 muze.gov.tr 为准）。选日期后自动判断你的 D10 是否撞上。";return weekday(c.d(10))===2?"注意：你的 D10 是周二，托普卡帕闭馆；请与 D11 上午的多尔玛巴赫切对调。":"你的 D10 不是周二，托普卡帕正常开放，按 10:00–13:30 参观。";}},
   {t:"15:00–16:30",name:"苏莱曼尼耶清真寺",badge:"免费 + 当地生活",badgeC:"b-rec",
    desc:"米马尔·锡南为苏莱曼大帝建的代表作，免费、不用预约，游客远少于蓝色清真寺，北露台是全城最好的免费金角湾观景台，庭院里还有苏莱曼与许蕾姆的陵墓。这是仍在使用的清真寺，看到的是当地人的宗教日常，不是布景。",
    cost:()=>"免费",
@@ -1002,7 +1022,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
  ]},
 
 {n:11,city:"伊斯坦布尔",tag:"海峡宫殿 · 亚洲侧日常",title:"多尔玛巴赫切 + 于斯屈达尔渡轮",
- desc:"返程第二个完整整天：走海峡宫殿与亚洲侧街区，都是本地人日常的地方。多尔玛巴赫切周一闭馆，若你的 D11 是周一就与 D12 对调。",
+ desc:"返程第二个完整整天：走海峡宫殿与亚洲侧街区，都是本地人日常的地方。多尔玛巴赫切周一闭馆（另有节日首日闭馆，以 millisaraylar.gov.tr 为准），若你的 D11 是周一就与 D12 对调。",
  w:"备伞 · 室外 8–14°C",
  items:[
   {t:"09:00–11:30",name:"多尔玛巴赫切宫 + 钟楼",badge:"推荐",badgeC:"b-rec",
@@ -1010,7 +1030,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    cost:()=>"2,000 TRY（约 ¥262 / 人）",
    links:()=>[L("官方购票 · muze.gov.tr","ticket",()=>"https://muze.gov.tr/"),L("中文讲解","ticket",()=>klook("多尔玛巴赫切宫 门票"))],
    tip:"参观约 2–2.5 小时，需脱鞋套、女士不一定强制包头但建议带围巾；室内不让拍照。",tipC:"warn",
-   dyn:c=>{if(!c.start)return "选择出发日期后，这里会自动判断 D11 是否碰上多尔玛巴赫切周一闭馆。";return weekday(c.d(11))===1?"注意：你的 D11 是周一，多尔玛巴赫切闭馆；请把这一格与 D12 上午对调。":"你的 D11 不是周一，多尔玛巴赫切正常开放，按 09:00–11:30 参观。";}},
+   dyn:c=>{if(!c.start)return "固定规则：多尔玛巴赫切周一闭馆（另有节日首日闭馆，以 millisaraylar.gov.tr 为准）。选日期后自动判断你的 D11 是否撞上。";return weekday(c.d(11))===1?"注意：你的 D11 是周一，多尔玛巴赫切闭馆；请把这一格与 D12 上午对调。":"你的 D11 不是周一，多尔玛巴赫切正常开放，按 09:00–11:30 参观。";}},
   {t:"12:00",name:"奥塔科伊大桥 + 土耳其咖啡 / 贝果",badge:"免费",badgeC:"b-free",
    desc:"博斯普鲁斯大桥下的奥塔科伊清真寺，是明信片级的取景点；岸边小摊的 simit（芝麻贝果）配一杯土耳其咖啡，便宜又有当地味。",
    cost:()=>"simit 约 30–50 TRY；咖啡 80–150 TRY",links:()=>[]},
@@ -1116,7 +1136,7 @@ const CHECKS=[
   links:()=>[L("官方唯一售票站","ticket",()=>"https://tickets.gem.eg/"),L("官方涨价公告","info",()=>"https://english.ahram.org.eg/NewsClubWorldCup2025/2025/580158.aspx")]},
  {id:"dom",p:1,name:"埃及 + 回程 3 段机票（IST→CAI、CAI→LXR 下午、HRG→伊斯坦布尔 白天直飞）",when:"提前 2–4 周",why:"旺季涨价快，行李额各航司不同。航班号、起降时间和价格都按实际班期选，不要写死；回程必须提前到 D9 白天直飞，D10 当天 HRG 与 CAI 都没有白天回伊斯坦布尔的航班。SAW 在亚洲侧、IST 在欧洲侧，D9–D12 都住回欧洲侧老城。",
   links:c=>[L("IST→CAI","flight",c=>ctrip("ist","cai",c.d(2))),L("CAI→LXR（D4 下午）","flight",c=>ctrip("cai","lxr",c.d(4))),L("HRG→IST（D9 白天）","flight",c=>ctrip("hrg","ist",c.d(9))),L("HRG→SAW（D9 白天）","flight",c=>ctrip("hrg","saw",c.d(9))),L("埃及航空官网","info",()=>"https://www.egyptair.com/"),L("Pegasus 官网","info",()=>"https://www.flypgs.com/")]},
- {id:"hotels",p:2,name:"5 段酒店（共 12 晚，每段 3 档各 3 家备选）",when:"提前 3–4 周",why:"行程跨国跨城，可免费取消的房是改计划不亏钱的关键；45 个住宿位的位置 / 环境 / 安静度 / 体验对比在「住宿方案」页，下面 5 个是当前档位首推。",
+ {id:"hotels",p:2,name:"5 段酒店（共 12 晚，每段 3 档各 3 家备选）",when:"提前 3–4 周",why:"行程跨国跨城，可免费取消的房是改计划不亏钱的关键；36 家独立酒店（45 个住宿位）的位置 / 环境 / 安静度 / 体验对比在「住宿方案」页，下面 5 个是当前档位首推。",
   links:c=>STAYS.map(s=>L(s.city+" · "+STAY_LABELS[C.tier],"hotel",cc=>bk(stayOf(s.key,C.tier)[0].n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>stayOf(s.key,C.tier)[0].n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人"))},
  {id:"mon",p:2,name:"埃及古迹电子票（吉萨 / 帝王谷 / 卡纳克 / 卢克索神庙 / 哈特谢普苏特）",when:"提前 1–2 周",why:"官方站一次下单多个景点，邮件收一份含全部二维码的 PDF，手机扫码入园；景区已基本不收现金。",
   links:()=>[L("官方购票首页","ticket",()=>"https://egymonuments.com/"),L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations"),L("吉萨高原","ticket",()=>"https://egymonuments.com/details/Pyramids"),L("帝王谷","ticket",()=>"https://egymonuments.com/details/ValleyOfKings"),L("卡纳克","ticket",()=>"https://egymonuments.com/details/KarnakTemple")]},
@@ -1157,16 +1177,16 @@ const BUDGET=[
    须知
    ============================================================ */
 const NOTES=[
- {h:"订房渠道 · 2026-12-04 补充：为什么 Booking 显示「只剩一两间」，携程却有房",html:'<p><b>先排除一个真 bug：</b>手册原来把示例出发日写死，链接里带的入住日一旦过去，平台当然显示无房。现在默认日期留空、不预设、不自动顺延，<b>请先在顶部选你的真实出发日</b>，所有链接会重算。</p><p><b>再解释机制：</b>Booking 官方合作伙伴帮助写明客人最多可提前 16 个月预订、酒店自行决定日历开放多久，所以不是「房间还没放出来」。「仅剩 1–2 间」通常只代表<b>该平台上、该房型、该价格档</b>的余量——英国 CMA 调查后 Which? 复测发现 Booking 这类提示有一半点进去还有几十间，<b>携程列表同样在用「低价房仅剩 1 间」的话术</b>。另外，我原推的酒店里不少是 8–20 间房的小精品，房量本来就小，且很多没上国内 OTA；各平台的配额、stop-sell、最少连住与同步延迟也会让同一家店一边满房一边有房。</p><p><b>怎么做：</b>不是二选一。<b>两个渠道都留着，只在一处下单</b>——Booking 看评价与区位，携程 / 同程 / 去哪儿按中文店名比价，最后选「即时确认 + 可免费取消 + 含税总价写清」的那家。国内 OTA 订境外店要特别注意携程页面原文「<b>订单需等酒店或供应商确认后生效</b>」：付款成功不等于订好，等确认短信 / 邮件，出发前 48 小时再核一次。</p><p>按你的要求，我在「<b>携程可订</b>」页新放了 5 段 × 3 档 × 3 家、共 45 家<b>携程实测可订</b>的酒店（每个 hotelId 都点开验证过），以及渠道库存实证表和四城城市入口；「住宿方案」每家卡片也补了携程 / 同程 / 去哪儿按钮。</p>'},
+ {h:"订房渠道 · 2026-12-04 补充：为什么 Booking 显示「只剩一两间」，携程却有房",html:'<p><b>先排除一个真 bug：</b>出发日若写死，链接里带的入住日一旦过去，平台会显示无房。现在默认日期留空、不预设、不自动顺延，<b>请先在顶部选你的真实出发日</b>，所有链接会重算。</p><p><b>再解释机制：</b>Booking 官方合作伙伴帮助写明客人最多可提前 16 个月预订、酒店自行决定日历开放多久，所以不是「房间还没放出来」。「仅剩 1–2 间」通常只代表<b>该平台上、该房型、该价格档</b>的余量——英国 CMA 调查后 Which? 复测发现 Booking 这类提示有一半点进去还有几十间，<b>携程列表同样在用「低价房仅剩 1 间」的话术</b>。另外，我原推的酒店里不少是 8–20 间房的小精品，房量本来就小，且很多没上国内 OTA；各平台的配额、stop-sell、最少连住与同步延迟也会让同一家店一边满房一边有房。</p><p><b>怎么做：</b>不是二选一。<b>两个渠道都留着，只在一处下单</b>——Booking 看评价与区位，携程 / 同程 / 去哪儿按中文店名比价，最后选「即时确认 + 可免费取消 + 含税总价写清」的那家。国内 OTA 订境外店要特别注意携程页面原文「<b>订单需等酒店或供应商确认后生效</b>」：付款成功不等于订好，等确认短信 / 邮件，出发前 48 小时再核一次。</p><p>「<b>携程可订</b>」页收录 5 段 × 3 档 × 3 家、共 45 家<b>携程实测可订</b>的酒店（2026-12-04 查询口径），以及渠道库存实证表和四城城市入口；「住宿方案」每家卡片也补了携程 / 同程 / 去哪儿按钮。</p>'},
  {h:"本次审订 · 2026-12-02 改了什么（按体验 / 性价比 / 真实文化重排）",html:'<p>目标：第一次去、要看到目的地本来的样子、不为「打卡税」多花钱。原则只有一条——<b>把钱和时间从「为游客搭建的收费布景」移到「当地人本来就在做的事」</b>。</p><ul><li><b>删：</b>地下水宫（2026 已涨到 1,950–2,250 TRY、30–40 分钟、不在 Museum Pass）、加拉塔塔登塔、吉萨声光秀（直接取消，不再作为替换项）、帝王谷 KV62、萨卡拉 / 孟菲斯 / NMEC 木乃伊厅、D7 下午老城与鱼市、第二次橙湾游轮。</li><li><b>加：</b>公共渡轮去 Kadıköy 吃本地饭、苏莱曼尼耶清真寺 + esnaf lokantası、开罗 Al-Muizz 伊斯兰老城、固力宫 Tanoura 苏菲旋转舞、尼罗河 felucca 日落 + koshary、Maaza 真贝都因村、赫尔戈达 El Dahar 老城鱼市、哈布城 + 拉美西斯六世墓。</li><li><b>改时间（原本走不通）：</b>吉萨高原全年 16:00 停止入园 → 从 D2 下午挪到 D3 早上 07:00；GEM 从 09:00 改 12:00、给足 4–5 小时；卡纳克排在 D5 上午；卢克索神庙排在 D4 晚上 18:00（19:00 停止入园）；D4 上午改走洞穴教堂，CAI→LXR 改下午班；返程提前到 D9 白天直飞，D10–D12 留三个完整整天。</li><li><b>净效果：</b>人均少花约 <b>¥800–1,000</b>，多出 7 项几乎免费的高浓度当地体验，且 4 处「卡线翻车」的时间冲突全部消除。13 天版把开口票改为伊斯坦布尔往返（D1 15:00 进 / D13 15:00 出），住宿改为开罗 2 晚 / 卢克索 3 晚 / 赫尔戈达 2 晚 / 伊斯坦布尔 4 晚；GEM 预约制、Go Bus 约 09:30 班次与酒店三档方案全部保留。</li></ul><p>下面每一条都在每日行程卡片里写清了价格、开放时间、避坑与替代方案；新增项目的官方与当地一手来源见「官方核验」页。</p>'},
  {h:"签证 · 两国官网原文",html:'<p><b>土耳其：</b>外交部 <a href="https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa" target="_blank" rel="noopener">Visa Information For Foreigners</a> 写明「People’s Republic of China：自 2026-01-02 起普通护照免签，任意 180 天内最多 90 天」，公务护照 30 天；<a href="https://www.iletisim.gov.tr/english/dis_basinda_turkiye/detay/turkiye-announces-visa-exemption-for-chinese-citizens-xinhua" target="_blank" rel="noopener">总统府通信局</a>确认依据是官方公报上的总统令，仅限旅游 / 过境。护照 ≥6 个月有效期 + 空白页；<a href="https://istanbul.china-consulate.gov.cn/lsfw/lsbh/202601/t20260112_11810960.htm" target="_blank" rel="noopener">驻伊斯坦布尔总领馆</a>建议随身带纸质往返机票、酒店订单、行程单、实体信用卡或资金证明备查。</p><p><b>埃及：</b>内政部 <a href="https://www.visa2egypt.gov.eg/eVisa/FAQ" target="_blank" rel="noopener">eVisa 官方 FAQ</a> 的适用国籍名单含 China，单次 $33（2027-01-01 起涨价）/ 多次 $65，至少提前 7 天创建，须打印获批文件。2026-08-01 起开罗 CAI 试点<a href="https://apps.visaonarrival.gov.eg/" target="_blank" rel="noopener">数字落地签</a>：$36（$30 + $6 QR 服务费）、只收 Visa / Mastercard、QR 自签发起 7 天有效、一人一码、不可改不可退、不等于入境许可；试点期纸质贴纸并行，<b>赫尔戈达 / 卢克索 / 沙姆沙伊赫等机场尚未接入</b>（<a href="https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements" target="_blank" rel="noopener">英国外交部</a>与<a href="https://eg.china-embassy.gov.cn/chn/lsfw/202608/t20260801_11996650.htm" target="_blank" rel="noopener">中国驻埃及使馆</a>双向印证）。</p><p>落地签备查：护照 &gt;6 个月 + 空白页、往返机票、英文酒店订单、行程单、约 USD 2,000 等值资金、可境外支付的卡。<b>建议还是走 eVisa</b>：资格无歧义，值机不慌。</p>'},
  {h:"人在境外 · 三点不一样",html:'<p>① <b>免签只看护照国籍</b>，与从哪个国家 / 机场起飞、有没有第三国居留无关；顶部把「出发城市」改成你当前所在地即可，去程 / 回程链接会自动重算。</p><p>② <b>往返票不必回到国内</b>：所在地 → IST 进、IST → 所在地（或下一站）出；D1 15:00 落地、D13 15:00 起飞。埃及航空从开罗直飞北京 / 上海 / 广州 / 杭州，也有大量欧洲、海湾、北美直飞；境外小城市可走枢纽联程。</p><p>③ <b>别只用国内平台比价</b>：航司官网（<a href="https://www.turkishairlines.com/" target="_blank" rel="noopener">土航</a> / <a href="https://www.egyptair.com/" target="_blank" rel="noopener">埃及航空</a>）、Skyscanner、Booking 与本地供应商往往比中文 OTA 更新更快，改签也更直接。景区 / 签证一律以 .gov.eg、.gov.tr 官网为准。</p>'},
  {h:"门票已基本无现金化",html:'<p>埃及主要古迹售票口不收现金，请带芯片 <b>Visa / Mastercard</b>。官方统一入口 <a href="https://egymonuments.com/" target="_blank" rel="noopener">egymonuments.com</a>（埃及旅游与文物部票务站），一次可买多个景点，邮件收二维码 PDF。2026 年 11–12 月官方价（外国成人）：吉萨高原 700 EGP、胡夫内部 1,000 EGP、帝王谷 750（含 3 墓）、卡纳克 600、卢克索神庙 500、哈特谢普苏特 440、哈布城 220、KV9 加价 220、KV62 加价 700、科普特博物馆 280、卢克索博物馆 400、拉美西斯神庙（Ramesseum）220；萨卡拉 600 与解放广场老馆 550 为官方价但已不进主线；学生约半价。开罗 Al-Muizz 街、爱资哈尔清真寺、哈利利市场、赫尔戈达 El Dahar 老城与米纳清真寺、伊斯坦布尔苏莱曼尼耶清真寺均<b>免费</b>。</p><p><b>本次审订核到的停止入园时间（全年 / 冬季同样适用）：</b>吉萨高原 16:00、卡纳克 16:00、帝王谷冬季 16:00、哈布城冬季 16:00、卢克索神庙 19:00、GEM 闭馆前 1 小时。行程里所有「下午去看古迹」的条目都已按这些时间重排，别再改回傍晚。</p><p>大埃及博物馆独立系统 <a href="https://tickets.gem.eg/" target="_blank" rel="noopener">tickets.gem.eg</a>：首页原文「这是唯一官方售票网站，本馆对其他平台售出的票不负责」，现场售票已停，必须选时段；<a href="https://english.ahram.org.eg/NewsClubWorldCup2025/2025/580158.aspx" target="_blank" rel="noopener">官方涨价公告</a>自 2026-11-01 起外国成人 1,830 EGP / 学生儿童 920 EGP。展厅 09:00 开，闭馆前 1 小时停止入场，只收 Visa / Mastercard。</p><p>中文平台上大量「门票」其实是<b>讲解服务（不含门票）</b>，下单前一定看「费用包含」。</p>'},
  {h:"季节、天气与「追鲸鱼」",html:'<p>按 11 月–次年 3 月凉季设计：伊斯坦布尔 8–14°C 多雨要带伞和外套；开罗 16–24°C；赫尔戈达 20–27°C、水温 22–25°C；卢克索白天暖、凌晨热气球只有 10–14°C，务必带可脱的外套。冬季托普卡帕可能 16:30 提前闭馆。</p><p>红海可遇的是<b>鲸鲨</b>和野生飞旋海豚，不是大型鲸鱼。按当地潜店 / 船家口径，鲸鲨窗口大致 4/5–8 月（6–8 月最常被提到），<b>12 月–2 月概率最低</b>，且没有任何船能保证；海豚屋全年可遇、清晨 07:00–10:00 最活跃。吉夫顿等海洋公园禁用普通化学防晒，带氧化锌物理防晒。</p><p><b>安全提醒（中国驻埃及使馆 2026-08 通报）：</b>今年赫尔戈达、达哈卜已发生多起中国游客溺亡事件。潜水、热气球、拖拽伞、香蕉船、沙发船等高风险项目务必选正规服务商，全程规范穿戴救生装备、须有专业陪护，不前往无救生员值守的野滩。</p><p>10 月–4 月是埃及旺季也是风浪季，出海团务必选可免费取消的，并留 D8 傍晚作缓冲。</p>'},
- {h:"住宿怎么选 · 安静度口径",html:'<p>「住宿方案」页共 <b>45 个住宿位</b>（5 段 × 3 档 × 3 家，返程伊斯坦布尔复用 D1 同 9 家），安静度 ★ 是按<b>区位 + 近年住客反馈</b>综合给的相对评级，不是实测分贝。浅眠的人请直接看每家「安静」那一行的噪音来源，比星级更有用。</p><p><b>各地通用取舍：</b>伊斯坦布尔老城躲不开清晨宣礼与 T1 电车，要内院 / 背街高层；吉萨 Nazlet El Semman 贴着金字塔但马夫叫卖、声光秀扩音与村街车流整夜不停，要 3 层以上背街房，或干脆住 Zamalek / GEM 对面；赫尔戈达 Marina / Sigala 接送方便但酒吧 DJ 到深夜，Makadi / Sahl Hasheesh 安静却要加长途接送费；卢克索东岸省接送时间，西岸农田村落更静、离热气球起飞点与帝王谷更近，但过河靠渡船 / 车。</p><p><b>订房关键词：</b>Pyramids View（吉萨，别订 City View）、Front Nile View（卢克索东岸）、Garden / Courtyard facing（老城）、adults only 或远离剧场 / 酒吧一侧（红海）。全部选<b>可免费取消</b>，并把「酒店是否在出海团免费接送范围」和「D7 上午能否按时到 Go Bus 市区站」写进下单前的确认清单。</p><p><b>两处 2026 年变动：</b>Winter Palace（原索菲特冬宫）已停业修复至 2027；Le Méridien Pyramids 停业、Marriott Mena House 宫殿翼装修中。旧攻略推荐的店不一定还能订，付款前按官网核实营业状态。</p>'},
+ {h:"住宿怎么选 · 安静度口径",html:'<p>「住宿方案」页共 <b>36 家独立酒店</b>（5 段 × 3 档 × 3 家 = 45 个住宿位，返程伊斯坦布尔复用 D1 同 9 家），安静度 ★ 是按<b>区位 + 近年住客反馈</b>综合给的相对评级，不是实测分贝。浅眠的人请直接看每家「安静」那一行的噪音来源，比星级更有用。</p><p><b>各地通用取舍：</b>伊斯坦布尔老城躲不开清晨宣礼与 T1 电车，要内院 / 背街高层；吉萨 Nazlet El Semman 贴着金字塔但马夫叫卖、声光秀扩音与村街车流整夜不停，要 3 层以上背街房，或干脆住 Zamalek / GEM 对面；赫尔戈达 Marina / Sigala 接送方便但酒吧 DJ 到深夜，Makadi / Sahl Hasheesh 安静却要加长途接送费；卢克索东岸省接送时间，西岸农田村落更静、离热气球起飞点与帝王谷更近，但过河靠渡船 / 车。</p><p><b>订房关键词：</b>Pyramids View（吉萨，别订 City View）、Front Nile View（卢克索东岸）、Garden / Courtyard facing（老城）、adults only 或远离剧场 / 酒吧一侧（红海）。全部选<b>可免费取消</b>，并把「酒店是否在出海团免费接送范围」和「D7 上午能否按时到 Go Bus 市区站」写进下单前的确认清单。</p><p><b>两处 2026 年变动：</b>Winter Palace（原索菲特冬宫）已停业修复至 2027；Le Méridien Pyramids 停业、Marriott Mena House 宫殿翼装修中。旧攻略推荐的店不一定还能订，付款前按官网核实营业状态。</p>'},
  {h:"钱、通讯与交通",html:'<p>土耳其用 TRY、埃及用 EGP，景区和酒店刷卡为主；只换少量现金用于小费、集市、码头现收的海洋保护区费（常见 €5 / 人）。机场到达厅的 Orange / Vodafone / Etisalat 柜台或提前买 eSIM 都行，别在非正规小摊买 SIM。</p><p>开罗市内用 <b>Uber / Careem</b>，明码标价，别在街上拦车议价。埃及城市间：本行程四段飞机（含回伊斯坦布尔）+ 一段 Go Bus 大巴是最省时间的组合；<b>赫尔戈达没有客运火车站</b>，也没有靠谱的直飞卢克索，别被搜索结果里的经停开罗联程骗了。Go Bus 官网是动态查询表单，选 From / To / 日期后逐班核对，不给固定班次深链接。</p><p>转换头：土耳其、埃及均为欧标两圆孔。</p>'},
  {h:"常见坑与应急电话",html:'<p>金字塔景区里「免费向导 / 免费牵骆驼 / 帮你拍照」都会要钱，明确说 no 并走开；骑骆驼前把价格、时长、是否含下骆驼都写清楚。餐厅结账看是否含服务费，埃及小费文化普遍，备小额 EGP 最省事。</p><p><b>禁带 / 禁拍：</b>无人机、航拍设备、对讲机、文物、违禁药品属埃及海关严禁携带；避免拍摄军警人员、军事设施与执法现场；西奈半岛除沙姆沙伊赫、塞得东港外避免前往。外币 / 埃镑现金超限需申报。</p><ul><li>埃及：报警 <b>122</b>、旅游警察 <b>126</b>、急救 <b>123</b>、交通事故 <b>01221110000</b>、旅游与文物部投诉 <b>19654</b></li><li>土耳其：统一紧急 <b>112</b>、移民局出入境咨询 <b>157</b>、旅游警察 <b>+90-212-5274503</b></li><li>中国驻土耳其使馆领保 <b>+90-5388215530</b>、驻伊斯坦布尔总领馆领保 <b>+90-5313389459</b>；中国驻埃及使馆领保电话出发前查使馆官网；全球领保热线 <b>+86-10-12308</b></li></ul><p>进入清真寺遮肩遮膝、女士带头巾、脱鞋；古迹内禁用闪光灯；不要拍摄儿童和当地人（需对方书面同意）。</p>'},
- {h:"这份手册的数据口径",html:'<p>价格、班次与政策初核于 <b>2026 年 11 月 16 日</b>，<b>2026 年 12 月 2 日按「体验 / 性价比 / 当地真实文化」重审并修订</b>（新增 Şehir Hatları 官方渡轮票价、egymonuments 各景点停止入园时间、Al-Muizz 联票、哈布城与 KV9 官方目录价、固力宫演出场次、El Dahar 与 Maaza 贝都因村本地来源）。按你的要求改用目的地本国官网复核：<b>土耳其外交部 / 总统府通信局 / 文化部博物馆司</b>、<b>埃及内政部 eVisa / 旅游与文物部数字落地签与 egymonuments 票务站 / GEM 官方售票站</b>、<b>Ahram Online 转述的部委调价决定</b>、<b>中国驻埃及使馆与驻伊斯坦布尔总领馆</b>、<b>英国外交部入境要求</b>、<b>土航 / 埃及航空 / Go Bus 官网</b>，以及赫尔戈达本地潜店的季节性说明。完整清单见「官方核验」页。</p><p>所有预订按钮指向的是<b>平台搜索页或已核实的产品页</b>，不是「已经替你锁好位」的订单：实时价格、余位、班次以你点进去当天看到的为准。少数平台不给带航班号 / 班次的深链接，所以每个条目都附了「复制条件」，点进去照着填即可。</p><p>航班号、门票价、闭馆日都会变，出行前 1 周请按清单再核一遍。本手册不代下单、不代付款。</p>'}
+ {h:"这份手册的数据口径",html:'<p>价格、班次与政策初核于 <b>2026 年 11 月 16 日</b>，<b>2026 年 12 月 2 日按「体验 / 性价比 / 当地真实文化」重审并修订</b>（新增 Şehir Hatları 官方渡轮票价、egymonuments 各景点停止入园时间、Al-Muizz 联票、哈布城与 KV9 官方目录价、固力宫演出场次、El Dahar 与 Maaza 贝都因村本地来源）。改用目的地本国官网复核：<b>土耳其外交部 / 总统府通信局 / 文化部博物馆司</b>、<b>埃及内政部 eVisa / 旅游与文物部数字落地签与 egymonuments 票务站 / GEM 官方售票站</b>、<b>Ahram Online 转述的部委调价决定</b>、<b>中国驻埃及使馆与驻伊斯坦布尔总领馆</b>、<b>英国外交部入境要求</b>、<b>土航 / 埃及航空 / Go Bus 官网</b>，以及赫尔戈达本地潜店的季节性说明。完整清单见「官方核验」页。</p><p>所有预订按钮指向的是<b>平台搜索页或已核实的产品页</b>，不是「已经替你锁好位」的订单：实时价格、余位、班次以你点进去当天看到的为准。少数平台不给带航班号 / 班次的深链接，所以每个条目都附了「复制条件」，点进去照着填即可。</p><p>航班号、门票价、闭馆日都会变，出行前 1 周请按清单再核一遍。本手册不代下单、不代付款。</p>'}
 ];
 
 const COMPARE=[
@@ -1195,7 +1215,7 @@ const SOURCES=[
  ["土耳其 · 领馆","中国驻伊斯坦布尔总领馆｜免签温馨提示","入境抽查材料清单、免签仅限旅游 / 过境、逾期处罚，以及土耳其本地报警 / 移民局 / 旅游警察电话。","https://istanbul.china-consulate.gov.cn/lsfw/lsbh/202601/t20260112_11810960.htm"],
  ["土耳其 · 景区","文化部博物馆司｜muze.gov.tr","国立博物馆官方售票与 Museum Pass 入口；托普卡帕、考古博物馆等按此站价格与开放日为准。","https://muze.gov.tr/"],
  ["土耳其 · 景区","托普卡帕宫官方参观信息","周二闭馆、09:00 开馆 / 17:00 停止售票、外国游客联票 2,750 TRY、节假日安排。","https://www.topkapisarayi.org/zh/visiting-info"],
- ["埃及 · 内政部","埃及官方 eVisa 门户","至少提前 7 天创建申请；官方 FAQ 的适用国籍名单含 China，单次 $33（2027-01-01 起涨价）/ 多次 $65，须打印获批文件。","https://www.visa2egypt.gov.eg/"],
+ ["埃及 · 内政部","埃及官方 eVisa 门户","至少提前 7 天创建申请；官方 FAQ 的适用国籍名单含 China，单次 $33（2027-01-01 起涨价），须打印获批文件；多次 $65 本行程用不到（只入境埃及一次）。","https://www.visa2egypt.gov.eg/"],
  ["埃及 · 内政部","eVisa 官方 FAQ","费用表、入境备查文件（护照 ≥6 个月、行程单、酒店订单、eVisa 打印件）、边防保留拒入权。","https://www.visa2egypt.gov.eg/eVisa/FAQ"],
  ["埃及 · 旅游文物部","数字落地签 App 门户","官方 VOA 平台，引导至浏览器版与 iOS / Android / AppGallery 应用；生成 QR 后到边检出示。","https://apps.visaonarrival.gov.eg/"],
  ["埃及 · 使馆","中国驻埃及使馆｜数字落地签新规","2026-08-01 起开罗机场所有入境航站楼试点，试点期纸质签证仍有效；可线上门户、官方 App 或 VISA KIOSK 办理。","https://eg.china-embassy.gov.cn/chn/lsfw/202608/t20260801_11996650.htm"],
@@ -1300,7 +1320,7 @@ function setTier(t){
 }
 /* ============================================================
    国内 OTA 可订清单（2026-12-04 携程桌面端 + 移动端实测）
-   v:"list"   = 携程移动端列表页标注 isBookable:true
+   v:"list"   = 携程移动端列表页显示可订
    v:"detail" = 携程酒店详情页逐个打开验证过（未出现在城市列表快照）
    每家 id 都用 hotels.ctrip.com/hotels/detail/?hotelId=<id> 反查过酒店名
    ============================================================ */
@@ -1404,7 +1424,7 @@ const OTA=[
 ];
 const OTA_GUIDE=[
  {h:"先回答：不是「时间没到、房间还没放出来」",html:'<p>Booking 官方合作伙伴帮助《使用日历》写明：<b>客人通常可以提前最多 16 个月预订</b>；Booking 给酒店 / 直连开发商的文档也建议<b>至少提前 12 个月把房价与房量铺好</b>。也就是说，只要你的日期在未来一年内，基本不存在「还没放房」这回事——恰恰相反，越临近日期，库存通常越少、价格越容易涨。</p><p>你看到「没房 / 只剩一两间」，按概率是这几件事，<b>不是酒店真的快满了</b>：</p><ul><li><b>① 日期已经过期（这次的真凶）。</b>手册原来把示例出发日写死成 2026-12-01，而今天已经是 2026-12-04，所有 Booking / 携程链接里带的都是过去或临近的入住日，平台自然显示不可订。现已把默认日期留空、不再预设也不自动顺延，请在顶部选你的真实出发日，所有链接会重算。</li><li><b>② 「仅剩 1 间」是渠道配额 + 稀缺话术。</b>英国 CMA 调查后 Which? 复测发现，Booking 的「仅剩 1 间」有一半点进去还有几十间房；<b>携程自己也在列表里写「低价房仅剩 1 间 / 2 间」</b>——说的是「这个价格档、这个房型、在我们网站上」的余量，不是整家酒店。</li><li><b>③ 我原来推的多是小体量精品店。</b>「住宿方案」里不少是 8–20 间房的家庭精品 / 民宿，房量本来就小，而且很多根本没上国内 OTA，所以你在携程搜不到同款。</li><li><b>④ 各平台库存池不同。</b>酒店给每个渠道的配额（allotment）、stop-sell、最少连住、channel manager 同步延迟都不同；土耳其 / 埃及不少店给国内 OTA 的是批发商与地接配额，Booking 走直连，两边结果不一致非常正常。</li><li><b>⑤ 12 月–1 月是埃及旺季</b>，圣诞新年部分度假村有强制 gala dinner 与最少连住限制，也会让某些日期看起来「没房」。</li></ul>'},
- {h:"所以放 Booking 还是携程 / 同程 / 去哪儿？",html:'<p><b>结论：两个渠道都留着，但只在一处下单。</b>我没有把 Booking 按钮删掉，而是在「住宿方案」每家卡片上补了「携程搜这间 / 携程本城房源 / 同程 / 去哪儿」，另外新开这一页给出 45 家携程实测可订、能一键直达房型页的备选。</p><p><b>下单顺序：</b>先用 Booking 看住客评价、区位和噪音反馈 → 再用携程按中文店名比价 → 最后选<b>「即时确认 + 可免费取消 + 结算页含税总价写清楚」</b>的那一家。不要用「只剩 1 间」催自己当天付款，也不要在两个平台各下一笔不可取消的单。</p><p><b>对你（人在境外、持中国护照）而言：</b>国内 OTA 的优势是中文订单与中文客服、人民币 / 支付宝 / 微信结算、<b>中文酒店确认单在入境抽查住宿材料时更顺手</b>、携程有「无房必赔保障」、不少店带「华人友好 / 中文前台」标签；Booking 的优势是评价样本大、房型与取消政策筛选项好用、多数房型即时确认。两边互补，不是替换关系。</p><p><b>什么时候优先国内 OTA：</b>连锁 / 大型度假村（房量大、配额稳）、需要中文沟通或接送打包、要在同一平台把机票 + 酒店 + 接送凑成一张订单时。什么时候优先 Booking：小而美的独立精品店、需要精确到「内院房 / 高层背街房」的备注、以及这家在国内 OTA 上根本没上架时。</p>'},
+ {h:"所以放 Booking 还是携程 / 同程 / 去哪儿？",html:'<p><b>结论：两个渠道都留着，但只在一处下单。</b>Booking 按钮保留，并在「住宿方案」每家卡片上补了「携程搜这间 / 携程本城房源 / 同程 / 去哪儿」，另外新开这一页给出 45 家携程实测可订、能一键直达房型页的备选。</p><p><b>下单顺序：</b>先用 Booking 看住客评价、区位和噪音反馈 → 再用携程按中文店名比价 → 最后选<b>「即时确认 + 可免费取消 + 结算页含税总价写清楚」</b>的那一家。不要用「只剩 1 间」催自己当天付款，也不要在两个平台各下一笔不可取消的单。</p><p><b>对你（人在境外、持中国护照）而言：</b>国内 OTA 的优势是中文订单与中文客服、人民币 / 支付宝 / 微信结算、<b>中文酒店确认单在入境抽查住宿材料时更顺手</b>、携程有「无房必赔保障」、不少店带「华人友好 / 中文前台」标签；Booking 的优势是评价样本大、房型与取消政策筛选项好用、多数房型即时确认。两边互补，不是替换关系。</p><p><b>什么时候优先国内 OTA：</b>连锁 / 大型度假村（房量大、配额稳）、需要中文沟通或接送打包、要在同一平台把机票 + 酒店 + 接送凑成一张订单时。什么时候优先 Booking：小而美的独立精品店、需要精确到「内院房 / 高层背街房」的备注、以及这家在国内 OTA 上根本没上架时。</p>'},
  {h:"国内 OTA 订境外酒店，三个真实风险（携程页面原文）",html:'<p><b>① 二次确认。</b>携程酒店详情页在「预订提示」里原文写着：<b>「订单需等酒店或供应商确认后生效，订单确认结果以平台短信、邮件或 app 通知为准」</b>。付款成功不等于订好，境外店尤其常见。等确认函到手再安排接送，出发前 48 小时再核一次订单。</p><p><b>② 人数与房型口径。</b>携程 / Trip.com 上部分埃及酒店「大床房默认只含 1 人」，两人到店会被加收；下单一定按实际人数选，别只盯最低起价，并核对床型、早餐份数与是否含城市税 / 服务费。</p><p><b>③ 价格显示口径。</b>国内 OTA 常先显示「起价 / 登录价」，登录后才见会员价，且未必含税、早餐与圣诞 gala；携程自己的价格说明也写明「划线价只是参考价，最终以订单结算页为准」。比价一律看<b>结算页含税总价 + 取消条款</b>，不看列表页那个数字。</p><p>另外：入境抽查要的是<b>酒店英文名 + 地址 + 电话 + 订单号</b>，中文确认单好用，但最好把英文信息也打印一份；所有房都选可免费取消，等机票和签证定下来再收紧。</p>'},
  {h:"这次具体改了什么",html:'<p>① 默认出发日留空，不预设、不保存任何示例日期，完全由使用者自己选择；② 「住宿方案」45 个住宿位每家新增 4 个国内 OTA 按钮，每日行程的酒店条目新增携程入口；③ 新增本页：5 段 × 3 档 × 3 家携程实测可订清单、渠道库存实证对照、各城市入口；④ 全部链接随出发日期、人数、房间数动态重算；⑤ 出行须知补上渠道选择与风险说明。所有按钮仍是<b>查询页 / 详情页</b>，不代下单、不代付款，实时价格与余量以你点进去当天看到的为准。</p>'}
 ];
@@ -1541,7 +1561,7 @@ function renderDays(){
         <div class="dnum"><small>DAY</small><strong>${D.n}</strong></div>
         <div class="dh-txt"><div class="dmeta">${esc(fmt(c.d(D.n)))} · ${esc(D.city)} · ${esc(D.tag)}</div>
           <h2 class="dtitle">${esc(D.title)}</h2><p class="ddesc">${esc(D.desc)}</p></div>
-        <span class="wchip">${esc(D.w)}</span>
+        <span class="wchip">${esc(typeof D.w==="function"?D.w(c):D.w)}</span>
       </div>
       <div class="daybody">${items}</div>
       <div class="advice"><span class="lab">旅行社批注</span><b>我的建议 · </b>${esc(D.advice)}</div>
@@ -1589,7 +1609,7 @@ function renderSources(){
 }
 function renderNotes(){
   $("#notes").innerHTML=NOTES.map(n=>`<div class="note"><h3>${esc(n.h)}</h3>${n.html}</div>`).join("");
-  $("#foot").innerHTML=`土耳其 + 埃及 13 天 · 可预订行程手册　|　出发日期 <b>${esc(C.start?fmt(C.start,{year:"numeric",month:"long",day:"numeric",weekday:"long"}):"待选择（请在上方选日期）")}</b>　|　${esc(fromLabel())} 出发　|　${C.pax} 人　|　住宿 5 段 × 3 档 × 3 家（返程伊斯坦布尔复用同 9 家）+ 携程实测可订 45 家　|　政策、票价与酒店营业状态按目的地本国官网及酒店集团官网初核于 2026-11-16、体验与性价比审订于 2026-12-02、订房渠道与携程库存实测于 2026-12-04；价格与余量以预订当日为准。本手册不代下单、不代付款。`;
+  $("#foot").innerHTML=`土耳其 + 埃及 13 天 · 可预订行程手册　|　出发日期 <b>${esc(C.start?fmt(C.start,{year:"numeric",month:"long",day:"numeric",weekday:"long"}):"待选择（请在上方选日期）")}</b>　|　${esc(fromLabel())} 出发　|　${C.pax} 人　|　住宿 36 家独立酒店 / 45 个住宿位（返程复用同 9 家）+ 携程实测可订 45 家　|　政策、票价与酒店营业状态按目的地本国官网及酒店集团官网初核于 2026-11-16、体验与性价比审订于 2026-12-02、订房渠道与携程库存实测于 2026-12-04；价格与余量以预订当日为准。本手册不代下单、不代付款。`;
 }
 function renderExtras(){
   const box=$("#extras");if(!box)return;
@@ -1611,7 +1631,20 @@ function renderExtras(){
   });
   box.innerHTML=html;
 }
-function renderAll(){renderRoute();renderDays();renderStays();renderOta();renderChecks();renderBudget();renderNotes();renderSources();renderExtras();}
+function renderRamadanTip(){
+  const box=$("#ramadanTip");if(!box)return;
+  if(inRamadan(C.start)){
+    box.style.display="";
+    box.innerHTML="<b>斋月提示：</b>你的行程与 2027 年斋月（预计 2 月 8 日–3 月 8 日，以观月为准）重叠。景点营业时间会缩短、大埃及博物馆斋月期间闭馆更早（吉萨 08:00 开 / 15:30 停止入园），公共场合白天进食拍照请低调；订票前按官网复核当日时段。";
+  }else{box.style.display="none";box.innerHTML="";}
+}
+function syncDatePh(){
+  const inp=$("#start"),wrap=inp.parentElement,ph=$("#dateph");
+  const v=inp.value;
+  if(wrap)wrap.classList.toggle("has",!!v);
+  if(ph)ph.textContent=v||"选择出发日期";
+}
+function renderAll(){renderRoute();renderDays();renderStays();renderOta();renderChecks();renderBudget();renderNotes();renderSources();renderExtras();renderRamadanTip();}
 
 /* ============================================================
    导出 / 工具
@@ -1698,9 +1731,12 @@ $("#from").innerHTML=CITIES.map(x=>`<option value="${x[0]}" ${x[0]===C.from?"sel
 $("#fromCustom").value=C.custom||"";
 const syncCustom=()=>{$("#customFld").style.display=C.from==="custom"?"":"none";};
 syncCustom();
-$("#start").value=C.start;$("#pax").value=C.pax;$("#tier").value=String(C.tier);
+$("#start").value=C.start;syncDatePh();
+$("#dateph").addEventListener("click",()=>{const i=$("#start");if(i.showPicker){try{i.showPicker();return;}catch(e){}}i.focus();});
+$("#start").addEventListener("input",syncDatePh);$("#start").addEventListener("change",syncDatePh);$("#start").addEventListener("blur",syncDatePh);
+$("#pax").value=C.pax;$("#tier").value=String(C.tier);
 ["start","from","fromCustom","pax","tier"].forEach(id=>$("#"+id).addEventListener("change",()=>{
-  C.start=$("#start").value;
+  C.start=$("#start").value;syncDatePh();
   C.from=$("#from").value;
   C.custom=($("#fromCustom").value||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);
   $("#fromCustom").value=C.custom;
