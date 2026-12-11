@@ -85,7 +85,7 @@ button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
 .hint{font-size:12.5px;color:var(--tx3);margin-top:16px;line-height:1.85;border-left:2px solid var(--line2);padding-left:14px}
 
 /* ---------- tabs : magazine nav ---------- */
-.tabs{display:flex;gap:0;margin:40px 0 28px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs{display:flex;gap:0;margin:40px 0 28px;border-bottom:1px solid var(--line);overflow-x:auto;position:sticky;top:0;z-index:60;background:var(--bg)}
 .tab{background:none;border:none;border-bottom:2px solid transparent;border-radius:0;padding:12px 18px 11px;color:var(--tx3);white-space:nowrap;font-size:14px}
 .tab:hover{color:var(--tx);border-color:transparent}
 .tab.on{color:var(--tx);border-bottom-color:var(--gold);font-weight:700}
@@ -290,8 +290,9 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
   .controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
   .tools{gap:8px}
   .tools button{padding:9px 13px;font-size:12px}
-  .tabs{flex-wrap:wrap;overflow-x:visible;row-gap:0}
-  .tab{flex:1 1 25%;padding:11px 8px;font-size:12.5px;text-align:center}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;position:sticky;top:0;z-index:60;background:var(--bg);margin:24px -16px 28px;padding:0 16px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;padding:12px 14px;font-size:13px;text-align:left}
   .dayhead{padding:20px 18px 18px;gap:14px;flex-wrap:wrap}
   .dnum{flex-basis:52px;height:52px}
   .dnum strong{font-size:21px}
@@ -1190,6 +1191,7 @@ const NOTES=[
  {h:"住宿怎么选 · 安静度口径",html:'<p>「住宿方案」页共 <b>36 家独立酒店</b>（5 段 × 3 档 × 3 家 = 45 个住宿位，返程伊斯坦布尔复用 D1 同 9 家），安静度 ★ 是按<b>区位 + 近年住客反馈</b>综合给的相对评级，不是实测分贝。浅眠的人请直接看每家「安静」那一行的噪音来源，比星级更有用。</p><p><b>各地通用取舍：</b>伊斯坦布尔老城躲不开清晨宣礼与 T1 电车，要内院 / 背街高层；吉萨 Nazlet El Semman 贴着金字塔但马夫叫卖、声光秀扩音与村街车流整夜不停，要 3 层以上背街房，或干脆住 Zamalek / GEM 对面；赫尔戈达 Marina / Sigala 接送方便但酒吧 DJ 到深夜，Makadi / Sahl Hasheesh 安静却要加长途接送费；卢克索东岸省接送时间，西岸农田村落更静、离热气球起飞点与帝王谷更近，但过河靠渡船 / 车。</p><p><b>订房关键词：</b>Pyramids View（吉萨，别订 City View）、Front Nile View（卢克索东岸）、Garden / Courtyard facing（老城）、adults only 或远离剧场 / 酒吧一侧（红海）。全部选<b>可免费取消</b>，并把「酒店是否在出海团免费接送范围」和「D7 上午能否按时到 Go Bus 市区站」写进下单前的确认清单。</p><p><b>两处 2026 年变动：</b>Winter Palace（原索菲特冬宫）已停业修复至 2027；Le Méridien Pyramids 停业、Marriott Mena House 宫殿翼装修中。旧攻略推荐的店不一定还能订，付款前按官网核实营业状态。</p>'},
  {h:"钱、通讯与交通",html:'<p>土耳其用 TRY、埃及用 EGP，景区和酒店刷卡为主；只换少量现金用于小费、集市、码头现收的海洋保护区费（常见 €5 / 人）。机场到达厅的 Orange / Vodafone / Etisalat 柜台或提前买 eSIM 都行，别在非正规小摊买 SIM。</p><p>开罗市内用 <b>Uber / Careem</b>，明码标价，别在街上拦车议价。埃及城市间：本行程四段飞机（含回伊斯坦布尔）+ 一段 Go Bus 大巴是最省时间的组合；<b>赫尔戈达没有客运火车站</b>，也没有靠谱的直飞卢克索，别被搜索结果里的经停开罗联程骗了。Go Bus 官网是动态查询表单，选 From / To / 日期后逐班核对，不给固定班次深链接。</p><p>转换头：土耳其、埃及均为欧标两圆孔。</p>'},
  {h:"常见坑与注意事项",html:'<p>金字塔景区里「免费向导 / 免费牵骆驼 / 帮你拍照」都会要钱，明确说 no 并走开；骑骆驼前把价格、时长、是否含下骆驼都写清楚。餐厅结账看是否含服务费，埃及小费文化普遍，备小额 EGP 最省事。</p><p><b>禁带 / 禁拍：</b>无人机、航拍设备、对讲机、文物、违禁药品属埃及海关严禁携带；避免拍摄军警人员、军事设施与执法现场；西奈半岛除沙姆沙伊赫、塞得东港外避免前往。外币 / 埃镑现金超限需申报。</p><p>进入清真寺遮肩遮膝、女士带头巾、脱鞋；古迹内禁用闪光灯；不要拍摄儿童和当地人（需对方书面同意）。</p><p>紧急电话见本页最底部，号码点一下就能直接拨打。</p>'},
+ {h:"当地法律 · 游客必须知道",html:'<p>以下几条最容易让游客栽跟头，出发前务必看一遍：</p><p><b>埃及</b></p><ul><li><b>毒品零容忍：</b>持有、使用、贩运毒品（包括大麻）重判，贩运可判死刑。曲马多、可待因等处方药须带处方和医生证明，且只带够用的量。</li><li><b>无人机禁带：</b>未经许可携带和使用无人机，海关会没收，严重可判刑，别带。</li><li><b>文物、珊瑚不能带走：</b>买卖、携带出境文物是重罪；路边“古董”别买，要买去正规店并留收据。珊瑚、贝壳、海星、化石也不能带走。</li><li><b>拍照禁区：</b>军警人员、军事设施、桥梁、苏伊士运河禁止拍摄；拍人（尤其女性）先征得同意。</li><li><b>现金：</b>埃镑带出 / 带入限 5,000 EGP；外币超 $10,000 须申报。</li></ul><p><b>土耳其</b></p><ul><li><b>言论：</b>侮辱总统、阿塔图尔克、国旗、国家是犯罪，可判监禁，包括网上言论（哪怕是以前发的）。</li><li><b>毒品：</b>持有、使用、贩运，包括大麻，4–24 年监禁。</li><li><b>随身带护照：</b>法律规定必须随身携带带照片的身份证件，伊斯坦布尔常有临检。</li><li><b>无人机：</b>500g 以上须向民航局（SHGM）注册，外国人须提前申请许可；博斯普鲁斯、历史遗址、军事区禁飞。</li><li><b>文物：</b>买卖、携带出境文物违法，可判 5–12 年；古董地毯要证书。</li><li><b>现金与酒精：</b>带出超 $5,000 等值的里拉受限，其他货币超 $5,000 须申报；商店 22:00–06:00 禁售酒，警惕假酒。</li></ul><p>以上是最常踩的红线，不是完整法律条文；遇事先报警（埃及 122、土耳其 112），再联系使领馆（见本页最底部紧急电话）。</p>'},
  {h:"这份手册的数据口径",html:'<p>价格、班次与政策初核于 <b>2026 年 11 月 16 日</b>，<b>2026 年 12 月 2 日按「体验 / 性价比 / 当地真实文化」重审并修订</b>（新增 Şehir Hatları 官方渡轮票价、egymonuments 各景点停止入园时间、Al-Muizz 联票、哈布城与 KV9 官方目录价、固力宫演出场次、El Dahar 与 Maaza 贝都因村本地来源）。改用目的地本国官网复核：<b>土耳其外交部 / 总统府通信局 / 文化部博物馆司</b>、<b>埃及内政部 eVisa / 旅游与文物部数字落地签与 egymonuments 票务站 / GEM 官方售票站</b>、<b>Ahram Online 转述的部委调价决定</b>、<b>中国驻埃及使馆与驻伊斯坦布尔总领馆</b>、<b>英国外交部入境要求</b>、<b>土航 / 埃及航空 / Go Bus 官网</b>，以及赫尔戈达本地潜店的季节性说明。完整清单见「官方核验」页。</p><p>所有预订按钮指向的是<b>平台搜索页或已核实的产品页</b>，不是「已经替你锁好位」的订单：实时价格、余位、班次以你点进去当天看到的为准。少数平台不给带航班号 / 班次的深链接，所以每个条目都附了「复制条件」，点进去照着填即可。</p><p>航班号、门票价、闭馆日都会变，出行前 1 周请按清单再核一遍。本手册不代下单、不代付款。</p>'}
 ];
 
