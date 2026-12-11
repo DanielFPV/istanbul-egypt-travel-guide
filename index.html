@@ -1545,7 +1545,10 @@ function gotoDay(n){
   const el=document.getElementById("day-"+n);
   if(el){
     const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
+    const sn=document.querySelector(".stickynav");
+    const hh=sn?sn.offsetHeight:0;
+    const y=el.getBoundingClientRect().top+window.scrollY-hh;
+    window.scrollTo({top:y,behavior:reduce?"auto":"smooth"});
     try{history.replaceState(null,"","#day-"+n)}catch(e){}
   }
 }
