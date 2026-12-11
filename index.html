@@ -1617,11 +1617,7 @@ function gotoDay(n){
     target=pane||document.getElementById("main");
   }
   if(target){scrollToEl(target);scrollPill();}
-  if(curP==="it"){try{history.replaceState(null,"","#day-"+n)}catch(e){}}
-}
-function restoreHash(){
-  const m=/^#day-(\d+)$/.exec(location.hash||"");
-  if(m)setTimeout(()=>gotoDay(Number(m[1])),120);
+
 }
 function locHTML(loc){
   if(!loc)return "";
@@ -1877,7 +1873,11 @@ document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
   const m=document.getElementById("main");if(m)window.scrollTo({top:m.offsetTop,behavior:"smooth"});
 });
 renderAll();
-restoreHash();
+/* 打开页面永远从最顶端开始：不从地址栏的 #day-N 恢复到某一天，也不恢复上次的滚动位置 */
+try{if(/^#day-\d+$/.test(location.hash||""))history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+window.scrollTo(0,0);
+window.addEventListener("load",()=>window.scrollTo(0,0));
 </script>
 <!-- 金色沙粒拖尾特效：手指/鼠标滑过处洒落金色微粒 -->
 <canvas id="canvas"></canvas>
