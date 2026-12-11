@@ -306,6 +306,10 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
   .tabs{flex-wrap:nowrap;overflow-x:auto;position:sticky;top:0;z-index:60;background:var(--bg);margin:24px -16px 28px;padding:0 16px;scrollbar-width:none}
   .tabs::-webkit-scrollbar{display:none}
   .tab{flex:0 0 auto;padding:12px 14px;font-size:13px;text-align:left}
+  .route{display:grid;grid-template-columns:repeat(3,1fr)}
+  .route .node{border-right:1px solid var(--line);padding:12px 6px;text-align:center;white-space:normal;min-width:0}
+  .route .node:nth-child(3n){border-right:none}
+  .route .node:nth-child(n+4){border-top:1px solid var(--line)}
   .emg{padding:18px 16px 8px}
   .emg-row{flex-direction:column;gap:8px}
   .emg-c{flex:0 0 auto;padding-top:0}
