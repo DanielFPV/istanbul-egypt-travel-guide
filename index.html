@@ -375,7 +375,7 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 @import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap');
 #canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998}
 #cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:10002;border-radius:50%;display:none}
-#cursor-dot{width:8px;height:8px;background:hsl(var(--hue,45),95%,60%);box-shadow:0 0 12px 2px hsla(var(--hue,45),95%,60%,.8)}
+#cursor-dot{width:8px;height:8px;background:hsl(var(--hue,45),95%,52%);box-shadow:0 0 12px 2px hsla(var(--hue,45),95%,52%,.8)}
 @media (pointer:fine){
   #cursor-dot{display:block}
   body,a,button{cursor:none}
@@ -2021,13 +2021,13 @@ let drawParticles = () => {
     let r = p.size * progress;
     // soft glow (additive, as in the pen)
     ctx.globalCompositeOperation = "lighter";
-    ctx.fillStyle = `hsla(${p.hue}, 90%, 60%, ${progress * 0.16})`;
+    ctx.fillStyle = `hsla(${p.hue}, 90%, 52%, ${progress * 0.16})`;
     ctx.beginPath();
     ctx.arc(p.x, p.y, r * 2.6, 0, Math.PI * 2);
     ctx.fill();
     // core (opaque, so it stays visible on this light page)
     ctx.globalCompositeOperation = "source-over";
-    ctx.fillStyle = `hsla(${p.hue}, 95%, 68%, ${progress})`;
+    ctx.fillStyle = `hsla(${p.hue}, 95%, 58%, ${progress})`;
     ctx.beginPath();
     ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
     ctx.fill();
@@ -2043,7 +2043,7 @@ let drawWaves = () => {
       wavesArr.splice(i, 1);
       continue;
     }
-    ctx.strokeStyle = `hsla(${w.hue}, 90%, 65%, ${w.alpha})`;
+    ctx.strokeStyle = `hsla(${w.hue}, 90%, 55%, ${w.alpha})`;
     ctx.lineWidth = 2.5 * w.alpha + 0.5;
     ctx.beginPath();
     ctx.arc(w.x, w.y, w.r, 0, Math.PI * 2);
