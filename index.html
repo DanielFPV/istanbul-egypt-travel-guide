@@ -216,6 +216,18 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 .cmp .row .ok{color:var(--green)}
 @media(max-width:640px){.cmp .row{grid-template-columns:1fr;gap:6px}}
 .foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--tx3);line-height:1.9}
+/* ---------- emergency contacts card (footer) ---------- */
+.emg{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px 24px 10px;margin-bottom:18px;box-shadow:var(--shadow)}
+.emg-h{font-family:var(--serif);font-size:22px;font-weight:600;margin:0 0 6px;color:var(--tx)}
+.emg-h::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--coral);margin-right:10px;vertical-align:3px}
+.emg-row{display:flex;gap:16px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--line)}
+.emg-row:first-of-type{border-top:none}
+.emg-c{flex:0 0 92px;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--gold);padding-top:8px}
+.emg-nums{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.emg-nums a{display:inline-flex;align-items:baseline;gap:6px;font-size:13.5px;color:var(--tx);text-decoration:none;white-space:nowrap;border:1px solid var(--line2);border-radius:999px;padding:6px 13px;background:var(--bg);line-height:1.4}
+.emg-nums a:hover{border-color:var(--gold)}
+.emg-nums a span{color:var(--tx2);font-weight:500}
+.emg-nums a b{color:var(--gold);font-weight:800}
 .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--tx);color:var(--bg);font-size:13px;font-weight:700;padding:11px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
@@ -293,6 +305,9 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
   .tabs{flex-wrap:nowrap;overflow-x:auto;position:sticky;top:0;z-index:60;background:var(--bg);margin:24px -16px 28px;padding:0 16px;scrollbar-width:none}
   .tabs::-webkit-scrollbar{display:none}
   .tab{flex:0 0 auto;padding:12px 14px;font-size:13px;text-align:left}
+  .emg{padding:18px 16px 8px}
+  .emg-row{flex-direction:column;gap:8px}
+  .emg-c{padding-top:0}
   .dayhead{padding:20px 18px 18px;gap:14px;flex-wrap:wrap}
   .dnum{flex-basis:52px;height:52px}
   .dnum strong{font-size:21px}
@@ -1617,7 +1632,7 @@ function renderSources(){
 }
 function renderNotes(){
   $("#notes").innerHTML=NOTES.map(n=>`<div class="note"><h3>${esc(n.h)}</h3>${n.html}</div>`).join("");
-  $("#foot").innerHTML=`<div style="font-size:21px;line-height:1.9;font-weight:900;color:var(--tx)">紧急电话</div><div style="font-size:18px;line-height:2;font-weight:800;color:var(--tx)">埃及：报警 <a href="tel:122" style="color:inherit">122</a> · 旅游警察 <a href="tel:126" style="color:inherit">126</a> · 急救 <a href="tel:123" style="color:inherit">123</a> · 火警 <a href="tel:180" style="color:inherit">180</a> · 交通事故 <a href="tel:01221110000" style="color:inherit">01221110000</a> · 旅游与文物部投诉 <a href="tel:19654" style="color:inherit">19654</a><br>土耳其：统一紧急 <a href="tel:112" style="color:inherit">112</a> · 移民局出入境咨询 <a href="tel:157" style="color:inherit">157</a> · 旅游警察 <a href="tel:+902125274503" style="color:inherit">+90-212-5274503</a><br>中国使领馆领保：中国驻埃及使馆 <a href="tel:+20227363556" style="color:inherit">+20-2-27363556</a> · 中国驻土耳其使馆 <a href="tel:+905388215530" style="color:inherit">+90-5388215530</a> · 驻伊斯坦布尔总领馆 <a href="tel:+905313389459" style="color:inherit">+90-5313389459</a> · 全球领保热线 <a href="tel:+861012308" style="color:inherit">+86-10-12308</a></div><div style="margin-top:16px">土耳其 + 埃及 13 天 · 可预订行程手册　|　住宿 36 家独立酒店 / 45 个住宿位（返程复用同 9 家）+ 携程实测可订 45 家　|　政策、票价与酒店营业状态按目的地本国官网及酒店集团官网初核于 2026-11-16、体验与性价比审订于 2026-12-02、订房渠道与携程库存实测于 2026-12-04；价格与余量以预订当日为准。本手册不代下单、不代付款。</div>`;
+  $("#foot").innerHTML=`<div class="emg"><div class="emg-h">紧急电话</div><div class="emg-row"><span class="emg-c">埃及</span><span class="emg-nums"><a href="tel:122"><span>报警</span><b>122</b></a><a href="tel:126"><span>旅游警察</span><b>126</b></a><a href="tel:123"><span>急救</span><b>123</b></a><a href="tel:180"><span>火警</span><b>180</b></a><a href="tel:01221110000"><span>交通事故</span><b>01221110000</b></a><a href="tel:19654"><span>旅游投诉</span><b>19654</b></a></span></div><div class="emg-row"><span class="emg-c">土耳其</span><span class="emg-nums"><a href="tel:112"><span>统一紧急</span><b>112</b></a><a href="tel:157"><span>移民局</span><b>157</b></a><a href="tel:+902125274503"><span>旅游警察</span><b>+90-212-5274503</b></a></span></div><div class="emg-row"><span class="emg-c">中国使领馆</span><span class="emg-nums"><a href="tel:+20227363556"><span>驻埃及使馆</span><b>+20-2-27363556</b></a><a href="tel:+905388215530"><span>驻土耳其使馆</span><b>+90-5388215530</b></a><a href="tel:+905313389459"><span>驻伊斯坦布尔总领馆</span><b>+90-5313389459</b></a><a href="tel:+861012308"><span>全球领保</span><b>+86-10-12308</b></a></span></div></div><div style="margin-top:16px">土耳其 + 埃及 13 天 · 可预订行程手册　|　住宿 36 家独立酒店 / 45 个住宿位（返程复用同 9 家）+ 携程实测可订 45 家　|　政策、票价与酒店营业状态按目的地本国官网及酒店集团官网初核于 2026-11-16、体验与性价比审订于 2026-12-02、订房渠道与携程库存实测于 2026-12-04；价格与余量以预订当日为准。本手册不代下单、不代付款。</div>`;
 }
 function renderExtras(){
   const box=$("#extras");if(!box)return;
