@@ -52,11 +52,13 @@ body.light .hero:after{opacity:.4}
 .hero .wrap{padding-bottom:0}
 h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,64px);margin:0 0 26px;letter-spacing:.01em;line-height:1.12}
 h1 span{color:var(--gold);font-style:italic}
-.route{display:flex;align-items:stretch;flex-wrap:wrap;gap:0;margin-bottom:32px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.route .node{background:transparent;border:none;border-right:1px solid var(--line);border-radius:0;padding:14px 18px 12px;font-size:13px;font-weight:600;white-space:nowrap;font-family:inherit;color:var(--tx);cursor:pointer;text-align:left;transition:background-color .15s}
-.route .node:last-child{border-right:none}
-.route .node:hover{background:var(--card2)}
-.route .node b{display:block;color:var(--gold);font-size:10px;margin-bottom:2px;letter-spacing:.18em}
+/* ---------- sticky day-nav (route) : pill bar ---------- */
+.stickynav{position:sticky;top:0;z-index:60;background:var(--bg)}
+.route{display:flex;gap:8px;overflow-x:auto;padding:14px 0 12px;scrollbar-width:none;margin:0}
+.route::-webkit-scrollbar{display:none}
+.route .node{flex:0 0 auto;display:inline-flex;align-items:baseline;gap:7px;background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;white-space:nowrap;font-family:inherit;color:var(--tx);cursor:pointer;transition:border-color .15s}
+.route .node:hover{border-color:var(--gold)}
+.route .node b{display:inline;color:var(--gold);font-size:10px;letter-spacing:.14em;margin:0}
 .route .arw{display:none}
 
 /* ---------- controls ---------- */
@@ -85,7 +87,7 @@ button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
 .hint{font-size:12.5px;color:var(--tx3);margin-top:16px;line-height:1.85;border-left:2px solid var(--line2);padding-left:14px}
 
 /* ---------- tabs : magazine nav ---------- */
-.tabs{display:flex;gap:0;margin:40px 0 28px;border-bottom:1px solid var(--line);overflow-x:auto;position:sticky;top:0;z-index:60;background:var(--bg)}
+.tabs{display:flex;gap:0;margin:0 0 16px;border-bottom:1px solid var(--line);overflow-x:auto}
 .tab{background:none;border:none;border-bottom:2px solid transparent;border-radius:0;padding:12px 18px 11px;color:var(--tx3);white-space:nowrap;font-size:14px}
 .tab:hover{color:var(--tx);border-color:transparent}
 .tab.on{color:var(--tx);border-bottom-color:var(--gold);font-weight:700}
@@ -94,7 +96,7 @@ button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
 @keyframes fade{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:none}}
 
 /* ---------- day card : timeline ---------- */
-.day{background:var(--card);border:1px solid var(--line);border-radius:4px;margin-bottom:28px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:76px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:4px;margin-bottom:28px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:132px}
 .dayhead{display:flex;gap:22px;align-items:flex-start;padding:28px 30px 24px;border-bottom:1px solid var(--line)}
 .dnum{flex:0 0 64px;height:64px;border-radius:50%;border:1px solid var(--gold);background:transparent;color:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:400;line-height:1.05;font-family:var(--serif)}
 .dnum small{font-size:9px;letter-spacing:.2em;opacity:.85;font-family:var(--sans)}
@@ -303,13 +305,10 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
   .controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
   .tools{gap:8px}
   .tools button{padding:9px 13px;font-size:12px}
-  .tabs{flex-wrap:nowrap;overflow-x:auto;position:sticky;top:0;z-index:60;background:var(--bg);margin:24px -16px 28px;padding:0 16px;scrollbar-width:none}
+  .stickynav{margin:0 -16px;padding:0 16px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
   .tabs::-webkit-scrollbar{display:none}
   .tab{flex:0 0 auto;padding:12px 14px;font-size:13px;text-align:left}
-  .route{display:grid;grid-template-columns:repeat(3,1fr)}
-  .route .node{border-right:1px solid var(--line);padding:12px 6px;text-align:center;white-space:normal;min-width:0}
-  .route .node:nth-child(3n){border-right:none}
-  .route .node:nth-child(n+4){border-top:1px solid var(--line)}
   .emg{padding:18px 16px 8px}
   .emg-row{flex-direction:column;gap:8px}
   .emg-c{flex:0 0 auto;padding-top:0}
@@ -358,7 +357,6 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 <div class="hero">
   <div class="wrap">
     <h1>伊斯坦布尔 <span>×</span> 埃及 13 天</h1>
-    <div class="route" id="route"></div>
 
     <div class="panel">
       <div class="controls">
@@ -381,6 +379,8 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 </div>
 
 <div class="wrap" id="main">
+  <div class="stickynav">
+  <div class="route" id="route"></div>
   <div class="tabs">
     <button class="tab on" data-p="it">每日行程</button>
     <button class="tab" data-p="ex">备选景点</button>
@@ -390,6 +390,7 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
     <button class="tab" data-p="bg">预算表</button>
     <button class="tab" data-p="nt">出行须知</button>
     <button class="tab" data-p="src">官方核验</button>
+  </div>
   </div>
 
   <section class="pane on" id="p-it"><div id="ramadanTip" class="warnbox" style="display:none"></div><div id="days"></div></section>
