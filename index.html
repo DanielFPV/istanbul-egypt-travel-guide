@@ -368,9 +368,10 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 <style id="glowfx-css">
 /* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
    After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
-   Default palette is fire (gold/amber) so the trail stays visible on this
-   light paper background and matches the guide's gold theme; the panel
-   offers the pen's original mint plus ice / neon / rainbow. */
+   Default palette is sand (earthy yellow to golden yellow, no red) so the
+   trail stays visible on this light paper background and matches the guide's
+   gold theme; the panel offers the pen's original mint plus ice / neon /
+   rainbow. */
 @import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap');
 #canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998}
 #cursor-dot,#cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:10002;border-radius:50%;display:none}
@@ -391,7 +392,7 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 #panel .palette-btn{width:22px;height:22px;border-radius:50%;border:2px solid transparent;padding:0;cursor:pointer}
 #panel .palette-btn.active{border-color:#fff}
 #panel .palette-btn[data-palette="mint"]{background:linear-gradient(135deg,#3dffb0,#2fd4ff)}
-#panel .palette-btn[data-palette="fire"]{background:linear-gradient(135deg,#ffb700,#ff5a2d)}
+#panel .palette-btn[data-palette="sand"]{background:linear-gradient(135deg,#c8a25a,#ffcf5c)}
 #panel .palette-btn[data-palette="ice"]{background:linear-gradient(135deg,#7fd4ff,#3a7bff)}
 #panel .palette-btn[data-palette="neon"]{background:linear-gradient(135deg,#ff5ad2,#7a5aff)}
 #panel .palette-btn[data-palette="rainbow"]{background:conic-gradient(#ff5a5a,#ffd23d,#3dffb0,#3a7bff,#ff5ad2,#ff5a5a)}
@@ -1902,13 +1903,13 @@ restoreHash();
 <div id="subtitle">点击有爆裂 · 按 H 打开设置</div>
 <button id="panel-btn" class="panel-btn" title="粒子设置 (H)" aria-label="粒子设置">⚙</button>
 <div id="panel" class="panel">
-  <div class="row"><label>Amount</label><input id="amount" type="range" min="1" max="10" value="4"><span>4</span></div>
-  <div class="row"><label>Size</label><input id="size" type="range" min="1" max="12" value="5"><span>5</span></div>
-  <div class="row"><label>Gravity</label><input id="gravity" type="range" min="0" max="10" value="1"><span>1</span></div>
+  <div class="row"><label>Amount</label><input id="amount" type="range" min="1" max="10" value="3"><span>3</span></div>
+  <div class="row"><label>Size</label><input id="size" type="range" min="1" max="12" value="2"><span>2</span></div>
+  <div class="row"><label>Gravity</label><input id="gravity" type="range" min="0" max="10" value="0"><span>0</span></div>
   <div class="row"><label>Trail</label><input id="trail" type="range" min="0" max="95" value="55"><span>55</span></div>
   <div class="palettes">
     <button class="palette-btn" data-palette="mint" title="薄荷绿"></button>
-    <button class="palette-btn active" data-palette="fire" title="暖金"></button>
+    <button class="palette-btn active" data-palette="sand" title="沙金"></button>
     <button class="palette-btn" data-palette="ice" title="冰蓝"></button>
     <button class="palette-btn" data-palette="neon" title="霓虹"></button>
     <button class="palette-btn" data-palette="rainbow" title="彩虹"></button>
@@ -1918,8 +1919,9 @@ restoreHash();
 (function(){
 /* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
    After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
-   Adapted for this light page: default palette fire (gold/amber); the
-   particle core is drawn opaque so it stays visible on paper-white. */
+   Adapted for this light page: default palette sand (earthy yellow to
+   golden yellow, no red); the particle core is drawn opaque so it stays
+   visible on paper-white. */
 if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 let canvas = document.querySelector("#canvas");
 let ctx = canvas.getContext("2d");
@@ -1937,14 +1939,14 @@ let wavesArr = [];
 let maxParticles = 2500;
 let time = 0;
 let hasMoved = false;
-let settings = { amount: 4, size: 5, gravity: 0.03, trail: 0.55, palette: "fire" };
+let settings = { amount: 3, size: 2, gravity: 0, trail: 0.55, palette: "sand" };
 let mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2, prevX: 0, prevY: 0, isDown: false };
 let ring = { x: mouse.x, y: mouse.y, scale: 1 };
 let ghost = { x: mouse.x, y: mouse.y };
 // Hue for each palette: s = speed (0 slow, 1 fast), t = time
 let palettesObj = {
   mint: (s, t) => 160 + s * 140,
-  fire: (s, t) => 50 - s * 50,
+  sand: (s, t) => 38 + s * 12,
   ice: (s, t) => 185 + s * 45,
   neon: (s, t) => 300 - s * 120,
   rainbow: (s, t) => (t * 40 + s * 120) % 360
