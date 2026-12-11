@@ -126,6 +126,15 @@ button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
 .it-loc:hover{border-color:var(--gold);color:var(--gold)}
 .it-loc span[lang="local"]{font-weight:600;color:var(--tx)}
 .it-loc .loc-go{flex:0 0 auto;font-size:11px;color:var(--gold);white-space:nowrap}
+.loc-row{display:flex;align-items:center;gap:6px;max-width:100%;margin:2px 0 7px}
+.loc-row .it-loc{margin:0;flex:1 1 auto;min-width:0}
+.speak-btn{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);background:var(--card2);font-size:13px;line-height:1;cursor:pointer;padding:0}
+.speak-btn:hover{border-color:var(--gold)}
+.speak-btn.playing{border-color:var(--gold);background:rgba(154,107,47,.15)}
+.qr-share{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin-bottom:18px}
+.qr-share img{width:120px;height:120px;flex:0 0 auto}
+.qr-share h3{font-family:var(--serif);font-size:16px;margin:0 0 6px;color:var(--tx)}
+.qr-share p{font-size:12.5px;color:var(--tx2);margin:0;line-height:1.8}
 .badge{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap}
 .b-must{color:var(--coral);border-color:rgba(180,85,45,.45);background:transparent}
 .b-rec{color:var(--gold);border-color:rgba(154,107,47,.45);background:transparent}
@@ -1594,6 +1603,27 @@ function restoreHash(){
   const m=/^#day-(\d+)$/.exec(location.hash||"");
   if(m)setTimeout(()=>gotoDay(Number(m[1])),120);
 }
+function locHTML(loc){
+  if(!loc)return "";
+  const rtl=/[\u0600-\u06FF]/.test(loc.l);
+  return `<span class="loc-row"><button type="button" class="speak-btn" data-speak="${esc(loc.l)}" data-lang="${rtl?"ar-EG":"tr-TR"}" title="点一下，听当地语言念这个地名" aria-label="听当地语言发音">\u{1F50A}</button><a class="it-loc" href="${mapsUrl(loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="local"${rtl?' dir="rtl"':''}>${esc(loc.l)}</span><span class="loc-go">\u{1F4CD} 地图</span></a></span>`;
+}
+function speakText(btn){
+  if(!("speechSynthesis" in window)){toast("这台设备不支持语音朗读");return;}
+  const txt=btn.dataset.speak,lang=btn.dataset.lang||"ar-EG";
+  if(window.speechSynthesis.speaking){
+    window.speechSynthesis.cancel();
+    document.querySelectorAll(".speak-btn.playing").forEach(b=>b.classList.remove("playing"));
+    if(speakText._last===txt){speakText._last="";return;}
+  }
+  const u=new SpeechSynthesisUtterance(txt);u.lang=lang;u.rate=.85;
+  const v=window.speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().indexOf(lang.slice(0,2))===0);
+  if(v)u.voice=v;
+  speakText._last=txt;btn.classList.add("playing");
+  u.onend=u.onerror=()=>{btn.classList.remove("playing");speakText._last="";};
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".speak-btn");if(!b)return;e.preventDefault();e.stopPropagation();speakText(b);});
 function renderDays(){
   const c=ctx();
   $("#days").innerHTML=DAYS.map(D=>{
@@ -1608,7 +1638,7 @@ function renderDays(){
       try{links=(typeof it.links==="function"?it.links(c):(it.links||[]))}catch(e){links=[]}
       const lh=links.map(l=>linkHTML(l,c)).join("");
       const cpH=it.copy?`<button class="cp" data-copy="${esc(it.copy(c))}">复制搜索条件</button>`:"";
-      const locH=it.loc?`<a class="it-loc" href="${mapsUrl(it.loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="local"${/[\u0600-\u06FF]/.test(it.loc.l)?' dir="rtl"':''}>${esc(it.loc.l)}</span><span class="loc-go">📍 地图</span></a>`:"";
+      const locH=locHTML(it.loc);
       return `<div class="item"><div class="it-time">${esc(it.t)}</div><div class="it-main">
         <div class="it-top"><span class="it-name">${esc(it.name)}</span>${badge}</div>
         ${locH}<p class="it-desc">${esc(it.desc)}</p>${costH}${tips}
@@ -1624,7 +1654,7 @@ function renderDays(){
       if(o.why)txt+=`<p class="alt-text"><b>换什么 / 为什么：</b>${esc(o.why)}</p>`;
       if(o.cost)txt+=`<p class="alt-text"><b>代价：</b>${esc(o.cost)}</p>`;
       if(o.risk)txt+=`<p class="alt-text"><b>注意：</b>${esc(o.risk)}</p>`;
-      const locH=o.loc?`<a class="it-loc" href="${mapsUrl(o.loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="local"${/[\u0600-\u06FF]/.test(o.loc.l)?' dir="rtl"':''}>${esc(o.loc.l)}</span><span class="loc-go">📍 地图</span></a>`:"";
+      const locH=locHTML(o.loc);
       return `<div class="alt-row"><div class="alt-top"><span class="alt-name">${esc(o.name)}</span><span class="alt-stars" aria-label="推荐指数 ${stars} 星">${starH}</span></div>${locH}${txt}${lh?`<div class="links alt-links">${lh}</div>`:""}</div>`;
     }).join("");
     const altH=alts?`<div class="altbox"><div class="alt-head">弹性备选 · ★ 越多越推荐（按第一次去 / 同等预算体力排序，不是商家评分）</div>${alts}</div>`:"";
@@ -1681,7 +1711,7 @@ function renderSources(){
 }
 function renderNotes(){
   $("#notes").innerHTML=NOTES.map(n=>`<div class="note"><h3>${esc(n.h)}</h3>${n.html}</div>`).join("");
-  $("#foot").innerHTML=`<div class="emg"><div class="emg-h">紧急电话</div><div class="emg-row"><span class="emg-c">埃及</span><span class="emg-nums"><a href="tel:122"><span>报警</span><b>122</b></a><a href="tel:126"><span>旅游警察</span><b>126</b></a><a href="tel:123"><span>急救</span><b>123</b></a><a href="tel:180"><span>火警</span><b>180</b></a><a href="tel:01221110000"><span>交通事故</span><b>01221110000</b></a><a href="tel:19654"><span>旅游投诉</span><b>19654</b></a></span></div><div class="emg-row"><span class="emg-c">土耳其</span><span class="emg-nums"><a href="tel:112"><span>统一紧急</span><b>112</b></a><a href="tel:157"><span>移民局</span><b>157</b></a><a href="tel:+902125274503"><span>旅游警察</span><b>+90-212-5274503</b></a></span></div><div class="emg-row"><span class="emg-c">中国使领馆</span><span class="emg-nums"><a href="tel:+20227363556"><span>驻埃及使馆</span><b>+20-2-27363556</b></a><a href="tel:+905388215530"><span>驻土耳其使馆</span><b>+90-5388215530</b></a><a href="tel:+905313389459"><span>驻伊斯坦布尔总领馆</span><b>+90-5313389459</b></a><a href="tel:+861012308"><span>全球领保</span><b>+86-10-12308</b></a></span></div></div><div style="margin-top:16px">Istanbul Egypt Travel Guide　|　住宿 36 家独立酒店 / 45 个住宿位（返程复用同 9 家）+ 携程实测可订 45 家　|　政策、票价与酒店营业状态按目的地本国官网及酒店集团官网初核于 2026-11-16、体验与性价比审订于 2026-12-02、订房渠道与携程库存实测于 2026-12-04；价格与余量以预订当日为准。本手册不代下单、不代付款。</div>`;
+  $("#foot").innerHTML=`<div class="emg"><div class="emg-h">紧急电话</div><div class="emg-row"><span class="emg-c">埃及</span><span class="emg-nums"><a href="tel:122"><span>报警</span><b>122</b></a><a href="tel:126"><span>旅游警察</span><b>126</b></a><a href="tel:123"><span>急救</span><b>123</b></a><a href="tel:180"><span>火警</span><b>180</b></a><a href="tel:01221110000"><span>交通事故</span><b>01221110000</b></a><a href="tel:19654"><span>旅游投诉</span><b>19654</b></a></span></div><div class="emg-row"><span class="emg-c">土耳其</span><span class="emg-nums"><a href="tel:112"><span>统一紧急</span><b>112</b></a><a href="tel:157"><span>移民局</span><b>157</b></a><a href="tel:+902125274503"><span>旅游警察</span><b>+90-212-5274503</b></a></span></div><div class="emg-row"><span class="emg-c">中国使领馆</span><span class="emg-nums"><a href="tel:+20227363556"><span>驻埃及使馆</span><b>+20-2-27363556</b></a><a href="tel:+905388215530"><span>驻土耳其使馆</span><b>+90-5388215530</b></a><a href="tel:+905313389459"><span>驻伊斯坦布尔总领馆</span><b>+90-5313389459</b></a><a href="tel:+861012308"><span>全球领保</span><b>+86-10-12308</b></a></span></div></div><div class="qr-share"><img src="data:image/png;base64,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" alt="扫码打开本手册"><div><h3>扫码分享这本手册</h3><p>用手机扫一下，直接在浏览器里打开 Istanbul Egypt Travel Guide，不用复制链接。也可以把二维码发给同行的人。</p></div></div><div style="margin-top:16px">Istanbul Egypt Travel Guide　|　住宿 36 家独立酒店 / 45 个住宿位（返程复用同 9 家）+ 携程实测可订 45 家　|　政策、票价与酒店营业状态按目的地本国官网及酒店集团官网初核于 2026-11-16、体验与性价比审订于 2026-12-02、订房渠道与携程库存实测于 2026-12-04；价格与余量以预订当日为准。本手册不代下单、不代付款。</div>`;
 }
 function renderExtras(){
   const box=$("#extras");if(!box)return;
@@ -1692,7 +1722,7 @@ function renderExtras(){
     const fitCls=e.fit==="可顺路加"||e.fit==="天气备选"?"add":e.fit==="整日替换"?"day":"swap";
     let links=[];try{links=(typeof e.links==="function"?e.links(c):(e.links||[]))}catch(err){links=[]}
     const lh=links.map(l=>linkHTML(l,c)).join("");
-    const locH=e.loc?`<a class="it-loc" href="${mapsUrl(e.loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="local"${/[\u0600-\u06FF]/.test(e.loc.l)?' dir="rtl"':''}>${esc(e.loc.l)}</span><span class="loc-go">📍 地图</span></a>`:"";
+    const locH=locHTML(e.loc);
     html+=`<article class="ex-card">
       <div class="ex-top"><span class="ex-name">${esc(e.name)}</span><span class="ex-en">${esc(e.en||"")}</span><span class="ex-stars" aria-label="推荐指数 ${stars} 星">${"★".repeat(stars)+"☆".repeat(5-stars)}</span><span class="ex-fit ${fitCls}">${esc(e.fit)}</span></div>
       ${locH}<p class="ex-line"><b>塞哪天：</b>${esc(e.slot)}</p>
@@ -1828,6 +1858,97 @@ document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
 });
 renderAll();
 restoreHash();
+</script>
+<!-- 金色沙粒拖尾特效：手指/鼠标滑过处洒落金色微粒 -->
+<canvas id="sandfx" style="position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9999"></canvas>
+<button id="sandfx-toggle" title="开关金色沙粒特效" style="position:fixed;right:12px;bottom:12px;z-index:10000;width:36px;height:36px;border-radius:50%;border:1px solid #c8a25a;background:rgba(255,253,248,.92);color:#9a6b2f;font-size:18px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)">✦</button>
+<script>
+(function(){
+  var cv=document.getElementById("sandfx");
+  if(!cv||!cv.getContext)return;
+  var ctx=cv.getContext("2d");
+  var parts=[];
+  var MAX=120;
+  var GOLD=["#e5ac63","#f6c98a","#c9963c","#fff3d6","#9a6b2f"];
+  var enabled=true;
+  var reduceMotion=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduceMotion)enabled=false;
+  function resize(){
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    cv.width=window.innerWidth*dpr;
+    cv.height=window.innerHeight*dpr;
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  resize();
+  window.addEventListener("resize",resize);
+  function spawn(x,y){
+    if(!enabled||parts.length>=MAX)return;
+    for(var i=0;i<2;i++){
+      parts.push({
+        x:x+(Math.random()-0.5)*10,
+        y:y+(Math.random()-0.5)*10,
+        vx:(Math.random()-0.5)*1.2,
+        vy:Math.random()*0.8+0.2,
+        size:Math.random()*2+1,
+        life:1,
+        decay:0.015+Math.random()*0.02,
+        color:GOLD[Math.floor(Math.random()*GOLD.length)],
+        tw:Math.random()*Math.PI*2
+      });
+    }
+  }
+  var lastX=-1,lastY=-1;
+  function onMove(x,y){
+    if(lastX<0||Math.hypot(x-lastX,y-lastY)>4){
+      spawn(x,y);
+      lastX=x;lastY=y;
+    }
+  }
+  window.addEventListener("mousemove",function(e){onMove(e.clientX,e.clientY);},{passive:true});
+  window.addEventListener("touchmove",function(e){
+    if(e.touches&&e.touches.length){
+      var t=e.touches[0];
+      onMove(t.clientX,t.clientY);
+    }
+  },{passive:true});
+  var raf=null;
+  function tick(){
+    raf=null;
+    if(!parts.length)return;
+    ctx.clearRect(0,0,window.innerWidth,window.innerHeight);
+    for(var i=parts.length-1;i>=0;i--){
+      var p=parts[i];
+      p.life-=p.decay;
+      if(p.life<=0){parts.splice(i,1);continue;}
+      p.vy+=0.02;
+      p.x+=p.vx;
+      p.y+=p.vy;
+      p.tw+=0.15;
+      var a=p.life*(0.6+0.4*Math.abs(Math.sin(p.tw)));
+      ctx.globalAlpha=a;
+      ctx.fillStyle=p.color;
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,p.size*p.life,0,Math.PI*2);
+      ctx.fill();
+    }
+    ctx.globalAlpha=1;
+    if(parts.length)raf=requestAnimationFrame(tick);
+  }
+  function kick(){
+    if(!raf&&parts.length)raf=requestAnimationFrame(tick);
+  }
+  setInterval(function(){if(parts.length)kick();},50);
+  var btn=document.getElementById("sandfx-toggle");
+  if(btn){
+    btn.style.opacity=enabled?"1":"0.4";
+    btn.onclick=function(){
+      enabled=!enabled;
+      btn.style.opacity=enabled?"1":"0.4";
+      if(!enabled){parts=[];ctx.clearRect(0,0,window.innerWidth,window.innerHeight);}
+    };
+  }
+  if(!enabled&&btn)btn.style.opacity="0.4";
+})();
 </script>
 </body>
 </html>
