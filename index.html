@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>土耳其 + 埃及 13 天行程手册 · 可预订版</title>
+<title>Istanbul Egypt Travel Guide</title>
 <!-- Redesigned visual layer (editorial, light-first). All data, links, prices, JS render logic and localStorage keys are unchanged from the GitHub original. -->
 <meta name="theme-color" id="themeColor" content="#faf7f0">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230d1117'/><path d='M32 16 L48 46 L16 46 Z' fill='%23e5ac63'/><circle cx='47' cy='19' r='4' fill='%23f6c98a'/></svg>">
@@ -1675,7 +1675,7 @@ function renderSources(){
 }
 function renderNotes(){
   $("#notes").innerHTML=NOTES.map(n=>`<div class="note"><h3>${esc(n.h)}</h3>${n.html}</div>`).join("");
-  $("#foot").innerHTML=`<div class="emg"><div class="emg-h">紧急电话</div><div class="emg-row"><span class="emg-c">埃及</span><span class="emg-nums"><a href="tel:122"><span>报警</span><b>122</b></a><a href="tel:126"><span>旅游警察</span><b>126</b></a><a href="tel:123"><span>急救</span><b>123</b></a><a href="tel:180"><span>火警</span><b>180</b></a><a href="tel:01221110000"><span>交通事故</span><b>01221110000</b></a><a href="tel:19654"><span>旅游投诉</span><b>19654</b></a></span></div><div class="emg-row"><span class="emg-c">土耳其</span><span class="emg-nums"><a href="tel:112"><span>统一紧急</span><b>112</b></a><a href="tel:157"><span>移民局</span><b>157</b></a><a href="tel:+902125274503"><span>旅游警察</span><b>+90-212-5274503</b></a></span></div><div class="emg-row"><span class="emg-c">中国使领馆</span><span class="emg-nums"><a href="tel:+20227363556"><span>驻埃及使馆</span><b>+20-2-27363556</b></a><a href="tel:+905388215530"><span>驻土耳其使馆</span><b>+90-5388215530</b></a><a href="tel:+905313389459"><span>驻伊斯坦布尔总领馆</span><b>+90-5313389459</b></a><a href="tel:+861012308"><span>全球领保</span><b>+86-10-12308</b></a></span></div></div><div style="margin-top:16px">土耳其 + 埃及 13 天 · 可预订行程手册　|　住宿 36 家独立酒店 / 45 个住宿位（返程复用同 9 家）+ 携程实测可订 45 家　|　政策、票价与酒店营业状态按目的地本国官网及酒店集团官网初核于 2026-11-16、体验与性价比审订于 2026-12-02、订房渠道与携程库存实测于 2026-12-04；价格与余量以预订当日为准。本手册不代下单、不代付款。</div>`;
+  $("#foot").innerHTML=`<div class="emg"><div class="emg-h">紧急电话</div><div class="emg-row"><span class="emg-c">埃及</span><span class="emg-nums"><a href="tel:122"><span>报警</span><b>122</b></a><a href="tel:126"><span>旅游警察</span><b>126</b></a><a href="tel:123"><span>急救</span><b>123</b></a><a href="tel:180"><span>火警</span><b>180</b></a><a href="tel:01221110000"><span>交通事故</span><b>01221110000</b></a><a href="tel:19654"><span>旅游投诉</span><b>19654</b></a></span></div><div class="emg-row"><span class="emg-c">土耳其</span><span class="emg-nums"><a href="tel:112"><span>统一紧急</span><b>112</b></a><a href="tel:157"><span>移民局</span><b>157</b></a><a href="tel:+902125274503"><span>旅游警察</span><b>+90-212-5274503</b></a></span></div><div class="emg-row"><span class="emg-c">中国使领馆</span><span class="emg-nums"><a href="tel:+20227363556"><span>驻埃及使馆</span><b>+20-2-27363556</b></a><a href="tel:+905388215530"><span>驻土耳其使馆</span><b>+90-5388215530</b></a><a href="tel:+905313389459"><span>驻伊斯坦布尔总领馆</span><b>+90-5313389459</b></a><a href="tel:+861012308"><span>全球领保</span><b>+86-10-12308</b></a></span></div></div><div style="margin-top:16px">Istanbul Egypt Travel Guide　|　住宿 36 家独立酒店 / 45 个住宿位（返程复用同 9 家）+ 携程实测可订 45 家　|　政策、票价与酒店营业状态按目的地本国官网及酒店集团官网初核于 2026-11-16、体验与性价比审订于 2026-12-02、订房渠道与携程库存实测于 2026-12-04；价格与余量以预订当日为准。本手册不代下单、不代付款。</div>`;
 }
 function renderExtras(){
   const box=$("#extras");if(!box)return;
@@ -1754,7 +1754,7 @@ function downloadICS(){
 }
 function copyICS(){const ics=buildICS();if(ics)copy(ics,".ics 文本已复制，粘贴保存为 .ics 即可导入日历");}
 function copyAll(){
-  const c=ctx(),lines=["土耳其 + 埃及 13 天行程（伊斯坦布尔进 / 出） | 出发 "+(C.start||"待选择（请在页面顶部选日期）")+" | "+C.pax+" 人",""];
+  const c=ctx(),lines=["Istanbul Egypt Travel Guide（伊斯坦布尔进 / 出） | 出发 "+(C.start||"待选择（请在页面顶部选日期）")+" | "+C.pax+" 人",""];
   DAYS.forEach(D=>{
     lines.push("【D"+D.n+" · "+fmt(c.d(D.n))+" · "+D.city+"】"+D.title);
     D.items.forEach(i=>{
