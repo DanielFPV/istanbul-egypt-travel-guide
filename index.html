@@ -1549,6 +1549,12 @@ function gotoDay(n){
     const hh=sn?sn.offsetHeight:0;
     const y=el.getBoundingClientRect().top+window.scrollY-hh;
     window.scrollTo({top:y,behavior:reduce?"auto":"smooth"});
+    const row=document.getElementById("route");
+    const btn=row?[...row.querySelectorAll(".node")].find(b=>b.getAttribute("onclick")==="gotoDay("+n+")"):null;
+    if(row&&btn){
+      const r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
+      if(r.left<rr.left||r.right>rr.right)row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-8,behavior:reduce?"auto":"smooth"});
+    }
     try{history.replaceState(null,"","#day-"+n)}catch(e){}
   }
 }
