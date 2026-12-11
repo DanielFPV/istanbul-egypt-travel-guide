@@ -1902,7 +1902,7 @@ restoreHash();
 <button id="panel-btn" class="panel-btn" title="粒子设置 (H)" aria-label="粒子设置">⚙</button>
 <div id="panel" class="panel">
   <div class="row"><label>Amount</label><input id="amount" type="range" min="1" max="10" value="3"><span>3</span></div>
-  <div class="row"><label>Size</label><input id="size" type="range" min="1" max="12" value="2"><span>2</span></div>
+  <div class="row"><label>Size</label><input id="size" type="range" min="1" max="12" value="1"><span>1</span></div>
   <div class="row"><label>Gravity</label><input id="gravity" type="range" min="0" max="10" value="0"><span>0</span></div>
   <div class="row"><label>Trail</label><input id="trail" type="range" min="0" max="95" value="55"><span>55</span></div>
   <div class="palettes">
@@ -1936,7 +1936,7 @@ let wavesArr = [];
 let maxParticles = 2500;
 let time = 0;
 let hasMoved = false;
-let settings = { amount: 3, size: 2, gravity: 0, trail: 0.55, palette: "sand" };
+let settings = { amount: 3, size: 1, gravity: 0, trail: 0.55, palette: "sand" };
 let mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2, prevX: 0, prevY: 0, isDown: false };
 let ghost = { x: mouse.x, y: mouse.y };
 // Hue for each palette: s = speed (0 slow, 1 fast), t = time
