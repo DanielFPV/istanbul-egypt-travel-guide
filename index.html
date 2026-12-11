@@ -2085,6 +2085,8 @@ let loop = () => {
 // Mouse and touch
 let isOnUi = (target) => target.closest && target.closest(".panel, .panel-btn");
 window.addEventListener("pointermove", (e) => {
+  // touch is handled by the touchmove listener below, so the trail survives page scrolling
+  if (e.pointerType === "touch") return;
   if (!hasMoved) {
     hasMoved = true;
     mouse.prevX = e.clientX;
@@ -2096,6 +2098,22 @@ window.addEventListener("pointermove", (e) => {
   mouse.prevX = mouse.x;
   mouse.prevY = mouse.y;
 });
+// Touch: keep drawing the trail while the finger slides, even while the page scrolls.
+  // (Once scrolling starts the browser cancels pointermove, but touchmove keeps firing.)
+  window.addEventListener("touchmove", (e) => {
+  let t = e.touches[0];
+  if (!t) return;
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = t.clientX;
+    mouse.prevY = t.clientY;
+  }
+  mouse.x = t.clientX;
+  mouse.y = t.clientY;
+  if (!isOnUi(t.target)) emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+}, { passive: true });
 window.addEventListener("pointerdown", (e) => {
   mouse.isDown = true;
   if (isOnUi(e.target)) return;
