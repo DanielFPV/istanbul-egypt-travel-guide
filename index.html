@@ -374,11 +374,10 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
    rainbow. */
 @import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap');
 #canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998}
-#cursor-dot,#cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:10002;border-radius:50%;display:none}
+#cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:10002;border-radius:50%;display:none}
 #cursor-dot{width:8px;height:8px;background:hsl(var(--hue,45),95%,60%);box-shadow:0 0 12px 2px hsla(var(--hue,45),95%,60%,.8)}
-#cursor-ring{width:36px;height:36px;border:2px solid hsla(var(--hue,45),90%,60%,.9);box-shadow:0 0 16px hsla(var(--hue,45),90%,60%,.35),inset 0 0 12px hsla(var(--hue,45),90%,60%,.25)}
 @media (pointer:fine){
-  #cursor-dot,#cursor-ring{display:block}
+  #cursor-dot{display:block}
   body,a,button{cursor:none}
 }
 #panel-btn{position:fixed;right:12px;bottom:12px;z-index:10003;width:36px;height:36px;border-radius:50%;border:1px solid #c8a25a;background:rgba(255,253,248,.92);color:#9a6b2f;font-size:18px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
@@ -399,7 +398,7 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 #subtitle{position:fixed;left:12px;bottom:12px;z-index:10003;padding:6px 12px;border-radius:999px;background:rgba(20,16,10,.75);color:#e8e2d4;font-size:12px;pointer-events:none;transition:opacity .4s}
 #subtitle.hidden{opacity:0}
 @media (prefers-reduced-motion:reduce){
-  #canvas,#cursor-dot,#cursor-ring,#panel,#panel-btn,#subtitle{display:none}
+  #canvas,#cursor-dot,#panel,#panel-btn,#subtitle{display:none}
 }
 </style>
 </head>
@@ -1899,7 +1898,6 @@ restoreHash();
 <!-- 金色沙粒拖尾特效：手指/鼠标滑过处洒落金色微粒 -->
 <canvas id="canvas"></canvas>
 <div id="cursor-dot"></div>
-<div id="cursor-ring"></div>
 <div id="subtitle">点击有爆裂 · 按 H 打开设置</div>
 <button id="panel-btn" class="panel-btn" title="粒子设置 (H)" aria-label="粒子设置">⚙</button>
 <div id="panel" class="panel">
@@ -1926,7 +1924,6 @@ if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").ma
 let canvas = document.querySelector("#canvas");
 let ctx = canvas.getContext("2d");
 let cursorDot = document.querySelector("#cursor-dot");
-let cursorRing = document.querySelector("#cursor-ring");
 let subtitle = document.querySelector("#subtitle");
 let panel = document.querySelector("#panel");
 let panelBtn = document.querySelector("#panel-btn");
@@ -1941,7 +1938,6 @@ let time = 0;
 let hasMoved = false;
 let settings = { amount: 3, size: 2, gravity: 0, trail: 0.55, palette: "sand" };
 let mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2, prevX: 0, prevY: 0, isDown: false };
-let ring = { x: mouse.x, y: mouse.y, scale: 1 };
 let ghost = { x: mouse.x, y: mouse.y };
 // Hue for each palette: s = speed (0 slow, 1 fast), t = time
 let palettesObj = {
@@ -2065,15 +2061,7 @@ let runGhost = () => {
   mouse.y = nextY;
 };
 let updateCursor = () => {
-  ring.x += (mouse.x - ring.x) * 0.18;
-  ring.y += (mouse.y - ring.y) * 0.18;
-  let dx = mouse.x - ring.x;
-  let dy = mouse.y - ring.y;
-  let stretch = Math.min(Math.hypot(dx, dy) / 60, 0.6);
-  let angle = (Math.atan2(dy, dx) * 180) / Math.PI;
-  ring.scale += ((mouse.isDown ? 0.6 : 1) - ring.scale) * 0.2;
   cursorDot.style.transform = `translate(${mouse.x}px, ${mouse.y}px) translate(-50%, -50%)`;
-  cursorRing.style.transform = `translate(${ring.x}px, ${ring.y}px) translate(-50%, -50%) rotate(${angle}deg) scale(${(1 + stretch) * ring.scale}, ${(1 - stretch * 0.5) * ring.scale})`;
   let hue = palettesObj[settings.palette](0, time);
   document.documentElement.style.setProperty("--hue", Math.round(hue));
 };
@@ -2098,8 +2086,6 @@ window.addEventListener("pointermove", (e) => {
     hasMoved = true;
     mouse.prevX = e.clientX;
     mouse.prevY = e.clientY;
-    ring.x = e.clientX;
-    ring.y = e.clientY;
   }
   mouse.x = e.clientX;
   mouse.y = e.clientY;
