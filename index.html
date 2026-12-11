@@ -1549,12 +1549,25 @@ function gotoDay(n){
     }
   };
   const cur=document.querySelector(".tab.on");
+  const curP=cur?cur.dataset.p:"it";
   const seg=(typeof ROUTE!=="undefined"?ROUTE:[]).find(r=>r[2]===n);
+  const label=seg?seg[0]:"";
   const city=seg?seg[1]:"";
-  if(cur&&cur.dataset.p==="ex"&&city){
-    const h=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===city);
-    if(h){scrollToEl(h);scrollPill();return;}
+  const stay=(typeof STAYS!=="undefined"?STAYS:[]).find(s=>s.days===label);
+  const stayCity=stay?stay.city:city;
+  const findH3=(sel)=>{const h=[...document.querySelectorAll(sel)].find(x=>x.textContent.trim()===stayCity);return h||null;};
+  let target=null;
+  if(curP==="ex"&&city){
+    target=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===city)||null;
+  }else if(curP==="st"&&stay){
+    target=findH3("#stays .stay-head h3");
+  }else if(curP==="ot"&&stay){
+    target=findH3("#otaList .stay-head h3");
+  }else if(curP==="bg"&&stay){
+    const rows=[...document.querySelectorAll("#stayBudget tbody tr")];
+    target=rows.find(r=>{const td=r.querySelector("td");return td&&td.childNodes[0]&&td.childNodes[0].textContent.trim()===stayCity;})||null;
   }
+  if(target){scrollToEl(target);scrollPill();return;}
   document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
   document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
   const t=document.querySelector('.tab[data-p="it"]');if(t)t.classList.add("on");
