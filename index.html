@@ -54,6 +54,7 @@ h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,64px);margi
 h1 span{color:var(--gold);font-style:italic}
 /* ---------- sticky day-nav (route) : pill bar ---------- */
 .stickynav{position:sticky;top:0;z-index:60;background:var(--bg)}
+.stickynav.no-days .route{display:none}
 .route{display:flex;gap:8px;overflow-x:auto;padding:14px 0 12px;scrollbar-width:none;margin:0}
 .route::-webkit-scrollbar{display:none}
 .route .node{flex:0 0 auto;display:inline-flex;align-items:baseline;gap:7px;background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;white-space:nowrap;font-family:inherit;color:var(--tx);cursor:pointer;transition:border-color .15s}
@@ -1540,6 +1541,7 @@ function gotoDay(n){
   document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
   const t=document.querySelector('.tab[data-p="it"]');if(t)t.classList.add("on");
   const p=$("#p-it");if(p)p.classList.add("on");
+  const sn=document.querySelector(".stickynav");if(sn)sn.classList.remove("no-days");
   const el=document.getElementById("day-"+n);
   if(el){
     const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1781,7 +1783,8 @@ document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
   document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
   document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
   t.classList.add("on");$("#p-"+t.dataset.p).classList.add("on");
-  window.scrollTo({top:0,behavior:"smooth"});
+  const sn=document.querySelector(".stickynav");if(sn)sn.classList.toggle("no-days",t.dataset.p!=="it");
+  const m=document.getElementById("main");if(m)window.scrollTo({top:m.offsetTop,behavior:"smooth"});
 });
 renderAll();
 restoreHash();
