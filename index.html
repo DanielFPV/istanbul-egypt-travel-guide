@@ -1536,23 +1536,32 @@ function renderRoute(){
   $("#route").innerHTML=ROUTE.map((r,i)=>`<button type="button" class="node" onclick="gotoDay(${r[2]})" aria-label="跳到 ${esc(r[0])} ${esc(r[1])} 行程" title="点我直达 ${esc(r[0])} 行程"><b>${esc(r[0])}</b>${esc(r[1])}</button>`+(i<ROUTE.length-1?'<span class="arw">→</span>':"")).join("");
 }
 function gotoDay(n){
-  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
-  document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
-  const t=document.querySelector('.tab[data-p="it"]');if(t)t.classList.add("on");
-  const p=$("#p-it");if(p)p.classList.add("on");
-  const el=document.getElementById("day-"+n);
-  if(el){
-    const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const sn=document.querySelector(".stickynav");
-    const hh=sn?sn.offsetHeight:0;
-    const y=el.getBoundingClientRect().top+window.scrollY-hh;
-    window.scrollTo({top:y,behavior:reduce?"auto":"smooth"});
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const sn=document.querySelector(".stickynav");
+  const hh=sn?sn.offsetHeight:0;
+  const scrollToEl=(el)=>{window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-hh,behavior:reduce?"auto":"smooth"});};
+  const scrollPill=()=>{
     const row=document.getElementById("route");
     const btn=row?[...row.querySelectorAll(".node")].find(b=>b.getAttribute("onclick")==="gotoDay("+n+")"):null;
     if(row&&btn){
       const r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
       if(r.left<rr.left||r.right>rr.right)row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-8,behavior:reduce?"auto":"smooth"});
     }
+  };
+  const cur=document.querySelector(".tab.on");
+  const seg=(typeof ROUTE!=="undefined"?ROUTE:[]).find(r=>r[2]===n);
+  const city=seg?seg[1]:"";
+  if(cur&&cur.dataset.p==="ex"&&city){
+    const h=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===city);
+    if(h){scrollToEl(h);scrollPill();return;}
+  }
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
+  document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
+  const t=document.querySelector('.tab[data-p="it"]');if(t)t.classList.add("on");
+  const p=$("#p-it");if(p)p.classList.add("on");
+  const el=document.getElementById("day-"+n);
+  if(el){
+    scrollToEl(el);scrollPill();
     try{history.replaceState(null,"","#day-"+n)}catch(e){}
   }
 }
