@@ -1553,12 +1553,20 @@ function gotoDay(n){
   const seg=(typeof ROUTE!=="undefined"?ROUTE:[]).find(r=>r[2]===n);
   const label=seg?seg[0]:"";
   const city=seg?seg[1]:"";
-  const stay=(typeof STAYS!=="undefined"?STAYS:[]).find(s=>s.days===label);
-  const stayCity=stay?stay.city:city;
+  let stay=(typeof STAYS!=="undefined"?STAYS:[]).find(s=>s.days===label);
+  let effCity=city;
+  if(!stay&&seg){
+    const idx=ROUTE.indexOf(seg);
+    for(let i=idx-1;i>=0;i--){
+      const s=(typeof STAYS!=="undefined"?STAYS:[]).find(x=>x.days===ROUTE[i][0]);
+      if(s){stay=s;effCity=ROUTE[i][1];break;}
+    }
+  }
+  const stayCity=stay?stay.city:effCity;
   const findH3=(sel)=>{const h=[...document.querySelectorAll(sel)].find(x=>x.textContent.trim()===stayCity);return h||null;};
   let target=null;
-  if(curP==="ex"&&city){
-    target=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===city)||null;
+  if(curP==="ex"&&effCity){
+    target=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===effCity)||null;
   }else if(curP==="st"&&stay){
     target=findH3("#stays .stay-head h3");
   }else if(curP==="ot"&&stay){
