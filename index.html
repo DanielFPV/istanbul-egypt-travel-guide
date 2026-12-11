@@ -365,6 +365,42 @@ tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
 }
 
 </style>
+<style id="glowfx-css">
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Default palette is fire (gold/amber) so the trail stays visible on this
+   light paper background and matches the guide's gold theme; the panel
+   offers the pen's original mint plus ice / neon / rainbow. */
+@import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap');
+#canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998}
+#cursor-dot,#cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:10002;border-radius:50%;display:none}
+#cursor-dot{width:8px;height:8px;background:hsl(var(--hue,45),95%,60%);box-shadow:0 0 12px 2px hsla(var(--hue,45),95%,60%,.8)}
+#cursor-ring{width:36px;height:36px;border:2px solid hsla(var(--hue,45),90%,60%,.9);box-shadow:0 0 16px hsla(var(--hue,45),90%,60%,.35),inset 0 0 12px hsla(var(--hue,45),90%,60%,.25)}
+@media (pointer:fine){
+  #cursor-dot,#cursor-ring{display:block}
+  body,a,button{cursor:none}
+}
+#panel-btn{position:fixed;right:12px;bottom:12px;z-index:10003;width:36px;height:36px;border-radius:50%;border:1px solid #c8a25a;background:rgba(255,253,248,.92);color:#9a6b2f;font-size:18px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+#panel{position:fixed;right:12px;bottom:56px;z-index:10003;width:230px;padding:14px 16px;border-radius:14px;background:rgba(20,16,10,.92);color:#e8e2d4;box-shadow:0 12px 32px rgba(0,0,0,.35);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+#panel.open{opacity:1;transform:none;pointer-events:auto}
+#panel .row{display:flex;align-items:center;gap:8px;margin:8px 0;font-family:'Gloria Hallelujah',cursive}
+#panel .row label{width:52px;color:hsl(var(--hue,45),90%,65%);font-size:15px}
+#panel .row input{flex:1;accent-color:hsl(var(--hue,45),90%,55%)}
+#panel .row span{width:26px;text-align:right;font-size:13px;color:#cfc8b8}
+#panel .palettes{display:flex;gap:10px;margin-top:12px}
+#panel .palette-btn{width:22px;height:22px;border-radius:50%;border:2px solid transparent;padding:0;cursor:pointer}
+#panel .palette-btn.active{border-color:#fff}
+#panel .palette-btn[data-palette="mint"]{background:linear-gradient(135deg,#3dffb0,#2fd4ff)}
+#panel .palette-btn[data-palette="fire"]{background:linear-gradient(135deg,#ffb700,#ff5a2d)}
+#panel .palette-btn[data-palette="ice"]{background:linear-gradient(135deg,#7fd4ff,#3a7bff)}
+#panel .palette-btn[data-palette="neon"]{background:linear-gradient(135deg,#ff5ad2,#7a5aff)}
+#panel .palette-btn[data-palette="rainbow"]{background:conic-gradient(#ff5a5a,#ffd23d,#3dffb0,#3a7bff,#ff5ad2,#ff5a5a)}
+#subtitle{position:fixed;left:12px;bottom:12px;z-index:10003;padding:6px 12px;border-radius:999px;background:rgba(20,16,10,.75);color:#e8e2d4;font-size:12px;pointer-events:none;transition:opacity .4s}
+#subtitle.hidden{opacity:0}
+@media (prefers-reduced-motion:reduce){
+  #canvas,#cursor-dot,#cursor-ring,#panel,#panel-btn,#subtitle{display:none}
+}
+</style>
 </head>
 <body>
 <a href="#main" class="skip-link">跳转到正文</a>
@@ -1860,98 +1896,258 @@ renderAll();
 restoreHash();
 </script>
 <!-- 金色沙粒拖尾特效：手指/鼠标滑过处洒落金色微粒 -->
-<canvas id="sandfx" style="position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9999"></canvas>
-<button id="sandfx-toggle" title="开关金色沙粒特效" style="position:fixed;right:12px;bottom:12px;z-index:10000;width:36px;height:36px;border-radius:50%;border:1px solid #c8a25a;background:rgba(255,253,248,.92);color:#9a6b2f;font-size:18px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)">✦</button>
+<canvas id="canvas"></canvas>
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+<div id="subtitle">点击有爆裂 · 按 H 打开设置</div>
+<button id="panel-btn" class="panel-btn" title="粒子设置 (H)" aria-label="粒子设置">⚙</button>
+<div id="panel" class="panel">
+  <div class="row"><label>Amount</label><input id="amount" type="range" min="1" max="10" value="4"><span>4</span></div>
+  <div class="row"><label>Size</label><input id="size" type="range" min="1" max="12" value="5"><span>5</span></div>
+  <div class="row"><label>Gravity</label><input id="gravity" type="range" min="0" max="10" value="1"><span>1</span></div>
+  <div class="row"><label>Trail</label><input id="trail" type="range" min="0" max="95" value="55"><span>55</span></div>
+  <div class="palettes">
+    <button class="palette-btn" data-palette="mint" title="薄荷绿"></button>
+    <button class="palette-btn active" data-palette="fire" title="暖金"></button>
+    <button class="palette-btn" data-palette="ice" title="冰蓝"></button>
+    <button class="palette-btn" data-palette="neon" title="霓虹"></button>
+    <button class="palette-btn" data-palette="rainbow" title="彩虹"></button>
+  </div>
+</div>
 <script>
 (function(){
-  var cv=document.getElementById("sandfx");
-  if(!cv||!cv.getContext)return;
-  var ctx=cv.getContext("2d");
-  var parts=[];
-  var MAX=300;
-  var GOLD=["#ffd700","#ffe27a","#f6c98a","#fff3d6","#ffb700","#e5ac63"];
-  var enabled=true;
-  var reduceMotion=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if(reduceMotion)enabled=false;
-  function resize(){
-    var dpr=Math.min(window.devicePixelRatio||1,2);
-    cv.width=window.innerWidth*dpr;
-    cv.height=window.innerHeight*dpr;
-    ctx.setTransform(dpr,0,0,dpr,0,0);
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Adapted for this light page: default palette fire (gold/amber); the
+   particle core is drawn opaque so it stays visible on paper-white. */
+if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+let canvas = document.querySelector("#canvas");
+let ctx = canvas.getContext("2d");
+let cursorDot = document.querySelector("#cursor-dot");
+let cursorRing = document.querySelector("#cursor-ring");
+let subtitle = document.querySelector("#subtitle");
+let panel = document.querySelector("#panel");
+let panelBtn = document.querySelector("#panel-btn");
+let paletteBtns = document.querySelectorAll(".palette-btn");
+let width = 0;
+let height = 0;
+let particlesArr = [];
+let poolArr = [];
+let wavesArr = [];
+let maxParticles = 2500;
+let time = 0;
+let hasMoved = false;
+let settings = { amount: 4, size: 5, gravity: 0.03, trail: 0.55, palette: "fire" };
+let mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2, prevX: 0, prevY: 0, isDown: false };
+let ring = { x: mouse.x, y: mouse.y, scale: 1 };
+let ghost = { x: mouse.x, y: mouse.y };
+// Hue for each palette: s = speed (0 slow, 1 fast), t = time
+let palettesObj = {
+  mint: (s, t) => 160 + s * 140,
+  fire: (s, t) => 50 - s * 50,
+  ice: (s, t) => 185 + s * 45,
+  neon: (s, t) => 300 - s * 120,
+  rainbow: (s, t) => (t * 40 + s * 120) % 360
+};
+// Canvas size (sharp on retina)
+let resize = () => {
+  let dpr = Math.min(window.devicePixelRatio || 1, 2);
+  width = window.innerWidth;
+  height = window.innerHeight;
+  canvas.width = width * dpr;
+  canvas.height = height * dpr;
+  canvas.style.width = width + "px";
+  canvas.style.height = height + "px";
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+};
+// Particles come from a pool, so nothing is created or garbage collected while moving
+let spawn = (x, y, vx, vy, speedNorm, sizeMult = 1) => {
+  if (particlesArr.length >= maxParticles) return;
+  let p = poolArr.pop() || {};
+  p.x = x;
+  p.y = y;
+  p.vx = vx;
+  p.vy = vy;
+  p.maxLife = 50 + Math.random() * 60;
+  p.life = p.maxLife;
+  p.size = (0.5 + Math.random()) * settings.size * sizeMult;
+  p.hue = palettesObj[settings.palette](speedNorm, time) + (Math.random() * 30 - 15);
+  p.wobble = Math.random() * Math.PI * 2;
+  particlesArr.push(p);
+};
+// Trail: particles inherit the speed and direction of the mouse
+let emitTrail = (x, y, vx, vy) => {
+  let speed = Math.hypot(vx, vy);
+  let speedNorm = Math.min(speed / 40, 1);
+  let count = Math.round(settings.amount * (1 + speedNorm * 3));
+  for (let i = 0; i < count; i++) {
+    let angle = Math.random() * Math.PI * 2;
+    let spread = 0.4 + Math.random() * 1.4 + speedNorm * 2;
+    let k = Math.random();
+    spawn(
+      x - vx * k,
+      y - vy * k,
+      vx * 0.12 + Math.cos(angle) * spread,
+      vy * 0.12 + Math.sin(angle) * spread,
+      speedNorm
+    );
   }
-  resize();
-  window.addEventListener("resize",resize);
-  function spawn(x,y){
-    if(!enabled||parts.length>=MAX)return;
-    for(var i=0;i<8;i++){
-      parts.push({
-        x:x+(Math.random()-0.5)*16,
-        y:y+(Math.random()-0.5)*16,
-        vx:(Math.random()-0.5)*1.6,
-        vy:Math.random()*0.6+0.1,
-        size:Math.random()*3+1.5,
-        life:1,
-        decay:0.006+Math.random()*0.008,
-        color:GOLD[Math.floor(Math.random()*GOLD.length)],
-        tw:Math.random()*Math.PI*2
-      });
+};
+// Click: ring of particles and a shockwave
+let burst = (x, y) => {
+  let count = 50 + settings.amount * 12;
+  for (let i = 0; i < count; i++) {
+    let angle = (i / count) * Math.PI * 2 + Math.random() * 0.2;
+    let force = 4 + Math.random() * 8;
+    spawn(x, y, Math.cos(angle) * force, Math.sin(angle) * force, Math.random(), 1.2);
+  }
+  wavesArr.push({ x, y, r: 4, alpha: 1, hue: palettesObj[settings.palette](0.5, time) });
+};
+let drawParticles = () => {
+  for (let i = particlesArr.length - 1; i >= 0; i--) {
+    let p = particlesArr[i];
+    p.life--;
+    if (p.life <= 0) {
+      particlesArr[i] = particlesArr[particlesArr.length - 1];
+      particlesArr.pop();
+      poolArr.push(p);
+      continue;
     }
+    p.vx *= 0.96;
+    p.vy *= 0.96;
+    p.vy += settings.gravity;
+    p.wobble += 0.1;
+    p.x += p.vx + Math.sin(p.wobble) * 0.3;
+    p.y += p.vy;
+    let progress = p.life / p.maxLife;
+    let r = p.size * progress;
+    // soft glow (additive, as in the pen)
+    ctx.globalCompositeOperation = "lighter";
+    ctx.fillStyle = `hsla(${p.hue}, 90%, 60%, ${progress * 0.16})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r * 2.6, 0, Math.PI * 2);
+    ctx.fill();
+    // core (opaque, so it stays visible on this light page)
+    ctx.globalCompositeOperation = "source-over";
+    ctx.fillStyle = `hsla(${p.hue}, 95%, 68%, ${progress})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+    ctx.fill();
   }
-  var lastX=-1,lastY=-1;
-  function onMove(x,y){
-    if(lastX<0||Math.hypot(x-lastX,y-lastY)>4){
-      spawn(x,y);
-      lastX=x;lastY=y;
+};
+let drawWaves = () => {
+  ctx.globalCompositeOperation = "source-over";
+  for (let i = wavesArr.length - 1; i >= 0; i--) {
+    let w = wavesArr[i];
+    w.r += (230 - w.r) * 0.08;
+    w.alpha -= 0.025;
+    if (w.alpha <= 0) {
+      wavesArr.splice(i, 1);
+      continue;
     }
+    ctx.strokeStyle = `hsla(${w.hue}, 90%, 65%, ${w.alpha})`;
+    ctx.lineWidth = 2.5 * w.alpha + 0.5;
+    ctx.beginPath();
+    ctx.arc(w.x, w.y, w.r, 0, Math.PI * 2);
+    ctx.stroke();
   }
-  window.addEventListener("mousemove",function(e){onMove(e.clientX,e.clientY);},{passive:true});
-  window.addEventListener("touchmove",function(e){
-    if(e.touches&&e.touches.length){
-      var t=e.touches[0];
-      onMove(t.clientX,t.clientY);
-    }
-  },{passive:true});
-  var raf=null;
-  function tick(){
-    raf=null;
-    if(!parts.length)return;
-    ctx.clearRect(0,0,window.innerWidth,window.innerHeight);
-    for(var i=parts.length-1;i>=0;i--){
-      var p=parts[i];
-      p.life-=p.decay;
-      if(p.life<=0){parts.splice(i,1);continue;}
-      p.vy+=0.02;
-      p.x+=p.vx;
-      p.y+=p.vy;
-      p.tw+=0.15;
-      var a=p.life*(0.7+0.3*Math.abs(Math.sin(p.tw)));
-      ctx.globalAlpha=a;
-      ctx.fillStyle=p.color;
-      ctx.shadowColor="#ffd700";
-      ctx.shadowBlur=8;
-      ctx.beginPath();
-      ctx.arc(p.x,p.y,p.size*p.life,0,Math.PI*2);
-      ctx.fill();
-      ctx.shadowBlur=0;
-    }
-    ctx.globalAlpha=1;
-    if(parts.length)raf=requestAnimationFrame(tick);
+};
+// Before the first move, a ghost cursor draws on its own
+let runGhost = () => {
+  let nextX = width / 2 + Math.cos(time * 1.1) * width * 0.3;
+  let nextY = height / 2 + Math.sin(time * 1.9) * height * 0.25;
+  emitTrail(nextX, nextY, nextX - ghost.x, nextY - ghost.y);
+  ghost.x = nextX;
+  ghost.y = nextY;
+  mouse.x = nextX;
+  mouse.y = nextY;
+};
+let updateCursor = () => {
+  ring.x += (mouse.x - ring.x) * 0.18;
+  ring.y += (mouse.y - ring.y) * 0.18;
+  let dx = mouse.x - ring.x;
+  let dy = mouse.y - ring.y;
+  let stretch = Math.min(Math.hypot(dx, dy) / 60, 0.6);
+  let angle = (Math.atan2(dy, dx) * 180) / Math.PI;
+  ring.scale += ((mouse.isDown ? 0.6 : 1) - ring.scale) * 0.2;
+  cursorDot.style.transform = `translate(${mouse.x}px, ${mouse.y}px) translate(-50%, -50%)`;
+  cursorRing.style.transform = `translate(${ring.x}px, ${ring.y}px) translate(-50%, -50%) rotate(${angle}deg) scale(${(1 + stretch) * ring.scale}, ${(1 - stretch * 0.5) * ring.scale})`;
+  let hue = palettesObj[settings.palette](0, time);
+  document.documentElement.style.setProperty("--hue", Math.round(hue));
+};
+let loop = () => {
+  time += 1 / 60;
+  // Fade old frame (keeps the canvas transparent over the background)
+  ctx.globalCompositeOperation = "destination-out";
+  ctx.fillStyle = `rgba(0, 0, 0, ${1 - settings.trail})`;
+  ctx.fillRect(0, 0, width, height);
+  // Overlapping particles add up into a glow
+  ctx.globalCompositeOperation = "lighter";
+  if (!hasMoved) runGhost();
+  drawParticles();
+  drawWaves();
+  updateCursor();
+  requestAnimationFrame(loop);
+};
+// Mouse and touch
+let isOnUi = (target) => target.closest && target.closest(".panel, .panel-btn");
+window.addEventListener("pointermove", (e) => {
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = e.clientX;
+    mouse.prevY = e.clientY;
+    ring.x = e.clientX;
+    ring.y = e.clientY;
   }
-  function kick(){
-    if(!raf&&parts.length)raf=requestAnimationFrame(tick);
-  }
-  setInterval(function(){if(parts.length)kick();},50);
-  var btn=document.getElementById("sandfx-toggle");
-  if(btn){
-    btn.style.opacity=enabled?"1":"0.4";
-    btn.onclick=function(){
-      enabled=!enabled;
-      btn.style.opacity=enabled?"1":"0.4";
-      if(!enabled){parts=[];ctx.clearRect(0,0,window.innerWidth,window.innerHeight);}
-    };
-  }
-  if(!enabled&&btn)btn.style.opacity="0.4";
+  mouse.x = e.clientX;
+  mouse.y = e.clientY;
+  if (!isOnUi(e.target)) emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+});
+window.addEventListener("pointerdown", (e) => {
+  mouse.isDown = true;
+  if (isOnUi(e.target)) return;
+  hasMoved = true;
+  mouse.x = mouse.prevX = e.clientX;
+  mouse.y = mouse.prevY = e.clientY;
+  burst(e.clientX, e.clientY);
+  subtitle.classList.add("hidden");
+});
+window.addEventListener("pointerup", () => (mouse.isDown = false));
+window.addEventListener("pointercancel", () => (mouse.isDown = false));
+// Settings panel
+let togglePanel = () => panel.classList.toggle("open");
+panelBtn.addEventListener("click", togglePanel);
+window.addEventListener("keydown", (e) => {
+  if (e.key === "h" || e.key === "H") togglePanel();
+});
+let bindRange = (id, key, mapValue) => {
+  let input = document.querySelector("#" + id);
+  let output = input.nextElementSibling;
+  let apply = () => {
+    settings[key] = mapValue(+input.value);
+    output.textContent = input.value;
+  };
+  input.addEventListener("input", apply);
+  apply();
+};
+bindRange("amount", "amount", (v) => v);
+bindRange("size", "size", (v) => v);
+bindRange("gravity", "gravity", (v) => v * 0.03);
+bindRange("trail", "trail", (v) => v / 100);
+paletteBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    paletteBtns.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    settings.palette = btn.dataset.palette;
+  });
+});
+window.addEventListener("resize", resize);
+resize();
+loop();
 })();
 </script>
+
 </body>
 </html>
