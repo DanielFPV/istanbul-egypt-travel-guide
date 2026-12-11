@@ -1,8 +1,8 @@
-# 土耳其 + 埃及 13 天行程手册
+# Istanbul Egypt Travel Guide
 
 13 天土耳其 + 埃及自由行行程手册（可预订版）：伊斯坦布尔进出，覆盖开罗 / 吉萨、卢克索、赫尔格达、伊斯坦布尔四地。
 
-🌍 **在线预览：https://danielfpv.github.io/travel-bull-site/**
+🌍 **在线预览：https://danielfpv.github.io/istanbul-egypt-travel-guide/**
 
 > 通用模板说明：本页不含任何一次具体出行的航班号、出发日期与人数。出发日期、出发城市和人数由使用者自己选，设置只保存在本机浏览器（localStorage），不会上传。
 
