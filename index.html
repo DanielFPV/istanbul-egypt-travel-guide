@@ -1565,7 +1565,9 @@ function gotoDay(n){
   const stayCity=stay?stay.city:effCity;
   const findH3=(sel)=>{const h=[...document.querySelectorAll(sel)].find(x=>x.textContent.trim()===stayCity);return h||null;};
   let target=null;
-  if(curP==="ex"&&effCity){
+  if(curP==="it"){
+    target=document.getElementById("day-"+n);
+  }else if(curP==="ex"&&effCity){
     target=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===effCity)||null;
   }else if(curP==="st"&&stay){
     target=findH3("#stays .stay-head h3");
@@ -1575,16 +1577,12 @@ function gotoDay(n){
     const rows=[...document.querySelectorAll("#stayBudget tbody tr")];
     target=rows.find(r=>{const td=r.querySelector("td");return td&&td.childNodes[0]&&td.childNodes[0].textContent.trim()===stayCity;})||null;
   }
-  if(target){scrollToEl(target);scrollPill();return;}
-  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
-  document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
-  const t=document.querySelector('.tab[data-p="it"]');if(t)t.classList.add("on");
-  const p=$("#p-it");if(p)p.classList.add("on");
-  const el=document.getElementById("day-"+n);
-  if(el){
-    scrollToEl(el);scrollPill();
-    try{history.replaceState(null,"","#day-"+n)}catch(e){}
+  if(!target){
+    const pane=document.querySelector(".pane.on");
+    target=pane||document.getElementById("main");
   }
+  if(target){scrollToEl(target);scrollPill();}
+  if(curP==="it"){try{history.replaceState(null,"","#day-"+n)}catch(e){}}
 }
 function restoreHash(){
   const m=/^#day-(\d+)$/.exec(location.hash||"");
