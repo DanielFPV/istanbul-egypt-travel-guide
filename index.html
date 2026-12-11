@@ -1928,6 +1928,9 @@ let subtitle = document.querySelector("#subtitle");
 let panel = document.querySelector("#panel");
 let panelBtn = document.querySelector("#panel-btn");
 let paletteBtns = document.querySelectorAll(".palette-btn");
+if (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) {
+  subtitle.textContent = "手指滑动有拖尾 · 点右下角齿轮调设置";
+}
 let width = 0;
 let height = 0;
 let particlesArr = [];
@@ -2099,7 +2102,12 @@ window.addEventListener("pointerdown", (e) => {
   hasMoved = true;
   mouse.x = mouse.prevX = e.clientX;
   mouse.y = mouse.prevY = e.clientY;
-  burst(e.clientX, e.clientY);
+  if (e.pointerType === "touch") {
+    // mobile: no explosion on tap, just a gentle puff; sliding draws the smooth trail
+    emitTrail(e.clientX, e.clientY, 0, 0);
+  } else {
+    burst(e.clientX, e.clientY);
+  }
   subtitle.classList.add("hidden");
 });
 window.addEventListener("pointerup", () => (mouse.isDown = false));
