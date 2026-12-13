@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国·新疆 13 天行程手册 · 世界旅行计划库</title>
+<meta property="og:title" content="中国·新疆 13 天行程手册">
+<meta property="og:description" content="13 天新疆夏季主线：乌鲁木齐进、喀什出，覆盖吐鲁番、伊宁、赛里木湖、特克斯、那拉提、独库公路、喀什、塔什库尔干。通用模板，个人设置只存本机。">
+<meta name="description" content="13 天新疆夏季主线：乌鲁木齐进、喀什出，覆盖吐鲁番、伊宁、赛里木湖、特克斯、那拉提、独库公路、喀什、塔什库尔干。通用模板，个人设置只存本机。">
+<meta property="og:image" content="https://danielfpv.github.io/istanbul-egypt-travel-guide/Generated_Image_wrvj0wrvj0wrvj0w.jpeg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danielfpv.github.io/istanbul-egypt-travel-guide/xinjiang.html">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Redesigned visual layer (editorial, light-first). All data, links, prices, JS render logic and localStorage keys are unchanged from the GitHub original. -->
+<meta name="theme-color" id="themeColor" content="#faf7f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2720%27 fill=%27%23a63d2a%27/%3E%3Ctext x=%2750%27 y=%2768%27 font-size=%2752%27 text-anchor=%27middle%27 fill=%27%23fff7ea%27%3E疆%3C/text%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   Travel Bull — Editorial redesign (light-first)
+   Visual layer ONLY. All class names / IDs / JS data are
+   unchanged from the original, so every render function,
+   control, link builder, ICS export and localStorage key
+   keeps working exactly as before.
+   Default theme is now light paper; the toggle switches to
+   a warm dark "night" theme (see body.light below — the
+   JS toggle and theme-color strings were inverted to match).
+   ============================================================ */
+:root{
+  --bg:#faf7f0; --bg2:#f3ede1; --card:#fffdf8; --card2:#f7f2e7;
+  --line:#e7ddcc; --line2:#d8cbb2;
+  --tx:#211d17; --tx2:#5c564a; --tx3:#8a8172; --muted:var(--tx3);
+  --gold:#9a6b2f; --gold2:#7c541f; --teal:#2f6f6a; --coral:#b4552d;
+  --blue:#3a5f8a; --purple:#6d5a9e; --orange:#a65d13; --green:#3d7a4e;
+  --shadow:0 1px 0 rgba(60,45,20,.04),0 18px 44px -22px rgba(60,45,20,.28);
+  --serif:"Songti SC","STSong","Noto Serif SC","Songti","Georgia","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;
+}
+body.light{
+  --bg:#17140f; --bg2:#1f1a13; --card:#221d16; --card2:#282118;
+  --line:#3a3226; --line2:#4d4331;
+  --tx:#f2ecdf; --tx2:#c4bba6; --tx3:#97897a;
+  --gold:#d9a86a; --gold2:#e8c48d; --teal:#7fc4bb; --coral:#e08a68;
+  --blue:#9dbfe8; --purple:#c2aee6; --orange:#e0a866; --green:#8ec9a0;
+  --shadow:0 1px 0 rgba(0,0,0,.2),0 18px 44px -22px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html,body{max-width:100%}
+html{color-scheme:light;scroll-behavior:smooth}
+body.light{color-scheme:dark}
+body{position:relative;margin:0;background:var(--bg);color:var(--tx);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px 96px}
+
+/* ---------- hero : editorial cover ---------- */
+.hero{background:var(--bg);border-bottom:1px solid var(--line);padding:56px 0 0;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--gold),var(--coral),var(--teal))}
+.hero:after{content:"URUMQI — KASHGAR";position:absolute;right:28px;top:64px;font-family:var(--serif);font-size:11px;letter-spacing:.42em;color:var(--tx3);opacity:.55;pointer-events:none}
+body.light .hero:after{opacity:.4}
+.hero .wrap{padding-bottom:0}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,64px);margin:0 0 26px;letter-spacing:.01em;line-height:1.12}
+h1 span{color:var(--gold);font-style:italic}
+/* ---------- sticky day-nav (route) : pill bar ---------- */
+.stickynav{position:sticky;top:0;z-index:60;background:var(--bg)}
+.route{display:flex;gap:8px;overflow-x:auto;padding:14px 0 12px;scrollbar-width:none;margin:0}
+.route::-webkit-scrollbar{display:none}
+.route .node{flex:0 0 auto;display:inline-flex;align-items:baseline;gap:7px;background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;white-space:nowrap;font-family:inherit;color:var(--tx);cursor:pointer;transition:border-color .15s}
+.route .node:hover{border-color:var(--gold)}
+.route .node.active{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+.route .node.active b{color:var(--bg)}
+.route .node b{display:inline;color:var(--gold);font-size:10px;letter-spacing:.14em;margin:0}
+.route .arw{display:none}
+
+/* ---------- controls ---------- */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:26px 28px;box-shadow:var(--shadow);margin-bottom:-1px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px}
+.fld{min-width:0}
+.fld label{display:block;font-size:10px;color:var(--tx3);letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px;font-weight:700}
+input,select{width:100%;min-width:0;max-width:100%;background:var(--bg);color:var(--tx);border:none;border-bottom:1px solid var(--line2);border-radius:0;padding:8px 2px;font-size:15px;font-family:inherit;outline:none}
+input[type=date]{color-scheme:light;-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.35;min-height:40px}
+.datewrap{position:relative;display:block}
+.datewrap input[type=date]{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.dateph{position:relative;display:block;padding:8px 2px;font-size:15px;line-height:1.35;min-height:40px;box-sizing:border-box;color:var(--tx3);border-bottom:1px solid var(--line2);white-space:nowrap;user-select:none;pointer-events:none}
+.datewrap.has .dateph{color:var(--tx)}
+.dateph::after{content:"▦";float:right;opacity:.55;font-size:14px}
+body.light input[type=date]{color-scheme:dark}
+input[type=date]::-webkit-datetime-edit{padding:0}
+input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.2em}
+input[type=date]::-webkit-calendar-picker-indicator{display:block;opacity:.72;margin-left:auto;cursor:pointer}
+option{background:var(--card);color:var(--tx)}
+input:focus,select:focus{border-bottom-color:var(--gold)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+button{font-family:inherit;cursor:pointer;font-size:13px;font-weight:600;border-radius:999px;padding:9px 18px;border:1px solid var(--line2);background:transparent;color:var(--tx);transition:border-color .15s,color .15s,background-color .15s}
+button:hover{border-color:var(--gold);color:var(--gold)}
+button.primary{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.hint{font-size:12.5px;color:var(--tx3);margin-top:16px;line-height:1.85;border-left:2px solid var(--line2);padding-left:14px}
+
+/* ---------- tabs : magazine nav ---------- */
+.tabs{display:flex;gap:0;margin:0 0 16px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{background:none;border:none;border-bottom:2px solid transparent;border-radius:0;padding:12px 18px 11px;color:var(--tx3);white-space:nowrap;font-size:14px}
+.tab:hover{color:var(--tx);border-color:transparent}
+.tab.on{color:var(--tx);border-bottom-color:var(--gold);font-weight:700}
+.pane{display:none}
+.pane.on{display:block;animation:fade .25s ease-out}
+@keyframes fade{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- day card : timeline ---------- */
+.day{background:var(--card);border:1px solid var(--line);border-radius:4px;margin-bottom:28px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:132px}
+.dayhead{display:flex;gap:22px;align-items:flex-start;padding:28px 30px 24px;border-bottom:1px solid var(--line)}
+.dnum{flex:0 0 64px;height:64px;border-radius:50%;border:1px solid var(--gold);background:transparent;color:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:400;line-height:1.05;font-family:var(--serif)}
+.dnum small{font-size:9px;letter-spacing:.2em;opacity:.85;font-family:var(--sans)}
+.dnum strong{font-size:26px;font-weight:600}
+.dh-txt{flex:1;min-width:0}
+.dmeta{font-size:10px;color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.dtitle{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 6px;letter-spacing:.01em;line-height:1.3}
+.ddesc{font-size:13.5px;color:var(--tx2);margin:0;line-height:1.8}
+.wchip{flex:0 0 auto;font-size:11px;color:var(--tx3);border:1px solid var(--line2);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.changelog{margin-top:22px;border:1px solid var(--line2);border-radius:10px;padding:12px 16px}
+.changelog summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--gold)}
+.changelog .log-body{margin-top:12px;font-size:13px;line-height:1.9;color:var(--tx2)}
+.daybody{padding:8px 30px 24px}
+.item{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.it-time{font-size:12px;font-weight:700;color:var(--gold);padding-top:4px;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.it-main{min-width:0}
+.it-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.it-name{font-family:var(--serif);font-size:17px;font-weight:600}
+.it-loc{display:inline-flex;align-items:center;gap:8px;max-width:100%;margin:2px 0 7px;padding:4px 10px;border:1px solid var(--line2);border-radius:999px;background:var(--card2);font-size:12.5px;line-height:1.4;color:var(--tx2);text-decoration:none}
+.it-loc:hover{border-color:var(--gold);color:var(--gold)}
+.it-loc span[lang="ja"]{font-weight:600;color:var(--tx)}
+.it-loc .loc-go{flex:0 0 auto;font-size:11px;color:var(--gold);white-space:nowrap}
+.loc-row{display:flex;align-items:center;gap:6px;max-width:100%;margin:2px 0 7px}
+.loc-row .it-loc{margin:0;flex:1 1 auto;min-width:0}
+.speak-btn{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);background:var(--card2);font-size:13px;line-height:1;cursor:pointer;padding:0}
+.speak-btn:hover{border-color:var(--gold)}
+.speak-btn.playing{border-color:var(--gold);background:rgba(154,107,47,.15)}
+.qr-share{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin-bottom:18px}
+.qr-share img{width:120px;height:120px;flex:0 0 auto}
+.qr-share h3{font-family:var(--serif);font-size:16px;margin:0 0 6px;color:var(--tx)}
+.qr-share p{font-size:12.5px;color:var(--tx2);margin:0;line-height:1.8}
+.badge{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap}
+.b-must{color:var(--coral);border-color:rgba(180,85,45,.45);background:transparent}
+.b-rec{color:var(--gold);border-color:rgba(154,107,47,.45);background:transparent}
+.b-opt{color:var(--tx3);border-color:var(--line2)}
+.b-free{color:var(--green);border-color:rgba(61,122,78,.45);background:transparent}
+.it-desc{font-size:13.5px;color:var(--tx2);margin:0 0 10px;line-height:1.85}
+.it-cost{font-size:12.5px;color:var(--tx3);margin:0 0 12px}
+.it-cost b{color:var(--tx2);font-weight:600}
+.tip{font-size:12.5px;color:var(--tx2);background:var(--bg2);border-left:2px solid var(--teal);padding:10px 14px;border-radius:0 4px 4px 0;margin:0 0 12px;line-height:1.8}
+.tip.warn{border-left-color:var(--coral)}
+.tip.gold{border-left-color:var(--gold)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.lnk{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line2);background:transparent;transition:transform .15s,border-color .15s;white-space:nowrap}
+.lnk:hover{transform:translateY(-1px);border-color:var(--gold);color:var(--gold)}
+.lnk .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 6px}
+.lnk.flight .dot{background:var(--blue)} .lnk.hotel .dot{background:var(--purple)}
+.lnk.bus .dot{background:var(--orange)} .lnk.ticket .dot{background:var(--gold)}
+.lnk.tour .dot{background:var(--teal)} .lnk.visa .dot{background:var(--coral)}
+.lnk.info .dot{background:var(--tx3)}
+.cp{display:inline-flex;align-items:center;font-size:12px;padding:7px 12px;border-radius:999px;border:1px dashed var(--line2);background:transparent;color:var(--tx3)}
+.cp:hover{color:var(--gold);border-color:var(--gold)}
+.advice{margin:16px 30px 24px;padding:16px 18px;border-radius:4px;background:var(--bg2);border:1px solid var(--line);font-size:13.5px;color:var(--tx2);line-height:1.85}
+.advice b{color:var(--gold)}
+.advice .lab{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:6px}
+.altbox{margin:16px 30px 24px;padding:16px 18px;border-radius:4px;border:1px dashed var(--line2);background:transparent}
+.alt-head{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:12px;line-height:1.6}
+.alt-row{padding:12px 0;border-top:1px solid var(--line)}
+.alt-row:first-of-type{border-top:none}
+.alt-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:5px}
+.alt-name{font-family:var(--serif);font-size:15.5px;font-weight:600;color:var(--tx)}
+.alt-stars{font-size:12px;color:var(--gold);letter-spacing:.08em;white-space:nowrap}
+.alt-text{font-size:12.5px;color:var(--tx2);line-height:1.8;margin:0}
+.alt-text b{color:var(--tx2);font-weight:600}
+.alt-text+.alt-text{margin-top:3px}
+.alt-links{margin-top:8px}
+.ex-group{font-family:var(--serif);font-size:21px;font-weight:600;margin:30px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);color:var(--tx)}
+.ex-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 20px;margin-bottom:14px}
+.ex-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.ex-name{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--tx)}
+.ex-en{font-size:11px;color:var(--tx3);letter-spacing:.03em}
+.ex-stars{font-size:12px;color:var(--gold);letter-spacing:.08em;white-space:nowrap}
+.ex-fit{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:3px 9px;color:var(--tx3);white-space:nowrap}
+.ex-fit.add{color:var(--green);border-color:rgba(61,122,78,.5)}
+.ex-fit.swap{color:var(--coral);border-color:rgba(180,85,45,.5)}
+.ex-fit.day{color:var(--purple);border-color:rgba(109,75,176,.5)}
+.ex-line{font-size:13px;color:var(--tx2);line-height:1.8;margin:6px 0 0}
+.ex-line b{color:var(--tx);font-weight:600}
+.ex-card .links{margin-top:10px}
+
+/* ---------- booking checklist ---------- */
+.sec-h{font-family:var(--serif);font-size:26px;font-weight:600;margin:0 0 6px;letter-spacing:.01em}
+.sec-p{font-size:13.5px;color:var(--tx2);margin:0 0 22px;line-height:1.85;max-width:780px}
+.prog{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-size:13px;color:var(--tx2)}
+.bar{flex:1;height:3px;border-radius:6px;background:var(--line);overflow:hidden;border:none}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:.3s}
+.prog b{color:var(--gold);font-size:15px}
+.chk{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px 18px;margin-bottom:10px;display:grid;grid-template-columns:22px 1fr;gap:14px;align-items:start}
+.chk input{width:17px;height:17px;accent-color:var(--gold);margin-top:3px;cursor:pointer;padding:0;border:none;background:none;appearance:auto}
+.chk.done{opacity:.5}
+.chk.done .ch-name{text-decoration:line-through}
+.ch-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px}
+.ch-name{font-size:14.5px;font-weight:700}
+.ch-when{font-size:11px;color:var(--tx3);border:1px solid var(--line2);padding:2px 8px;border-radius:999px}
+.ch-why{font-size:12.5px;color:var(--tx2);margin:0 0 10px;line-height:1.8}
+.ch-links{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+.p1{background:rgba(180,85,45,.12);color:var(--coral)}
+.p2{background:rgba(154,107,47,.12);color:var(--gold)}
+.p3{background:rgba(47,111,106,.12);color:var(--teal)}
+
+/* ---------- budget / notes ---------- */
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+#p-bg{overflow-x:auto}
+th,td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card2);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--tx3);font-weight:700}
+td:not(:first-child){font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
+.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px 22px}
+.note h3{font-family:var(--serif);font-size:16px;margin:0 0 10px;color:var(--tx)}
+.note p,.note li{font-size:13px;color:var(--tx2);margin:0 0 8px;line-height:1.85}
+.note ul{padding-left:18px;margin:0}
+.note a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
+.src-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.src{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 20px}
+.src h4{font-size:13.5px;margin:0 0 8px;color:var(--tx);line-height:1.5}
+.src .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--teal);border:1px solid var(--line2);border-radius:999px;padding:3px 8px;margin:0 6px 8px 0}
+.src p{font-size:12.5px;color:var(--tx2);margin:0 0 9px;line-height:1.8}
+.src a{color:var(--teal);font-size:12px;text-decoration:underline;text-underline-offset:2px;word-break:break-all}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:6px 20px;margin-bottom:20px}
+.cmp .row{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cmp .row:last-child{border-bottom:none}
+.cmp .row>div{font-size:13px;color:var(--tx2);min-width:0;line-height:1.8}
+.cmp .row b{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:4px;color:var(--tx3)}
+.cmp .row .ok{color:var(--green)}
+@media(max-width:640px){.cmp .row{grid-template-columns:1fr;gap:6px}}
+.foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--tx3);line-height:1.9}
+/* ---------- emergency contacts card (footer) ---------- */
+.emg{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px 24px 10px;margin-bottom:18px;box-shadow:var(--shadow)}
+.emg-h{font-family:var(--serif);font-size:22px;font-weight:600;margin:0 0 6px;color:var(--tx)}
+.emg-h::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--coral);margin-right:10px;vertical-align:3px}
+.emg-row{display:flex;gap:16px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--line)}
+.emg-row:first-of-type{border-top:none}
+.emg-c{flex:0 0 92px;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--gold);padding-top:8px}
+.emg-nums{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.emg-nums a{display:inline-flex;align-items:baseline;gap:6px;font-size:13.5px;color:var(--tx);text-decoration:none;white-space:nowrap;border:1px solid var(--line2);border-radius:999px;padding:6px 13px;background:var(--bg);line-height:1.4}
+.emg-nums a:hover{border-color:var(--gold)}
+.emg-nums a span{color:var(--tx2);font-weight:500}
+.emg-nums a b{color:var(--gold);font-weight:800}
+.emg-nums a span,.emg-nums a b{pointer-events:none}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--tx);color:var(--bg);font-size:13px;font-weight:700;padding:11px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- stays / hotels ---------- */
+.tierpick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.tierpick span.tlab{font-size:12px;color:var(--tx3);margin-right:2px}
+.tierpick button{padding:8px 16px;font-size:12.5px}
+.tierpick button.cur{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.warnbox{background:var(--bg2);border:1px solid var(--line);border-left:2px solid var(--coral);border-radius:4px;padding:14px 17px;font-size:13px;color:var(--tx2);margin-bottom:22px;line-height:1.85}
+.warnbox b{color:var(--coral)}
+.stay-city{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px 24px 8px;margin-bottom:22px}
+.stay-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin-bottom:8px}
+.stay-head h3{font-family:var(--serif);font-size:20px;margin:0;color:var(--tx)}
+.stay-head .sm{font-size:11.5px;color:var(--gold);font-weight:700;letter-spacing:.08em}
+.stay-head .dt{font-size:12px;color:var(--tx3);margin-left:auto}
+.stay-why{font-size:13.5px;color:var(--tx2);margin:0 0 14px;line-height:1.85}
+.stay-why b{color:var(--gold)}
+.tierblock{border-top:1px solid var(--line);padding:16px 0 18px}
+.tierblock.sel{background:transparent;border-left:2px solid var(--gold);padding-left:16px;margin-left:-17px;padding-right:0}
+.tierhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px;font-size:12px;color:var(--tx3)}
+.tierhead b{color:var(--tx2);font-size:13px}
+.tierhead .cur{color:var(--gold);font-weight:700;font-size:11px;letter-spacing:.1em}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:14px}
+.hcard{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.tierblock.sel .hcard{border-color:var(--line2)}
+.hcard h4{font-family:var(--serif);font-size:16px;margin:0 0 3px;color:var(--tx);line-height:1.45}
+.hcard h4 small{display:block;font-size:11.5px;color:var(--tx3);font-weight:500;letter-spacing:.01em;margin-top:3px;font-family:var(--sans)}
+.hprice{font-family:var(--serif);font-size:16px;font-weight:600;color:var(--gold);margin:9px 0 12px}
+.hprice em{font-style:normal;font-size:11px;font-weight:500;color:var(--tx3);margin-left:6px;font-family:var(--sans)}
+.hrow{display:grid;grid-template-columns:36px 1fr;gap:8px;font-size:13px;color:var(--tx2);line-height:1.75;margin-bottom:8px}
+.hrow>span{color:var(--gold);font-weight:700;font-size:11.5px}
+.hrow.risk>span{color:var(--coral)}
+.qstar{color:var(--gold);letter-spacing:1px;font-size:12px}
+.hlinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.hlinks .lnk{font-size:12px;padding:6px 11px}
+.hlinks .cp{font-size:11px;padding:6px 10px}
+@media(max-width:640px){
+  .hgrid{grid-template-columns:1fr}
+  .stay-city{padding:18px 16px 6px}
+  .tierblock.sel{padding-left:12px;margin-left:-13px}
+  .stay-head .dt{margin-left:0;flex-basis:100%}
+  .ogrid{grid-template-columns:1fr}
+  .oprow{grid-template-columns:1fr;gap:3px}
+  .ophead{display:none}
+}
+
+/* 国内 OTA 可订清单 */
+.ogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.ocard{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.ocard h4{font-size:14px;margin:0 0 4px;color:var(--tx);line-height:1.5}
+.ocard h4 small{display:block;font-size:11.5px;color:var(--tx3);font-weight:500;margin-top:3px}
+.ometa{font-size:12px;color:var(--tx3);margin:7px 0 9px;line-height:1.7}
+.obadge{display:inline-block;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px;margin-right:5px}
+.ob-ok{background:rgba(47,111,106,.12);color:var(--teal)}
+.ob-warn{background:rgba(180,85,45,.12);color:var(--coral)}
+.owhy{font-size:12.5px;color:var(--tx2);line-height:1.8;margin:0 0 12px}
+.olinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:11px;border-top:1px solid var(--line)}
+.olinks .lnk,.olinks .cp{font-size:11.5px;padding:6px 10px}
+.otier{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:20px 0 10px;font-size:12px;color:var(--tx3)}
+.otier b{color:var(--tx2)}
+.ocity{border:1px solid var(--line);border-radius:4px;padding:18px 17px 8px;margin-bottom:20px;background:var(--card)}
+.oprow{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:10px;padding:12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--tx2);align-items:center}
+.oprow:last-child{border-bottom:none}
+.oprow b{color:var(--tx)}
+.ophead{font-size:10px;color:var(--tx3);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+
+@media(max-width:640px){
+  .wrap{padding:0 16px 64px}
+  .hero{padding:36px 0 0}
+  .hero:after{display:none}
+  .panel{padding:20px}
+  .controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .tools{gap:8px}
+  .tools button{padding:9px 13px;font-size:12px}
+  .stickynav{margin:0 -16px;padding:0 16px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;padding:12px 14px;font-size:13px;text-align:left}
+  .emg{padding:18px 16px 8px}
+  .emg-row{flex-direction:column;gap:8px}
+  .emg-c{flex:0 0 auto;padding-top:0}
+  .dayhead{padding:20px 18px 18px;gap:14px;flex-wrap:wrap}
+  .dnum{flex-basis:52px;height:52px}
+  .dnum strong{font-size:21px}
+  .wchip{flex:1 1 100%;margin-left:66px;white-space:normal;font-size:11px}
+  .daybody{padding:4px 18px 16px}
+  .advice{margin:14px 18px 18px}
+  .altbox{margin:14px 18px 18px;padding:14px}
+  .ex-card{padding:15px 16px}
+  .item{grid-template-columns:1fr;gap:4px}
+  .it-time{color:var(--gold);padding-top:0}
+  th,td{padding:10px 9px;font-size:12px}
+}
+@media(max-width:520px){
+  .controls>.fld:nth-child(1),.controls>.fld:nth-child(2),#customFld{grid-column:1/-1}
+  .fld input,.fld select{font-size:16px}
+  .controls{row-gap:14px}
+}
+/* ---------- a11y: focus-visible / skip-link / reduced-motion ---------- */
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:0 0 8px 0;font-weight:700;z-index:100;text-decoration:none}
+.skip-link:focus{left:0}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,.pane{animation:none!important;transition:none!important}
+}
+@media print{
+  body{background:#fff;color:#111}
+  :root,body.light{--bg:#fff;--card:#fff;--card2:#f6f6f6;--line:#ddd;--line2:#ccc;--tx:#111;--tx2:#333;--tx3:#666;--gold:#8a5511;--gold2:#8a5511;--teal:#0f7c76;--coral:#c04a34;--blue:#2c5fae;--purple:#6d4bb0;--orange:#a65d13;--green:#2f7a4c}
+  .hero{background:#fff !important}
+  .tools,.tabs,.cp,.toast,.topbar,.skip-link{display:none !important}
+  .pane{display:block !important;page-break-before:always}
+  .pane:first-of-type{page-break-before:auto}
+  .day,.chk,.note,.altbox,table{box-shadow:none;page-break-inside:avoid}
+  .wrap{max-width:100%}
+  a{text-decoration:none}
+}
+
+
+/* ---------- 世界旅行计划库 · 大洲菜单（右上角三条杠） ---------- */
+.lib-menu-btn{position:absolute;top:18px;right:18px;z-index:10020;width:46px;height:46px;padding:0;border:none;border-radius:0;background:transparent;box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer;transition:opacity .18s ease,visibility .18s ease}
+.lib-menu-btn span{display:block;width:18px;height:2px;background:var(--tx);border-radius:2px;transition:transform .2s,opacity .2s}
+.lib-menu-btn:hover span{background:var(--gold)}
+.lib-menu-btn[aria-expanded="true"]{opacity:0;visibility:hidden;pointer-events:none}
+.lib-menu-btn:focus-visible,.lib-close:focus-visible,a.lib-item:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.lib-backdrop{position:fixed;inset:0;z-index:10018;background:rgba(24,19,12,.45);backdrop-filter:blur(2px);cursor:pointer}
+.lib-drawer{position:fixed;top:0;right:0;z-index:10019;width:min(420px,94vw);height:100dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;cursor:auto;user-select:text;background:var(--bg);color:var(--tx);border-left:1px solid var(--line2);box-shadow:-24px 0 60px -24px rgba(60,45,20,.45);padding:26px 24px 40px;transform:translateX(105%);transition:transform .28s ease}
+.lib-drawer.open{transform:translateX(0)}
+.lib-drawer-head{position:sticky;top:-26px;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin:-26px -24px 18px;padding:26px 24px 18px;background:var(--bg);border-bottom:1px solid var(--line)}
+.lib-kicker{font-size:10px;letter-spacing:.28em;color:var(--tx3);font-weight:700}
+.lib-drawer-head h2{font-family:var(--serif);font-size:28px;line-height:1.25;margin:6px 0 6px;font-weight:600}
+.lib-drawer-head p{margin:0;font-size:13px;color:var(--tx2);line-height:1.7}
+.lib-close{flex:0 0 auto;width:40px;height:40px;padding:0;border:none;border-radius:0;font-size:24px;line-height:1;background:transparent;box-shadow:none;color:var(--tx);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lib-close:hover{color:var(--gold)}
+.lib-pinned{margin-bottom:8px}
+.lib-sec{margin-top:24px}
+.lib-sec-h{display:flex;align-items:baseline;gap:10px;font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.lib-sec-h small{font-family:var(--sans);font-size:10px;letter-spacing:.24em;color:var(--tx3);font-weight:700}
+.lib-list{display:flex;flex-direction:column}
+.lib-item{display:flex;align-items:center;gap:12px;padding:11px 10px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--tx);border-radius:6px}
+a.lib-item{cursor:pointer}
+a.lib-item:hover{background:var(--card)}
+a.lib-item:hover .lib-item-name{color:var(--gold)}
+.lib-item.is-soon{opacity:.58;cursor:default}
+.lib-item.is-sub{margin-left:18px;padding:9px 10px;border-left:2px solid var(--line2);border-radius:0 6px 6px 0}
+.lib-item.is-sub .lib-item-name{font-size:14px}
+.lib-item.is-pinned{border:1px solid var(--gold);background:var(--card);padding:14px 14px}
+.lib-num{font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:800}
+.lib-item-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.lib-item-name{font-weight:700;font-size:15px;line-height:1.45}
+.lib-item-sub{font-size:12.5px;color:var(--tx2);line-height:1.6}
+.lib-badge{flex:0 0 auto;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--tx3);background:var(--card2)}
+.lib-badge.live{color:var(--gold);border-color:var(--gold);background:var(--card)}
+.lib-foot{margin-top:28px;font-size:12.5px;color:var(--tx3);line-height:1.8;border-left:2px solid var(--line2);padding-left:12px}
+body.lib-open{overflow:hidden}
+@media (max-width:640px){.lib-menu-btn{top:12px;right:12px;width:44px;height:44px}.lib-drawer{width:100vw;border-left:none;padding:22px 18px 36px}.lib-drawer-head{top:-22px;margin:-22px -18px 18px;padding:22px 18px 16px}}
+@media (prefers-reduced-motion:reduce){.lib-drawer,.lib-menu-btn,.lib-menu-btn span{transition:none}}
+@media print{.lib-menu-btn,.lib-backdrop,.lib-drawer{display:none !important}}
+</style>
+<style id="glowfx-css">
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Palette is fixed to sand (earthy yellow to golden yellow, no red) so the
+   trail stays visible on this light paper background and matches the guide's
+   gold theme. The settings panel was removed at the owner's request;
+   parameters are hardcoded in the script below. */
+#canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998}
+#cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:10002;border-radius:50%;display:none}
+#cursor-dot{width:8px;height:8px;background:hsl(var(--hue,45),95%,52%);box-shadow:0 0 12px 2px hsla(var(--hue,45),95%,52%,.8)}
+@media (pointer:fine){
+  body.mouse-effect-on #cursor-dot{display:block}
+  body.mouse-effect-on,body.mouse-effect-on a,body.mouse-effect-on button{cursor:none}
+}
+#subtitle{position:fixed;left:12px;bottom:12px;z-index:10003;padding:6px 12px;border-radius:999px;background:rgba(20,16,10,.75);color:#e8e2d4;font-size:12px;pointer-events:none;transition:opacity .4s}
+#subtitle.hidden{opacity:0}
+@media (prefers-reduced-motion:reduce){
+  #canvas,#cursor-dot,#subtitle{display:none}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">跳转到正文</a>
+<!-- 世界旅行计划库 · 大洲菜单（排序规则：土耳其×埃及固定置顶第一，日本归亚洲，其余按大洲；此规则只写在代码里，界面不展示） -->
+<button type="button" id="libMenuBtn" class="lib-menu-btn" aria-label="打开世界旅行计划库菜单" aria-expanded="false" aria-controls="libDrawer"><span></span><span></span><span></span></button>
+<div id="libBackdrop" class="lib-backdrop" hidden></div>
+<aside id="libDrawer" class="lib-drawer" role="dialog" aria-modal="true" aria-labelledby="libDrawerTitle" hidden>
+  <div class="lib-drawer-head">
+    <div><div class="lib-kicker">WORLD TRAVEL LIBRARY</div><h2 id="libDrawerTitle">世界旅行计划库</h2></div>
+    <button type="button" id="libCloseBtn" class="lib-close" aria-label="关闭菜单">×</button>
+  </div>
+  <div class="lib-pinned">
+    <a class="lib-item is-live is-pinned" href="index.html"><span class="lib-num">01</span><span class="lib-item-main"><span class="lib-item-name">土耳其 × 埃及 13 天</span><span class="lib-item-sub">伊斯坦布尔 · 开罗 / 吉萨 · 卢克索 · 赫尔格达</span></span><span class="lib-badge live">已上线</span></a>
+  </div>
+  <section class="lib-sec" aria-label="亚洲"><h3 class="lib-sec-h"><span>亚洲</span><small>ASIA</small></h3><div class="lib-list"><a class="lib-item is-live" href="xinjiang.html"><span class="lib-item-main"><span class="lib-item-name">中国 · 新疆</span><span class="lib-item-sub">乌鲁木齐 · 伊犁 · 独库 · 喀什 · 帕米尔</span></span><span class="lib-badge live">已上线</span></a><a class="lib-item is-live" href="japan.html"><span class="lib-item-main"><span class="lib-item-name">日本</span><span class="lib-item-sub">東京 · 箱根 · 京都 · 大阪</span></span><span class="lib-badge live">已上线</span></a><a class="lib-item is-live" href="thailand.html"><span class="lib-item-main"><span class="lib-item-name">泰国</span><span class="lib-item-sub">曼谷 · 清迈 · 甲米</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">韩国</span><span class="lib-item-sub">首尔 · 釜山 · 济州</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">越南</span><span class="lib-item-sub">河内 · 岘港 · 胡志明</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">马来西亚</span><span class="lib-item-sub">吉隆坡 · 槟城 · 沙巴</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">新加坡</span><span class="lib-item-sub">滨海湾 · 圣淘沙 · 牛车水</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">印度尼西亚</span><span class="lib-item-sub">巴厘岛 · 日惹</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿联酋</span><span class="lib-item-sub">迪拜 · 阿布扎比</span></span><span class="lib-badge">待制作</span></span><a class="lib-item is-live" href="index.html"><span class="lib-item-main"><span class="lib-item-name">土耳其</span><span class="lib-item-sub">伊斯坦布尔老城 · 海峡两岸 · 与埃及合册</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">格鲁吉亚</span><span class="lib-item-sub">第比利斯 · 卡兹别克</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">俄罗斯</span><span class="lib-item-sub">贝加尔湖 · 阿尔泰 · 堪察加</span></span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">贝加尔湖</span><span class="lib-item-sub">伊尔库茨克 · 奥利洪岛</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿尔泰</span><span class="lib-item-sub">山地风光</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">堪察加</span><span class="lib-item-sub">火山 · 棕熊 · 间歇泉</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="欧洲"><h3 class="lib-sec-h"><span>欧洲</span><small>EUROPE</small></h3><div class="lib-list"><a class="lib-item is-live" href="france.html"><span class="lib-item-main"><span class="lib-item-name">法国</span><span class="lib-item-sub">巴黎 · 普罗旺斯 · 尼斯</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">意大利</span><span class="lib-item-sub">罗马 · 佛罗伦萨 · 威尼斯</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">西班牙</span><span class="lib-item-sub">巴塞罗那 · 马德里 · 塞维利亚</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">葡萄牙</span><span class="lib-item-sub">里斯本 · 波尔图</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">希腊</span><span class="lib-item-sub">雅典 · 圣托里尼 · 克里特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">瑞士</span><span class="lib-item-sub">卢塞恩 · 因特拉肯 · 采尔马特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">英国</span><span class="lib-item-sub">伦敦 · 爱丁堡 · 湖区</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">德国</span><span class="lib-item-sub">柏林 · 慕尼黑</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">荷兰</span><span class="lib-item-sub">阿姆斯特丹 · 风车村</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">冰岛</span><span class="lib-item-sub">雷克雅未克 · 黄金圈</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">挪威</span><span class="lib-item-sub">奥斯陆 · 卑尔根 · 罗弗敦</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">克罗地亚</span><span class="lib-item-sub">杜布罗夫尼克 · 斯普利特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">俄罗斯</span><span class="lib-item-sub">莫斯科 · 圣彼得堡 · 摩尔曼斯克 · 高加索</span></span></span><a class="lib-item is-live is-sub" href="russia-classic.html"><span class="lib-item-main"><span class="lib-item-name">经典线</span><span class="lib-item-sub">莫斯科 · 圣彼得堡</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">摩尔曼斯克</span><span class="lib-item-sub">极光 · 捷里别尔卡</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">高加索</span><span class="lib-item-sub">山地风光</span></span><span class="lib-badge">待制作</span></span><a class="lib-item is-live" href="belarus.html"><span class="lib-item-main"><span class="lib-item-name">白俄罗斯</span><span class="lib-item-sub">明斯克 · 涅斯维日 · 布列斯特</span></span><span class="lib-badge live">已上线</span></a></div></section><section class="lib-sec" aria-label="非洲"><h3 class="lib-sec-h"><span>非洲</span><small>AFRICA</small></h3><div class="lib-list"><a class="lib-item is-live" href="index.html"><span class="lib-item-main"><span class="lib-item-name">埃及</span><span class="lib-item-sub">开罗 · 卢克索 · 赫尔格达 · 与土耳其合册</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">摩洛哥</span><span class="lib-item-sub">马拉喀什 · 菲斯 · 舍夫沙万</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">肯尼亚</span><span class="lib-item-sub">内罗毕 · 马赛马拉</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">坦桑尼亚</span><span class="lib-item-sub">塞伦盖蒂 · 桑给巴尔</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">南非</span><span class="lib-item-sub">开普敦 · 约翰内斯堡</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">塞舌尔</span><span class="lib-item-sub">海岛</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="北美洲"><h3 class="lib-sec-h"><span>北美洲</span><small>NORTH AMERICA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">美国</span><span class="lib-item-sub">纽约 · 洛杉矶 · 黄石 · 大峡谷</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">加拿大</span><span class="lib-item-sub">温哥华 · 班夫 · 多伦多</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">墨西哥</span><span class="lib-item-sub">墨西哥城 · 坎昆</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="南美洲"><h3 class="lib-sec-h"><span>南美洲</span><small>SOUTH AMERICA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">秘鲁</span><span class="lib-item-sub">利马 · 库斯科 · 马丘比丘</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">智利</span><span class="lib-item-sub">圣地亚哥 · 阿塔卡马</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿根廷</span><span class="lib-item-sub">布宜诺斯艾利斯 · 乌斯怀亚</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">巴西</span><span class="lib-item-sub">里约 · 伊瓜苏</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="大洋洲"><h3 class="lib-sec-h"><span>大洋洲</span><small>OCEANIA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">澳大利亚</span><span class="lib-item-sub">悉尼 · 墨尔本 · 凯恩斯</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">新西兰</span><span class="lib-item-sub">奥克兰 · 皇后镇</span></span><span class="lib-badge">待制作</span></span></div></section>
+</aside>
+
+
+<div class="hero">
+  <div class="wrap">
+    <h1>中国·新疆 <span>13</span> 天 · 乌鲁木齐进喀什出</h1><p style="max-width:760px;color:var(--tx2);line-height:1.8;margin:10px 0 18px">为什么 13 天：新疆北疆伊犁与南疆喀什相距上千公里，夏季草原、赛里木湖、独库公路与帕米尔高原要同线串联，13 天是把车程摊开、每处至少留一整天的下限；再短就只能单区游。短版砍法见「出行须知」第一篇：7 天只走伊犁或只走喀什帕米尔，不要把 13 天硬压缩。</p>
+
+    <div class="panel">
+      <div class="controls">
+        <div class="fld"><label for="start">出发日期（D1）</label><div class="datewrap"><input type="date" id="start" value=""><span class="dateph" id="dateph">选择出发日期</span></div></div>
+        <div class="fld"><label for="from">出发城市（当前所在地）</label><select id="from"></select></div>
+        <div class="fld" id="customFld" style="display:none"><label for="fromCustom">自定义机场 · IATA 三字码</label><input type="text" id="fromCustom" maxlength="3" placeholder="如 DXB / LHR / SIN" autocomplete="off"></div>
+        <div class="fld"><label for="pax">同行人数</label><input type="number" id="pax" min="1" max="12" value="2"></div>
+        <div class="fld"><label for="rooms">房间数</label><input type="number" id="rooms" min="1" max="12" value="1"></div><div class="fld"><label for="tier">预算档位</label><select id="tier"><option value="1" selected>经济档</option><option value="2">舒适档</option></select></div>
+      </div>
+      <div class="tools">
+        <button class="primary" onclick="downloadICS()">加入日历（.ics）</button>
+        <button onclick="copyICS()">复制 .ics 文本</button>
+        <button onclick="copyAll()">复制全文行程</button>
+        <button onclick="toggleTheme()">切换浅色 / 深色</button>
+        <button onclick="window.print()">打印 / 存 PDF</button>
+        <button onclick="resetChecks()">清空勾选记录</button>
+        <button onclick="clearLocal()">清除本地设置</button>
+      </div>
+      <p class="hint" style="margin:12px 2px 0">通用模板说明：本页不含任何一次具体出行的航班号、出发日期与人数。上面的设置只保存在本机浏览器（localStorage），不会上传；共用电脑时别人能看到填写内容，清浏览器数据会丢失，换设备不会同步。点「清除本地设置」可一键删掉本页保存的全部内容。</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap" id="main">
+  <div class="stickynav">
+  <div class="route" id="route"></div>
+  <div class="tabs" role="tablist" aria-label="手册页签">
+    <button class="tab on" role="tab" aria-selected="true" data-p="it">每日行程</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="ex">备选景点</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="st">住宿方案</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="ot">订房渠道</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="bk">预订清单</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="bg">预算表</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="nt">出行须知</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="src">官方核验</button>
+  </div>
+  </div>
+
+  <section class="pane on" id="p-it"><div id="seasonTip" class="warnbox" style="display:none"></div><div id="days"></div></section>
+
+  <section class="pane" id="p-ex">
+    <h2 class="sec-h">备选景点 · 值得去，但不一定塞得进主线</h2>
+    <p class="sec-p">这里只列「真有价值」的加项，不按打卡数量堆。每张卡写清楚能加进哪一天、是顺路加还是要二选一、要换掉什么，以及时间和钱的代价。北疆秋色、阿勒泰滑雪、胡杨林是换季线，不是夏季主线能塞的加项。<b>★ 是「第一次去 + 同等预算体力」下的取舍优先级，不是景点评分。</b>「可顺路加」不挤占主线；「二选一」表示方向或时间冲突，只能挑一个；「整日替换」表示当天基本只做这件事。</p>
+    <div id="extras"></div>
+  </section>
+
+  <section class="pane" id="p-st">
+    <h2 class="sec-h">住宿方案 · 6 段 × 2 档 × 3 家</h2>
+    <p class="sec-p"><b>这些酒店是怎么选出来的：</b>每一家都按同一套硬标准筛过——<b>① 双床房可订</b>（两张单人床，不拿大床房凑数）；<b>② 清洁口碑过关</b>，逐家查过住客评价；<b>③ 夜里安静</b>，避开夜市主街与主干道；<b>④ 位置对应前后行程</b>，乌鲁木齐大巴扎、伊宁六星街、特克斯太极坛、那拉提镇、喀什古城步行圈、塔县供氧房；<b>⑤ 优先含早餐、可免费取消</b>。经济档与舒适档各 3 家备选，可以混搭。价格为 2026-12-13 核验的参考区间，暑期旺季上浮 30–60%，订前点按钮查实时含税价。</p>
+    <div class="tierpick" id="tierpick"></div>
+    
+    <div id="stays"></div>
+    <h2 class="sec-h" style="margin-top:26px">住宿信息核实口径</h2>
+    <p class="sec-p">酒店名称、区位、评分按携程 / Trip.com / 酒店官网公开页交叉核对，核实日期 2026-12-13；价格是参考区间，暑期旺季通常更高。复核方法：点卡片按钮带你的日期查含税总价与双床房型，下单前电话确认双床保证。</p>
+    <div class="note-grid" id="staySrc"></div>
+  </section>
+
+  <section class="pane" id="p-ot">
+    <h2 class="sec-h">订房渠道 · 携程 / 美团 / 飞猪 / 官网</h2>
+    <p class="sec-p">新疆订房以<b>携程 / 美团 / 飞猪</b>为主，品牌酒店官网会员价可比一比。下面 6 个住宿段（乌鲁木齐、喀什各含两次入住，合计 8 次入住 12 晚）× 2 档 × 3 家与「住宿方案」同批酒店，每家给多渠道动态链接（带你的入住日期与人数），<b>只在一处下单</b>，比含税总价、双床房型、早餐和取消政策。</p>
+    <div class="warnbox"><b>暑期新疆酒店涨价快、满房快。</b>先订可免费取消的再比价；双床房认准两张单人床，电话确认保证；塔县优先供氧房。</div>
+    <div class="note-grid" id="otaGuide"></div>
+    <div id="otaList"></div>
+    <h2 class="sec-h" style="margin-top:26px">渠道对照 · 同一家店，不同平台结果不同</h2>
+    <p class="sec-p">同一家店在不同渠道的房型、早餐、取消政策经常不同。下单前把含税总价、房型（双床/大床）、早餐、取消截止四项逐一对齐。</p>
+    <div id="otaProof"></div>
+    <h2 class="sec-h" style="margin-top:26px">各城市订房入口</h2>
+    <p class="sec-p">按当前日期与人数直达各城市检索页。若没自动带出城市，把酒店中文名粘进搜索框即可（每张卡附复制条件）。</p>
+    <div id="otaCity"></div>
+  </section>
+
+  <section class="pane" id="p-bk">
+    <h2 class="sec-h">出发前要订的东西</h2>
+    <p class="sec-p">按「最晚安全预订时间」排序：有硬截止的排前面（机票、边防证、景区预约、独库路况），同一档里按行程先后排；最后几项按天气灵活调整。</p>
+    <div class="prog"><span>完成进度</span><div class="bar"><i id="barfill"></i></div><b id="progtxt">0 / 0</b></div>
+    <div id="checklist"></div>
+  </section>
+
+  <section class="pane" id="p-bg">
+    <h2 class="sec-h">人均预算估算</h2>
+    <p class="sec-p">单位为人民币，按当前人数与房间数分摊计算；机票与酒店为 2026-12-13 核验的参考区间，实际以下单日为准。酒店一行会随档位和人数自动重算。<b>两档拉开的主因</b>：酒店与机票的暑期旺季涨幅、包车车型；门票与市内交通两档接近。复核方法：点卡片按钮查实时含税价，机票用顶部链接按日期重查。</p>
+    <div id="budget"></div>
+    <p class="hint" id="bgfoot"></p>
+    <h2 class="sec-h" style="margin-top:26px">当前档位的住宿明细</h2>
+    <p class="sec-p">按本档 3 家的均价估算，6 个住宿段、8 次入住共 12 晚（乌鲁木齐 D1–D2 与 D8 两次入住、喀什 D9–D10 与 D12 两次入住，均为同一批酒店分开下单）。换成档内任意一家实际金额会变，这里给量级。</p>
+    <div id="stayBudget"></div>
+  </section>
+
+  <section class="pane" id="p-nt">
+    <h2 class="sec-h">出发前必读</h2>
+    <p class="sec-p">下面是季节分工、边防证、独库规则、景区预约、高原反应等最容易踩坑的细节；改动记录见本页末尾「更新日志」。</p>
+    <div class="note-grid" id="notes"></div>
+    <details class="changelog"><summary>更新日志 · 2026-12-13 修订（点开查看）</summary><div class="log-body"><b>修订：</b>乌鲁木齐与喀什改为两次入住分段订房（D1–D2+D8、D9–D10+D12），12 晚全部可订；每日条目、备选与出行须知加深，动态预订链接与复制条件补齐到每一天；酒店补品牌/运营方官网（未核实者诚实标注不编链接）；官方源去重为各厅局与属地政府真实入口。价格与预约规则核验于 2026-12-13，暑期旺季以预订当日为准。</div></details>
+  </section>
+
+  <section class="pane" id="p-src">
+    <h2 class="sec-h">当地官网核验结果</h2>
+    <p class="sec-p">数据以新疆官方 / 景区 / 承运方公开信息为准，核验于 2026-12-13。下面是「常见转述」与「核实口径」不一致、且会影响行程的地方。</p>
+    <div class="cmp" id="compare"></div>
+    <h2 class="sec-h" style="margin-top:26px">官方信息源清单</h2>
+    <p class="sec-p">每一条都点开核对过，可直达原文。建议出行前一周按这里再刷一遍——政策、票价、班次都会变。</p>
+    <div class="src-grid" id="sources"></div>
+  </section>
+
+  <div class="foot" id="foot"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
+
+<script>
+/* ============================================================
+   工具函数
+   ============================================================ */
+const CITIES=[
+ ["","选择出发城市（未选）"],
+ ["pvg","上海 浦东 PVG"],["pek","北京 首都 PEK"],["can","广州 CAN"],["tfu","成都 天府 TFU"],["szx","深圳 SZX"],["hkg","中国香港 HKG"],["hgh","杭州 HGH"],["xiy","西安 XIY"],["ckg","重庆 CKG"],
+ ["dxb","迪拜 DXB"],["auh","阿布扎比 AUH"],["doh","多哈 DOH"],["ruh","利雅得 RUH"],["jed","吉达 JED"],["sin","新加坡 SIN"],["bkk","曼谷 BKK"],["kul","吉隆坡 KUL"],["nrt","东京 成田 NRT"],["icn","首尔 仁川 ICN"],
+ ["lhr","伦敦 LHR"],["cdg","巴黎 CDG"],["fra","法兰克福 FRA"],["ams","阿姆斯特丹 AMS"],["jfk","纽约 JFK"],["yyz","多伦多 YYZ"],["syd","悉尼 SYD"],
+ ["custom","其他机场（手填 IATA 代码）"]
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const q=s=>encodeURIComponent(s);
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const addDays=(s,n)=>{const d=new Date(s+"T12:00:00");d.setDate(d.getDate()+n);return d;};
+const fmt=(s,opt)=>s?new Intl.DateTimeFormat("zh-CN",opt||{month:"long",day:"numeric",weekday:"short"}).format(new Date(s+"T12:00:00")):"日期待选";
+const weekday=s=>s?new Date(s+"T12:00:00").getDay():-1; // 0=Sun；未选日期返回 -1
+/* 月均温（气候常年值，不是天气预报）：用于未选具体日期时按出发月份给量级 */
+const CLIMATE={urc:[[-12,-4],[-9,-1],[-2,8],[6,18],[12,25],[17,30],[19,32],[18,31],[12,25],[5,17],[-3,7],[-10,-2]],tur:[[-8,2],[-4,7],[3,15],[11,25],[17,33],[22,39],[24,42],[23,40],[17,33],[9,23],[0,12],[-6,3]],yin:[[-12,-3],[-9,0],[-2,9],[6,19],[11,25],[15,30],[17,32],[16,31],[11,26],[4,18],[-3,8],[-10,-2]],nal:[[-16,-7],[-13,-4],[-6,3],[1,12],[6,18],[10,23],[12,25],[11,24],[6,18],[0,11],[-8,1],[-14,-6]],kas:[[-6,4],[-2,8],[4,16],[11,24],[16,30],[20,35],[22,37],[21,36],[16,30],[9,22],[1,13],[-4,5]],tax:[[-18,-6],[-15,-3],[-9,2],[-3,9],[2,14],[6,18],[8,20],[7,19],[3,15],[-3,9],[-11,0],[-16,-5]]};
+const monthTemp=(city,isoDate)=>{const m=Number((isoDate||"").slice(5,7));const a=CLIMATE[city];if(!a||!m)return null;const v=a[m-1];return v[0]+"–"+v[1]+"°C";};
+/* 季节提示按出发月份显示 */
+
+
+/* 出发日期留空：不预设、不写入任何示例日期，完全由使用者自己选择 */
+let C={from:"",custom:"",pax:2,rooms:1,start:"",tier:1};
+const hasDate=()=>/^\d{4}-\d{2}-\d{2}$/.test(C.start);
+const d=n=>hasDate()?iso(addDays(C.start,n-1)):"";
+const fromCode=()=>C.from==="custom"?((C.custom||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3).toLowerCase()):C.from;
+const fromLabel=()=>{const x=CITIES.find(v=>v[0]===C.from&&v[0]!=="custom"&&v[0]);return x?x[1]:(fromCode()?fromCode().toUpperCase()+" · 自定义机场":"出发城市待选")};
+const ctx=()=>({from:fromCode()||"出发地待选",fromCode:fromCode(),pax:C.pax,rooms:roomsOf(C.pax),start:C.start,d,q,
+  ci:n=>d(n), co:n=>d(n)});
+
+const ctrip=(f,t,dt)=>(/^[a-z]{3}$/.test(f||"")&&/^[a-z]{3}$/.test(t||""))?"https://flights.ctrip.com/online/list/oneway-"+f+"-"+t+"?depdate="+dt:"https://flights.ctrip.com/";
+const sky=(f,t,dt)=>(/^[a-z]{3}$/.test(f||"")&&/^[a-z]{3}$/.test(t||""))?"https://www.skyscanner.com/transport/flights/"+f+"/"+t+"/"+(dt?dt.slice(2).replace(/-/g,""):"")+"/":"https://www.skyscanner.com/";
+const bk=(name,ci,co,pax)=>"https://www.booking.com/searchresults.zh-cn.html?ss="+q(name)+"&checkin="+ci+"&checkout="+co+"&group_adults="+pax+"&no_rooms="+roomsOf(pax);
+const ag=(name,ci,co,pax)=>"https://www.agoda.com/search?text="+q(name)+"&checkIn="+ci+"&checkOut="+co+"&adults="+pax+"&rooms="+roomsOf(pax);
+const gyg=s=>"https://www.getyourguide.com/s/?q="+q(s);
+const klook=s=>"https://www.klook.com/zh-CN/search/result/?query="+q(s);
+
+/* ===== 订房渠道链接（2026-12-13 核验） ===== */
+const OTA_CITY={urc:[0,"urumqi","乌鲁木齐"],yin:[0,"yining","伊宁"],tek:[0,"tekes","特克斯"],nal:[0,"nalati","那拉提"],kas:[0,"kashgar","喀什"],tax:[0,"tashkurgan","塔什库尔干"]};
+const roomsOf=p=>Math.max(1,parseInt((typeof C!=="undefined"&&C.rooms),10)||Math.ceil((p||2)/2));
+const ctripCity=(key,ci,co,pax)=>{const v=OTA_CITY[key]||OTA_CITY.urc;return "https://hotels.ctrip.com/hotels/list?flexType=1&fixedDate=0&cityName="+q(v[2])+"&destName="+q(v[2])+"&checkin="+ci+"&checkout="+co+"&crn="+roomsOf(pax)+"&curr=CNY&locale=zh-CN";};
+const ctripDetail=(id,ci,co,pax)=>"https://hotels.ctrip.com/hotels/detail/?hotelId="+id+"&checkIn="+ci+"&checkOut="+co+"&adult="+pax+"&crn="+roomsOf(pax);
+const ctripByName=(key,name,ci,co,pax)=>{const v=OTA_CITY[key]||OTA_CITY.urc;return "https://hotels.ctrip.com/hotels/list?flexType=1&fixedDate=0&cityName="+q(v[2])+"&destName="+q(v[2])+"&searchWord="+q(name)+"&searchType=CT&checkin="+ci+"&checkout="+co+"&crn="+roomsOf(pax)+"&listFilters=29~1*29*1~"+pax+"*2&curr=CNY&locale=zh-CN&old=1&v2_mod=11&v2_version=E";};
+const lyCity=(ci,co,pax)=>"https://m.ly.com/hotel/hotellist?inDate="+ci+"&outDate="+co+"&adult="+pax;
+const qunarHome=()=>"https://hotel.qunar.com/";
+
+const L=(label,kind,url,copy)=>({label,kind,url,copy});
+const FLIGHT=(f,t,n,label)=>[
+  L(label||"携程 · "+f.toUpperCase()+" → "+t.toUpperCase(),"flight",c=>ctrip(f,t,c.d(n)),c=>f.toUpperCase()+" → "+t.toUpperCase()+"，"+c.d(n)+"，单程"),
+  L("Skyscanner 比价","flight",c=>sky(f,t,c.d(n))),
+  L("南方航空官网","info",()=>"https://www.csair.com/"),
+  L("中国国际航空官网","info",()=>"https://www.airchina.com.cn/")
+];
+const HOTEL=(name,ci,co)=>[
+  L("Booking 查这间","hotel",c=>bk(name,c.d(ci),c.d(co),c.pax),c=>name+"，入住 "+c.d(ci)+"，退房 "+c.d(co)+"，"+c.pax+" 人"),
+  L("Agoda 比价","hotel",c=>ag(name,c.d(ci),c.d(co),c.pax)),
+  L("携程酒店","hotel",()=>"https://hotels.ctrip.com/")
+];
+
+/* ============================================================
+   住宿方案：6 段 × 2 档 × 3 家 = 36 家
+   q = 安静度 1-5（区位 + 住客反馈综合，非实测分贝）
+   mid = 该档预算估算用的每间夜中位价（人民币）
+   ============================================================ */
+const STAYS=[{key:"urc",city:"乌鲁木齐 ئۈرۈمچى",en:"Urumqi, Xinjiang",days:"D1–D2 + D8",ci:1,co:3,nights:3,spans:[[1,3],[8,9]],why:"住 <b>大巴扎 / 人民电影院一带</b>：地铁1号线、夜市和博物馆都顺，D8 独库回来也住同一家不折腾。机场在城北、乌鲁木齐站分开，选房先看次日去吐鲁番北/机场的动线，别只看便宜。",tiers:[[{n:"乌鲁木齐国际大巴扎民街亚朵酒店",cn:"乌鲁木齐国际大巴扎民街亚朵酒店",zone:"大巴扎 · 民街",loc:"步行到国际大巴扎、二道桥地铁站",env:"评分 4.7 量级（携程公开页，2026-12-13 核验）；有双床房型，早餐口径下单页确认；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"老城夜里有市声，选高层背街",exp:"位置与品牌稳定，经济档首推",fit:"落地和独库回来都住同一家的人",price:"¥320–560",mid:430,risk:"旺季涨价明显，免费取消档先订；双床备注确认；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.yaduo.com/"},{n:"红宝石雅致酒店（大巴扎二道桥地铁站店）",cn:"红宝石雅致酒店（大巴扎二道桥地铁站店）",zone:"二道桥地铁站",loc:"近南门二道桥，地铁去机场/博物馆顺",env:"评分 9.1/10（Trip.com 约6,897条）；双床房以订单页为准；下单要点：双床选两张单人床房型并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（当地时间）。",q:4,qn:"临街房有车声",exp:"评分高、价格友好",fit:"预算优先又要位置的人",price:"¥260–460",mid:350,risk:"房型命名多，认准双床两张单人床；未核实到可直订官网时不编链接，平台下单后电话确认双床、含早、停车与取消。",site:""},{n:"亚朵酒店（乌鲁木齐人民电影院店）",cn:"亚朵酒店（乌鲁木齐人民电影院店）",zone:"人民电影院 · 天山区",loc:"去大巴扎、博物馆打车都近",env:"评分 4.7 量级；甄选/雅致双床房，早餐明确；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"市中心但室内评价偏安静",exp:"早餐和服务稳定",fit:"对卫生敏感的人",price:"¥300–520",mid:400,risk:"停车位旺季紧张，自驾先问；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.yaduo.com/"}],[{n:"乌鲁木齐康莱德酒店",cn:"乌鲁木齐康莱德酒店",zone:"友好路商圈",loc:"市中心高层，餐饮商场齐全",env:"希尔顿官网参考 ¥964 起/晚（淡季口径）；双床房型官网确认；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:5,qn:"高层安静",exp:"舒适档硬件天花板",fit:"预算充足、要睡好的人",price:"¥800–1,400",mid:1050,risk:"旺季价格上浮，官网会员价比一比；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.hilton.com.cn/"},{n:"乌鲁木齐站希尔顿花园酒店",cn:"乌鲁木齐站希尔顿花园酒店",zone:"乌鲁木齐站",loc:"高铁站旁，D2 吐鲁番动车最顺",env:"官网参考 ¥346 起/晚；花园高级双床房，有免费取消房型；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"站区周边夜里安静但逛街弱",exp:"赶早班动车首选",fit:"行程以铁路衔接为主的人",price:"¥420–720",mid:550,risk:"离大巴扎远，晚餐选择少；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.hilton.com.cn/"},{n:"乌鲁木齐富力万达文华酒店",cn:"乌鲁木齐富力万达文华酒店",zone:"经开区 · 万达",loc:"商场旁，房间面积大",env:"评分 4.7 量级；双床房含早档下单确认；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"新区安静，临街选高层",exp:"房间大、早餐丰富",fit:"家庭/行李多的人",price:"¥520–900",mid:680,risk:"去老城打车时间预留；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.wandahotels.com/"}]]},{key:"yin",city:"伊宁 غۇلجا",en:"Yining, Ili",days:"D3–D4",ci:3,co:5,nights:2,spans:[[3,5]],why:"住 <b>六星街周边</b>：晚上吃逛步行圈，D4 去赛里木湖走高速也顺。伊宁是伊犁枢纽，住这里比住景区门口便宜且选择多，赛湖当日往返约2–2.5小时单程，要早出发。",tiers:[[{n:"如家酒店（伊宁六星街飞机场店）",cn:"如家酒店（伊宁六星街飞机场店）",zone:"六星街 · 师范大学",loc:"近六星街，免费接送机口径",env:"评分 4.8（携程1,677条）；早餐到11点，洗衣房；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"街区夜里相对安静",exp:"经济档评分最高",fit:"早出晚归的人",price:"¥240–430",mid:330,risk:"双床房数量有限，提前订；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.bthhotels.com/"},{n:"亿达观澜酒店（伊宁开发区火车站店）",cn:"亿达观澜酒店（伊宁开发区火车站店）",zone:"伊宁站",loc:"近火车站，免费送站",env:"评分 4.8（2,532条）；早餐种类丰富；下单要点：双床选两张单人床房型并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（当地时间）。",q:4,qn:"站区安静",exp:"火车到伊宁最省力",fit:"坐动车来伊犁的人",price:"¥260–450",mid:340,risk:"去六星街要打车；未核实到可直订官网时不编链接，平台下单后电话确认双床、含早、停车与取消。",site:""},{n:"伊宁欢住酒店（六星街景区店）",cn:"伊宁欢住酒店（六星街景区店）",zone:"六星街景区",loc:"步行进六星街",env:"评分 4.4 量级；双床房下单确认；下单要点：双床选两张单人床房型并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（当地时间）。",q:3,qn:"景区周边夜里有人声，选内侧房",exp:"位置最贴六星街",fit:"晚上逛吃优先的人",price:"¥220–400",mid:300,risk:"评分弱于前两家，看近3个月点评；未核实到可直订官网时不编链接，平台下单后电话确认双床、含早、停车与取消。",site:""}],[{n:"伊宁广仁郡亚朵酒店",cn:"伊宁广仁郡亚朵酒店",zone:"六星街 · 机场方向",loc:"距六星街约1.5公里，免费接送机",env:"评分 4.8（2,416条）；早餐到11点；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:5,qn:"新酒店隔音评价好",exp:"舒适档首推",fit:"对睡眠质量要求高的人",price:"¥420–720",mid:550,risk:"旺季亚朵涨价快，先订免费取消；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.yaduo.com/"},{n:"伊宁市上海城解放西路亚朵酒店",cn:"伊宁市上海城解放西路亚朵酒店",zone:"解放西路 · 六星街",loc:"零距离六星街口径",env:"评分 4.7（2,335条）；免费专车送机，早餐到11点；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"临街选高层背街",exp:"逛六星街最方便",fit:"晚上要逛街吃饭的人",price:"¥400–680",mid:520,risk:"停车先问前台；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.yaduo.com/"},{n:"伊宁希尔顿欢朋酒店",cn:"伊宁希尔顿欢朋酒店",zone:"六星街 · 机场",loc:"距六星街约1.5公里",env:"评分 4.7（1,627条）；自助早餐，健身房；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"品牌隔音稳定",exp:"早餐和服务稳",fit:"带老人孩子的人",price:"¥450–760",mid:580,risk:"双床房型名称核对；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.hilton.com.cn/"}]]},{key:"tek",city:"特克斯 تېكەس",en:"Tekes, Ili",days:"D5",ci:5,co:6,nights:1,spans:[[5,6]],why:"只住1晚，住 <b>太极坛周边</b>：八卦城没有红绿灯，晚上步行看夜景、吃烤肉，第二天去那拉提不绕路。喀拉峻游客中心在城外，住城里餐饮选择多得多。",tiers:[[{n:"全季酒店（特克斯八卦城太极坛店）",cn:"全季酒店（特克斯八卦城太极坛店）",zone:"太极坛 · 博斯坦街",loc:"距太极坛约240米，离街约780米",env:"评分 4.7（1,012条），卫生4.7；自助早餐，洗衣房；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"市中心但室内安静评价多",exp:"经济档首推，标准化",fit:"自驾/包车中转的人",price:"¥280–500",mid:380,risk:"旺季满房快，免费取消先锁；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.hworld.com/"},{n:"全季酒店（特克斯八卦城九宫商业广场店）",cn:"全季酒店（特克斯八卦城九宫商业广场店）",zone:"九宫商业广场",loc:"近八卦城，去喀拉峻顺",env:"评分 4.8（881条），卫生4.8；早餐丰富；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"安静舒适提及多",exp:"卫生分最高",fit:"对干净敏感的人",price:"¥300–520",mid:400,risk:"位置略偏，晚餐打车；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.hworld.com/"},{n:"特克斯清馨舍民宿（八卦城中心太极坛店）",cn:"特克斯清馨舍民宿（八卦城中心太极坛店）",zone:"太极坛中心",loc:"院落式民宿，步行逛城",env:"评分 4.9（127条）；房间宽敞整洁；民宿下单要点：双床必须是两张单人床并电话确认，早餐是含在房价还是另付、几点开餐要问清；取消政策比连锁严，免费取消截止写进备忘录。",q:5,qn:"院落安静",exp:"民宿氛围好",fit:"喜欢小院子的人",price:"¥260–480",mid:360,risk:"民宿取消政策看清，双床电话确认；民宿房量少、取消严，旺季先锁可退房再比价；无核实官网时只走平台并保留订单截图。",site:""}],[{n:"颐爻酒店（特克斯八卦城太极坛店）",cn:"颐爻酒店（特克斯八卦城太极坛店）",zone:"太极坛 · 二环",loc:"距太极坛数步，53㎡以上客房",env:"评分 4.8（1,722条）；优享双床房，免费取消含餐口径；下单要点：双床选两张单人床房型并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（当地时间）。",q:5,qn:"静谧空间房型",exp:"舒适档首推，房间大",fit:"预算充足要睡好的人",price:"¥520–900",mid:680,risk:"旺季价格跳涨；未核实到可直订官网时不编链接，平台下单后电话确认双床、含早、停车与取消。",site:""},{n:"特克斯亨通国际酒店",cn:"特克斯亨通国际酒店",zone:"太极坛旁",loc:"市中心，室内恒温泳池",env:"评分 4.8（1,139条）；双床房下单确认；下单要点：双床选两张单人床房型并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（当地时间）。",q:4,qn:"大酒店隔音稳",exp:"设施最全",fit:"带孩子要泳池的人",price:"¥480–820",mid:620,risk:"泳池开放时间确认；未核实到可直订官网时不编链接，平台下单后电话确认双床、含早、停车与取消。",site:""},{n:"富椿山居·设计师民宿（特克斯八卦公园店）",cn:"富椿山居·设计师民宿（特克斯八卦公园店）",zone:"八卦公园",loc:"新中式院落，花园景",env:"评分 4.9（247条）；家庭房/双床确认；民宿下单要点：双床必须是两张单人床并电话确认，早餐是含在房价还是另付、几点开餐要问清；取消政策比连锁严，免费取消截止写进备忘录。",q:5,qn:"花园安静",exp:"设计感最强",fit:"摄影和慢住的人",price:"¥450–800",mid:600,risk:"房量少，早订；民宿房量少、取消严，旺季先锁可退房再比价；无核实官网时只走平台并保留订单截图。",site:""}]]},{key:"nal",city:"那拉提",en:"Nalati, Ili",days:"D6–D7",ci:6,co:8,nights:2,spans:[[6,8]],why:"住 <b>那拉提镇</b> 还是景区内：镇上餐饮多、价格低，第二天进景区要排区间车；景区内金陵山庄省排队但贵且吃饭选择少。D7 整天草原、D8 一早走独库，镇上更灵活。",tiers:[[{n:"那拉提御途酒店（那拉提旅游风景区店）",cn:"那拉提御途酒店（那拉提旅游风景区店）",zone:"那拉提镇 · 那拉提街",loc:"近218国道，餐馆扎堆",env:"评分 4.8（454条）；两张床间距合适，全屋智能，洗衣机；下单要点：双床选两张单人床房型并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（当地时间）。",q:4,qn:"镇中心夜里有人声，选内侧",exp:"经济档首推，新且干净",fit:"连住2晚要洗衣服的人",price:"¥320–620",mid:450,risk:"旺季镇上堵车，停车先问；未核实到可直订官网时不编链接，平台下单后电话确认双床、含早、停车与取消。",site:""},{n:"古轮酒店（那拉提景区店）",cn:"古轮酒店（那拉提景区店）",zone:"那拉提镇核心",loc:"客运站步行约15分钟",env:"轻奢豪华双床房39㎡、两张1.5米床（酒店简介口径）；下单要点：双床选两张单人床房型并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（当地时间）。",q:4,qn:"镇核心，选高层",exp:"双床面积最大",fit:"同行伙伴互不干扰",price:"¥350–650",mid:480,risk:"评分以平台当日为准；未核实到可直订官网时不编链接，平台下单后电话确认双床、含早、停车与取消。",site:""},{n:"那拉提胡白·又见阿纳苏民宿（那拉提景区店）",cn:"那拉提胡白·又见阿纳苏民宿（那拉提景区店）",zone:"游客服务中心旁",loc:"近景区入口和滑雪度假区",env:"评分 4.9（377条）；民宿下单要点：双床必须是两张单人床并电话确认，早餐是含在房价还是另付、几点开餐要问清；取消政策比连锁严，免费取消截止写进备忘录。",q:4,qn:"民宿院落相对安静",exp:"口碑分最高",fit:"喜欢民宿的人",price:"¥300–580",mid:420,risk:"民宿早餐和取消看清；民宿房量少、取消严，旺季先锁可退房再比价；无核实官网时只走平台并保留订单截图。",site:""}],[{n:"那拉提金陵山庄",cn:"那拉提金陵山庄",zone:"那拉提景区内",loc:"景区内，省区间车排队",env:"卫生4.7口径；豪华/别院/云屿双床房，早餐提及多；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:5,qn:"景区内夜里最安静",exp:"舒适档首推，住进草原",fit:"想看草原日出日落的人",price:"¥700–1,500",mid:1000,risk:"价格口径差异极大，按日期复查；自驾票另抢；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"http://www.jinlinghotel.com/"},{n:"那拉提拈花湾哈茵赛度假酒店",cn:"那拉提拈花湾哈茵赛度假酒店",zone:"那拉提 · 哈茵赛",loc:"近景区，民俗风情度假村",env:"评分 4.7（2,412条）；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"度假村内安静",exp:"体量大、房量稳",fit:"旺季怕没房的人",price:"¥600–1,200",mid:850,risk:"房型分散，确认楼栋位置；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.nianhuawanwenlv.com/"},{n:"那拉提绿发英迪格酒店",cn:"那拉提绿发英迪格酒店",zone:"那拉提镇 · 东街",loc:"精品房2张双人床50㎡口径",env:"国际品牌，草原景观露台房型；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:5,qn:"镇边安静",exp:"品牌与景观兼得",fit:"预算充足的人",price:"¥900–1,800",mid:1250,risk:"别墅房型价格高，看清房型名；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.ihg.com.cn/"}]]},{key:"kas",city:"喀什 قەشقەر",en:"Kashgar, Xinjiang",days:"D9–D10 + D12",ci:9,co:11,nights:3,spans:[[9,11],[12,13]],why:"住 <b>喀什古城步行圈</b>：晚上逛古城、吃夜市不用打车，D11 一早去帕米尔也顺。古城内民宿氛围好但拖行李走石板路累，第一次来住古城边品牌酒店更稳。",tiers:[[{n:"柏曼国际酒店（喀什古城景区店）",cn:"柏曼国际酒店（喀什古城景区店）",zone:"古城旁 · 人民西路",loc:"古城旁边，市中心",env:"评分 4.7（4,701条）；免费停车，洗衣房；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"市中心选高层背街",exp:"经济档首推，位置稳",fit:"第一次来喀什的人",price:"¥300–560",mid:410,risk:"旺季古城周边堵车；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"http://www.dossenjm.com/"},{n:"麗枫酒店（喀什火炬大厦小亚郎湿地公园店）",cn:"麗枫酒店（喀什火炬大厦小亚郎湿地公园店）",zone:"小亚郎湿地公园",loc:"停车方便，周边吃的很多",env:"评分 4.5（2,530条）；早餐到11点；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"公园边相对安静",exp:"自驾停车友好",fit:"自驾/包车的人",price:"¥260–480",mid:350,risk:"去古城要打车；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.jinjianghotels.com.cn/"},{n:"喀什古城景区逸扉酒店",cn:"喀什古城景区逸扉酒店",zone:"古城东区",loc:"古城地标位置，设计感强",env:"评分 4.7（2,603条）；咖啡机、洗衣房；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"古城边夜里有人声",exp:"氛围和位置兼得",fit:"喜欢设计酒店的人",price:"¥380–700",mid:520,risk:"热门房型涨价快；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.hyatt.com/"}],[{n:"喀什希尔顿欢朋酒店",cn:"喀什希尔顿欢朋酒店",zone:"万达广场 · 近古城",loc:"免费接送机，早餐到11点",env:"评分 4.9（5,133条），卫生4.9口径；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:5,qn:"品牌隔音稳",exp:"舒适档首推",fit:"对卫生和早餐要求高的人",price:"¥520–900",mid:680,risk:"距古城打车约20分钟口径，核对；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.hilton.com.cn/"},{n:"喀什深业丽笙酒店",cn:"喀什深业丽笙酒店",zone:"喀什万达",loc:"泳池，早餐到11点",env:"评分 4.8（1,685条）；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:5,qn:"大酒店安静",exp:"设施最全",fit:"带孩子要泳池的人",price:"¥550–950",mid:720,risk:"双床房型确认；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.radissonhotelgroup.com/"},{n:"喀什古城步行街亚朵酒店",cn:"喀什古城步行街亚朵酒店",zone:"古城步行街",loc:"距古城约160米口径",env:"行政双床房2张单人床，早餐含清真口径；连锁下单要点：官网/会员价与平台价同条件比（双床房型、含早人数、免费取消截止三项对齐），备注高楼层背街安静房，入住前再确认双床保证。",q:4,qn:"古城边选内侧房",exp:"步行进古城最方便",fit:"晚上逛古城的人",price:"¥480–850",mid:640,risk:"旺季价格高，先订免费取消；品牌官网可核房型与取消政策，但具体门店双床库存以订单页为准，不要只看品牌宣传图。",site:"https://www.yaduo.com/"}]]},{key:"tax",city:"塔什库尔干 تاشقۇرغان",en:"Tashkurgan, Pamir",days:"D11",ci:11,co:12,nights:1,spans:[[11,12]],why:"塔县海拔约3,100米，选房第一标准是 <b>供氧 + 安静 + 能睡好</b>，不是景观。只住1晚，第二天还要翻山回喀什，房间暖和、热水足、早餐热乎比什么都重要。",tiers:[[{n:"石头城宾馆",cn:"石头城宾馆",zone:"红其拉甫路128号",loc:"县城中心，吃饭购物方便",env:"评分 4.3（40条），卫生4.4；供氧设施，全屋地暖，自助早餐；高原房型下单要点：选双床+供氧房并备注低楼层，含早与否看所选房价、早餐时段要赶石头城清晨场先问清；取消优先免费取消档，记下截止时间。",q:4,qn:"周边安静，绿化好",exp:"经济档老牌稳妥",fit:"高原求稳的人",price:"¥260–520",mid:370,risk:"设施偏老，确认供氧房型；官网说明：塔县本地酒店多无可直订官网，帕米尔景区官网为官方推荐页而非直订站；下单后电话确认供氧、双床与热水。",site:"http://www.pmrjq.com/sys-nd/15.html"},{n:"塔什库尔干迎宾馆",cn:"塔什库尔干迎宾馆",zone:"县城北侧 · 原中学",loc:"距石头城约600米，大院子",env:"评分 4.6（360条），卫生4.6；制氧设备，早餐丰富；高原房型下单要点：选双床+供氧房并备注低楼层，含早与否看所选房价、早餐时段要赶石头城清晨场先问清；取消优先免费取消档，记下截止时间。",q:5,qn:"园林大院非常安静",exp:"安静和供氧兼得",fit:"浅眠/高反敏感的人",price:"¥320–620",mid:450,risk:"无空调，夜里冷多要被子；核对房型等级；官网说明：塔县本地酒店多无可直订官网，帕米尔景区官网为官方推荐页而非直订站；下单后电话确认供氧、双床与热水。",site:"http://www.pmrjq.com/sys-nr/?g=4&mid=31"},{n:"石头城宾馆（人社局店）",cn:"石头城宾馆（人社局店）",zone:"中巴友谊路45号",loc:"高原花园氧吧，近博物馆",env:"清真早餐，全屋地暖，免费停车；高原房型下单要点：选双床+供氧房并备注低楼层，含早与否看所选房价、早餐时段要赶石头城清晨场先问清；取消优先免费取消档，记下截止时间。",q:4,qn:"花园安静",exp:"新装修民宿感",fit:"喜欢小而精的人",price:"¥300–580",mid:420,risk:"与石头城宾馆同名易混，核对地址；官网说明：塔县本地酒店多无可直订官网，帕米尔景区官网为官方推荐页而非直订站；下单后电话确认供氧、双床与热水。",site:"http://www.pmrjq.com/sys-nd/15.html"}],[{n:"东寻文化酒店（塔县帕米尔旅游区石头城店）",cn:"东寻文化酒店（塔县帕米尔旅游区石头城店）",zone:"红其拉甫路 · 石头城",loc:"距石头城约710米，奇石广场350米",env:"评分 4.8（2,418条）；供氧，2024年开业135间；高原房型下单要点：选双床+供氧房并备注低楼层，含早与否看所选房价、早餐时段要赶石头城清晨场先问清；取消优先免费取消档，记下截止时间。",q:5,qn:"新酒店隔音好",exp:"舒适档首推",fit:"预算充足要睡好的人",price:"¥550–1,000",mid:740,risk:"旺季满房，提前订；官网说明：塔县本地酒店多无可直订官网，帕米尔景区官网为官方推荐页而非直订站；下单后电话确认供氧、双床与热水。",site:""},{n:"塔什库尔干迎宾馆（有氧房）",cn:"塔什库尔干迎宾馆（有氧房）",zone:"县城北侧",loc:"大院山景，餐厅口碑好",env:"有氧房型制氧设备，卫生4.6；高原房型下单要点：选双床+供氧房并备注低楼层，含早与否看所选房价、早餐时段要赶石头城清晨场先问清；取消优先免费取消档，记下截止时间。",q:5,qn:"大院安静，山景",exp:"高原适应优先",fit:"带老人的人",price:"¥450–800",mid:600,risk:"下单备注有氧房+低楼层；官网说明：塔县本地酒店多无可直订官网，帕米尔景区官网为官方推荐页而非直订站；下单后电话确认供氧、双床与热水。",site:"http://www.pmrjq.com/sys-nr/?g=4&mid=31"},{n:"东寻文化酒店（景观房）",cn:"东寻文化酒店（景观房）",zone:"石头城旅游区",loc:"日照金山景观口径",env:"民族服饰体验，纳吉文化餐厅；高原房型下单要点：选双床+供氧房并备注低楼层，含早与否看所选房价、早餐时段要赶石头城清晨场先问清；取消优先免费取消档，记下截止时间。",q:5,qn:"景观房选高层",exp:"看雪山日出",fit:"摄影的人",price:"¥650–1,200",mid:880,risk:"景观受天气影响，别为景观牺牲供氧；官网说明：塔县本地酒店多无可直订官网，帕米尔景区官网为官方推荐页而非直订站；下单后电话确认供氧、双床与热水。",site:""}]]}];
+const STAY_LABELS=["","经济档","舒适档"];
+const stayOf=(k,t)=>{const s=STAYS.find(x=>x.key===k);return s?s.tiers[t-1]:[]};
+const spanLabel=(ci,co)=>ci===co-1?("D"+ci):("D"+ci+"–D"+(co-1));
+const staySpans=s=>s.spans||[[s.ci,s.co]];
+const stayAvg=(k,t)=>Math.round(stayOf(k,t).reduce((a,h)=>a+h.mid,0)/stayOf(k,t).length);
+const stayRoomTotal=t=>STAYS.reduce((a,s)=>a+stayAvg(s.key,t)*s.nights,0);
+const roomsNeeded=()=>roomsOf(C.pax);
+const hotelPerCap=t=>Math.round(stayRoomTotal(t)*roomsNeeded()/C.pax);
+const mapsUrl=(n,city)=>"https://www.google.com/maps/search/?api=1&query="+q(n+" "+city);
+const STAY_SOURCES=[["平台评价","携程/Trip.com公开页（2026-12-13）","评分与房型来自公开页，价格为参考区间，暑期旺季更高，订前带日期复核。","https://hotels.ctrip.com/"],["官方","新疆文旅厅","景区预约和政策官方入口。","https://wlt.xinjiang.gov.cn/"],["官方","移民局12367","电子边防证申请。","https://www.nia.gov.cn/"],["平台","美团/飞猪比价","同口径比含税总价、双床、早餐、取消截止。","https://www.meituan.com/"],["酒店官网","希尔顿/亚朵/华住官网","会员价和免费取消房型以官网为准。","https://www.hilton.com.cn/"],["当地一手","特克斯县人民政府","喀拉峻开放信息。","http://www.zgtks.gov.cn/"],["当地一手","高昌区人民政府","吐鲁番景区票价名录。","http://gcq.tlf.gov.cn/"],["交通","12306","动车票预订。","https://www.12306.cn/"],["天气","中国天气网","新疆天气预报。","https://www.weather.com.cn/"],["地图","高德地图","距离和导航核验。","https://www.amap.com/"],["核验口径","双床/安静/清洁筛查","按双床可订、清洁口碑、夜里安静、位置对应行程筛选；安静度为区位+住客反馈综合。","https://www.trip.com/"],["复查方法","下单前电话确认","双床保证、高楼层远离电梯、停车接送、早餐时段。","https://www.ctrip.com/"]];
+const stayQuick=(k,ci,co)=>c=>{
+  const s=STAYS.find(x=>x.key===k),arr=stayOf(k,C.tier);
+  const a=ci||s.ci,b=co||s.co,lab=spanLabel(a,b);
+  const out=arr.map(h=>L("订 "+lab+" · "+h.cn,"hotel",cc=>bk(h.n,cc.d(a),cc.d(b),cc.pax),cc=>h.n+"，入住 "+(cc.d(a)||"待选")+"，退房 "+(cc.d(b)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
+  out.push(L("携程 · "+s.city+"房源 "+lab,"hotel",cc=>ctripCity(k,cc.d(a),cc.d(b),cc.pax),cc=>s.city+"，入住 "+(cc.d(a)||"待选")+"，退房 "+(cc.d(b)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床+含早+免费取消筛选"));
+  out.push(L("Agoda 比价首推 "+lab,"hotel",cc=>ag(arr[0].n,cc.d(a),cc.d(b),cc.pax),cc=>arr[0].n+"，"+cc.pax+" 人 / "+cc.rooms+" 间"));
+  out.push(L("地图看这一带","info",()=>mapsUrl(arr[0].n,s.en),cc=>s.city+" 住宿片区导航"));
+  return out;
+};
+
+/* ============================================================
+   行程数据
+   ============================================================ */
+/* Xinjiang data — 2026-12-13 */
+const ROUTE=[["D1–D2","乌鲁木齐",1],["D2","吐鲁番",2],["D3–D4","伊宁",3],["D4","赛里木湖",4],["D5","特克斯",5],["D6–D7","那拉提",6],["D8","独库公路",8],["D9–D10","喀什",9],["D11","塔什库尔干",11],["D12","喀什",12],["D13","返程",13]];
+const W=(city,label)=>c=>c.start?(label+" "+monthTemp(city,c.start)):"选日期后显示天气";
+const hotelDyn=(key)=>c=>"当前档位 · "+STAY_LABELS[C.tier]+"："+stayOf(key,C.tier).map(h=>h.cn+"（安静 "+h.q+"★）").join(" / ")+"。点「订」直达带入住日期与人数的查询页；想换档用顶部下拉框，两档能混搭。";
+const DAYS=[{n:1,city:"乌鲁木齐 ئۈرۈمچى",tag:"抵达 · 大巴扎夜市",title:"抵达乌鲁木齐，住大巴扎一带，第一天不赶景点",desc:"夏季主线从乌鲁木齐进、喀什出：先在首府住稳2晚，把博物馆和吐鲁番放在前面，后面伊犁草原、独库公路、帕米尔一路向西向南，不走回头路。落地时间以你订的航班为准，新疆作息比内地晚约2小时，晚饭别按内地饭点硬等。",w:W("urc","乌鲁木齐"),advice:"第一天只做三件事：进城入住、大巴扎散步、吃一顿正经新疆饭。博物馆如果落地早且约到票就今天看，约不到放D2清晨或回程D8，别在落地日排天山天池。",items:[{t:"出发前",name:"机票 · 去程乌鲁木齐 / 回程喀什",badge:"必订",badgeC:"b-must",desc:"开口票：去程所在地 → 乌鲁木齐天山机场（URC），回程喀什（KHG）→ 所在地，免去最后再折回乌鲁木齐。中间伊宁、喀什段靠动车、包车和一段内陆航班衔接。订票看清机场：乌鲁木齐新机场离市区约20公里，喀什机场离古城约20分钟车程。为什么这样买：北疆伊犁与南疆喀什相距上千公里，开口票省掉一整天折返和一晚住宿。比价时把行李额、改签费和到达时段一起算，晚到乌鲁木齐的便宜票会吃掉博物馆和大巴扎的第一晚，未必划算。",cost:"参考 ¥1,600–3,200 / 人往返（淡季）；暑期7–8月可翻倍，2026-12-13核验口径，以实际下单为准",tip:"先在顶部把出发城市改成你现在的城市或手填IATA，全部链接跟着重算。暑期票提前4–8周订，改签规则在航司官网通常比OTA清楚。",tipC:"gold",links:c=>[L("携程 · 所在地 → 乌鲁木齐","flight",c=>ctrip(c.from,'urc',c.d(1)),c=>c.from.toUpperCase()+' → URC，'+c.d(1)+'，单程'),L("携程 · 喀什 → 所在地","flight",c=>ctrip('khg',c.from,c.d(13)),c=>'KHG → '+c.from.toUpperCase()+'，'+c.d(13)+'，单程'),L("南方航空官网","info",c=>"https://www.csair.com/"),L("12306 火车票","info",c=>"https://www.12306.cn/")],copy:c=>'开口票：去程 '+c.from.toUpperCase()+' → URC '+c.d(1)+'；回程 KHG → '+c.from.toUpperCase()+' '+c.d(13)+'。'},{t:"出发前",name:"证件与边防证 · 帕米尔段必办",badge:"必办",badgeC:"b-must",desc:"喀什古城不用边防证，但去塔什库尔干、白沙湖、喀拉库勒湖、慕士塔格必须有《边境管理区通行证》。2026年4月15日起启用电子证：年满16周岁内地居民可在移民局12367 APP/小程序免费申请，官方时限3个工作日内决定，目的地填喀什地区塔什库尔干方向；港澳台和境外人员走线下窗口。身份证随身带，南疆检查站多。怎么办：出发前在 12367 里把同行人逐个申请、逐个截图，目的地与有效期覆盖 D11–D12；未成年或证件类型特殊的人提前问清线下窗口。坑在于只办领队一人、或目的地只写喀什市，到了盖孜检查站才发现进不了塔县方向。",cost:"免费；提前3个工作日以上申请，出发前办好最省心",tip:"目的地填错会被盖孜检查站拦下，填塔什库尔干县方向并截图保存。不要找人代办收费，官方免费。",tipC:"warn",links:c=>[L("移民局12367","info",c=>"https://www.nia.gov.cn/"),L("新疆文旅厅","info",c=>"https://wlt.xinjiang.gov.cn/")]},{t:"出发前",name:"保险 / 通讯 / 衣物准备",badge:"必办",badgeC:"b-must",desc:"国内旅行保险选含高原、延误和医疗的；帕米尔海拔3,100–3,600米，有心肺问题先咨询医生。衣物按一天四季准备：草原和赛湖傍晚10°C以下，吐鲁番正午40°C+，防晒、墨镜、保暖层、雨衣都要带。现金备少量，山区信号弱时移动支付会卡。为什么要认真准备：这条线同一周能经历吐鲁番酷热、赛湖大风、草原阵雨和帕米尔高原夜寒，衣物按层穿脱而不是按城市打包。通讯上提前下载离线地图和酒店地址截图，山区与检查站附近信号不稳时能直接给司机看。",cost:"保险 ¥80–200 / 人；现金人均 ¥500–1,000 备用",tip:"新疆安检和检查站频繁，身份证放随身小包，不要塞行李箱。无人机先查禁飞区，景区和边境地区限制多。",tipC:"gold"},{t:"抵达",name:"机场进城 · 地铁或打车",badge:"必办",badgeC:"b-must",desc:"乌鲁木齐天山机场有地铁和机场巴士进城，打车到大巴扎一带约40–60分钟看路况。落地先确认酒店地址和次日吐鲁番动车时间，别在机场临时改计划。怎么选：行李少、住大巴扎一带优先地铁，准时且不怕晚高峰；四人同行或深夜到达直接打车分摊更省力。坑是把乌鲁木齐站和机场混为一谈，次日动车从哪个站出发，今晚就写进备忘录并设好闹钟。",loc:{l:"乌鲁木齐天山国际机场",q:"Urumqi Tianshan International Airport"},cost:"地铁/巴士十几元；打车约 ¥60–100",tip:"机场出来先买水和干粮，新疆第一顿饭通常比内地晚，19:00–21:00才是正经晚饭时间。",tipC:"gold"},{t:"17:30",name:"新疆维吾尔自治区博物馆（约到票时）",badge:"需预约",badgeC:"b-must",desc:"免费但必须实名分时预约，提前1–7天在官方微信预约，周一闭馆，10:00–18:30开放、18:00停止入馆（2026-12-13核验）。看五星出东方利中国护膊、楼兰美女干尸和丝路文物，至少留2小时。落地太晚就挪到D8回乌鲁木齐那天。为什么值得：它用两小时把后面十几天要看的丝路、草原与南疆文物先串成一条线，到了交河、喀什古城会看得懂很多。怎么逛：先看镇馆之宝和干尸展厅，再按体力补民族服饰厅；约不到票不要买代约，挪到 D8 或直接放弃。",loc:{l:"新疆维吾尔自治区博物馆",q:"Xinjiang Museum Urumqi"},cost:"免费；讲解器/人工讲解另计",tip:"只认官方微信预约，未授权第三方代约；预约信息、证件、本人三者一致，迟到不能进。",tipC:"warn",links:c=>[L("新疆博物馆官网","info",c=>"https://www.xjmuseum.com.cn/")]},{t:"20:00",name:"国际大巴扎 · 夜市晚餐",badge:"免费",badgeC:"b-rec",desc:"街区免费全天开放，傍晚到夜间氛围最佳：烤包子、羊肉串、手抓饭、酸奶粽子、石榴汁。观光塔和歌舞晚宴另收费，第一次来先逛街区吃东西，塔上看全景可去可不去。地铁1号线二道桥站可达。为什么放在第一晚：它不考验体力，却能最快把作息切到新疆时间，烤包子、手抓饭和酸奶一顿吃全。怎么逛：先绕街区一圈看价格再坐下，观光塔和歌舞宴是可选消费；买干果留到喀什或回程前，免得拖着走十天。",loc:{l:"国际大巴扎",q:"International Grand Bazaar Urumqi"},cost:"小吃人均 ¥60–120；观光塔另收费以现场公示为准",tip:"大巴扎买干果和纪念品先比价三家，称重看清公斤还是市斤；贵重玉石不要在旅游区冲动下单。",tipC:"gold",dyn:hotelDyn("urc")}],opts:[{name:"新疆博物馆挪到D8",stars:4,when:"D1落地晚或周一闭馆",why:"D8独库回乌鲁木齐后下午看馆，D1只逛大巴扎，前提是 D8 独库不延误且赶得上 18:00 停止入馆；赶不上就果断放弃，不要为免费博物馆压缩独库安全边际。",cost:"免费，2小时",risk:"D8车程长，博物馆可能赶不上18:00停止入馆",loc:{l:"新疆维吾尔自治区博物馆",q:"Xinjiang Museum Urumqi"}},{name:"红山公园看日落",stars:3,when:"落地早、天气通透",why:"乌鲁木齐地标山顶看城市和博格达峰远景，适合落地早、天气通透时活动腿脚；爬山消耗体力，落地晚或次日早动车就跳过，夜市晚餐更重要。",cost:"门票免费量级，1小时",risk:"爬山体力消耗，落地日别硬撑",loc:{l:"红山公园",q:"Hongshan Park Urumqi"}}]},{n:2,city:"吐鲁番 تۇرپان",tag:"动车一日 · 火焰山坎儿井交河",title:"吐鲁番一日：清晨交河，午间躲进坎儿井，傍晚火焰山",desc:"乌鲁木齐到吐鲁番北动车约1小时，当日往返不住吐鲁番，省一次换酒店。夏季吐鲁番极热，顺序是关键：交河故城放清晨，坎儿井地下段躲正午，火焰山放傍晚。葡萄沟葡萄季（7–8月）可替换火焰山。",w:W("tur","吐鲁番"),advice:"这一天成败在避暑：12:00–16:00不要在露天暴晒。包车或拼车把三个点串起来，动车站接驳提前约好，末班动车前1小时回到吐鲁番北站。",items:[{t:"08:30",name:"乌鲁木齐 → 吐鲁番北动车",badge:"必订",badgeC:"b-must",desc:"动车约1小时–1小时10分，吐鲁番北站距市区和景区还要接驳。提前在12306订往返，选早去晚回；包车司机在站外等，行程顺序按清晨交河排。为什么坐动车：自驾去吐鲁番要翻达坂且停车接驳更麻烦，动车把最热的一段路变成空调车厢。怎么订：往返一起订、选早去晚回，吐鲁番北站接驳车提前一天确认车牌；坑是订到吐鲁番站，离景区动线完全不同。",loc:{l:"吐鲁番北站",q:"Turpan North Railway Station"},cost:"动车二等座约 ¥50 量级；包车一日约 ¥400–700/车",tip:"吐鲁番北不是吐鲁番站，看清车票站名；接驳车提前确认车牌和电话。",tipC:"warn",links:c=>[L("12306 火车票","info",c=>"https://www.12306.cn/")]},{t:"10:00",name:"交河故城 · 清晨进城",badge:"建议",badgeC:"b-rec",desc:"两千多年历史的生土古城，完整保留唐代城市格局，清晨光线和温度都最好。门票约70元+区间车25元，09:30–19:30量级（2026-12-13核验）。无遮阴，帽子、水、防晒缺一不可，逛1.5–2小时。为什么清晨来：生土城墙在低角度光线下层次最清楚，温度也还没爬到让人只想逃。怎么逛：沿主街走到佛塔区再原路返回即可，不必钻每条巷子；带足水和遮阳，遗址里没有补给点，拍照不要攀爬土墙。",loc:{l:"交河故城",q:"Jiaohe Ancient City Turpan"},cost:"约 ¥95 / 人含区间车",tip:"正午的交河地表温度极高，宁可早起也不要中午去；遗址脆弱，不要攀爬土墙。",tipC:"warn"},{t:"13:00",name:"坎儿井 · 躲正午的地下水利工程",badge:"当地生活",badgeC:"b-rec",desc:"坎儿井是吐鲁番人的地下长城，地下暗渠段阴凉，正好躲正午。民俗园/乐园门票约40元，开放时间口径不一以当日公示为准。看懂竖井、暗渠、明渠和涝坝，比拍照打卡有意思。为什么中午排它：坎儿井的价值一半在工程智慧，一半在地下暗渠的阴凉，正好把吐鲁番最毒的两小时躲过去。怎么看：先在地面看竖井排列，再下暗渠理解水从雪山到绿洲的路径；两个同名景区先核对全名再导航。",loc:{l:"坎儿井民俗园",q:"Karez Well Turpan"},cost:"约 ¥40 / 人",tip:"两个坎儿井景区名字相近，导航核对全名；地下段湿滑，穿防滑鞋。",tipC:"gold"},{t:"16:30",name:"葡萄沟或火焰山 · 二选一",badge:"二选一",badgeC:"b-opt",desc:"7–8月葡萄成熟选葡萄沟：大门票现口径免票+观光车23元（高昌区政府2026名录），吃葡萄、看晾房；非葡萄季选火焰山，门票40元，傍晚红色山体最出片。两个都去会赶动车，选一个做透。怎么选：7–8 月葡萄成熟、想吃现摘葡萄和看晾房选葡萄沟；其他月份或只想看红色山体选火焰山傍晚场。坑是两个都塞，往返接驳会把回程动车逼到卡点；火焰山外围看山免费，收费布景量力而行。",loc:{l:"火焰山 / 葡萄沟",q:"Flaming Mountains Turpan"},cost:"葡萄沟约 ¥23 / 人；火焰山 ¥40 / 人",tip:"火焰山景区内温度计打卡是收费布景，外围看山体免费；买葡萄干去市场比景区便宜。",tipC:"gold"},{t:"19:30",name:"吐鲁番北 → 乌鲁木齐 · 夜市补一顿",badge:"必办",badgeC:"b-must",desc:"动车回乌鲁木齐，晚上去和田二街或大巴扎补一顿：拌面、烤包子、酸奶。明天去伊宁，早点休息，行李今晚收好。为什么回乌鲁木齐住：第二天去伊宁的动车和航班都从乌鲁木齐出发，住吐鲁番反而要清晨折返。节奏上今晚只补一顿夜市、收好行李，吐鲁番的热和晒已经消耗够多，不要再加夜游项目透支明天。",cost:"动车约 ¥50 / 人；晚餐人均 ¥50–100",tip:"末班动车时间提前查，吐鲁番景区到北站预留1小时接驳，不要卡点。",tipC:"warn",dyn:hotelDyn("urc")}],opts:[{name:"天山天池替换吐鲁番",stars:4,when:"怕热或葡萄未熟",why:"乌鲁木齐出发约1.5小时，旺季门票95+区间车60=155元，线上分时预约，适合怕热或葡萄未熟时；但它和赛里木湖同为高山湖，第一次来二选一，把时间留给伊犁草原更值。博格达峰下的高山湖经典耐看；但和赛里木湖同质，第一次来二选一，把整天留给草原或吐鲁番更划算。",cost:"整天，人均约 ¥200",risk:"天池和赛里木湖都是高山湖，重复感强，第一次来二选一更值",loc:{l:"天山天池",q:"Tianchi Lake Xinjiang"}},{name:"吐鲁番住一晚",stars:3,when:"想看葡萄沟清晨和夜市",why:"省去当日往返赶动车，第二天从吐鲁番去伊宁要绕乌鲁木齐，能看葡萄沟清晨和夜市，但第二天去伊宁要绕乌鲁木齐，动线变绕；除非专程玩吐鲁番，否则当日往返更顺。",cost:"多1晚房费",risk:"后续动线变绕，除非专程玩吐鲁番",loc:{l:"吐鲁番市区",q:"Turpan Xinjiang"}}]},{n:3,city:"伊宁 غۇلجا",tag:"动车进伊犁 · 六星街",title:"乌鲁木齐到伊宁，傍晚钻六星街和喀赞其",desc:"乌鲁木齐到伊宁C字头动车最快约5小时，二等座128元起口径，也可以飞伊宁省时间。伊宁是伊犁河谷的枢纽和美食中心，住六星街周边2晚，赛里木湖当日往返、再向特克斯那拉提推进。",w:W("yin","伊宁"),advice:"动车5小时看天山和戈壁过渡，选靠窗座。落地伊宁别排大景点，六星街和喀赞其的傍晚就是伊宁最好的名片。",items:[{t:"09:00",name:"乌鲁木齐 → 伊宁动车/航班",badge:"必订",badgeC:"b-must",desc:"动车约5小时，航班约1.5小时量级。动车便宜且准点，航班省半天但要算机场接驳。旺季动车票提前15天在12306抢，航班提前比价。怎么选：动车便宜准点、沿途看天山与河谷，适合把白天当休息；航班省时间但机场接驳和安检要多算两小时。坑是旺季动车票开售即抢，订不到就果断改航班或提前一天出发，不要赌候补到最后一刻。",loc:{l:"伊宁站",q:"Yining Railway Station"},cost:"动车二等座约 ¥128 起；机票 ¥400–900 量级",tip:"伊宁站和机场都离六星街不远，酒店接送提前约；动车上备水和干粮。",tipC:"gold",links:c=>[L("12306 火车票","info",c=>"https://www.12306.cn/"),L("携程机票 · 乌鲁木齐 → 伊宁","flight",c=>ctrip('urc','yin',c.d(3)),c=>'URC → YIN，'+c.d(3)+'，单程')]},{t:"15:30",name:"入住 + 六星街 · 彩色房子和冰淇淋",badge:"免费",badgeC:"b-rec",desc:"六星街是1930年代规划的六边形街区，彩色院墙、俄罗斯风情建筑、手工冰淇淋和咖啡馆。慢慢逛2小时，吃古兰丹姆冰淇淋，看本地人傍晚散步。为什么先逛六星街：它是伊宁最轻松的名片，彩色院墙、冰淇淋和咖啡馆把长途车程的疲惫卸掉。怎么逛：沿放射状街道慢慢走，热门冰淇淋排长队就换一家；住这一带的好处是第二天赛湖出发和晚上吃饭都顺。",loc:{l:"六星街",q:"Liuxing Street Yining"},cost:"免费；冰淇淋小吃人均 ¥30–60",tip:"六星街店铺关门不晚，热门冰淇淋排队就换一家，整条街同类很多。",tipC:"gold"},{t:"18:00",name:"喀赞其民俗村 · 蓝色小巷",badge:"免费",badgeC:"b-rec",desc:"维吾尔族聚居老街区，蓝色院门、桑葚树、马车和手工匠人。步行逛主巷即可，家访和马车是收费项目，先问价再坐。尊重居民隐私，拍人像先征得同意。为什么值得：和六星街的规划感不同，喀赞其是仍在过日子的老街区，蓝色院门和桑葚树下是真实生活。怎么逛：只走主巷、拍人先问，马车和家访先谈价再坐；不要闯进居民院子，记住主街方向免得在巷子里绕圈。",loc:{l:"喀赞其民俗村",q:"Kazanqi Yining"},cost:"街区免费；马车/家访另收费先问价",tip:"不要闯进居民院子拍照；小巷岔路多，记住主街方向。",tipC:"warn"},{t:"20:30",name:"伊宁晚餐 · 手抓饭和烤包子",badge:"建议",badgeC:"b-rec",desc:"伊宁是新疆美食高地：手抓饭、烤包子、面肺子、酸奶、卡瓦斯。晚饭在六星街或汉人街解决，明天赛湖早出发，今晚别喝太多。为什么在伊宁吃这一顿：伊犁的抓饭、烤包子和酸奶口碑在全疆靠前，价格又比景区低。怎么点：四人分两份主食加烤肉和凉菜足够，留肚子给酸奶和卡瓦斯；明天赛湖早出发，今晚控制酒量和油腻程度。",cost:"人均 ¥50–100",tip:"新疆饭点晚，20:30吃晚饭很正常；羊肉吃不惯提前说少油。",tipC:"gold",dyn:hotelDyn("yin")}],opts:[{name:"伊犁河日落",stars:3,when:"天气通透的傍晚",why:"伊犁河大桥看日落和河谷晚霞，免费且本地感强，适合天气通透的傍晚；离市区有距离要打车往返，阴天就留在六星街吃晚饭。河谷晚霞免费且本地人也去，适合天气通透的傍晚；阴天跳过，留在六星街吃饭逛街更舒服。",cost:"免费，1小时",risk:"离市区有距离，打车往返",loc:{l:"伊犁河大桥",q:"Ili River Bridge Yining"}},{name:"霍城薰衣草",stars:4,when:"6月中下旬花期",why:"中国薰衣草之乡，解忧公主薰衣草园花海，只在 6 月中下旬花期值得顺路，解忧公主薰衣草园花海确实壮观；7 月收割后专程去只剩田地，果断跳过。",cost:"半天，门票以当日为准",risk:"花期短，7月后收割就别专程去",loc:{l:"霍城薰衣草",q:"Huocheng Lavender Ili"}}]},{n:4,city:"赛里木湖",tag:"环湖整天 · 果子沟",title:"赛里木湖环湖：东门进，慢慢开完90公里",desc:"伊宁到赛里木湖约140–160公里、2–2.5小时，经果子沟大桥。赛湖海拔约2,073米，大西洋最后一滴眼泪，环湖约90公里预留5–6小时。门票旺季70元，自驾服务费2026年8月起按车收（5座及以下120元/车），须提前线上实名预约。",w:W("yin","赛里木湖"),advice:"赛湖成败在天气和预约：自驾票提前3–7天抢，出发前看风力预报，大风天湖边体感极冷。环湖不要赶，松树头、克勒涌珠、点将台选2–3处下车走透，比每个停车场打卡强。",items:[{t:"08:00",name:"伊宁 → 赛里木湖东门",badge:"必订",badgeC:"b-must",desc:"包车/自驾经果子沟大桥进山，约2–2.5小时。非自驾坐区间车：门票+区间车常见145元量级，区间车价口径不一以小程序当日为准。自驾须提前在赛里木湖旅游小程序实名预约，现场不保证售自驾票。为什么早出发：赛湖的风和云下午常变脸，上午到达能把最好的光线留给环湖。怎么订：自驾票和区间车票是两回事，提前在官方小程序分清；坑是只订门票没订自驾服务，到了东门才发现车进不去。",loc:{l:"赛里木湖东门",q:"Sayram Lake East Gate"},cost:"门票 ¥70 / 人；自驾服务费 5座及以下 ¥120/车（2026-08起口径）",tip:"东门进、南门多为只出不进，环湖方向以当日交通组织为准；身份证随身刷证入园。",tipC:"warn"},{t:"11:00",name:"松树头 · 爬到半山看湖全景",badge:"建议",badgeC:"b-rec",desc:"环湖最值得下车的一站：木栈道爬到半山，赛湖、草原、雪山和果子沟大桥同框。往返约1小时，风大加外套。为什么只爬半山：第一个观景台已经能同框湖面、草原、雪山和果子沟大桥，再往上边际收益递减且费膝盖。怎么走：栈道慢慢上、风大加外套，预留一小时往返；体力留给下午湖边散步，不要在这里耗尽。",loc:{l:"松树头",q:"Songshutou Sayram Lake"},cost:"含在门票内",tip:"栈道台阶多，膝盖不好走到第一个观景台就够；不要翻越护栏去野坡。",tipC:"gold"},{t:"14:00",name:"克勒涌珠 / 点将台 · 湖边野餐",badge:"当地生活",badgeC:"b-rec",desc:"湖边草甸野餐，看天鹅和牧民牛羊。克勒涌珠泉水入湖，点将台有成吉思汗传说。垃圾全部带走，湖边禁止下水游泳。为什么野餐而不是赶景点：赛湖的魅力在湖边停留本身，看天鹅、牛羊和云影移动，比每个停车场打卡五分钟强。注意湖边禁止下水、垃圾全带走，骑马先谈路线时长；风大时野餐改到背风处或车里解决。",loc:{l:"克勒涌珠",q:"Kele Yongzhu Sayram Lake"},cost:"野餐自备；骑马先问价",tip:"湖边风大紫外线强，防晒和保暖同时做；骑马确认路线和时长再上马。",tipC:"warn"},{t:"17:30",name:"果子沟大桥 · 回伊宁",badge:"必办",badgeC:"b-must",desc:"南门出，经果子沟大桥回伊宁，桥上不能停车拍照，在观景台停。回程约2小时，晚上回六星街吃饭休息，明天去特克斯。为什么不在桥上停：桥面违停既危险又会被处罚，观景台角度已经足够。回程节奏：南门出后直接回伊宁吃晚饭休息，明天还要去特克斯和喀拉峻；雨雾天果子沟弯道隧道多，宁可慢到也不要催司机赶路。",loc:{l:"果子沟大桥",q:"Guozigou Bridge Ili"},cost:"包车费用含在全天车费里",tip:"果子沟路段弯道和隧道多，雨雾天慢行；不要在桥面违停拍照。",tipC:"warn",dyn:hotelDyn("yin")}],opts:[{name:"赛湖住一晚看日出",stars:4,when:"想拍星空日出",why:"住景区内房车营地或清水河镇，清晨湖面最静，清晨湖面最静、能拍星空日出，但景区内房量少且贵，第二天去特克斯更绕；摄影执念强再选，普通游客当日往返足够。",cost:"多1晚房费，景区内贵",risk:"房量少且贵，旺季提前订；第二天去特克斯更绕",loc:{l:"赛里木湖景区",q:"Sayram Lake Xinjiang"}},{name:"果子沟薰衣草/杏花",stars:3,when:"6月薰衣草或4月杏花季",why:"顺路看花海，不占环湖主线，顺路看花不占环湖主线，6 月薰衣草、4 月杏花各有窗口；花期错过就别专程，赛湖本身才是主角。",cost:"半天",risk:"花期错过就别专程",loc:{l:"果子沟",q:"Guozigou Ili"}}]},{n:5,city:"特克斯 تېكەس",tag:"喀拉峻草原 · 八卦城",title:"伊宁到特克斯，喀拉峻草原线，夜宿八卦城",desc:"伊宁到特克斯约2.5–3小时，喀拉峻在特克斯县境内。喀拉峻分草原线和阔克苏峡谷线，一天只够一条深度游：第一次来选草原线（鲜花台、猎鹰台），全域联票275元量级两天才划算。晚上住八卦城太极坛周边。",w:W("yin","特克斯"),advice:"喀拉峻和那拉提都是草原但气质不同：喀拉峻是立体草原和花海，那拉提是河谷空中草原。体力有限就喀拉峻只走草原线，把峡谷留给备选，不要一天贪全域。",items:[{t:"08:00",name:"伊宁 → 特克斯 · 喀拉峻游客中心",badge:"需预约",badgeC:"b-must",desc:"包车约2.5–3小时到特克斯，再到喀拉峻游客中心换区间车。经营期约4月29日–10月31日，08:00–22:00，售票至19:30（特克斯县政府口径，2026-12-13核验）。车程要留真实缓冲：伊宁到特克斯约 2.5–3 小时只是纯驾驶，加上出城、服务区休息和游客中心换乘排队，08:00 出发、11:00 前后进草原才是稳妥排法；若 08:30 才走或遇堵车，草原线自动缩短，先保鲜花台和猎鹰台，别硬赶全程。",loc:{l:"喀拉峻游客中心",q:"Kalajun Visitor Center Tekes"},cost:"包车全天约 ¥600–900/车",tip:"喀拉峻自驾票限量且7座及以下，多数人坐区间车更省心；身份证实名购票。",tipC:"gold"},{t:"11:00",name:"喀拉峻草原线 · 鲜花台到猎鹰台",badge:"建议",badgeC:"b-rec",desc:"草原单线约140元含区间车量级。鲜花台6月野花最盛，猎鹰台看峡谷和雪山，木栈道慢慢走。骑马去猎鹰台深处先问价和时长。为什么只走草原线：喀拉峻的立体草原和花海是它区别于那拉提的地方，一天贪峡谷线只会两边都走马观花。怎么走：鲜花台看花、猎鹰台看峡谷雪山，栈道外草甸脆弱不要踩花；天气说变就变，雨衣随身带。",loc:{l:"喀拉峻草原",q:"Kalajun Grassland Tekes"},cost:"约 ¥140 / 人草原线",tip:"草原天气说变就变，雨衣随身；不要踩踏花海去拍照，栈道外草甸脆弱。",tipC:"warn"},{t:"17:00",name:"特克斯八卦城 · 太极坛和离街",badge:"当地生活",badgeC:"b-rec",desc:"没有红绿灯的八卦城，太极坛看城市格局，离街是彩色小巷和手作店。傍晚逛吃烤肉、酸奶、手工冰淇淋，本地人夜生活比景区热闹。为什么夜宿八卦城：白天草原、晚上小城夜生活，是伊犁段节奏最好的搭配，太极坛看格局、离街看手作和彩色小巷。注意八卦城航拍要报备限高不要乱飞，开车进城留意环岛规则，晚餐在本地人多的店吃更稳。",loc:{l:"特克斯八卦城",q:"Tekes Bagua City"},cost:"免费；小吃人均 ¥40–80",tip:"八卦城航拍要报备且限高，不要随便飞无人机；开车进城注意环岛规则。",tipC:"gold"},{t:"20:30",name:"特克斯晚餐 · 羊排揪片子",badge:"建议",badgeC:"b-rec",desc:"哈萨克风味：羊排揪片子、包尔萨克、奶茶。明天去那拉提，今晚确认车和那拉提自驾/区间车票。为什么吃哈萨克风味：到了伊犁河谷，羊排揪片子、包尔萨克和奶茶才是本地日常，和南疆的烤包子缸子肉完全不同。饭桌上顺手确认明天去那拉提的车、门票预约状态和出发时间，把不确定性在今晚清零。",cost:"人均 ¥60–110",tip:"那拉提自驾票要提前在智游那拉提抢，今晚检查预约状态。",tipC:"gold",dyn:hotelDyn("tek")}],opts:[{name:"阔克苏峡谷线",stars:4,when:"体力好、想看人体草原",why:"鳄鱼湾、九曲十八弯、人体草原，峡谷单线约155元，鳄鱼湾、九曲十八弯和人体草原更野，但和草原线同日贪全域必然走马观花；体力好且二刷喀拉峻时再单独选它。",cost:"整天替换草原线",risk:"和草原线同一天贪全域会走马观花",loc:{l:"阔克苏大峡谷",q:"Kuokesu Grand Canyon"}},{name:"琼库什台村",stars:5,when:"想住进原始村落",why:"特克斯出发山路约3小时，乌孙古道起点，木屋草原，乌孙古道起点、木屋草原星空是伊犁隐藏款，但山路约 3 小时且旺季限流预约；值得多住一晚单独去，塞进当天只会赶路。木屋、草原和星空保留了乌孙古道起点的原始感；代价是山路和限流预约，值得多住一晚慢慢住，而不是当天打卡。",cost:"需要多住1晚",risk:"山路弯多，旺季限流预约，单独成行更值",loc:{l:"琼库什台",q:"Qiongkushitai Tekes"}}]},{n:6,city:"那拉提",tag:"特克斯到那拉提 · 河谷草原",title:"特克斯到那拉提，下午河谷草原慢逛",desc:"特克斯到那拉提约3–4小时（路线不同口径差异大）。那拉提大门票旺季95元、48小时多次进出，区间车分线收费。下午先走河谷草原适应节奏，明天整天空中草原，不赶。",w:W("nal","那拉提"),advice:"那拉提自驾票仅7座及以下、智游那拉提提前实名预约、现场不售，价格约200–300元量级以小程序为准。抢不到自驾就坐区间车，空中草原线40元量级足够好。",items:[{t:"09:00",name:"特克斯 → 那拉提镇",badge:"必办",badgeC:"b-must",desc:"包车约3–4小时，沿途巩乃斯河谷和草原。入住那拉提镇，午餐吃拌面和烤肉，下午进景区。为什么这段车程值得慢慢走：沿巩乃斯河谷进山，草原、云杉和河谷一路展开，本身就是风景。怎么安排：中途服务区休息一次，晕车的人提前吃药坐前排；到镇上先入住吃午饭，下午只走河谷线适应节奏。",loc:{l:"那拉提镇",q:"Nalati Town Ili"},cost:"包车约 ¥500–800/车",tip:"山路弯道多，晕车药提前吃；那拉提镇旺季堵车，酒店停车先问。",tipC:"gold"},{t:"14:00",name:"那拉提河谷草原 · 塔吾萨尼到乌孙古墓",badge:"需预约",badgeC:"b-rec",desc:"河谷线区间车约24–40元口径不一。草原、河谷、云杉和哈萨克毡房，节奏平缓，适合长途车后的下午。48小时门票明天还能进。为什么下午先河谷：河谷线平缓开阔，适合长途车后活动腿脚，也把 48 小时门票用起来。怎么订：只认智游那拉提官方渠道预约购票，黄牛代购票有被拒风险；区间车各线分开收费，买票前看清是哪条线。",loc:{l:"那拉提河谷草原",q:"Nalati River Valley Grassland"},cost:"门票 ¥95 / 人 + 河谷线区间车",tip:"门票实名预约，智游那拉提是官方渠道，不要买黄牛代购票。",tipC:"warn"},{t:"18:00",name:"那拉提镇晚餐 · 哈萨克人家访",badge:"当地生活",badgeC:"b-rec",desc:"镇上吃手抓肉、包尔萨克、奶茶，或预约哈萨克家访看冬不拉。家访先问清价格和时长，尊重主人习俗。为什么家访要预约谈价：冬不拉、奶茶和手抓肉的体验好坏全在主人家氛围，临时闯入既贵又尴尬。礼仪上进屋听主人安排、拍照先征得同意、酒量量力；不想家访就在镇上吃正经哈萨克餐，同样地道。",cost:"人均 ¥70–130",tip:"家访不要随意拍主人和孩子，先征得同意；酒量量力。",tipC:"gold",dyn:hotelDyn("nal")}],opts:[{name:"库尔德宁替换那拉提",stars:4,when:"想避开那拉提人潮",why:"巩留县云杉林和草原，溪谷营地，游客少，云杉林和溪谷营地游客更少，适合想避人潮的人；但第一次来那拉提的空中草原更经典，同质二选一别都去。",cost:"整天替换",risk:"和那拉提同质，第一次来那拉提更经典",loc:{l:"库尔德宁",q:"Kuerdening Ili"}},{name:"巴音布鲁克草原",stars:4,when:"独库中段顺路",why:"九曲十八弯日落、天鹅湖，独库那拉提往南，九曲十八弯日落和天鹅湖很美，但它在独库中段往南，与本线北段回乌鲁木齐方向相反；要去就重排路线并多住一晚。",cost:"需要多住1晚",risk:"和D8独库北段方向相反，要改路线",loc:{l:"巴音布鲁克",q:"Bayinbuluke Xinjiang"}}]},{n:7,city:"那拉提",tag:"空中草原整天",title:"那拉提空中草原：游牧人家、雪莲谷，慢慢走一天",desc:"那拉提核心是空中草原线：天界台、游牧人家、雪莲谷。整天留给草原，不赶路。6月野花、7月绿草、8月草色转黄，雪山一直在。明天独库北段是长车程，今晚早休息。",w:W("nal","那拉提"),advice:"空中草原区间车约40元，雪莲谷约60元量级。游牧人家骑马去雪莲谷深处先问价；草原紫外线和温差都大，防晒保暖同时做。",items:[{t:"09:30",name:"空中草原 · 天界台到游牧人家",badge:"建议",badgeC:"b-rec",desc:"区间车上山，天界台俯瞰河谷，游牧人家看哈萨克毡房、挤牛奶、打馕。草原栈道慢慢走，野花季不要踩花。为什么这是那拉提核心：天界台俯瞰河谷、游牧人家看毡房生活，草原的尺度感在这里最完整。怎么走：区间车上山后栈道慢走，野花季不踩花；旺季承载量和自驾限额都卡得紧，门票务必提前预约。",loc:{l:"那拉提空中草原",q:"Nalati Sky Grassland"},cost:"门票已含48小时内；空中线约 ¥40 / 人",tip:"景区日最大承载量4万人、自驾每日限额管控，旺季提前预约购票。",tipC:"warn"},{t:"13:00",name:"雪莲谷 · 骑马或区间车进深处",badge:"建议",badgeC:"b-rec",desc:"雪莲谷区间车约60元量级，或骑马往返。云杉、溪流、雪山近景，是那拉提最像瑞士的一段。骑马确认路线、时长、保险和头盔。为什么进雪莲谷：云杉、溪流和雪山近景让它成为那拉提最像高山牧场的一段，和开阔草原形成对比。怎么选：体力一般坐区间车，想体验骑马必须确认路线、时长、保险和头盔，雷雨天气立即下山不恋战。",loc:{l:"雪莲谷",q:"Xuelian Valley Nalati"},cost:"约 ¥60 / 人区间车；骑马先问价",tip:"骑马不要独自脱离马队，草原天气变脸快，雷雨立即下山。",tipC:"warn"},{t:"17:00",name:"河谷草原补逛 / 镇上休息",badge:"当地生活",badgeC:"b-rec",desc:"体力还有就补盘龙谷道（约40元），累了回镇上喝奶茶、买干果。明天独库长车程，今晚确认预约时段、油量和干粮。为什么留弹性：连续两天草原后，体力和审美都会疲劳，盘龙谷道只给还有劲的人。更重要的是今晚确认独库预约时段、油量、干粮和水，明天是全程最长车程日，准备质量决定整天体验。",cost:"盘龙谷约 ¥40 / 人",tip:"独库北段旺季可能预约制，出发前7天查新疆路网公告。",tipC:"gold",dyn:hotelDyn("nal")}],opts:[{name:"那拉提自驾进景区",stars:4,when:"抢到自驾票",why:"7座及以下，智游那拉提提前预约，自由停靠，自由停靠确实舒服，但自驾票限量要抢、7 座及以下；抢不到坐区间车一样玩核心线，不要买黄牛票冒被拒风险。",cost:"约200–300元量级",risk:"抢不到不要买黄牛，区间车一样玩",loc:{l:"那拉提景区",q:"Nalati Scenic Area"}},{name:"巩乃斯林场半日",stars:3,when:"草原看腻了想看森林",why:"云杉林和河谷，游客少，云杉林河谷清净，适合草原看腻想换森林的人；和那拉提同质，体力有限时跳过不亏，把劲留给独库日。",cost:"半天",risk:"和那拉提同质，体力有限可跳过",loc:{l:"巩乃斯林场",q:"Gongnaisi Forest Ili"}}]},{n:8,city:"独库公路",tag:"北段穿越 · 回乌鲁木齐",title:"独库公路北段：那拉提到独山子，再回乌鲁木齐",desc:"独库公路G217全长约561公里，6月初恢复、10月初封闭，7座及以下小型客车可通行，每日08:00–19:00进入量级。那拉提到独山子约220公里纯驾驶4–5小时，再到乌鲁木齐约250公里3小时，整天在路上，停靠点选2–3处。",w:W("urc","独库公路"),advice:"这是全程最长车程日：早出发、干粮水备足、油加满。2026年北段曾实行免费预约限时进入，2027年是否重启出发前7天查新疆路网。天气不好宁可绕行高速，不要硬闯。",items:[{t:"08:00",name:"那拉提入口进独库北段",badge:"必订",badgeC:"b-must",desc:"按预约时段（如实行）从那拉提入口进入，7座及以下。沿途哈希勒根达坂、乔尔玛、老虎口，停靠点拍照不违停。为什么必须按预约时段：独库北段旺季实行预约限时进入，错过时段可能被劝返，整天计划随之崩盘。怎么走：提前 7 天查新疆路网与交通厅公告，7 座及以下、夜间禁入；落石路段快速通过，停靠只进停车区。",loc:{l:"独库公路那拉提入口",q:"Duku Highway Nalati Entrance"},cost:"独库本身免费量级；包车全天约 ¥900–1,400/车",tip:"夜间禁行，19:00后不要进入；落石路段快速通过不停车。",tipC:"warn"},{t:"12:30",name:"乔尔玛 / 蜂场 · 午餐休息",badge:"当地生活",badgeC:"b-rec",desc:"乔尔玛服务区吃拌面、烤肉，买蜂蜜。司机休息够再走，下午翻达坂弯道多。为什么在乔尔玛停：它是北段中途补给和司机休息的关键点，下午翻达坂弯道多，疲劳驾驶是这天最大风险。怎么吃：拌面烤肉管饱即可，蜂蜜想买先尝后比价；干粮提前在那拉提镇买好更划算更安心。",loc:{l:"乔尔玛",q:"Qiaoerma Duku Highway"},cost:"人均 ¥50–90",tip:"服务区价格高于镇上，干粮提前在那拉提镇买好更划算。",tipC:"gold"},{t:"16:00",name:"独山子大峡谷（体力允许时）",badge:"二选一",badgeC:"b-opt",desc:"独山子大峡谷门票另计，悬崖秋千等项目收费。车程已长，累了就跳过直接回乌鲁木齐，峡谷不是必去。为什么标二选一：峡谷本身壮观，但独库整天车程已接近上限，为它排队玩收费项目容易天黑才到乌鲁木齐。判断标准很简单：16:00 前到独山子且全员不累才去，否则直接回城吃夜市，峡谷留给下次专程。",loc:{l:"独山子大峡谷",q:"Dushanzi Grand Canyon"},cost:"门票以当日公示为准",tip:"峡谷项目排队久，不要为打卡耽误回乌鲁木齐天黑前到。",tipC:"gold"},{t:"20:00",name:"抵达乌鲁木齐 · 夜市晚餐",badge:"必办",badgeC:"b-must",desc:"入住大巴扎一带同一家酒店，晚上吃手抓饭和酸奶。明天飞喀什，边防证和身份证今晚检查一遍。为什么独库后住乌鲁木齐：给长车程留一晚缓冲，第二天再飞喀什，避免独库延误直接误机。这一晚的住宿和 D1 是同一批酒店的第二次入住，订房时按 D8 入住、D9 退房单独下单，不要误以为 D1 的订单自动覆盖。",cost:"晚餐人均 ¥60–110",tip:"独库回来别安排重要航班当晚衔接，延误风险高，住一晚再飞喀什是对的。",tipC:"warn",dyn:hotelDyn("urc")}],opts:[{name:"独山子/奎屯住一晚",stars:4,when:"不想一天开8–10小时",why:"独库北段拆两天，第二天高速回乌鲁木齐，把独库北段拆两天最舒服，适合不想一天开 8–10 小时的人；代价是行程多一天或砍掉吐鲁番，提前决定别临场改。",cost:"多1晚房费",risk:"行程要多1天或砍掉吐鲁番",loc:{l:"独山子",q:"Dushanzi Xinjiang"}},{name:"独库南段去库车",stars:5,when:"想走全程独库",why:"那拉提往南巴音布鲁克、大小龙池、库车天山神秘大峡谷，巴音布鲁克、大小龙池、库车大峡谷是另一条完整线；和喀什方向衔接要重排，多留两天单独走才对得起它。",cost:"需要多2天",risk:"和喀什方向衔接要重排，单独成线更值",loc:{l:"库车",q:"Kuqa Xinjiang"}}]},{n:9,city:"喀什 قەشقەر",tag:"飞南疆 · 古城傍晚",title:"乌鲁木齐飞喀什，傍晚钻古城小巷",desc:"乌鲁木齐到喀什航班约1小时50分–2小时10分，每日多班；火车时长口径冲突必须12306按日期复核。喀什古城街区免费全天开放，傍晚光线和夜市最好。住古城步行圈3晚（中间塔县1晚）。",w:W("kas","喀什"),advice:"南疆节奏和伊犁完全不同：干燥、阳光强、作息更晚。落地先补水防晒，古城慢慢逛，不要第一天就赶帕米尔。",items:[{t:"10:00",name:"乌鲁木齐 → 喀什航班",badge:"必订",badgeC:"b-must",desc:"直飞约2小时，选上午班次下午逛古城。喀什机场到古城打车约20分钟。伊宁也有直飞喀什（约1.5小时量级）但本线经独库回乌鲁木齐后飞更顺。为什么飞而不是火车：乌喀之间陆路太长，航班两小时把时间还给古城和帕米尔。怎么选：上午班次下午逛古城最顺，南疆天气可能延误所以不排当晚硬行程；身份证和边防证随身，落地先补水防晒适应干燥。",loc:{l:"喀什机场",q:"Kashgar Airport"},cost:"机票 ¥500–1,100 量级",tip:"南疆航班受天气影响，留半天机动；身份证和边防证随身。",tipC:"gold",links:c=>[L("携程机票 · 乌鲁木齐 → 喀什","flight",c=>ctrip('urc','khg',c.d(9)),c=>'URC → KHG，'+c.d(9)+'，单程'),L("12306 火车票","info",c=>"https://www.12306.cn/")]},{t:"15:00",name:"喀什古城 · 东门到艾提尕尔一带",badge:"免费",badgeC:"b-rec",desc:"古城街区免费，单体景点另收费如艾提尕尔清真寺约30–35元口径不一。开城仪式通常上午东门有一场，场次和停演日提前一天看古城公告。下午逛手作街、铜器店、茶馆。为什么傍晚逛：古城的土黄色建筑在斜阳下最有层次，夜市也刚热闹起来。怎么逛：街区免费、单体景点选一两个进去即可，开城仪式场次提前一天看公告；小巷岔路多，记住艾提尕尔广场方向就不会迷路。",loc:{l:"喀什古城",q:"Kashgar Old City"},cost:"街区免费；单体景点另计",tip:"古城小巷岔路多，记住艾提尕尔广场方向；拍人像先征得同意，宗教场所着装得体。",tipC:"warn"},{t:"20:00",name:"古城夜市 · 烤蛋和缸子肉",badge:"免费",badgeC:"b-rec",desc:"汗巴扎夜市：烤蛋、缸子肉、羊蹄、石榴汁、酸奶粽子。南疆夜市开到很晚，慢慢吃。为什么吃汗巴扎：烤蛋、缸子肉、羊蹄和石榴汁是南疆夜市的代表，坐在本地人中间吃比餐厅包间更有喀什感。注意肠胃弱的人凉拌和羊蹄量力，现金与移动支付都备，夜市开到很晚不用赶。",cost:"人均 ¥50–100",tip:"肠胃弱的人羊蹄和凉拌菜量力；现金和移动支付都备。",tipC:"gold",dyn:hotelDyn("kas")}],opts:[{name:"香妃园",stars:3,when:"对历史建筑感兴趣",why:"阿帕克霍加墓建筑群，伊斯兰建筑艺术，阿帕克霍加墓建筑群值得建筑爱好者看，但和古城气质相近；时间紧优先古城巷子和茶馆，香妃园可跳过。伊斯兰建筑群精美，适合建筑爱好者；和古城同质，时间紧时优先古城巷子、茶馆和夜市的生活气。",cost:"半天，门票以当日为准",risk:"和古城同质，时间紧可跳过",loc:{l:"香妃园",q:"Xiangfei Garden Kashgar"}},{name:"高台民居",stars:4,when:"想看生土建筑",why:"古城对岸高台民居，维吾尔传统民居群，生土民居群和古城隔河相望，适合想看传统民居肌理的人；开放区域以当日公告为准，不要硬闯未开放区。生土民居群能补上古城之外的民居肌理；开放区域以公告为准，逛两小时足够，不要闯未开放区。",cost:"2小时",risk:"开放区域以当日公告为准",loc:{l:"高台民居",q:"Gaotai Houses Kashgar"}}]},{n:10,city:"喀什 قەشقەر",tag:"古城整天 · 巴扎生活",title:"喀什古城整天：开城仪式、茶馆、牛羊大巴扎",desc:"留一整天给喀什本身：上午开城仪式和古城深逛，下午百年老茶馆喝茶，傍晚巴扎买干果。帕米尔明天出发，今天把边防证、车、氧气和干粮确认好。",w:W("kas","喀什"),advice:"喀什的乐趣在慢：茶馆坐一小时、巷子里看匠人打铜、巴扎里和摊主聊天。赶景点反而错过这座城。",items:[{t:"10:30",name:"开城仪式（以公告为准）+ 古城深逛",badge:"免费",badgeC:"b-rec",desc:"东门开城仪式通常上午一场，提前占位。之后逛空中花园、巴依老爷的家等单体景点，选1–2个进去，不要每个都买票。为什么留整天给古城：喀什的乐趣在巷子、匠人和茶馆里，半天打卡只能看到东门。怎么逛：仪式提前占位，之后空中花园、巴依老爷的家选一两个买票；场次和停演日口径常变，前一天问酒店确认。",loc:{l:"喀什古城东门",q:"Kashgar Old City East Gate"},cost:"街区免费；单体景点 ¥30 量级",tip:"仪式场次和停演日口径冲突，前一天问酒店或看古城公告。",tipC:"warn"},{t:"14:00",name:"百年老茶馆 · 喝茶看街景",badge:"当地生活",badgeC:"b-rec",desc:"古城老茶馆点一壶玫瑰花茶，配馕和干果，看楼下街景和本地人下棋聊天。这是喀什最值得花时间的地方之一。为什么茶馆值得一小时：玫瑰花茶配馕和干果，楼下是古城日常街景，这是喀什最不像景点的景点。怎么去：错峰下午避开等位，拍照先问店主；把这小时当休息而不是任务，后面帕米尔两天体力消耗大。",loc:{l:"百年老茶馆",q:"Old Tea House Kashgar"},cost:"人均 ¥30–60",tip:"茶馆热门时段要等位，错峰下午去；拍照先问店主。",tipC:"gold"},{t:"17:00",name:"牛羊大巴扎 / 干果巴扎",badge:"当地生活",badgeC:"b-rec",desc:"周日牛羊大巴扎最热闹（荒地乡），非周日去干果和手工艺品巴扎。买葡萄干、巴旦木、红枣先尝后买，比价三家。怎么逛巴扎：周日牛羊大巴扎看牲畜交易和本地生活，非周日就去干果手工艺品巴扎买伴手礼。买葡萄干、巴旦木、红枣先尝后买、比价三家、看清公斤计价；人多看好随身物品，活畜区穿耐脏鞋。",loc:{l:"牛羊大巴扎",q:"Livestock Bazaar Kashgar"},cost:"干果按公斤计价看清",tip:"巴扎人多看好随身物品；活畜区卫生条件有限，穿耐脏鞋。",tipC:"warn"},{t:"20:30",name:"确认明日帕米尔 · 早休息",badge:"必办",badgeC:"b-must",desc:"和司机确认出发时间、边防证、身份证、氧气、保暖衣物和干粮。塔县海拔3,100米，今晚不喝酒、早睡。为什么今晚确认清单：边防证、身份证、氧气、保暖衣物、干粮和司机出发时间，任何一项缺失都会在检查站或高原放大。今晚不喝酒、早睡，塔县海拔约 3100 米，睡眠质量直接影响明天高反程度。",cost:"包车喀什-塔县往返约 ¥1,200–1,800/车量级",tip:"高原第一晚最关键，有高反症状不要硬撑，及时下撤。",tipC:"warn",dyn:hotelDyn("kas")}],opts:[{name:"疏附/阿图什周边",stars:3,when:"古城逛够了",why:"周边乡村和巴扎，南疆田园生活，南疆田园和乡村巴扎很真实，但和帕米尔方向重复；古城逛够且多出半天再去，时间紧优先休息备战高原。",cost:"半天包车",risk:"和帕米尔方向重复，时间紧可跳过",loc:{l:"疏附县",q:"Shufu Xinjiang"}},{name:"喀什博物馆",stars:4,when:"雨天或怕晒",why:"了解南疆历史和丝路文物，雨天或怕晒时补南疆历史很好；但和新疆博物馆同质，二选一即可，晴天把时间留给古城街巷。",cost:"2小时，预约以公告为准",risk:"和新疆博物馆同质，二选一",loc:{l:"喀什博物馆",q:"Kashgar Museum"}}]},{n:11,city:"塔什库尔干 تاشقۇرغان",tag:"帕米尔公路 · 白沙湖",title:"喀什到塔县：白沙湖、喀拉库勒湖，夜宿帕米尔",desc:"喀什到塔县约290公里、5–6小时，G314中巴友谊公路。沿途盖孜检查站查边防证，白沙湖海拔约3,300米，喀拉库勒湖约3,600米。塔县住1晚，不当日往返。",w:W("tax","塔什库尔干"),advice:"高原日节奏放慢：每个湖边停留不超过1小时，多喝水、少跑跳。白沙湖南岸约40元、北岸观景台免费量级，选一处看透即可。",items:[{t:"09:00",name:"喀什出发 · 盖孜检查站",badge:"必办",badgeC:"b-must",desc:"身份证+边防证随身，检查站下车核验。包车司机熟悉流程，目的地填塔什库尔干方向。为什么检查站是关键节点：边防证目的地填错或证件没带，车到这里就只能掉头，帕米尔段整段作废。怎么过：全员证件随身、下车配合核验、不在检查站拍照；包车司机熟悉流程，听指挥不要催赶。",loc:{l:"盖孜检查站",q:"Gezi Checkpoint Pamir"},cost:"含在包车费里",tip:"边防证填错会被拦，出发前截图核对；不要在检查站拍照。",tipC:"warn"},{t:"12:00",name:"白沙湖 · 白沙山倒影",badge:"建议",badgeC:"b-rec",desc:"帕米尔高原湖泊，白沙山和湖水同框。南岸收费约40元、北岸免费量级，风大时湖面起浪，倒影看运气。停留40分钟。为什么停 40 分钟就够：白沙山与湖水同框是帕米尔第一张名片，但海拔约 3300 米、风大，久留只会加重高反。南岸收费与北岸观景台选一处看透，头痛气喘就坐下吸氧，不要跑跳拍照逞强。",loc:{l:"白沙湖",q:"Baisha Lake Pamir"},cost:"约 ¥40 / 人南岸",tip:"海拔3,300米，头痛气喘就坐下休息吸氧，不要跑跳拍照。",tipC:"warn"},{t:"15:00",name:"喀拉库勒湖 · 慕士塔格倒影",badge:"建议",badgeC:"b-rec",desc:"海拔约3,600米，慕士塔格峰（7,546米）倒影在湖面。湖边风极大，保暖防风，停留30–40分钟。慕士塔格冰川公园另收费约90元量级，体力好明天回程再去。为什么这是高原日上限：海拔约 3600 米是全程最高停留点，慕士塔格峰倒影再美也要控制时间。怎么停：湖边风极大，保暖防风、停留半小时左右，症状加重立即下撤；冰川公园留到回程且只给无高反的人。",loc:{l:"喀拉库勒湖",q:"Karakul Lake Pamir"},cost:"湖边观景以当日收费为准",tip:"高原湖边不要长时间停留，症状加重立即下撤到塔县或喀什。",tipC:"warn"},{t:"18:30",name:"抵达塔县 · 石头城远眺 + 牦牛火锅",badge:"当地生活",badgeC:"b-rec",desc:"塔县海拔约3,100米，入住供氧房，晚餐牦牛火锅或手抓饭。石头城金草滩明天上午去，今晚早休息适应高原。为什么住塔县一晚：把帕米尔拆成两天，高原适应和车程都安全得多，当日往返喀什是拿体力赌运气。入住优先供氧房、低楼层，晚餐牦牛火锅别过量；第一晚不洗久热水澡、不喝酒，头痛先吸氧观察。",cost:"晚餐人均 ¥80–140",tip:"第一晚高原不要洗太久热水澡、不要喝酒，头痛吃止痛药无效就吸氧下撤。",tipC:"warn",dyn:hotelDyn("tax")}],opts:[{name:"慕士塔格冰川公园",stars:4,when:"体力好、无高反",why:"冰川近景，票+区间车约90元量级，海拔更高，冰川近景震撼，但海拔更高、高反风险是全程最高一项；只给体力好且前一晚无症状的人，回程顺路两小时。冰川之父近景在回程顺路可达；前提是无高反、体力足，海拔不适的人在湖边远眺已经足够震撼。",cost:"回程日顺路2小时",risk:"高反风险最高的一项，量力而行",loc:{l:"慕士塔格冰川公园",q:"Muztagh Glacier Park"}},{name:"木吉火山口",stars:4,when:"想看火山地貌",why:"阿克陶县木吉乡方向，边防证目的地要覆盖，火山地貌湿地独特，但方向偏离主线且边防证目的地要覆盖；适合多半天专程，塞进塔县日会把车程拉爆。火山地貌加湿地在帕米尔很少见；方向偏离主线且边防证要覆盖，多半天专程才不赶。",cost:"需要多半天",risk:"方向偏离主线，单独安排更值",loc:{l:"木吉火山口",q:"Muji Crater Xinjiang"}}]},{n:12,city:"喀什 قەشقەر",tag:"石头城金草滩 · 回喀什",title:"石头城金草滩清晨，翻山回喀什",desc:"上午石头城金草滩（约90元+区间车20元量级），中午出发回喀什约5–6小时，沿途补看慕士塔格或白沙湖另一侧。晚上回古城吃最后一顿夜市。",w:W("kas","喀什"),advice:"回程车程长，不要再塞盘龙古道（弯道极多且方向偏），除非多住一晚塔县。盘龙古道适合自驾爱好者专程去，不是顺路打卡。",items:[{t:"09:30",name:"石头城 + 金草滩 · 清晨光线",badge:"建议",badgeC:"b-rec",desc:"唐代石头城遗址和金草滩湿地，雪山背景。清晨人少光线好，逛1.5小时。塔吉克族鹰舞表演以当日安排为准。为什么清晨去：雪山背景下的石头城遗址和金草滩湿地在晨光里层次最好，人也最少。怎么逛：预留 1.5 小时，鹰舞表演以当日安排为准；遗址区风大保暖，不要攀爬城墙，逛完中午准时出发回喀什。",loc:{l:"石头城金草滩",q:"Stone City Tashkurgan"},cost:"约 ¥110 / 人含区间车量级",tip:"遗址区风大保暖；不要攀爬城墙遗迹。",tipC:"gold"},{t:"12:00",name:"塔县 → 喀什 · 沿途补景",badge:"必办",badgeC:"b-must",desc:"G314回喀什，沿途在慕士塔格观景台或白沙湖北岸短停。检查站再次核验证件。为什么回程不塞盘龙古道：G314 回喀什已是 5–6 小时山路，再加 600 个弯道只会让高反和晕车叠加。沿途在慕士塔格观景台或白沙湖北岸短停补景即可，司机疲劳就服务区休息，天黑前到古城最重要。",loc:{l:"中巴友谊公路",q:"Karakoram Highway Pamir"},cost:"含在包车费里",tip:"山路弯道和落石，司机疲劳就服务区休息，不要催赶。",tipC:"warn"},{t:"19:00",name:"喀什古城最后一晚 · 买干果",badge:"当地生活",badgeC:"b-rec",desc:"回古城吃烤包子、缸子肉，买干果和手工艺品寄回家。明天回程，行李今晚收好。为什么最后一晚买：干果和手工艺品在喀什买齐寄走，行李不用拖一路，价格也比景区实在。这一晚住宿是喀什段第二次入住，按 D12 入住、D13 退房单独订房；玉石不要冲动消费，快递留好单号。",cost:"晚餐+伴手礼人均 ¥150–400",tip:"干果寄快递选有保障的店，留好单号；玉石不要冲动消费。",tipC:"gold",dyn:hotelDyn("kas")}],opts:[{name:"盘龙古道",stars:5,when:"自驾爱好者、多住一晚塔县",why:"600多个弯道，今日走过了所有的弯路，600 多个弯道是自驾爱好者的仪式感，但海拔高、弯道多，晕车与高反双重风险；必须多住一晚塔县单独走。",cost:"需要多1天",risk:"海拔高、弯道多，晕车和高反双重风险",loc:{l:"盘龙古道",q:"Panlong Ancient Road Tashkurgan"}},{name:"红其拉甫国门",stars:4,when:"想看国门",why:"中巴边境口岸方向，边防证目的地覆盖，中巴边境口岸有地理意义，但开放情况以当日公告为准、边防证目的地要覆盖；不要为国门打卡硬闯管制区。站在中巴边境口岸有地理仪式感；开放以公告为准、证件目的地要覆盖，不开放就果断回头。",cost:"需要多半天",risk:"开放情况以当日公告为准，不要硬闯",loc:{l:"红其拉甫口岸",q:"Khunjerab Pass"}}]},{n:13,city:"喀什 قەشقەر",tag:"回程日",title:"喀什回程，古城吃个早餐再去机场",desc:"回程航班从喀什出发，古城吃烤包子和酸奶，提前2小时到机场。南疆安检和检查环节多，预留充足时间。",w:W("kas","喀什"),advice:"不要订太早的回程航班，喀什的清晨值得慢慢吃一顿。伴手礼提前寄走，行李别超重。",items:[{t:"09:00",name:"古城早餐 · 烤包子酸奶",badge:"当地生活",badgeC:"b-rec",desc:"最后一份烤包子、薄皮包子和酸奶，逛清晨的古城巷子，本地人买馕和蔬菜的日常。为什么不订太早航班：喀什清晨的古城巷子、买馕的本地人和一份烤包子酸奶，是这趟旅行很好的收尾。馕可以带上飞机，选芝麻馕和皮芽子馕密封保存；吃完回酒店取行李，时间留足再去机场。",loc:{l:"喀什古城",q:"Kashgar Old City"},cost:"人均 ¥30–60",tip:"馕可以带上飞机，选芝麻馕和皮芽子馕，密封保存。",tipC:"gold"},{t:"出发前",name:"喀什机场回程",badge:"必订",badgeC:"b-must",desc:"喀什（KHG）→ 所在地，提前2小时到机场。开口票回程已在D1订好，值机看清航站楼。怎么回程最稳：提前 2 小时到机场，南疆安检细、液体刀具不要随身，值机看清航站楼。开口票回程已在出发前订好，伴手礼提前寄走避免超重；若航班太早，前一晚就把行李和证件全部收好。",loc:{l:"喀什机场",q:"Kashgar Airport"},cost:"含在往返票里",tip:"南疆机场安检细，液体和刀具不要随身；身份证随身。",tipC:"warn",links:c=>[L("携程 · 喀什 → 所在地","flight",c=>ctrip('khg',c.from,c.d(13)),c=>'KHG → '+c.from.toUpperCase()+'，'+c.d(13)+'，单程'),L("南方航空官网","info",c=>"https://www.csair.com/")]}],opts:[{name:"喀什多住一晚",stars:3,when:"航班太早或想逛周日巴扎",why:"牛羊大巴扎周日最热闹，适合航班太早或想赶周日牛羊大巴扎的人；改签费和多一晚房费先算清，别为了便宜航班把最后一天排崩。",cost:"多1晚房费",risk:"改签费用先算清",loc:{l:"喀什古城",q:"Kashgar Old City"}}]}];
+
+/* ============================================================
+\s*预订清单
+   ============================================================ */
+const CHECKS=[{id:"intl",p:1,name:"开口机票（所在地 → 乌鲁木齐 / 喀什 → 所在地）",when:"提前 4–8 周",why:"乌鲁木齐进、喀什出免回头路；暑期提前 2–3 个月。",links:c=>[L("去程乌鲁木齐","flight",c=>ctrip(c.from,'urc',c.d(1))),L("回程喀什","flight",c=>ctrip('khg',c.from,c.d(13)))]},{id:"permit",p:1,name:"电子边防证（帕米尔段）",when:"提前 3 个工作日以上",why:"移民局12367免费申请，目的地塔什库尔干方向；填错会被检查站拦下。",links:c=>[L("移民局12367","info",c=>"https://www.nia.gov.cn/")]},{id:"museum",p:2,name:"新疆博物馆预约",when:"提前 1–7 天",why:"官方微信实名分时预约，周一闭馆，18:00停止入馆。",links:c=>[L("新疆博物馆官网","info",c=>"https://www.xjmuseum.com.cn/")]},{id:"sayram",p:1,name:"赛里木湖自驾/区间车预约",when:"提前 3–7 天",why:"自驾票限量实名预约，现场不保证售自驾票。",links:c=>[L("新疆文旅厅","info",c=>"https://wlt.xinjiang.gov.cn/")]},{id:"nalati",p:1,name:"那拉提预约（智游那拉提）",when:"提前 3–7 天",why:"自驾票仅7座及以下、现场不售；抢不到坐区间车。",links:c=>[L("新疆文旅厅","info",c=>"https://wlt.xinjiang.gov.cn/")]},{id:"kalajun",p:2,name:"喀拉峻门票预约",when:"提前 3 天",why:"草原线/峡谷线二选一，经营期4月29日–10月31日量级。",links:c=>[]},{id:"duku",p:1,name:"独库公路预约与路况",when:"出发前 7 天复查",why:"6月初恢复、10月初封闭；旺季北段可能预约，7座及以下。",links:c=>[L("新疆维吾尔自治区人民政府","info",c=>"https://www.xinjiang.gov.cn/")]},{id:"train",p:2,name:"动车票（吐鲁番/伊宁）",when:"提前 15 天",why:"12306抢票，乌鲁木齐-伊宁约5小时、吐鲁番北约1小时。",links:c=>[L("12306","info",c=>"https://www.12306.cn/")]},{id:"domflight",p:2,name:"乌鲁木齐 → 喀什机票",when:"提前 2–4 周",why:"直飞约2小时每日多班，选上午班次。",links:c=>[L("携程机票","flight",c=>ctrip('urc','khg',c.d(9)))]},{id:"hotel-urc",p:2,name:"酒店① 乌鲁木齐 D1–D2 + D8（3晚）",when:"提前 4–6 周",why:"大巴扎一带双床房，D8复用同一家。",links:c=>[]},{id:"hotel-yin",p:2,name:"酒店② 伊宁 D3–D4（2晚）",when:"提前 4–6 周",why:"六星街周边，赛湖当日往返。",links:c=>[]},{id:"hotel-tek",p:2,name:"酒店③ 特克斯 D5（1晚）",when:"提前 3–4 周",why:"太极坛周边，八卦城夜逛。",links:c=>[]},{id:"hotel-nal",p:2,name:"酒店④ 那拉提 D6–D7（2晚）",when:"提前 4–6 周",why:"镇上餐饮多，景区内金陵山庄省排队但贵。",links:c=>[]},{id:"hotel-kas",p:2,name:"酒店⑤ 喀什 D9–D10 + D12（3晚）",when:"提前 4–6 周",why:"古城步行圈，夜市步行可达。",links:c=>[]},{id:"hotel-tax",p:2,name:"酒店⑥ 塔县 D11（1晚供氧房）",when:"提前 3–4 周",why:"海拔3,100米，供氧+安静优先，备注低楼层。",links:c=>[]},{id:"car",p:2,name:"包车（赛湖/喀拉峻/独库/帕米尔）",when:"提前 2–4 周",why:"车型7座及以下，合同写清油费过路费司机食宿。",links:c=>[]},{id:"insurance",p:2,name:"旅行保险（含高原医疗）",when:"出发前 1 周",why:"帕米尔高原段必备，心肺问题先咨询医生。",links:c=>[]},{id:"clothes",p:3,name:"衣物：防晒+保暖层+雨衣",when:"出发前 3 天",why:"吐鲁番40°C、草原傍晚10°C以下、帕米尔夜里近0°C。",links:c=>[]},{id:"cash",p:3,name:"现金人均500–1,000",when:"出发前 3 天",why:"山区信号弱，巴扎和小店备用。",links:c=>[]},{id:"oxygen",p:3,name:"氧气瓶/制氧房确认",when:"D10确认",why:"塔县住宿供氧，包车备氧气瓶。",links:c=>[]},{id:"idcard",p:3,name:"身份证随身小包",when:"全程",why:"南疆检查站频繁，不要塞行李箱。",links:c=>[]},{id:"drone",p:3,name:"无人机禁飞区查询",when:"出发前",why:"景区和边境地区限制多，先报备查询。",links:c=>[]},{id:"weather",p:3,name:"出发前查天气与独库路况",when:"出发前 7 天/前1天",why:"草原阵雨、独库落石管制，备绕行方案。",links:c=>[L("中国天气网","info",c=>"https://www.weather.com.cn/")]},{id:"dryfruit",p:3,name:"干果伴手礼清单",when:"D12采购",why:"先尝后买比价三家，快递留单号。",links:c=>[]},{id:"return",p:3,name:"回程值机与伴手礼寄走",when:"D12晚",why:"喀什机场提前2小时，安检细。",links:c=>[]},{id:"closed",p:3,name:"核对闭馆日（博物馆周一）",when:"出发前",why:"D1或D8看博物馆避开周一。",links:c=>[]}];
+
+
+/* ===== 每日动态预订链接表：按天补齐机票/火车/酒店/门票/包车与复制条件 ===== */
+const TKT=(name,n,note)=>c=>[
+  L("携程门票/一日游搜 · "+name,"ticket",()=>"https://you.ctrip.com/",c=>name+"，"+(c.d(n)||"日期待选")+"，"+c.pax+" 人；核对门票+区间车+预约时段"+(note?"；"+note:""))
+];
+const TRN=(a,b,n)=>c=>[
+  L("12306 火车票","train",()=>"https://www.12306.cn/",c=>a+" → "+b+"，"+(c.d(n)||"日期待选")+"，"+c.pax+" 人，二等座优先，提前15天抢票"),
+  L("携程火车票比价","train",()=>"https://trains.ctrip.com/",c=>a+" → "+b+"，"+(c.d(n)||"日期待选")+"，"+c.pax+" 人")
+];
+const CARL=(name,n,route)=>c=>[
+  L("携程包车/一日游搜 · "+name,"ticket",()=>"https://you.ctrip.com/",c=>route+"，"+(c.d(n)||"日期待选")+"，"+c.pax+" 人，7座及以下，油费过路费司机食宿写进合同")
+];
+const OFFL=(label,url,n,note)=>c=>[L(label,"info",()=>url,c=>note+"；行程第"+n+"天 "+(c.d(n)||"日期待选")+"，"+c.pax+" 人")];
+const addLinks=(di,ii,fn)=>{const it=DAYS[di].items[ii];if(!it)return;const old=it.links;it.links=c=>[...(old?old(c):[]),...fn(c)];if(!it.copy)it.copy=c=>it.name+"，"+(c.d(di+1)||"日期待选")+"，"+c.pax+" 人 / "+c.rooms+" 间";};
+const addOptLinks=(di,oi,fn)=>{const o=(DAYS[di].opts||[])[oi];if(!o)return;const old=o.links;o.links=c=>[...(old?old(c):[]),...fn(c)];};
+/* D1 乌鲁木齐 */
+addLinks(0,2,c=>OFFL("中国天气网 · 新疆","https://www.weather.com.cn/",1,"出发前查乌鲁木齐/伊犁/喀什天气与温差")(c));
+addLinks(0,3,c=>CARL("乌鲁木齐机场进城",1,"乌鲁木齐天山机场 → 大巴扎一带酒店")(c));
+addLinks(0,5,c=>stayQuick("urc",1,3)(c));
+/* D2 吐鲁番 */
+addLinks(1,0,c=>TRN("乌鲁木齐","吐鲁番北",2)(c));
+addLinks(1,1,c=>TKT("交河故城",2,"清晨场，含区间车")(c));
+addLinks(1,2,c=>TKT("坎儿井民俗园",2,"核对景区全名")(c));
+addLinks(1,3,c=>TKT("葡萄沟/火焰山",2,"二选一，葡萄季选葡萄沟")(c));
+addLinks(1,4,c=>TRN("吐鲁番北","乌鲁木齐",2)(c));
+/* D3 伊宁 */
+addLinks(2,0,c=>TRN("乌鲁木齐","伊宁",3)(c));
+addLinks(2,1,c=>TKT("六星街",3,"街区免费，冰淇淋小吃自理")(c));
+addLinks(2,2,c=>TKT("喀赞其民俗村",3,"街区免费，马车家访先问价")(c));
+addLinks(2,3,c=>stayQuick("yin",3,5)(c));
+/* D4 赛里木湖 */
+addLinks(3,0,c=>[...CARL("赛里木湖环湖包车",4,"伊宁 → 赛里木湖东门环湖 → 伊宁")(c),...OFFL("博尔塔拉州人民政府（赛湖属地）","https://www.xjboz.gov.cn/",4,"赛湖自驾预约以官方小程序为准")(c)]);
+addLinks(3,1,c=>TKT("赛里木湖松树头",4,"含在门票内")(c));
+addLinks(3,2,c=>TKT("克勒涌珠",4,"湖边野餐，垃圾带走")(c));
+addLinks(3,3,c=>CARL("果子沟大桥回伊宁",4,"赛里木湖南门 → 果子沟大桥 → 伊宁")(c));
+/* D5 特克斯 */
+addLinks(4,0,c=>[...CARL("伊宁到特克斯包车",5,"伊宁 → 特克斯 → 喀拉峻游客中心，08:00出发留缓冲")(c),...OFFL("特克斯县人民政府","http://www.zgtks.gov.cn/",5,"喀拉峻开放与售票信息")(c)]);
+addLinks(4,1,c=>TKT("喀拉峻草原线",5,"鲜花台到猎鹰台，含区间车")(c));
+addLinks(4,2,c=>TKT("特克斯八卦城",5,"太极坛与离街，街区免费")(c));
+addLinks(4,3,c=>stayQuick("tek",5,6)(c));
+/* D6 那拉提 */
+addLinks(5,0,c=>CARL("特克斯到那拉提包车",6,"特克斯 → 那拉提镇，3–4小时")(c));
+addLinks(5,1,c=>[...TKT("那拉提河谷草原",6,"48小时门票，河谷线区间车")(c),...OFFL("那拉提景区官网","https://www.nalati.com/",6,"智游那拉提小程序预约购票")(c)]);
+addLinks(5,2,c=>stayQuick("nal",6,8)(c));
+/* D7 那拉提 */
+addLinks(6,0,c=>TKT("那拉提空中草原",7,"天界台到游牧人家，空中线区间车")(c));
+addLinks(6,1,c=>TKT("那拉提雪莲谷",7,"区间车或骑马，骑马确认保险头盔")(c));
+addLinks(6,2,c=>[...OFFL("新疆交通运输厅 · 独库公告","https://jtyst.xinjiang.gov.cn/",8,"出发前7天查独库预约时段与路况")(c),...stayQuick("nal",6,8)(c).slice(0,3)]);
+/* D8 独库 */
+addLinks(7,0,c=>[...CARL("独库公路北段包车",8,"那拉提入口 → 乔尔玛 → 独山子 → 乌鲁木齐，7座及以下")(c),...OFFL("新疆交通运输厅","https://jtyst.xinjiang.gov.cn/",8,"独库预约与禁行公告")(c)]);
+addLinks(7,1,c=>CARL("乔尔玛服务区",8,"独库北段中途休息午餐")(c));
+addLinks(7,2,c=>TKT("独山子大峡谷",8,"体力允许才去，项目另收费")(c));
+addLinks(7,3,c=>stayQuick("urc",8,9)(c));
+/* D9 喀什 */
+addLinks(8,0,c=>[L("Skyscanner 比价 · 乌鲁木齐→喀什","flight",cc=>sky("urc","khg",cc.d(9)),cc=>"URC → KHG，"+(cc.d(9)||"日期待选")+"，"+cc.pax+" 人，含行李额比价")]);
+addLinks(8,1,c=>TKT("喀什古城",9,"街区免费，单体景点另计")(c));
+addLinks(8,2,c=>stayQuick("kas",9,11)(c));
+/* D10 喀什 */
+addLinks(9,0,c=>TKT("喀什古城开城仪式",10,"场次以古城公告为准")(c));
+addLinks(9,1,c=>TKT("喀什百年老茶馆",10,"错峰下午，拍照先问店主")(c));
+addLinks(9,2,c=>TKT("喀什牛羊大巴扎",10,"周日最热闹，干果比价三家")(c));
+addLinks(9,3,c=>[...CARL("喀什到塔县包车",11,"喀什 → 白沙湖 → 喀拉库勒湖 → 塔县，含氧气瓶")(c),...OFFL("移民局12367 · 边防证","https://www.nia.gov.cn/",11,"目的地塔什库尔干方向")(c)]);
+/* D11 塔县 */
+addLinks(10,0,c=>CARL("喀什到塔县包车",11,"喀什 → 盖孜检查站 → 塔县，证件随身")(c));
+addLinks(10,1,c=>TKT("白沙湖",11,"南岸收费/北岸观景台二选一")(c));
+addLinks(10,2,c=>TKT("喀拉库勒湖",11,"海拔约3600米，停留半小时")(c));
+addLinks(10,3,c=>stayQuick("tax",11,12)(c));
+/* D12 回喀什 */
+addLinks(11,0,c=>[...TKT("石头城金草滩",12,"清晨场，含区间车")(c),...OFFL("帕米尔旅游景区官网","http://www.pmrjq.com/",12,"石头城金草滩官方信息")(c)]);
+addLinks(11,1,c=>CARL("塔县回喀什包车",12,"塔县 → G314 → 喀什，沿途短停")(c));
+addLinks(11,2,c=>stayQuick("kas",12,13)(c));
+/* D13 回程 */
+addLinks(12,0,c=>TKT("喀什古城早餐",13,"烤包子酸奶，馕可带上飞机")(c));
+addLinks(12,1,c=>[L("Skyscanner 比价 · 喀什→所在地","flight",cc=>sky("khg",cc.fromCode,cc.d(13)),cc=>"KHG → "+cc.from.toUpperCase()+"，"+(cc.d(13)||"日期待选")+"，"+cc.pax+" 人")]);
+/* 弹性备选动态链接（每项至少一条） */
+DAYS.forEach((D,di)=>{(D.opts||[]).forEach((o,oi)=>{addOptLinks(di,oi,c=>TKT(o.name,di+1,o.when||"弹性备选")(c));});});
+/* 预订清单酒店项动态链接 */
+const addCheckLinks=(id,fn)=>{const k=CHECKS.find(x=>x.id===id);if(!k)return;const old=k.links;k.links=c=>[...(old?old(c):[]),...fn(c)];};
+addCheckLinks("hotel-urc",c=>[...stayQuick("urc",1,3)(c),...stayQuick("urc",8,9)(c)]);
+addCheckLinks("hotel-yin",c=>stayQuick("yin",3,5)(c));
+addCheckLinks("hotel-tek",c=>stayQuick("tek",5,6)(c));
+addCheckLinks("hotel-nal",c=>stayQuick("nal",6,8)(c));
+addCheckLinks("hotel-kas",c=>[...stayQuick("kas",9,11)(c),...stayQuick("kas",12,13)(c)]);
+addCheckLinks("hotel-tax",c=>stayQuick("tax",11,12)(c));
+addCheckLinks("car",c=>CARL("新疆包车",4,"赛湖/喀拉峻/独库/帕米尔分段包车，7座及以下")(c));
+addCheckLinks("kalajun",c=>OFFL("特克斯县人民政府","http://www.zgtks.gov.cn/",5,"喀拉峻开放信息")(c));
+
+/* ============================================================
+\s*预算
+   ============================================================ */
+const BUDGET=[["往返开口机票（所在地↔乌鲁木齐/喀什）",1900, 2800, "淡季参考，暑期可翻倍；提前4–8周订"],["乌鲁木齐→喀什机票 + 动车（伊宁/吐鲁番）",850, 1250, "乌喀机票500–1,100，动车128+50量级"],["酒店 12 晚（人均，按档位重算）",2100, 3900, "按所选档位与人数重算，暑期旺季上浮30–60%","hotel"],["包车（赛湖/喀拉峻/那拉提/独库/帕米尔）",1100, 1600, "按4人一车分摊，2人出行翻倍"],["景区门票+区间车",750, 950, "赛湖/喀拉峻/那拉提/吐鲁番/帕米尔，自驾票另计"],["餐饮 13 天",1300, 1950, "手抓饭烤肉夜市茶馆，人均100–150/天"],["市内交通（地铁/打车/接驳）",350, 550, "机场车站接驳为主"],["旅行保险（含高原医疗）",120, 200, "选含延误和高原的"],["干果伴手礼",300, 800, "葡萄干巴旦木红枣寄快递"],["机动（天气改线/加住一晚）",500, 1000, "独库和帕米尔天气机动金"],["通讯/杂费",100, 200, "流量、储物、洗衣等"]];
+const NOTES=[{h:"为什么13天 · 短版怎么砍",html:"<p><b>13 天的理由：</b>这条线横跨北疆伊犁草原与南疆喀什帕米尔，两地直线距离上千公里，中间靠独库公路和一段内陆航班衔接。赛里木湖、喀拉峻、那拉提、独库、喀什古城、塔县各需要一整天，乌鲁木齐与吐鲁番占两天，车程与机动再占两天，13 天是节奏不崩的下限，不是凑数。</p><p><b>只有 7 天怎么砍：</b>二选一单区游。伊犁版：乌鲁木齐进出，伊宁 2 晚、赛里木湖、特克斯喀拉峻、那拉提 2 晚，放弃南疆；喀什版：喀什进出，古城 3 晚、塔县 1–2 晚、帕米尔沿途湖泊，放弃草原。千万不要把 13 天压缩成 7 天全走，结果是每天在车上、每处只打卡。</p><p><b>有 16 天怎么加：</b>琼库什台多住一晚、独库南段去库车，或喀什多留一天赶周日牛羊大巴扎，加法都比赶路强。</p>"},{h:"适用季节 · 换季必须换线",html:"<p>本线是夏季主线（6–8 月）：伊犁草原、赛里木湖、独库公路为核心，6 月下旬–7 月草原野花最佳，8 月草色渐黄但独库最稳。9 月中旬–10 月中旬改走喀纳斯秋色与胡杨林，独库通常 10 月初封闭不要依赖；11 月–次年 3 月是阿勒泰滑雪与禾木雪景，独库冬季不可用；4–5 月伊犁杏花与初绿，但独库未开，D8 必须绕行高速。</p><p>换季不是换衣服就行：景点开放、公路通行、酒店价格和衣物全变。出发月份选在顶部后，页面会给出季节提示；若提示与本线冲突，先改线再订票，不要先订不可退的机票酒店再想办法。</p>"},{h:"新疆太大了 · 车程预算",html:"<p>新疆面积约占全国六分之一，城市间动辄 300–800 公里。本线最长三段车程：特克斯到那拉提 3–4 小时、独库北段整天 8–10 小时（含停靠）、喀什到塔县 5–6 小时。排计划时把车程当景点的一部分：选靠窗座、备水和干粮、服务区下车活动。</p><p>包车合同写清：车型 7 座及以下（独库与那拉提自驾限制）、油费过路费停车费、司机食宿、每日出发与收车时间、超时费用、车辆保险。不要只比总价，低价常靠购物点和压缩停靠补回来。晕车的人提前吃药坐前排，山路日少吃油腻早餐。</p>"},{h:"作息晚2小时 · 饭点与日落",html:"<p>新疆使用北京时间，但生活作息比内地晚约 2 小时：早餐 9–10 点、午餐 14 点前后、晚餐 20–21 点，夏季日落常在 21:30 以后。按内地饭点找餐厅容易扑空，按内地作息早起逛古城会发现店铺没开。</p><p>顺着本地节奏排：景点上午出发避开正午暴晒，午后回酒店或茶馆休息，傍晚到夜里才是大巴扎、古城和夜市的高光。酒店早餐时段下单前问清，赶早班动车或赛湖出发日，提前备好干粮不要指望餐厅开门。</p>"},{h:"边防证 · 帕米尔段必办",html:"<p>喀什古城不用边防证，但去塔什库尔干、白沙湖、喀拉库勒湖、慕士塔格必须有《边境管理区通行证》。内地居民可在移民局 12367 APP/小程序免费申请电子证，官方时限 3 个工作日内决定，目的地填喀什地区塔什库尔干方向，有效期覆盖 D11–D12；港澳台和境外人员走线下窗口，提前电话确认材料。</p><p>同行人逐个申请、逐个截图保存，身份证原件随身。目的地只写喀什市、有效期差一天、只办领队一人，都是检查站被拦的常见原因。不要找人代办收费，官方免费；出发前一周再核对一遍证件状态。</p>"},{h:"独库公路规则 · 预约与禁行",html:"<p>独库公路 G217 全长约 561 公里，6 月初恢复、10 月初封闭，7 座及以下小型客车可通行，每日约 08:00–19:00 进入、夜间禁行。旺季北段可能实行预约制通行（分时段、分入口），出发前 7 天查新疆交通运输厅、新疆路网与新疆交警官方公告，按预约时段从预约入口进入。</p><p>这天是全程最长车程：油加满、水和干粮备足、停靠只进停车区、落石路段快速通过不停车拍照。天气或管制不允许时宁可绕行高速或在独山子/奎屯住一晚，不要硬闯；当晚不要衔接重要航班，住乌鲁木齐再飞喀什。</p>"},{h:"景区预约 · 只认官方渠道",html:"<p>新疆热门景区普遍实名分时预约：新疆博物馆官方微信提前 1–7 天、周一闭馆；赛里木湖自驾票提前在官方小程序预约，门票与自驾服务费分开；那拉提只认智游那拉提，自驾票 7 座及以下、现场不售；喀拉峻草原线与峡谷线二选一提前购票。</p><p>所有预约用身份证实名，预约信息、证件、本人三者一致，迟到可能不能进。不要买黄牛代购票，被拒时钱和时间一起损失。出发前把每个景区的预约截图、订单号和入园时段存进手机相册，山区信号弱时能离线出示。</p>"},{h:"高原反应 · 帕米尔段",html:"<p>塔县海拔约 3100 米，白沙湖约 3300 米，喀拉库勒湖约 3600 米。轻微头痛、气喘、睡不好常见，多喝水、少跑跳、每个湖边停留控制在一小时内。第一晚住供氧房、低楼层，不喝酒、不洗太久热水澡。</p><p>症状加重（剧烈头痛、呕吐、呼吸困难、意识模糊）立即吸氧并下撤到喀什就医，不要硬撑着继续上行。有心肺问题、孕妇、近期手术者出发前咨询医生；保险选含高原医疗与救援的，包车备氧气瓶。</p>"},{h:"饮食与尊重 · 清真与礼仪",html:"<p>新疆多民族聚居，饮食以清真为主：不要在清真餐厅带入猪肉和酒精，不要当众议论宗教习俗。进清真寺着装得体、脱鞋、不用手指佛像式指点，拍照先征得同意；拍人像尤其是老人和孩子，先问再拍。</p><p>吃饭节奏慢、份量大，四人点菜先少后加。羊肉吃不惯提前说少油，酸奶、卡瓦斯、石榴汁是解腻好搭档。巴扎买东西先尝后买、比价三家、看清公斤还是市斤；贵重玉石不要在旅游区冲动下单。</p>"},{h:"安检与证件 · 身份证随身",html:"<p>新疆机场、车站、景区和南疆检查站安检频繁，身份证放随身小包，不要塞进行李箱或托运。电子证、预约码、酒店订单截图提前存好，信号弱时离线可用。</p><p>无人机先查禁飞区：景区、边境地区、机场周边限制多，八卦城航拍要报备限高，不要随便飞。刀具、液体等违禁品不要随身进站；自驾带齐驾驶证、行驶证，包车确认车辆营运资质与保险。</p>"},{h:"天气与衣物 · 一天四季",html:"<p>吐鲁番正午可达 40°C 以上，赛湖和草原傍晚常低于 10°C，帕米尔夜里接近 0°C，同一趟行程要按四季打包：速干短袖、防晒衣、抓绒或轻羽绒、冲锋衣雨衣、遮阳帽、墨镜、防晒霜、保湿用品。</p><p>紫外线在高原和草原都极强，防晒要补涂；干燥会让嘴唇和鼻腔难受，润唇膏和生理盐水喷雾值得带。鞋穿防滑徒步鞋，草原栈道、湖边碎石和古城石板路都考验鞋底。出发前一周和前一天各查一次天气与独库路况。</p>"},{h:"包车与自驾 · 怎么选",html:"<p>赛湖、喀拉峻、独库、帕米尔四段适合包车：司机熟悉预约、检查站和停车区，乘客能看风景休息。自驾自由但要自己抢自驾票、查路况、承担长途疲劳，独库整天驾驶对新手不友好。</p><p>包车比价看四项：车型座位数、合同包含项（油费过路费司机食宿）、每日时长与超时费、取消改期规则。不要在景区门口临时拼陌生车去帕米尔，证件和保险出问题时无人负责。所有约定写进合同或聊天记录，付款分定金与尾款。</p>"},{h:"价格口径 · 怎么复核",html:"<p>本页价格为 2026-12-13 核验的参考区间，不是实时报价：酒店暑期旺季通常上浮 30–60%，机票暑期可翻倍，景区票价与区间车以官方小程序当日公示为准。没实测的价格不编，区间加复核方法才是正确用法。</p><p>复核方法：顶部选好出发日期、人数和房间数，点每张卡的动态链接查含税总价；酒店把双床房型、含早人数、免费取消截止三项对齐再比；机票把行李额和改签费算进总价。先订可免费取消的锁房，再慢慢比价替换。</p>"},{h:"住宿分段 · 12晚怎么订",html:"<p>12 晚分布：乌鲁木齐 D1–D2 两晚加 D8 一晚（两次入住、同一批酒店分开下单）、伊宁 D3–D4 两晚、特克斯 D5 一晚、那拉提 D6–D7 两晚、喀什 D9–D10 两晚加 D12 一晚（两次入住）、塔县 D11 一晚。住宿页与订房渠道页每段都给出对应入住/退房日期的动态链接，D8 与 D12 的回程夜不要漏订。</p><p>两次入住同一家酒店的好处是行李可寄存、房型熟悉；下单时备注希望同房型高楼层。塔县优先供氧房，喀什住古城步行圈，伊宁住六星街周边，那拉提住镇上餐饮多或景区内省排队，按预算二选一。所有分段都先订可免费取消档，行程因天气调整时损失最小。</p>"}];
+const COMPARE=[["季节","新疆一年四季都能走同一条线","独库6月初–10月初，草原夏季最佳；秋天喀纳斯胡杨、冬天阿勒泰滑雪，换季必须换线"],["独库公路","想走就走","7座及以下、每日08:00–19:00量级、旺季北段可能预约，出发前7天查路网"],["边防证","喀什要边防证","喀什古城不用，去塔县/白沙湖/慕士塔格必须，电子证提前3个工作日免费申请"],["那拉提自驾","现场买自驾票","智游那拉提提前实名预约、现场不售，价格约200–300元量级以小程序为准"],["赛里木湖自驾","按人收费","2026年8月起自驾服务费按车收，5座及以下120元/车，另购每人门票"],["新疆博物馆","现场排队进","免费实名分时预约提前1–7天，周一闭馆，18:00停止入馆"],["作息","按内地饭点吃饭","新疆作息晚约2小时，晚餐20–21点、天黑22点后"],["吐鲁番","中午去火焰山","夏季正午40°C+，交河清晨、坎儿井躲午、火焰山傍晚"],["高原","塔县没多高","塔县3,100米、喀拉库勒湖3,600米，供氧房和氧气瓶必备"],["酒店价格","淡季价就是成交价","暑期旺季上浮30–60%，按日期筛选双床+含早+免费取消复查"],["包车车型","大商务车更舒服","独库和那拉提自驾限7座及以下，8座以上禁行要绕行"],["喀什古城","古城收门票","街区免费全天开放，单体景点另收费，开城仪式以公告为准"],["伊宁-喀什","只能经乌鲁木齐","伊宁有直飞喀什约1.5小时量级，班次季节性强按日期复查"],["葡萄沟门票","60元","现口径免票+观光车23元（高昌区政府2026名录），以当日公示为准"]];
+const SOURCES=[["官方","新疆维吾尔自治区文化和旅游厅","官方文旅信息","https://wlt.xinjiang.gov.cn/"],["官方","新疆维吾尔自治区交通运输厅","独库开封、预约与路况公告","https://jtyst.xinjiang.gov.cn/"],["官方","移民局12367（边防证）","电子边境通行证申请","https://www.nia.gov.cn/"],["官方","新疆维吾尔自治区博物馆","预约和开放时间","https://www.xjmuseum.com.cn/"],["交通","12306 中国铁路","动车票预订","https://www.12306.cn/"],["交通","南方航空","乌鲁木齐/喀什航班","https://www.csair.com/"],["交通","中国国际航空","新疆航线","https://www.airchina.com.cn/"],["交通","携程旅行","机票酒店预订","https://www.ctrip.com/"],["交通","美团旅行","酒店门票比价","https://www.meituan.com/"],["交通","飞猪旅行","机票酒店比价","https://www.fliggy.com/"],["地方","高德地图","导航和距离核验","https://www.amap.com/"],["地方","百度地图","导航备用","https://map.baidu.com/"],["地方","中国天气网","新疆天气预报","https://www.weather.com.cn/"],["地方","新疆气象局","独库和草原天气","https://xj.cma.gov.cn/"],["地方","那拉提景区官网（智游那拉提小程序预约）","那拉提门票与自驾预约说明","https://www.nalati.com/"],["地方","博尔塔拉蒙古自治州人民政府（赛里木湖属地）","赛湖自驾预约以官方小程序为准，属地公告看这里","https://www.xjboz.gov.cn/"],["地方","特克斯县人民政府","喀拉峻开放信息","http://www.zgtks.gov.cn/"],["地方","高昌区人民政府","吐鲁番景区票价名录","http://gcq.tlf.gov.cn/"],["地方","喀什地区行政公署","喀什官方信息","https://www.kashi.gov.cn/"],["地方","伊犁哈萨克自治州人民政府","伊犁官方信息","https://www.xjyl.gov.cn/"],["地方","乌鲁木齐市人民政府","乌鲁木齐官方信息","https://www.wlmq.gov.cn/"],["地方","塔什库尔干塔吉克自治县人民政府","塔县官方信息与文旅检查公示","http://www.tskeg.gov.cn/"],["地方","中国领事服务网","边境地区提示","https://cs.mfa.gov.cn/"],["地方","新疆维吾尔自治区人民政府","自治区政策与公告总入口","https://www.xinjiang.gov.cn/"],["地方","新疆维吾尔自治区应急管理厅","独库沿线天气地质灾害预警","http://yjgl.xinjiang.gov.cn/"],["地方","帕米尔旅游景区官网（塔县文旅局）","石头城金草滩与塔县酒店推荐","http://www.pmrjq.com/"],["地方","新源县人民政府（那拉提属地）","那拉提景区与金陵山庄属地信息","https://www.xinyuan.gov.cn/"],["地方","希尔顿官网","康莱德/欢朋酒店","https://www.hilton.com.cn/"],["地方","亚朵酒店官网","亚朵酒店预订","https://www.yaduo.com/"],["地方","华住会","全季酒店预订","https://www.huazhu.com/"]];
+const EXTRAS=[{g:"北疆",name:"喀纳斯秋色（9月下旬–10月初）",en:"Kanas Autumn",loc:{l:"喀纳斯",q:"Kanas Xinjiang"},stars:5,fit:"整日替换",slot:"秋季单独北疆线",swap:"放弃伊犁夏季线，独库已封闭",why:"神仙湾晨雾、月亮湾、禾木白桦林，中国秋色天花板，神仙湾晨雾和禾木白桦林是国内秋色天花板，但它属于秋季北疆线，夏季伊犁线塞不进来，单独留 5–7 天才不辜负。；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"需要单独5–7天"},{g:"北疆",name:"阿勒泰滑雪（11月–3月）",en:"Altay Skiing",loc:{l:"将军山滑雪场",q:"Jiangjunshan Ski Resort Altay"},stars:5,fit:"整日替换",slot:"冬季单独成线",swap:"放弃草原独库，极寒山路封闭多",why:"将军山、可可托海、吉克普林粉雪，将军山、可可托海、吉克普林粉雪适合滑雪人群，但极寒与山路封闭是另一套预案，和夏季草原线完全互斥。；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"需要专业保暖和雪地预案"},{g:"南疆",name:"轮台塔里木胡杨林（10月中下旬）",en:"Tarim Populus Forest",loc:{l:"塔里木胡杨林",q:"Tarim Populus Forest Xinjiang"},stars:5,fit:"整日替换",slot:"秋季南疆线",swap:"夏季去只有绿叶酷热",why:"世界最大胡杨林，金黄只美两周，金黄窗口只有约两周，夏季去只有绿叶酷热；它属于南疆秋线，和喀什帕米尔可以拼，但不要塞进夏季主线。额尔齐斯大峡谷和三号矿坑有独特地质与历史感；它在北疆深处，夏季伊犁南疆线塞不进来，单独成线。；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"单独南疆线"},{g:"伊犁",name:"琼库什台村",en:"Qiongkushitai",loc:{l:"琼库什台",q:"Qiongkushitai Tekes"},stars:5,fit:"二选一",slot:"D5多住1晚",swap:"放弃特克斯城内夜逛，山路3小时",why:"乌孙古道起点，木屋草原星空；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"多1晚，旺季限流预约"},{g:"伊犁",name:"夏塔古道",en:"Xiata Ancient Road",loc:{l:"夏塔",q:"Xiata Zhaosu Ili"},stars:4,fit:"整日替换",slot:"伊犁深度线",swap:"放弃喀拉峻或那拉提一天",why:"雪山冰川草原古道，徒步天堂，雪山冰川草原古道同框，徒步体验在伊犁排前列；天气不好打折明显，要整天并放弃喀拉峻或那拉提一天。；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"整天，天气不好打折"},{g:"伊犁",name:"巴音布鲁克九曲十八弯",en:"Bayinbuluke",loc:{l:"巴音布鲁克",q:"Bayinbuluke Xinjiang"},stars:4,fit:"二选一",slot:"独库南段",swap:"改独库方向，多住1晚",why:"草原湿地开都河日落天鹅湖，开都河日落和天鹅湖是独库中段名场面；但方向与本线相反，要改独库走法并多住一晚，提前重排才行。；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"多1天"},{g:"南疆",name:"库车天山神秘大峡谷",en:"Kuqa Grand Canyon",loc:{l:"天山神秘大峡谷",q:"Tianshan Grand Canyon Kuqa"},stars:4,fit:"整日替换",slot:"独库全程线终点",swap:"放弃喀什段或多2天",why:"红色峡谷和克孜尔千佛洞，红色峡谷配克孜尔千佛洞是南疆另一极；从喀什绕过去要多两天，适合独库南段线，不适合硬塞。；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"多2天"},{g:"帕米尔",name:"盘龙古道",en:"Panlong Ancient Road",loc:{l:"盘龙古道",q:"Panlong Ancient Road Tashkurgan"},stars:4,fit:"二选一",slot:"塔县多住1晚",swap:"放弃D12早回喀什",why:"600多个弯道，自驾爱好者打卡；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"多1天，高反晕车双重风险"},{g:"帕米尔",name:"慕士塔格冰川公园",en:"Muztagh Glacier",loc:{l:"慕士塔格冰川公园",q:"Muztagh Glacier Park"},stars:4,fit:"可顺路加",slot:"D12回程顺路",swap:"体力好无高反才去",why:"冰川之父近景；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"约90元量级，2小时"},{g:"伊犁",name:"霍城薰衣草（6月中下旬）",en:"Huocheng Lavender",loc:{l:"霍城薰衣草",q:"Huocheng Lavender Ili"},stars:4,fit:"可顺路加",slot:"D3或D4顺路",swap:"花期错过别专程",why:"中国薰衣草之乡花海，花期对了就是中国薰衣草之乡的花海，顺路半天很值；花期错过立刻放弃，不要为田地改路线。；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"半天"},{g:"乌鲁木齐",name:"天山天池",en:"Tianchi Lake",loc:{l:"天山天池",q:"Tianchi Lake Xinjiang"},stars:4,fit:"二选一",slot:"D2替换吐鲁番",swap:"和赛里木湖同质二选一",why:"高山湖博格达峰，旺季155元量级；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"整天"},{g:"北疆",name:"可可托海",en:"Keketuohai",loc:{l:"可可托海",q:"Keketuohai Xinjiang"},stars:3,fit:"整日替换",slot:"北疆线顺路",swap:"夏季线塞不进来",why:"额尔齐斯大峡谷三号矿坑",cost:"单独北疆线"},{g:"吐鲁番",name:"火焰山全景",en:"Flaming Mountains",loc:{l:"火焰山",q:"Flaming Mountains Turpan"},stars:3,fit:"可顺路加",slot:"D2傍晚",swap:"葡萄季选葡萄沟",why:"红色山体傍晚最出片，红色山体傍晚最出片，外围看山免费；葡萄季优先葡萄沟，火焰山收费布景量力，不要正午去暴晒。；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"40元"},{g:"喀什",name:"香妃园",en:"Xiangfei Garden",loc:{l:"香妃园",q:"Xiangfei Garden Kashgar"},stars:3,fit:"可顺路加",slot:"D10下午",swap:"和古城同质",why:"伊斯兰建筑群；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"半天"},{g:"乌鲁木齐",name:"红山公园日落",en:"Hongshan Park",loc:{l:"红山公园",q:"Hongshan Park Urumqi"},stars:3,fit:"可顺路加",slot:"D1傍晚",swap:"落地晚别硬撑",why:"城市和博格达峰远景，免费登高看乌鲁木齐和博格达峰远景，落地早时很值；落地晚别硬撑，第一晚休息比打卡重要。；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"免费1小时"},{g:"伊宁",name:"伊犁河日落",en:"Ili River Sunset",loc:{l:"伊犁河大桥",q:"Ili River Bridge Yining"},stars:3,fit:"可顺路加",slot:"D3傍晚",swap:"天气不通透跳过",why:"河谷晚霞；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"免费1小时"},{g:"喀什",name:"高台民居",en:"Gaotai Houses",loc:{l:"高台民居",q:"Gaotai Houses Kashgar"},stars:3,fit:"可顺路加",slot:"D10上午",swap:"开放区域以公告为准",why:"生土民居群；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"2小时"},{g:"帕米尔",name:"木吉火山口",en:"Muji Crater",loc:{l:"木吉火山口",q:"Muji Crater Xinjiang"},stars:3,fit:"二选一",slot:"帕米尔多半天",swap:"方向偏离主线",why:"火山地貌湿地；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"多半天，边防证覆盖"},{g:"帕米尔",name:"红其拉甫国门",en:"Khunjerab Pass",loc:{l:"红其拉甫口岸",q:"Khunjerab Pass"},stars:3,fit:"二选一",slot:"塔县多半天",swap:"开放以公告为准",why:"中巴边境口岸；排它之前先算清要放弃哪一天，不要在主线里硬挤。",cost:"多半天"}];
+
+/* ============================================================
+\s*渲染
+   ============================================================ */
+let checks={};
+try{checks=JSON.parse(localStorage.getItem("xinjiang_checks_v1")||"{}")}catch(e){checks={}}
+try{const s=JSON.parse(localStorage.getItem("xinjiang_cfg_v1")||"null");if(s)C=Object.assign(C,s)}catch(e){}
+/* 主题：用户手动选择优先，否则跟随系统 prefers-color-scheme，并同步地址栏 theme-color */
+function applyTheme(t,persist){
+  const light=t==="light";
+  document.body.classList.toggle("light",light);
+  const m=document.getElementById("themeColor");
+  if(m)m.setAttribute("content",light?"#17140f":"#faf7f0");
+  if(persist){try{localStorage.setItem("xinjiang_theme_v1",light?"light":"dark")}catch(e){}}
+}
+try{let t=localStorage.getItem("xinjiang_theme_v1");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"dark":"light";applyTheme(t,false)}catch(e){}
+/* 不再预设、不自动顺延任何日期：打开页面时日期框为空，完全由使用者自己选择 */
+function save(){
+  localStorage.setItem("xinjiang_cfg_v1",JSON.stringify(C));
+  localStorage.setItem("xinjiang_checks_v1",JSON.stringify(checks));
+}
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1600);}
+function copy(text,msg){
+  const done=()=>toast(msg||"已复制到剪贴板");
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done).catch(()=>fallback(text,done));}
+  else fallback(text,done);
+}
+function fallback(text,cb){const ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");cb()}catch(e){toast("复制失败，请长按选择")}document.body.removeChild(ta);}
+function linkHTML(l,c){
+  let url="";try{url=typeof l.url==="function"?l.url(c):l.url}catch(e){url=""}
+  if(!url)return "";
+  const cp=l.copy?`<button class="cp" data-copy="${esc(typeof l.copy==="function"?l.copy(c):l.copy)}">复制条件</button>`:"";
+  return `<a class="lnk ${l.kind||"info"}" href="${esc(url)}" rel="noopener noreferrer"><span class="dot"></span>${esc(l.label)}</a>${cp}`;
+}
+function bindCopies(root){
+  root.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>copy(b.getAttribute("data-copy")));
+}
+const stayLinks=(h,s,c)=>{
+  const spans=staySpans(s),out=[];
+  spans.forEach(([ci,co])=>{
+    const lab=spans.length>1?spanLabel(ci,co)+" · ":"";
+    out.push(L(lab+"Booking 查这间","hotel",cc=>bk(h.n,cc.d(ci),cc.d(co),cc.pax),cc=>h.n+"，入住 "+(cc.d(ci)||"待选")+"，退房 "+(cc.d(co)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
+    out.push(L(lab+"携程 · 搜这间","hotel",cc=>ctripByName(s.key,h.cn,cc.d(ci),cc.d(co),cc.pax),cc=>h.cn+" / "+h.n+"，入住 "+(cc.d(ci)||"待选")+"，退房 "+(cc.d(co)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
+  });
+  const [ci0,co0]=spans[0];
+  out.push(L("Agoda 比价","hotel",cc=>ag(h.n,cc.d(ci0),cc.d(co0),cc.pax),cc=>h.n+"，"+cc.pax+" 人 / "+cc.rooms+" 间"));
+  out.push(L("携程 · 本城房源","hotel",cc=>ctripCity(s.key,cc.d(ci0),cc.d(co0),cc.pax),cc=>s.city+"，入住 "+(cc.d(ci0)||"待选")+"，退房 "+(cc.d(co0)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间"));
+  out.push(L("同程比价","hotel",cc=>lyCity(cc.d(ci0),cc.d(co0),cc.pax),cc=>h.cn+" / "+h.n));
+  out.push(L("去哪儿比价","hotel",()=>qunarHome(),cc=>h.cn+" / "+h.n));
+  out.push(L("地图看位置","info",()=>mapsUrl(h.n,s.en),cc=>h.cn+" 导航"));
+  if(h.site)out.push(L("官网/品牌官方页","info",()=>h.site,cc=>h.cn+" 官网核对双床、含早与取消政策"));
+  return out;
+};
+function setTier(t){
+  C.tier=Math.min(2,parseInt(t,10)||2);
+  const el=$("#tier");if(el)el.value=String(C.tier);
+  save();renderAll();toast("已切到"+STAY_LABELS[C.tier]+"，酒店 / 清单 / 预算已重算");
+}
+/* ============================================================
+   国内 OTA 可订清单（2026-12-04 携程桌面端 + 移动端实测）
+   v:"list"   = 携程移动端列表页显示可订
+   v:"detail" = 携程酒店详情页逐个打开验证过（未出现在城市列表快照）
+   每家 id 都用 hotels.ctrip.com/hotels/detail/?hotelId=<id> 反查过酒店名
+   ============================================================ */
+const OTA_VERIFIED="2026-12-13";
+const OTA=STAYS.map(s=>({key:s.key,city:s.city,ci:s.ci,co:s.co,spans:staySpans(s),why:s.why.replace(/<[^>]+>/g,""),tiers:s.tiers.map(arr=>arr.map(h=>({n:h.cn,en:h.n,star:"",score:(h.env.match(/评分\s*([\d.]+)/)||h.env.match(/Trip\.com\s*([\d.]+)/)||[])[1]||"",pos:h.zone,v:"list",why:h.exp+"。"+h.risk})))}));
+const OTA_GUIDE=[{h:"酒店预订",html:"<p>携程/美团/飞猪按入住日期筛选双床房+含早餐+免费取消，看近3个月卫生安静点评。旺季新疆酒店涨价快，免费取消档提前1–2个月锁房，下单前电话确认双床保证、高楼层远离电梯、停车和接送机。</p>"},{h:"机票预订",html:"<p>开口票去程乌鲁木齐回程喀什，携程/飞猪/航司官网比价。暑期提前4–8周，改签规则航司官网最清楚。乌鲁木齐-喀什内陆段每日多班，选上午班次。</p>"},{h:"动车票",html:"<p>12306提前15天，乌鲁木齐-伊宁C字头约5小时、乌鲁木齐-吐鲁番北约1小时。旺季热门时段抢票，候补功能用起来。</p>"},{h:"包车预订",html:"<p>携程/飞猪包车或酒店推荐司机，合同写清车型7座及以下、油费过路费、司机食宿、超时费和取消政策。独库和帕米尔段选熟悉检查站的老司机。</p>"},{h:"景区门票",html:"<p>官方小程序优先：新疆博物馆微信、赛里木湖旅游、智游那拉提。OTA门票看清是否含区间车和预约时段，不要买黄牛代购。</p>"}];
+const OTA_PROOF=[["双床房型","各城","双人房可能是大床","认准双床房两张单人床，电话确认保证"],["暑期涨价","伊犁/喀什","旺季上浮30–60%","免费取消档提前1–2个月锁房"],["景区内酒店","那拉提","金陵山庄价格口径差异大","按日期复查，镇上选择更多"],["供氧房","塔县","普通房无制氧","备注有氧房+低楼层，确认氧气"],["民宿取消","特克斯/那拉提","取消政策各异","看清截止时间再付"],["早餐时段","各城","新疆早餐9–10点","早出发日确认打包早餐"],["停车","自驾/包车","旺季车位紧张","下单前问停车和充电桩"]];
+function renderOta(){
+  const c=ctx();
+  $("#otaGuide").innerHTML=OTA_GUIDE.map(g=>`<div class="note"><h3>${esc(g.h)}</h3>${g.html}</div>`).join("");
+  $("#otaList").innerHTML=OTA.map(o=>{
+    const ci=c.d(o.ci),co=c.d(o.co);
+    const blocks=o.tiers.map((arr,i)=>{
+      const cards=arr.map(h=>{
+        const lh=(o.spans||[[o.ci,o.co]]).flatMap(([a,b])=>[
+          L(spanLabel(a,b)+" 携程 · 搜这间","hotel",cc=>ctripByName(o.key,h.n,cc.d(a),cc.d(b),cc.pax),cc=>h.n+" / "+h.en+"，入住 "+(cc.d(a)||"待选")+"，退房 "+(cc.d(b)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"),
+          L(spanLabel(a,b)+" Booking 比这间","hotel",cc=>bk(h.en,cc.d(a),cc.d(b),cc.pax),cc=>h.en+" / "+h.n+"，"+cc.pax+" 人 / "+cc.rooms+" 间")
+        ]).concat([L("同程 / 去哪儿","hotel",cc=>lyCity(cc.d(o.ci),cc.d(o.co),cc.pax),cc=>h.n+" / "+h.en)]).map(l=>linkHTML(l,c)).join("");
+        return `<div class="ocard">
+          <h4>${esc(h.n)}<small>${esc(h.en)}</small></h4>
+          <div class="ometa"><span class="obadge ${h.v==="list"?"ob-ok":"ob-warn"}">${"多渠道可查"}</span>${h.score?"评分 "+esc(h.score)+" · ":""}${esc(h.pos)}</div>
+          <p class="owhy">${esc(h.why)}</p>
+          <div class="olinks">${lh}</div>
+        </div>`;
+      }).join("");
+      return `<div class="otier"><span class="pill p${i+1}">${STAY_LABELS[i+1]}</span><b>3 家可选</b><span>入住 ${esc(ci)} → 退房 ${esc(co)}</span></div><div class="ogrid">${cards}</div>`;
+    }).join("");
+    return `<div class="stay-city"><div class="stay-head"><h3>${esc(o.city)}</h3><span class="sm">6 家备选</span><span class="dt">${(o.spans||[[o.ci,o.co]]).map(([a,b])=>spanLabel(a,b)+" 入住 "+esc(c.d(a)||"待选")+" → 退房 "+esc(c.d(b)||"待选")).join("；")}</span></div><p class="stay-why">${esc(o.why)}</p>${blocks}</div>`;
+  }).join("");
+  bindCopies($("#otaList"));
+  $("#otaProof").innerHTML='<div class="ocity"><div class="oprow ophead"><span>酒店</span><span>原清单档位</span><span>携程 '+OTA_VERIFIED+' 状态</span><span>建议动作</span></div>'+
+    OTA_PROOF.map(r=>`<div class="oprow"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><span>${esc(r[2])}</span><span>${esc(r[3])}</span></div>`).join("")+'</div>';
+  $("#otaCity").innerHTML=STAYS.flatMap(s=>staySpans(s).map(([a,b])=>{
+    const ls=[
+      L("携程 · "+s.city+"全部房源","hotel",cc=>ctripCity(s.key,cc.d(a),cc.d(b),cc.pax),cc=>s.city+"，入住 "+(cc.d(a)||"待选")+"，退房 "+(cc.d(b)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床+含早+免费取消筛选"),
+      L("Booking · "+s.city,"hotel",cc=>bk(s.city,cc.d(a),cc.d(b),cc.pax),cc=>s.city+"，"+cc.pax+" 人 / "+cc.rooms+" 间"),
+      L("Agoda · "+s.city,"hotel",cc=>ag(s.city,cc.d(a),cc.d(b),cc.pax),cc=>s.city+"，"+cc.pax+" 人 / "+cc.rooms+" 间"),
+      L("同程 · 本城","hotel",cc=>lyCity(cc.d(a),cc.d(b),cc.pax),cc=>s.city+" 酒店"),
+      L("去哪儿 · 酒店频道","hotel",()=>qunarHome(),cc=>s.city+" 酒店")
+    ].map(l=>linkHTML(l,c)).join("");
+    return `<div class="ocity"><h3 style="font-size:14px;margin:0 0 6px;color:var(--tx)">${esc(s.city)} <span style="font-size:11.5px;color:var(--tx3);font-weight:500">${esc(spanLabel(a,b))} · 入住 ${esc(c.d(a)||"待选")} → 退房 ${esc(c.d(b)||"待选")} · ${c.pax} 人 / ${roomsOf(c.pax)} 间</span></h3><div class="olinks" style="border-top:none;padding-top:2px">${ls}</div></div>`;
+  })).join("");
+  bindCopies($("#otaCity"));
+}
+function renderStays(){
+  const t=parseInt(C.tier,10),c=ctx();
+  $("#tierpick").innerHTML='<span class="tlab">当前档位</span>'+[1,2].map(i=>`<button class="${i===t?"cur":""}" onclick="setTier(${i})">${STAY_LABELS[i]} · 3 家</button>`).join("")+'<span class="tlab">切换后本页高亮、每日行程、清单与预算一起重算；两档卡片始终全部可见，可以混搭</span>';
+  $("#stays").innerHTML=STAYS.map(s=>{
+    const blocks=s.tiers.map((arr,i)=>{
+      const tier=i+1;
+      const cards=arr.map(h=>{
+        const lh=stayLinks(h,s,c).map(l=>linkHTML(l,c)).join("");
+        return `<div class="hcard">
+          <h4>${esc(h.cn)}<small>${esc(h.n)}</small></h4>
+          <div class="hprice">${esc(h.price)} <em>/ 间夜 · 2026-12-13 参考</em></div>
+          <div class="hrow"><span>位置</span><div>${esc(h.loc)}</div></div>
+          <div class="hrow"><span>环境</span><div>${esc(h.env)}</div></div>
+          <div class="hrow"><span>安静</span><div><span class="qstar">${"★".repeat(h.q)}${"☆".repeat(5-h.q)}</span> ${esc(h.qn)}</div></div>
+          <div class="hrow"><span>体验</span><div>${esc(h.exp)}</div></div>
+          <div class="hrow"><span>适合</span><div>${esc(h.fit)}</div></div>
+          <div class="hrow risk"><span>注意</span><div>${esc(h.risk)}</div></div>
+          <div class="hrow"><span>官网</span><div>${h.site?esc(h.site):"未核实到可直订的酒店官网（不编链接）；用上方平台下单，入住前电话确认双床、含早与取消截止"}</div></div>
+          <div class="hlinks">${lh}</div>
+        </div>`;
+      }).join("");
+      return `<div class="tierblock ${tier===t?"sel":""}">
+        <div class="tierhead"><span class="pill p${tier}">${STAY_LABELS[tier]}</span><b>3 家可选</b><span>均价 ¥${stayAvg(s.key,tier).toLocaleString()} / 间夜</span>${tier===t?'<span class="cur">● 当前档位</span>':""}</div>
+        <div class="hgrid">${cards}</div></div>`;
+    }).join("");
+    return `<div class="stay-city">
+      <div class="stay-head"><h3>${esc(s.city)}</h3><span class="sm">${esc(s.days)} · ${s.nights} 晚 · 6 家备选</span><span class="dt">${staySpans(s).map(([a,b])=>spanLabel(a,b)+" 入住 "+esc(c.d(a)||"待选")+" → 退房 "+esc(c.d(b)||"待选")).join("；")}</span></div>
+      <p class="stay-why">${s.why}</p>${blocks}</div>`;
+  }).join("");
+  bindCopies($("#stays"));
+  $("#staySrc").innerHTML=STAY_SOURCES.map(x=>`<div class="note"><h3>${esc(x[1])}</h3><p><b style="color:var(--teal);font-size:11px">${esc(x[0])}</b>　${esc(x[2])}</p><p><a href="${esc(x[3])}" target="_blank" rel="noopener noreferrer">${esc(x[3])}</a></p></div>`).join("");
+}
+function renderRoute(){
+  $("#route").innerHTML=ROUTE.map((r,i)=>`<button type="button" class="node" onclick="gotoDay(${r[2]})" aria-label="跳到 ${esc(r[0])} ${esc(r[1])} 行程" title="点我直达 ${esc(r[0])} 行程"><b>${esc(r[0])}</b>${esc(r[1])}</button>`+(i<ROUTE.length-1?'<span class="arw">→</span>':"")).join("");
+}
+function gotoDay(n){
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const sn=document.querySelector(".stickynav");
+  const hh=sn?sn.offsetHeight:0;
+  const scrollToEl=(el)=>{window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-hh,behavior:reduce?"auto":"smooth"});};
+  const scrollPill=()=>{
+    const row=document.getElementById("route");
+    const btn=row?[...row.querySelectorAll(".node")].find(b=>b.getAttribute("onclick")==="gotoDay("+n+")"):null;
+    if(row&&btn){
+      const r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
+      if(r.left<rr.left||r.right>rr.right)row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-8,behavior:reduce?"auto":"smooth"});
+    }
+  };
+  const cur=document.querySelector(".tab.on");
+  const curP=cur?cur.dataset.p:"it";
+  const seg=(typeof ROUTE!=="undefined"?ROUTE:[]).find(r=>r[2]===n);
+  const label=seg?seg[0]:"";
+  const city=seg?seg[1]:"";
+  let stay=(typeof STAYS!=="undefined"?STAYS:[]).find(s=>s.days===label);
+  let effCity=city;
+  if(!stay&&seg){
+    const idx=ROUTE.indexOf(seg);
+    for(let i=idx-1;i>=0;i--){
+      const s=(typeof STAYS!=="undefined"?STAYS:[]).find(x=>x.days===ROUTE[i][0]);
+      if(s){stay=s;effCity=ROUTE[i][1];break;}
+    }
+  }
+  const stayCity=stay?stay.city:effCity;
+  const findH3=(sel)=>{const h=[...document.querySelectorAll(sel)].find(x=>x.textContent.trim()===stayCity);return h||null;};
+  let target=null;
+  if(curP==="it"){
+    target=document.getElementById("day-"+n);
+  }else if(curP==="ex"&&effCity){
+    target=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===effCity)||null;
+  }else if(curP==="st"&&stay){
+    target=findH3("#stays .stay-head h3");
+  }else if(curP==="ot"&&stay){
+    target=findH3("#otaList .stay-head h3");
+  }else if(curP==="bg"&&stay){
+    const rows=[...document.querySelectorAll("#stayBudget tbody tr")];
+    target=rows.find(r=>{const td=r.querySelector("td");return td&&td.childNodes[0]&&td.childNodes[0].textContent.trim()===stayCity;})||null;
+  }
+  if(!target){
+    const pane=document.querySelector(".pane.on");
+    target=pane||document.getElementById("main");
+  }
+  if(target){scrollToEl(target);scrollPill();}
+
+}
+function locHTML(loc){
+  if(!loc)return "";
+  const rtl=/[\u0600-\u06FF]/.test(loc.l);
+  return `<span class="loc-row"><button type="button" class="speak-btn" data-speak="${esc(loc.l)}" data-lang="zh-CN" title="点一下，听当地语言念这个地名" aria-label="听当地语言发音">\u{1F50A}</button><a class="it-loc" href="${mapsUrl(loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="zh-CN"${rtl?' dir="rtl"':''}>${esc(loc.l)}</span><span class="loc-go">\u{1F4CD} 地图</span></a></span>`;
+}
+function speakText(btn){
+  if(!("speechSynthesis" in window)){toast("这台设备不支持语音朗读");return;}
+  const txt=btn.dataset.speak,lang=btn.dataset.lang||"ar-EG";
+  if(window.speechSynthesis.speaking){
+    window.speechSynthesis.cancel();
+    document.querySelectorAll(".speak-btn.playing").forEach(b=>b.classList.remove("playing"));
+    if(speakText._last===txt){speakText._last="";return;}
+  }
+  const u=new SpeechSynthesisUtterance(txt);u.lang=lang;u.rate=.85;
+  const v=window.speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().indexOf(lang.slice(0,2))===0);
+  if(v)u.voice=v;
+  speakText._last=txt;btn.classList.add("playing");
+  u.onend=u.onerror=()=>{btn.classList.remove("playing");speakText._last="";};
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".speak-btn");if(!b)return;e.preventDefault();e.stopPropagation();speakText(b);});
+function renderDays(){
+  const c=ctx();
+  $("#days").innerHTML=DAYS.map(D=>{
+    const items=D.items.map(it=>{
+      const badge=it.badge?`<span class="badge ${it.badgeC||"b-opt"}">${esc(it.badge)}</span>`:"";
+      const cost=typeof it.cost==="function"?it.cost(c):it.cost;
+      const costH=cost?`<p class="it-cost"><b>费用</b> · ${esc(cost)}</p>`:"";
+      let tips="";
+      if(it.tip)tips+=`<div class="tip ${it.tipC||""}">${esc(it.tip)}</div>`;
+      if(it.dyn){const dyn=it.dyn(c);if(dyn)tips+=`<div class="tip warn">${esc(dyn)}</div>`;}
+      let links=[];
+      try{links=(typeof it.links==="function"?it.links(c):(it.links||[]))}catch(e){links=[]}
+      const lh=links.map(l=>linkHTML(l,c)).join("");
+      const cpH=it.copy?`<button class="cp" data-copy="${esc(it.copy(c))}">复制搜索条件</button>`:"";
+      const locH=locHTML(it.loc);
+      return `<div class="item"><div class="it-time">${esc(it.t)}</div><div class="it-main">
+        <div class="it-top"><span class="it-name">${esc(it.name)}</span>${badge}</div>
+        ${locH}<p class="it-desc">${esc(it.desc)}</p>${costH}${tips}
+        ${(lh||cpH)?`<div class="links">${lh}${cpH}</div>`:""}</div></div>`;
+    }).join("");
+    const alts=(D.opts||[]).map(o=>{
+      const stars=Math.max(1,Math.min(5,Number(o.stars)||3));
+      const starH="★".repeat(stars)+"☆".repeat(5-stars);
+      let links=[];try{links=(typeof o.links==="function"?o.links(c):(o.links||[]))}catch(e){links=[]}
+      const lh=links.map(l=>linkHTML(l,c)).join("");
+      let txt="";
+      if(o.when)txt+=`<p class="alt-text"><b>什么时候换：</b>${esc(o.when)}</p>`;
+      if(o.why)txt+=`<p class="alt-text"><b>换什么 / 为什么：</b>${esc(o.why)}</p>`;
+      if(o.cost)txt+=`<p class="alt-text"><b>代价：</b>${esc(o.cost)}</p>`;
+      if(o.risk)txt+=`<p class="alt-text"><b>注意：</b>${esc(o.risk)}</p>`;
+      const locH=locHTML(o.loc);
+      return `<div class="alt-row"><div class="alt-top"><span class="alt-name">${esc(o.name)}</span><span class="alt-stars" aria-label="推荐指数 ${stars} 星">${starH}</span></div>${locH}${txt}${lh?`<div class="links alt-links">${lh}</div>`:""}</div>`;
+    }).join("");
+    const altH=alts?`<div class="altbox"><div class="alt-head">弹性备选 · ★ 越多越推荐（按第一次去 / 同等预算体力排序，不是商家评分）</div>${alts}</div>`:"";
+    return `<article class="day" id="day-${D.n}">
+      <div class="dayhead">
+        <div class="dnum"><small>DAY</small><strong>${D.n}</strong></div>
+        <div class="dh-txt"><div class="dmeta">${esc(fmt(c.d(D.n)))} · ${esc(D.city)} · ${esc(D.tag)}</div>
+          <h2 class="dtitle">${esc(D.title)}</h2><p class="ddesc">${esc(D.desc)}</p></div>
+        <span class="wchip">${esc(typeof D.w==="function"?D.w(c):D.w)}</span>
+      </div>
+      <div class="daybody">${items}</div>
+      <div class="advice"><span class="lab">旅行社批注</span><b>我的建议 · </b>${esc(D.advice)}</div>
+      ${altH}
+    </article>`;
+  }).join("");
+  bindCopies($("#days"));
+}
+function renderChecks(){
+  const c=ctx();
+  $("#checklist").innerHTML=CHECKS.map(k=>{
+    const done=!!checks[k.id];
+    const lh=(typeof k.links==="function"?k.links(c):k.links).map(l=>linkHTML(l,c)).join("");
+    return `<div class="chk ${done?"done":""}">
+      <input type="checkbox" data-id="${k.id}" ${done?"checked":""} aria-label="${esc(k.name)}">
+      <div><div class="ch-top"><span class="pill p${k.p}">${k.p===1?"最优先":k.p===2?"提前订":"灵活订"}</span>
+        <span class="ch-name">${esc(k.name)}</span><span class="ch-when">${esc(k.when)}</span></div>
+        <p class="ch-why">${esc(k.why)}</p><div class="ch-links">${lh}</div></div></div>`;
+  }).join("");
+  bindCopies($("#checklist"));
+  $("#checklist").querySelectorAll("input[type=checkbox]").forEach(i=>i.onchange=()=>{checks[i.dataset.id]=i.checked;save();renderChecks();});
+  const n=CHECKS.filter(k=>checks[k.id]).length;
+  $("#barfill").style.width=(n/CHECKS.length*100)+"%";
+  $("#progtxt").textContent=n+" / "+CHECKS.length;
+}
+function renderBudget(){
+  const t=parseInt(C.tier,10);
+  const val=(r,i)=>r[4]==="hotel"?hotelPerCap(i):r[i];
+  const sum=i=>BUDGET.reduce((s,r)=>s+val(r,i),0);
+  const rows=BUDGET.map(r=>`<tr><td>${esc(r[0])}<br><span style="font-size:11px;color:var(--tx3)">${esc(r[3])}</span></td><td>¥${val(r,1).toLocaleString()}</td><td>¥${val(r,2).toLocaleString()}</td></tr>`).join("");
+  $("#budget").innerHTML=`<table><thead><tr><th>项目（人均）</th><th>经济档</th><th>舒适档</th></tr></thead><tbody>${rows}</tbody>
+    <tfoot><tr><td>人均合计</td><td>¥${sum(1).toLocaleString()}</td><td>¥${sum(2).toLocaleString()}</td></tr></tfoot></table>`;
+  const label=STAY_LABELS[t],tot=sum(t);
+  $("#bgfoot").innerHTML=`当前显示：<b>${label}</b>，人均约 <b>¥${tot.toLocaleString()}</b>，${C.pax} 人全队约 <b>¥${(tot*C.pax).toLocaleString()}</b>（未含购物）。<b>酒店行需按实际房价重算</b>：这里只按「${label} 6 段各 3 家中位价 × 12 晚 × ${roomsNeeded()} 间房 ÷ ${C.pax} 人」= 人均 <b>¥${hotelPerCap(t).toLocaleString()}</b> 估算，换成档内任意一家都会变。暑期旺季机票酒店可上浮 30–60%，以预订当日含税价为准。`;
+  const detail=STAYS.map(s=>{
+    const avg=stayAvg(s.key,t),first=stayOf(s.key,t)[0];
+    return `<tr><td>${esc(s.city)}<br><span style="font-size:11px;color:var(--tx3)">${esc(s.days)} · ${s.nights} 晚</span></td><td>¥${avg.toLocaleString()}</td><td>¥${(avg*s.nights*roomsNeeded()).toLocaleString()}</td><td>${esc(first.cn)} 等 3 家</td></tr>`;
+  }).join("");
+  $("#stayBudget").innerHTML=`<table><thead><tr><th>城市 / 晚数</th><th>本档均价（间夜）</th><th>该段房费合计</th><th>本档首推</th></tr></thead><tbody>${detail}</tbody>
+    <tfoot><tr><td>12 晚房费合计</td><td>—</td><td>¥${(stayRoomTotal(t)*roomsNeeded()).toLocaleString()}</td><td>人均 ¥${hotelPerCap(t).toLocaleString()}</td></tr></tfoot></table>`;
+}
+function renderSources(){
+  $("#compare").innerHTML=COMPARE.map(r=>`<div class="row"><div><b>常见转述</b>${esc(r[1])}</div><div><b class="ok">官网核实 · 2026-12-13</b>${esc(r[2])}</div></div>`).join("");
+  $("#sources").innerHTML=SOURCES.map(s=>`<div class="src"><span class="tag">${esc(s[0])}</span><h4>${esc(s[1])}</h4><p>${esc(s[2])}</p><a href="${esc(s[3])}" target="_blank" rel="noopener noreferrer">${esc(s[3])}</a></div>`).join("");
+}
+function renderNotes(){
+  $("#notes").innerHTML=NOTES.map(n=>`<div class="note"><h3>${esc(n.h)}</h3>${n.html}</div>`).join("");
+  $("#foot").innerHTML=`<div class="emg"><div class="emg-h">紧急电话</div><div class="emg-row"><span class="emg-c">新疆</span><span class="emg-nums"><a href="tel:110"><span>警察</span><b>110</b></a><a href="tel:119"><span>消防</span><b>119</b></a><a href="tel:120"><span>急救</span><b>120</b></a><a href="tel:12301"><span>旅游服务热线</span><b>12301</b></a><a href="tel:12345"><span>政务/旅游投诉</span><b>12345</b></a><a href="tel:12308"><span>全球领保</span><b>12308</b></a></span></div></div><div class="qr-share"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPYAAAD2AQAAAADNaUdlAAAB20lEQVR42u1ZQY4DIQyzlgfMk/g6T5oHIGUTO3T21NuqstQRhxYuJjiOCYi338Z3/Z/Xb+Q3IoCZo+auiHvWLOb+wfvv0+uJvzAn/nHPnRu5J3/MnMklC/wZ53EXcm5k6Qg044M/A75wFXght8PPbEAy57DIBn+I/Fcw/iuR4wof/lN/mLZ/h43+6LtB2mhu6lCKUR78h2RHLGIih4qCS/z3tTh6C3Uc/OuAvxI2Y56jxCdTuPJ3+dTfYn7CTs5UwJnL1CIT/WHBArfAjcTrUFz0RwE/tk0U6hkL/dlke6hsMRc0s13iH0/AQ/7tVAEX/QRtj+If5XwwxCUH/VTYSRioFohULvxXwSXzK4WlPCWnLvpfzF9t+7kXmjoX/q8mDyvvIH+qHNdePPyPmN/OoX9M5YUFfpLnVAFpKeVoG/mfApw5u6if5/Lik79i+xBtqhDUicBDP7tzggN7Yz79LQ//U+K/Jfi6fzERXPpvaP/PKwBdRJPfBL8Krpi/Mc8t3qz/oPyl/y8i5YwJ/6FWg+6/av7E6QI59d9keMqLUkhZCJz6n10Ini6Wj/5M9Tx3v1+oCzq9+v/oNwvEKWHb6f1lCXm8moc28QdOw1/ms1xEN4V89P/7vvmZ9V8zET9XG2gOBAAAAABJRU5ErkJggg==" alt="扫码打开新疆手册"><div><h3>扫码分享这本手册</h3><p>用手机扫一下，直接在浏览器里打开新疆 13 天手册，不用复制链接。也可以把二维码发给同行的人。</p></div></div><div style="margin-top:16px">中国·新疆 13 天 · 世界旅行计划库　|　住宿 6 段（8 次入住 12 晚）× 2 档 × 3 家 = 36 家 + 订房渠道对照　|　价格、班次与预约规则核验于 2026-12-13，暑期旺季以预订当日为准。本手册不代下单、不代付款；个人设置只存本机。免责声明：价格、班次、预约与路况规则核验于 2026-12-13，出发前请以官方与预订当日信息为准；高原、山路与天气风险请结合自身健康与实时公告判断。境内旅行无使领馆事项，涉外同行者请联系其本国使领馆；中国公民全球领事保护热线 12308，旅游投诉 12345 / 12301。</div>`;
+}
+function renderExtras(){
+  const box=$("#extras");if(!box)return;
+  const c=ctx();let html="",last="";
+  EXTRAS.forEach(e=>{
+    if(e.g!==last){html+=`<h3 class="ex-group">${esc(e.g)}</h3>`;last=e.g;}
+    const stars=Math.max(1,Math.min(5,Number(e.stars)||3));
+    const fitCls=e.fit==="可顺路加"||e.fit==="天气备选"?"add":e.fit==="整日替换"?"day":"swap";
+    let links=[];try{links=(typeof e.links==="function"?e.links(c):(e.links||[]))}catch(err){links=[]}
+    const lh=links.map(l=>linkHTML(l,c)).join("");
+    const locH=locHTML(e.loc);
+    html+=`<article class="ex-card">
+      <div class="ex-top"><span class="ex-name">${esc(e.name)}</span><span class="ex-en">${esc(e.en||"")}</span><span class="ex-stars" aria-label="推荐指数 ${stars} 星">${"★".repeat(stars)+"☆".repeat(5-stars)}</span><span class="ex-fit ${fitCls}">${esc(e.fit)}</span></div>
+      ${locH}<p class="ex-line"><b>塞哪天：</b>${esc(e.slot)}</p>
+      <p class="ex-line"><b>要换掉：</b>${esc(e.swap)}</p>
+      <p class="ex-line"><b>为什么值得：</b>${esc(e.why)}</p>
+      <p class="ex-line"><b>时间 / 钱 / 风险：</b>${esc(e.cost)}</p>
+      ${lh?`<div class="links">${lh}</div>`:""}
+    </article>`;
+  });
+  box.innerHTML=html;
+}
+function renderSeasonTip(){
+const box=$("#seasonTip");if(!box)return;
+if(!C.start){box.style.display="none";return;}
+const m=Number(C.start.slice(5,7));let msg="";
+if(m===6||m===7||m===8)msg="夏季主线提示：伊犁草原和独库正当季，6月下旬–7月野花最佳；吐鲁番和南疆酷热，行程早晚安排；景区预约和酒店提前订。";
+else if(m===9||m===10)msg="秋季提示：喀纳斯秋色（9月下旬–10月初）和胡杨林（10月中下旬）才是主角，独库通常10月初封闭，本夏季线不适用，请改北疆/南疆秋线。";
+else if(m===11||m===12||m===1||m===2||m===3)msg="冬季提示：阿勒泰滑雪和禾木雪景当季，独库和伊昭等季节性公路不可用，本夏季线不适用，请改冬季线。";
+else if(m===4||m===5)msg="春季提示：伊犁杏花（4月）和草原初绿，独库通常6月初才恢复，本线D8需改绕行高速或推迟出发。";
+if(msg){box.style.display="";box.innerHTML="<b>季节提示：</b>"+msg;}else{box.style.display="none";}
+}
+function syncDatePh(){
+  const inp=$("#start"),wrap=inp.parentElement,ph=$("#dateph");
+  const v=inp.value;
+  if(wrap)wrap.classList.toggle("has",!!v);
+  if(ph)ph.textContent=v||"选择出发日期";
+}
+function renderAll(){renderRoute();renderDays();renderStays();renderOta();renderChecks();renderBudget();renderNotes();renderSources();renderExtras();renderSeasonTip();}
+
+/* ============================================================
+   导出 / 工具
+   ============================================================ */
+function buildICS(){
+  if(!hasDate()){toast("请先在顶部选择出发日期，再导出日历");return null;}
+  const stamp=s=>s.replace(/-/g,"");
+  const next=s=>iso(addDays(s,1));
+  const escapeICS=s=>String(s).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+  let out=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Travel Guide//Trip Planner//ZH","CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:中国新疆 13 天行程"];
+  const stayDay={1:"urc",3:"yin",5:"tek",6:"nal",8:"urc",9:"kas",11:"tax",12:"kas"};
+  DAYS.forEach(D=>{
+    const dt=d(D.n);
+    const body=D.items.map(i=>i.t+" "+i.name+"｜"+i.desc.replace(/<[^>]+>/g,"")).join("\\n");
+    const sk=stayDay[D.n];
+    const stayTxt=sk?"\\n\\n住宿（"+STAY_LABELS[C.tier]+" 3 选 1）："+stayOf(sk,C.tier).map(h=>h.cn).join(" / "):"";
+    const tm=(D.items.find(i=>/^\d{2}:\d{2}$/.test(i.t))||{}).t||"09:00";
+    out.push("BEGIN:VEVENT","UID:xinjiang-d"+D.n+"-"+stamp(dt)+"@travel-guide.local","DTSTAMP:"+stamp(iso(new Date()))+"T000000Z",
+      "DTSTART;TZID=Asia/Shanghai:"+stamp(dt)+"T"+tm.replace(":","")+"00","DTEND;TZID=Asia/Shanghai:"+stamp(dt)+"T210000",
+      "SUMMARY:"+escapeICS("D"+D.n+" "+D.city+"｜"+D.title),
+      "DESCRIPTION:"+escapeICS(body+stayTxt)+"\\n\\n旅行社批注："+escapeICS(D.advice),
+      "LOCATION:"+escapeICS(D.city),"END:VEVENT");
+  });
+  out.push("END:VCALENDAR");
+  return "\ufeff"+out.join("\r\n");
+}
+function downloadICS(){
+  const ics=buildICS();if(!ics)return;
+  const name="新疆13天行程_"+C.start+".ics";
+  const a=document.createElement("a");a.download=name;a.style.display="none";
+  // file:// 与内嵌预览是「不透明源」，blob: 下载会被浏览器拦截；改用 data: URI 兜底
+  if(location.protocol==="file:"||location.protocol==="about:"||location.protocol===""){
+    a.href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+  }else{
+    const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"});
+    a.href=URL.createObjectURL(blob);
+    setTimeout(()=>{try{URL.revokeObjectURL(a.href)}catch(e){}},60000);
+  }
+  document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),1500);
+  toast("日历文件已生成；若没弹出下载，点「复制 .ics 文本」");
+}
+function copyICS(){const ics=buildICS();if(ics)copy(ics,".ics 文本已复制，粘贴保存为 .ics 即可导入日历");}
+function copyAll(){
+  const c=ctx(),lines=["中国·新疆 13 天（乌鲁木齐进 / 喀什出） | 出发 "+(C.start||"待选择（请在页面顶部选日期）")+" | "+C.pax+" 人",""];
+  DAYS.forEach(D=>{
+    lines.push("【D"+D.n+" · "+fmt(c.d(D.n))+" · "+D.city+"】"+D.title);
+    D.items.forEach(i=>{
+      lines.push("  "+i.t+"  "+i.name+(i.cost?"（"+(typeof i.cost==="function"?i.cost(c):i.cost)+"）":""));
+      let ls=[];try{ls=typeof i.links==="function"?i.links(c):(i.links||[])}catch(e){}
+      ls.forEach(l=>{let u="";try{u=typeof l.url==="function"?l.url(c):l.url}catch(e){}if(u)lines.push("      · "+l.label+": "+u);});
+    });
+    lines.push("  建议："+D.advice.replace(/<[^>]+>/g,""));
+    (D.opts||[]).forEach(o=>lines.push("  弹性备选 ★"+o.stars+" "+o.name+"｜"+o.when+"｜"+o.why+"｜代价："+o.cost));
+    lines.push("");
+  });
+  lines.push("","【备选景点库 · 值得去但不一定塞得进主线】");
+  EXTRAS.forEach(e=>lines.push("  · "+e.g+"｜★"+e.stars+" "+e.name+"｜"+e.fit+"｜塞哪天："+e.slot+"｜换掉："+e.swap+"｜"+e.why+"｜"+e.cost));
+  lines.push("","【住宿方案 · "+STAY_LABELS[C.tier]+" · 每段 3 家（共 36 家，6 段 × 2 档 × 3 家）】");
+  STAYS.forEach(s=>{
+    lines.push("  "+s.city+" "+s.days+" "+staySpans(s).map(([a,b])=>spanLabel(a,b)+" 入住 "+(c.d(a)||"待选")+" 退房 "+(c.d(b)||"待选")).join("；")+"｜"+s.nights+" 晚｜均价 ¥"+stayAvg(s.key,C.tier)+" / 间夜｜"+C.pax+" 人 / "+roomsOf(C.pax)+" 间");
+    stayOf(s.key,C.tier).forEach(h=>{
+      lines.push("    · "+h.cn+" / "+h.n+"｜"+h.price+"｜安静 "+h.q+"★｜"+h.loc+"｜"+h.qn);
+      stayLinks(h,s,c).slice(0,2).forEach(l=>{let u="";try{u=typeof l.url==="function"?l.url(c):l.url}catch(e){}if(u)lines.push("        "+l.label+": "+u);});
+    });
+  });
+  lines.push("","【订房渠道 · "+OTA_VERIFIED+" 核验 · 6 段 × 2 档 × 3 家】");
+  OTA.forEach(o=>{
+    lines.push("  "+o.city+" "+(o.spans||[[o.ci,o.co]]).map(([a,b])=>spanLabel(a,b)+" 入住 "+(c.d(a)||"待选")+" 退房 "+(c.d(b)||"待选")).join("；")+"｜"+o.why);
+    o.tiers.forEach((arr,i)=>arr.forEach(h=>{
+      lines.push("    · ["+STAY_LABELS[i+1]+"] "+h.n+" / "+h.en+"｜"+(h.score?"评分 "+h.score+"｜":"")+h.pos);
+      (o.spans||[[o.ci,o.co]]).forEach(([a,b])=>lines.push("        Booking "+spanLabel(a,b)+": "+bk(h.en,c.d(a),c.d(b),c.pax)));
+      lines.push("        Agoda: "+ag(h.en,c.d(o.ci),c.d(o.co),c.pax));
+    }));
+  });
+  lines.push("信息核实于 2026-12-13，按新疆官方与景区公开信息复核；价格与余量以预订当日为准。","","【官方信息源】");
+  SOURCES.forEach(s=>lines.push("  · "+s[1]+"：" +s[3]));
+  copy(lines.join("\n"),"全文行程 + 全部链接已复制");
+}
+function toggleTheme(){const on=!document.body.classList.contains("light");applyTheme(on?"light":"dark",true);toast(on?"已切深色":"已切浅色");}
+function resetChecks(){checks={};save();renderChecks();toast("勾选记录已清空");}
+function clearLocal(){try{localStorage.removeItem("xinjiang_cfg_v1");localStorage.removeItem("xinjiang_checks_v1");localStorage.removeItem("xinjiang_theme_v1");}catch(e){} C={from:"",custom:"",pax:2,rooms:1,start:"",tier:1};checks={};$("#start").value="";$("#fromCustom").value="";syncDatePh();$("#from").value=C.from;$("#pax").value=2;$("#rooms").value=1;$("#tier").value="1";syncCustom();renderAll();toast("本地设置已清除");}
+
+/* ============================================================
+   初始化
+   ============================================================ */
+$("#from").innerHTML=CITIES.map(x=>`<option value="${x[0]}" ${x[0]===C.from?"selected":""}>${esc(x[1])}</option>`).join("");
+$("#fromCustom").value=C.custom||"";
+const syncCustom=()=>{$("#customFld").style.display=C.from==="custom"?"":"none";};
+syncCustom();
+$("#start").value=C.start;syncDatePh();
+$("#start").addEventListener("input",syncDatePh);$("#start").addEventListener("change",syncDatePh);$("#start").addEventListener("blur",syncDatePh);
+$("#pax").value=C.pax;$("#rooms").value=C.rooms||roomsOf(C.pax);$("#tier").value=String(C.tier);
+["start","from","fromCustom","pax","rooms","tier"].forEach(id=>$("#"+id).addEventListener("change",()=>{
+  C.start=$("#start").value;syncDatePh();
+  C.from=$("#from").value;
+  C.custom=($("#fromCustom").value||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);
+  $("#fromCustom").value=C.custom;
+  C.pax=Math.max(1,Math.min(12,parseInt($("#pax").value,10)||2));C.rooms=Math.max(1,Math.min(12,parseInt($("#rooms").value,10)||roomsOf(C.pax)));$("#rooms").value=C.rooms;
+  C.tier=parseInt($("#tier").value,10);
+  $("#pax").value=C.pax;syncCustom();save();renderAll();toast("已按新设置重算全部链接");
+}));
+$("#fromCustom").addEventListener("input",()=>{
+  C.custom=($("#fromCustom").value||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);
+  save();renderAll();
+});
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
+  document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
+  t.classList.add("on");$("#p-"+t.dataset.p).classList.add("on");
+  const m=document.getElementById("main");if(m)window.scrollTo({top:m.offsetTop,behavior:"smooth"});
+});
+renderAll();
+/* 打开页面永远从最顶端开始：不从地址栏的 #day-N 恢复到某一天，也不恢复上次的滚动位置 */
+try{if(/^#day-\d+$/.test(location.hash||""))history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+window.scrollTo(0,0);
+window.addEventListener("load",()=>window.scrollTo(0,0));
+
+/* 手机上点预订链接：同页跳转触发 App 通用链接（装了 App 进 App，没装进网页）；电脑上新开标签 */
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a.lnk");if(!a)return;
+  const mobile=/iPhone|iPad|Android/i.test(navigator.userAgent);
+  if(!mobile){a.target="_blank";}
+});
+/* 滚动联动：划到哪一天，上方路线条高亮对应段并横向滚到可见处 */
+(function(){
+  const row=document.getElementById("route");if(!row)return;
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
+  let cur=-1,ticking=false;
+  function setActive(idx){
+    const btns=[...row.querySelectorAll(".node")];
+    if(idx===cur&&(idx<0||(btns[idx]&&btns[idx].classList.contains("active"))))return;cur=idx;
+    btns.forEach((b,i)=>{
+      const on=i===idx;
+      b.classList.toggle("active",on);
+      if(on)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current");
+    });
+    if(idx<0||!btns[idx])return;
+    const btn=btns[idx],r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
+    if(r.left<rr.left+4||r.right>rr.right-4){
+      row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-(rr.width-r.width)/2,behavior:reduce.matches?"auto":"smooth"});
+    }
+  }
+  function update(){
+    ticking=false;
+    const tab=document.querySelector(".tab.on");
+    if(!tab||tab.dataset.p!=="it"){setActive(-1);return;}
+    const nav=document.querySelector(".stickynav");
+    const navH=nav?nav.offsetHeight:0;
+    const probe=navH+(window.innerHeight-navH)*0.28;
+    const total=(typeof DAYS!=="undefined"?DAYS.length:0);
+    let day=0;
+    for(let n=1;n<=total;n++){
+      const el=document.getElementById("day-"+n);if(!el)continue;
+      if(el.getBoundingClientRect().top<=probe)day=n;else break;
+    }
+    if(day===0){setActive(-1);return;}
+    let idx=ROUTE.length-1;
+    for(let i=0;i<ROUTE.length;i++){
+      const start=ROUTE[i][2],end=(i+1<ROUTE.length?ROUTE[i+1][2]-1:total);
+      if(day>=start&&day<=end){idx=i;break;}
+    }
+    setActive(idx);
+  }
+  function queue(){if(!ticking){ticking=true;requestAnimationFrame(update);}}
+  window.addEventListener("scroll",queue,{passive:true});
+  window.addEventListener("resize",queue);
+  document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>requestAnimationFrame(queue)));
+  const days=document.getElementById("days");
+  if(days&&"MutationObserver" in window)new MutationObserver(queue).observe(days,{childList:true});
+  requestAnimationFrame(update);
+})();
+</script>
+<!-- 金色沙粒拖尾特效：手指/鼠标滑过处洒落金色微粒 -->
+<canvas id="canvas"></canvas>
+<div id="cursor-dot"></div>
+<div id="subtitle">点击有爆裂</div>
+<script>
+(function(){
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Adapted for this light page: default palette sand (earthy yellow to
+   golden yellow, no red); the particle core is drawn opaque so it stays
+   visible on paper-white. */
+const MOUSE_EFFECT=false; /* 鼠标特效开关：false=关掉（代码保留，改 true 并给 body 加 mouse-effect-on 类即可恢复） */
+if(!MOUSE_EFFECT){document.querySelectorAll("#canvas,#cursor-dot,#subtitle").forEach(function(e){e.style.display="none";});return;}
+if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+let canvas = document.querySelector("#canvas");
+let ctx = canvas.getContext("2d");
+let cursorDot = document.querySelector("#cursor-dot");
+let subtitle = document.querySelector("#subtitle");
+if (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) {
+  subtitle.textContent = "手指滑动有拖尾";
+}
+let width = 0;
+let height = 0;
+let particlesArr = [];
+let poolArr = [];
+let wavesArr = [];
+let maxParticles = 2500;
+let time = 0;
+let hasMoved = false;
+// Parameters fixed by the owner (his screenshot, 2026-12-11): Amount 4, Size 1, Gravity 1, Trail 24, palette sand.
+let settings = { amount: 4, size: 1, gravity: 0.03, trail: 0.24, palette: "sand" };
+let mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2, prevX: 0, prevY: 0, isDown: false };
+let ghost = { x: mouse.x, y: mouse.y };
+// Hue for each palette: s = speed (0 slow, 1 fast), t = time
+let palettesObj = {
+  mint: (s, t) => 160 + s * 140,
+  sand: (s, t) => 38 + s * 12,
+  ice: (s, t) => 185 + s * 45,
+  neon: (s, t) => 300 - s * 120,
+  rainbow: (s, t) => (t * 40 + s * 120) % 360
+};
+// Canvas size (sharp on retina)
+let resize = () => {
+  let dpr = Math.min(window.devicePixelRatio || 1, 2);
+  width = window.innerWidth;
+  height = window.innerHeight;
+  canvas.width = width * dpr;
+  canvas.height = height * dpr;
+  canvas.style.width = width + "px";
+  canvas.style.height = height + "px";
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+};
+// Particles come from a pool, so nothing is created or garbage collected while moving
+let spawn = (x, y, vx, vy, speedNorm, sizeMult = 1) => {
+  if (particlesArr.length >= maxParticles) return;
+  let p = poolArr.pop() || {};
+  p.x = x;
+  p.y = y;
+  p.vx = vx;
+  p.vy = vy;
+  p.maxLife = 50 + Math.random() * 60;
+  p.life = p.maxLife;
+  p.size = (0.5 + Math.random()) * settings.size * sizeMult;
+  p.hue = palettesObj[settings.palette](speedNorm, time) + (Math.random() * 30 - 15);
+  p.wobble = Math.random() * Math.PI * 2;
+  particlesArr.push(p);
+};
+// Trail: particles inherit the speed and direction of the mouse
+let emitTrail = (x, y, vx, vy) => {
+  let speed = Math.hypot(vx, vy);
+  let speedNorm = Math.min(speed / 40, 1);
+  let count = Math.round(settings.amount * (1 + speedNorm * 3));
+  for (let i = 0; i < count; i++) {
+    let angle = Math.random() * Math.PI * 2;
+    let spread = 0.4 + Math.random() * 1.4 + speedNorm * 2;
+    let k = Math.random();
+    spawn(
+      x - vx * k,
+      y - vy * k,
+      vx * 0.12 + Math.cos(angle) * spread,
+      vy * 0.12 + Math.sin(angle) * spread,
+      speedNorm
+    );
+  }
+};
+// Click: ring of particles and a shockwave
+let burst = (x, y) => {
+  let count = 50 + settings.amount * 12;
+  for (let i = 0; i < count; i++) {
+    let angle = (i / count) * Math.PI * 2 + Math.random() * 0.2;
+    let force = 4 + Math.random() * 8;
+    spawn(x, y, Math.cos(angle) * force, Math.sin(angle) * force, Math.random(), 1.2);
+  }
+  wavesArr.push({ x, y, r: 4, alpha: 1, hue: palettesObj[settings.palette](0.5, time) });
+};
+let drawParticles = () => {
+  for (let i = particlesArr.length - 1; i >= 0; i--) {
+    let p = particlesArr[i];
+    p.life--;
+    if (p.life <= 0) {
+      particlesArr[i] = particlesArr[particlesArr.length - 1];
+      particlesArr.pop();
+      poolArr.push(p);
+      continue;
+    }
+    p.vx *= 0.96;
+    p.vy *= 0.96;
+    p.vy += settings.gravity;
+    p.wobble += 0.1;
+    p.x += p.vx + Math.sin(p.wobble) * 0.3;
+    p.y += p.vy;
+    let progress = p.life / p.maxLife;
+    let r = p.size * progress;
+    // soft glow (additive, as in the pen)
+    ctx.globalCompositeOperation = "lighter";
+    ctx.fillStyle = `hsla(${p.hue}, 90%, 52%, ${progress * 0.16})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r * 2.6, 0, Math.PI * 2);
+    ctx.fill();
+    // core (opaque, so it stays visible on this light page)
+    ctx.globalCompositeOperation = "source-over";
+    ctx.fillStyle = `hsla(${p.hue}, 95%, 58%, ${progress})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+};
+let drawWaves = () => {
+  ctx.globalCompositeOperation = "source-over";
+  for (let i = wavesArr.length - 1; i >= 0; i--) {
+    let w = wavesArr[i];
+    w.r += (230 - w.r) * 0.08;
+    w.alpha -= 0.025;
+    if (w.alpha <= 0) {
+      wavesArr.splice(i, 1);
+      continue;
+    }
+    ctx.strokeStyle = `hsla(${w.hue}, 90%, 55%, ${w.alpha})`;
+    ctx.lineWidth = 2.5 * w.alpha + 0.5;
+    ctx.beginPath();
+    ctx.arc(w.x, w.y, w.r, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+};
+// Before the first move, a ghost cursor draws on its own
+let runGhost = () => {
+  let nextX = width / 2 + Math.cos(time * 1.1) * width * 0.3;
+  let nextY = height / 2 + Math.sin(time * 1.9) * height * 0.25;
+  emitTrail(nextX, nextY, nextX - ghost.x, nextY - ghost.y);
+  ghost.x = nextX;
+  ghost.y = nextY;
+  mouse.x = nextX;
+  mouse.y = nextY;
+};
+let updateCursor = () => {
+  cursorDot.style.transform = `translate(${mouse.x}px, ${mouse.y}px) translate(-50%, -50%)`;
+  let hue = palettesObj[settings.palette](0, time);
+  document.documentElement.style.setProperty("--hue", Math.round(hue));
+};
+let loop = () => {
+  time += 1 / 60;
+  // Fade old frame (keeps the canvas transparent over the background)
+  ctx.globalCompositeOperation = "destination-out";
+  ctx.fillStyle = `rgba(0, 0, 0, ${1 - settings.trail})`;
+  ctx.fillRect(0, 0, width, height);
+  // Overlapping particles add up into a glow
+  ctx.globalCompositeOperation = "lighter";
+  if (!hasMoved) runGhost();
+  drawParticles();
+  drawWaves();
+  updateCursor();
+  requestAnimationFrame(loop);
+};
+// Mouse and touch
+window.addEventListener("pointermove", (e) => {
+  // touch is handled by the touchmove listener below, so the trail survives page scrolling
+  if (e.pointerType === "touch") return;
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = e.clientX;
+    mouse.prevY = e.clientY;
+  }
+  mouse.x = e.clientX;
+  mouse.y = e.clientY;
+  emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+});
+// Touch: keep drawing the trail while the finger slides, even while the page scrolls.
+  // (Once scrolling starts the browser cancels pointermove, but touchmove keeps firing.)
+  window.addEventListener("touchmove", (e) => {
+  let t = e.touches[0];
+  if (!t) return;
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = t.clientX;
+    mouse.prevY = t.clientY;
+  }
+  mouse.x = t.clientX;
+  mouse.y = t.clientY;
+  emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+}, { passive: true });
+window.addEventListener("pointerdown", (e) => {
+  mouse.isDown = true;
+  hasMoved = true;
+  mouse.x = mouse.prevX = e.clientX;
+  mouse.y = mouse.prevY = e.clientY;
+  if (e.pointerType === "touch") {
+    // mobile: no explosion on tap, just a gentle puff; sliding draws the smooth trail
+    emitTrail(e.clientX, e.clientY, 0, 0);
+  } else {
+    burst(e.clientX, e.clientY);
+  }
+  subtitle.classList.add("hidden");
+});
+window.addEventListener("pointerup", () => (mouse.isDown = false));
+window.addEventListener("pointercancel", () => (mouse.isDown = false));
+window.addEventListener("resize", resize);
+resize();
+loop();
+})();
+</script>
+
+
+<script>
+(function(){
+  var btn=document.getElementById('libMenuBtn'),drawer=document.getElementById('libDrawer'),backdrop=document.getElementById('libBackdrop'),closeBtn=document.getElementById('libCloseBtn');
+  if(!btn||!drawer||!backdrop||!closeBtn)return;
+  var lastFocus=null,isOpen=false,closeTimer=null;
+  function openMenu(){
+    if(isOpen)return;isOpen=true;if(closeTimer){clearTimeout(closeTimer);closeTimer=null;}
+    lastFocus=document.activeElement;
+    backdrop.hidden=false;drawer.hidden=false;
+    requestAnimationFrame(function(){drawer.classList.add('open');});
+    btn.setAttribute('aria-expanded','true');
+    document.body.classList.add('lib-open');
+    closeBtn.focus();
+  }
+  function closeMenu(){
+    if(!isOpen)return;isOpen=false;
+    drawer.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');
+    document.body.classList.remove('lib-open');
+    closeTimer=setTimeout(function(){if(!isOpen){drawer.hidden=true;backdrop.hidden=true;}},280);
+    if(lastFocus&&lastFocus.focus&&lastFocus!==document.body)lastFocus.focus();else btn.focus();
+  }
+  btn.addEventListener('click',function(){isOpen?closeMenu():openMenu();});
+  closeBtn.addEventListener('click',closeMenu);
+  backdrop.addEventListener('click',closeMenu);
+  drawer.addEventListener('click',function(e){if(e.target.closest('a.lib-item'))closeMenu();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&isOpen)closeMenu();
+    if(e.key==='Tab'&&isOpen){
+      var f=drawer.querySelectorAll('a[href],button:not([disabled])');
+      if(!f.length)return;
+      var first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+    }
+  });
+})();
+</script>
+<script>(function(){try{var payload=JSON.stringify({path:location.pathname,referrer:document.referrer});if(navigator.sendBeacon){navigator.sendBeacon("https://travel-visits.zhangchenyu8888.workers.dev/collect",new Blob([payload],{type:"text/plain"}));}else{fetch("https://travel-visits.zhangchenyu8888.workers.dev/collect",{method:"POST",body:payload,keepalive:true});}}catch(e){}})();</script>
+</body>
+</html>

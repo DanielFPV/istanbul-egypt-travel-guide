@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泰国 12 天行程手册 · 世界旅行计划库</title>
+<meta property="og:title" content="泰国 12 天行程手册">
+<meta property="og:description" content="12 天泰国主线：曼谷进、甲米出，覆盖曼谷、大城、清迈、甲米。通用模板，个人设置只存本机。">
+<meta name="description" content="12 天泰国主线：曼谷进、甲米出，覆盖曼谷、大城、清迈、甲米。通用模板，个人设置只存本机。">
+<meta property="og:image" content="https://danielfpv.github.io/istanbul-egypt-travel-guide/Generated_Image_wrvj0wrvj0wrvj0w.jpeg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danielfpv.github.io/istanbul-egypt-travel-guide/thailand.html">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Redesigned visual layer (editorial, light-first). All data, links, prices, JS render logic and localStorage keys are unchanged from the GitHub original. -->
+<meta name="theme-color" id="themeColor" content="#faf7f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2720%27 fill=%27%232f6f6a%27/%3E%3Ctext x=%2750%27 y=%2768%27 font-size=%2752%27 text-anchor=%27middle%27 fill=%27%23fff7ea%27%3E泰%3C/text%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   Travel Bull — Editorial redesign (light-first)
+   Visual layer ONLY. All class names / IDs / JS data are
+   unchanged from the original, so every render function,
+   control, link builder, ICS export and localStorage key
+   keeps working exactly as before.
+   Default theme is now light paper; the toggle switches to
+   a warm dark "night" theme (see body.light below — the
+   JS toggle and theme-color strings were inverted to match).
+   ============================================================ */
+:root{
+  --bg:#faf7f0; --bg2:#f3ede1; --card:#fffdf8; --card2:#f7f2e7;
+  --line:#e7ddcc; --line2:#d8cbb2;
+  --tx:#211d17; --tx2:#5c564a; --tx3:#8a8172; --muted:var(--tx3);
+  --gold:#9a6b2f; --gold2:#7c541f; --teal:#2f6f6a; --coral:#b4552d;
+  --blue:#3a5f8a; --purple:#6d5a9e; --orange:#a65d13; --green:#3d7a4e;
+  --shadow:0 1px 0 rgba(60,45,20,.04),0 18px 44px -22px rgba(60,45,20,.28);
+  --serif:"Songti SC","STSong","Noto Serif SC","Songti","Georgia","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;
+}
+body.light{
+  --bg:#17140f; --bg2:#1f1a13; --card:#221d16; --card2:#282118;
+  --line:#3a3226; --line2:#4d4331;
+  --tx:#f2ecdf; --tx2:#c4bba6; --tx3:#97897a;
+  --gold:#d9a86a; --gold2:#e8c48d; --teal:#7fc4bb; --coral:#e08a68;
+  --blue:#9dbfe8; --purple:#c2aee6; --orange:#e0a866; --green:#8ec9a0;
+  --shadow:0 1px 0 rgba(0,0,0,.2),0 18px 44px -22px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html,body{max-width:100%}
+html{color-scheme:light;scroll-behavior:smooth}
+body.light{color-scheme:dark}
+body{position:relative;margin:0;background:var(--bg);color:var(--tx);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px 96px}
+
+/* ---------- hero : editorial cover ---------- */
+.hero{background:var(--bg);border-bottom:1px solid var(--line);padding:56px 0 0;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--gold),var(--coral),var(--teal))}
+.hero:after{content:"URUMQI — KASHGAR";position:absolute;right:28px;top:64px;font-family:var(--serif);font-size:11px;letter-spacing:.42em;color:var(--tx3);opacity:.55;pointer-events:none}
+body.light .hero:after{opacity:.4}
+.hero .wrap{padding-bottom:0}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,64px);margin:0 0 26px;letter-spacing:.01em;line-height:1.12}
+h1 span{color:var(--gold);font-style:italic}
+/* ---------- sticky day-nav (route) : pill bar ---------- */
+.stickynav{position:sticky;top:0;z-index:60;background:var(--bg)}
+.route{display:flex;gap:8px;overflow-x:auto;padding:14px 0 12px;scrollbar-width:none;margin:0}
+.route::-webkit-scrollbar{display:none}
+.route .node{flex:0 0 auto;display:inline-flex;align-items:baseline;gap:7px;background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;white-space:nowrap;font-family:inherit;color:var(--tx);cursor:pointer;transition:border-color .15s}
+.route .node:hover{border-color:var(--gold)}
+.route .node.active{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+.route .node.active b{color:var(--bg)}
+.route .node b{display:inline;color:var(--gold);font-size:10px;letter-spacing:.14em;margin:0}
+.route .arw{display:none}
+
+/* ---------- controls ---------- */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:26px 28px;box-shadow:var(--shadow);margin-bottom:-1px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px}
+.fld{min-width:0}
+.fld label{display:block;font-size:10px;color:var(--tx3);letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px;font-weight:700}
+input,select{width:100%;min-width:0;max-width:100%;background:var(--bg);color:var(--tx);border:none;border-bottom:1px solid var(--line2);border-radius:0;padding:8px 2px;font-size:15px;font-family:inherit;outline:none}
+input[type=date]{color-scheme:light;-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.35;min-height:40px}
+.datewrap{position:relative;display:block}
+.datewrap input[type=date]{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.dateph{position:relative;display:block;padding:8px 2px;font-size:15px;line-height:1.35;min-height:40px;box-sizing:border-box;color:var(--tx3);border-bottom:1px solid var(--line2);white-space:nowrap;user-select:none;pointer-events:none}
+.datewrap.has .dateph{color:var(--tx)}
+.dateph::after{content:"▦";float:right;opacity:.55;font-size:14px}
+body.light input[type=date]{color-scheme:dark}
+input[type=date]::-webkit-datetime-edit{padding:0}
+input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.2em}
+input[type=date]::-webkit-calendar-picker-indicator{display:block;opacity:.72;margin-left:auto;cursor:pointer}
+option{background:var(--card);color:var(--tx)}
+input:focus,select:focus{border-bottom-color:var(--gold)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+button{font-family:inherit;cursor:pointer;font-size:13px;font-weight:600;border-radius:999px;padding:9px 18px;border:1px solid var(--line2);background:transparent;color:var(--tx);transition:border-color .15s,color .15s,background-color .15s}
+button:hover{border-color:var(--gold);color:var(--gold)}
+button.primary{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.hint{font-size:12.5px;color:var(--tx3);margin-top:16px;line-height:1.85;border-left:2px solid var(--line2);padding-left:14px}
+
+/* ---------- tabs : magazine nav ---------- */
+.tabs{display:flex;gap:0;margin:0 0 16px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{background:none;border:none;border-bottom:2px solid transparent;border-radius:0;padding:12px 18px 11px;color:var(--tx3);white-space:nowrap;font-size:14px}
+.tab:hover{color:var(--tx);border-color:transparent}
+.tab.on{color:var(--tx);border-bottom-color:var(--gold);font-weight:700}
+.pane{display:none}
+.pane.on{display:block;animation:fade .25s ease-out}
+@keyframes fade{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- day card : timeline ---------- */
+.day{background:var(--card);border:1px solid var(--line);border-radius:4px;margin-bottom:28px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:132px}
+.dayhead{display:flex;gap:22px;align-items:flex-start;padding:28px 30px 24px;border-bottom:1px solid var(--line)}
+.dnum{flex:0 0 64px;height:64px;border-radius:50%;border:1px solid var(--gold);background:transparent;color:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:400;line-height:1.05;font-family:var(--serif)}
+.dnum small{font-size:9px;letter-spacing:.2em;opacity:.85;font-family:var(--sans)}
+.dnum strong{font-size:26px;font-weight:600}
+.dh-txt{flex:1;min-width:0}
+.dmeta{font-size:10px;color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.dtitle{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 6px;letter-spacing:.01em;line-height:1.3}
+.ddesc{font-size:13.5px;color:var(--tx2);margin:0;line-height:1.8}
+.wchip{flex:0 0 auto;font-size:11px;color:var(--tx3);border:1px solid var(--line2);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.changelog{margin-top:22px;border:1px solid var(--line2);border-radius:10px;padding:12px 16px}
+.changelog summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--gold)}
+.changelog .log-body{margin-top:12px;font-size:13px;line-height:1.9;color:var(--tx2)}
+.daybody{padding:8px 30px 24px}
+.item{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.it-time{font-size:12px;font-weight:700;color:var(--gold);padding-top:4px;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.it-main{min-width:0}
+.it-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.it-name{font-family:var(--serif);font-size:17px;font-weight:600}
+.it-loc{display:inline-flex;align-items:center;gap:8px;max-width:100%;margin:2px 0 7px;padding:4px 10px;border:1px solid var(--line2);border-radius:999px;background:var(--card2);font-size:12.5px;line-height:1.4;color:var(--tx2);text-decoration:none}
+.it-loc:hover{border-color:var(--gold);color:var(--gold)}
+.it-loc span[lang="ja"]{font-weight:600;color:var(--tx)}
+.it-loc .loc-go{flex:0 0 auto;font-size:11px;color:var(--gold);white-space:nowrap}
+.loc-row{display:flex;align-items:center;gap:6px;max-width:100%;margin:2px 0 7px}
+.loc-row .it-loc{margin:0;flex:1 1 auto;min-width:0}
+.speak-btn{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);background:var(--card2);font-size:13px;line-height:1;cursor:pointer;padding:0}
+.speak-btn:hover{border-color:var(--gold)}
+.speak-btn.playing{border-color:var(--gold);background:rgba(154,107,47,.15)}
+.qr-share{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin-bottom:18px}
+.qr-share img{width:120px;height:120px;flex:0 0 auto}
+.qr-share h3{font-family:var(--serif);font-size:16px;margin:0 0 6px;color:var(--tx)}
+.qr-share p{font-size:12.5px;color:var(--tx2);margin:0;line-height:1.8}
+.badge{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap}
+.b-must{color:var(--coral);border-color:rgba(180,85,45,.45);background:transparent}
+.b-rec{color:var(--gold);border-color:rgba(154,107,47,.45);background:transparent}
+.b-opt{color:var(--tx3);border-color:var(--line2)}
+.b-free{color:var(--green);border-color:rgba(61,122,78,.45);background:transparent}
+.it-desc{font-size:13.5px;color:var(--tx2);margin:0 0 10px;line-height:1.85}
+.it-cost{font-size:12.5px;color:var(--tx3);margin:0 0 12px}
+.it-cost b{color:var(--tx2);font-weight:600}
+.tip{font-size:12.5px;color:var(--tx2);background:var(--bg2);border-left:2px solid var(--teal);padding:10px 14px;border-radius:0 4px 4px 0;margin:0 0 12px;line-height:1.8}
+.tip.warn{border-left-color:var(--coral)}
+.tip.gold{border-left-color:var(--gold)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.lnk{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line2);background:transparent;transition:transform .15s,border-color .15s;white-space:nowrap}
+.lnk:hover{transform:translateY(-1px);border-color:var(--gold);color:var(--gold)}
+.lnk .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 6px}
+.lnk.flight .dot{background:var(--blue)} .lnk.hotel .dot{background:var(--purple)}
+.lnk.bus .dot{background:var(--orange)} .lnk.ticket .dot{background:var(--gold)}
+.lnk.tour .dot{background:var(--teal)} .lnk.visa .dot{background:var(--coral)}
+.lnk.info .dot{background:var(--tx3)}
+.cp{display:inline-flex;align-items:center;font-size:12px;padding:7px 12px;border-radius:999px;border:1px dashed var(--line2);background:transparent;color:var(--tx3)}
+.cp:hover{color:var(--gold);border-color:var(--gold)}
+.advice{margin:16px 30px 24px;padding:16px 18px;border-radius:4px;background:var(--bg2);border:1px solid var(--line);font-size:13.5px;color:var(--tx2);line-height:1.85}
+.advice b{color:var(--gold)}
+.advice .lab{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:6px}
+.altbox{margin:16px 30px 24px;padding:16px 18px;border-radius:4px;border:1px dashed var(--line2);background:transparent}
+.alt-head{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:12px;line-height:1.6}
+.alt-row{padding:12px 0;border-top:1px solid var(--line)}
+.alt-row:first-of-type{border-top:none}
+.alt-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:5px}
+.alt-name{font-family:var(--serif);font-size:15.5px;font-weight:600;color:var(--tx)}
+.alt-stars{font-size:12px;color:var(--gold);letter-spacing:.08em;white-space:nowrap}
+.alt-text{font-size:12.5px;color:var(--tx2);line-height:1.8;margin:0}
+.alt-text b{color:var(--tx2);font-weight:600}
+.alt-text+.alt-text{margin-top:3px}
+.alt-links{margin-top:8px}
+.ex-group{font-family:var(--serif);font-size:21px;font-weight:600;margin:30px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);color:var(--tx)}
+.ex-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 20px;margin-bottom:14px}
+.ex-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.ex-name{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--tx)}
+.ex-en{font-size:11px;color:var(--tx3);letter-spacing:.03em}
+.ex-stars{font-size:12px;color:var(--gold);letter-spacing:.08em;white-space:nowrap}
+.ex-fit{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:3px 9px;color:var(--tx3);white-space:nowrap}
+.ex-fit.add{color:var(--green);border-color:rgba(61,122,78,.5)}
+.ex-fit.swap{color:var(--coral);border-color:rgba(180,85,45,.5)}
+.ex-fit.day{color:var(--purple);border-color:rgba(109,75,176,.5)}
+.ex-line{font-size:13px;color:var(--tx2);line-height:1.8;margin:6px 0 0}
+.ex-line b{color:var(--tx);font-weight:600}
+.ex-card .links{margin-top:10px}
+
+/* ---------- booking checklist ---------- */
+.sec-h{font-family:var(--serif);font-size:26px;font-weight:600;margin:0 0 6px;letter-spacing:.01em}
+.sec-p{font-size:13.5px;color:var(--tx2);margin:0 0 22px;line-height:1.85;max-width:780px}
+.prog{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-size:13px;color:var(--tx2)}
+.bar{flex:1;height:3px;border-radius:6px;background:var(--line);overflow:hidden;border:none}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:.3s}
+.prog b{color:var(--gold);font-size:15px}
+.chk{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px 18px;margin-bottom:10px;display:grid;grid-template-columns:22px 1fr;gap:14px;align-items:start}
+.chk input{width:17px;height:17px;accent-color:var(--gold);margin-top:3px;cursor:pointer;padding:0;border:none;background:none;appearance:auto}
+.chk.done{opacity:.5}
+.chk.done .ch-name{text-decoration:line-through}
+.ch-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px}
+.ch-name{font-size:14.5px;font-weight:700}
+.ch-when{font-size:11px;color:var(--tx3);border:1px solid var(--line2);padding:2px 8px;border-radius:999px}
+.ch-why{font-size:12.5px;color:var(--tx2);margin:0 0 10px;line-height:1.8}
+.ch-links{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+.p1{background:rgba(180,85,45,.12);color:var(--coral)}
+.p2{background:rgba(154,107,47,.12);color:var(--gold)}
+.p3{background:rgba(47,111,106,.12);color:var(--teal)}
+
+/* ---------- budget / notes ---------- */
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+#p-bg{overflow-x:auto}
+th,td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card2);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--tx3);font-weight:700}
+td:not(:first-child){font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
+.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px 22px}
+.note h3{font-family:var(--serif);font-size:16px;margin:0 0 10px;color:var(--tx)}
+.note p,.note li{font-size:13px;color:var(--tx2);margin:0 0 8px;line-height:1.85}
+.note ul{padding-left:18px;margin:0}
+.note a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
+.src-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.src{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 20px}
+.src h4{font-size:13.5px;margin:0 0 8px;color:var(--tx);line-height:1.5}
+.src .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--teal);border:1px solid var(--line2);border-radius:999px;padding:3px 8px;margin:0 6px 8px 0}
+.src p{font-size:12.5px;color:var(--tx2);margin:0 0 9px;line-height:1.8}
+.src a{color:var(--teal);font-size:12px;text-decoration:underline;text-underline-offset:2px;word-break:break-all}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:6px 20px;margin-bottom:20px}
+.cmp .row{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cmp .row:last-child{border-bottom:none}
+.cmp .row>div{font-size:13px;color:var(--tx2);min-width:0;line-height:1.8}
+.cmp .row b{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:4px;color:var(--tx3)}
+.cmp .row .ok{color:var(--green)}
+@media(max-width:640px){.cmp .row{grid-template-columns:1fr;gap:6px}}
+.foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--tx3);line-height:1.9}
+/* ---------- emergency contacts card (footer) ---------- */
+.emg{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px 24px 10px;margin-bottom:18px;box-shadow:var(--shadow)}
+.emg-h{font-family:var(--serif);font-size:22px;font-weight:600;margin:0 0 6px;color:var(--tx)}
+.emg-h::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--coral);margin-right:10px;vertical-align:3px}
+.emg-row{display:flex;gap:16px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--line)}
+.emg-row:first-of-type{border-top:none}
+.emg-c{flex:0 0 92px;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--gold);padding-top:8px}
+.emg-nums{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.emg-nums a{display:inline-flex;align-items:baseline;gap:6px;font-size:13.5px;color:var(--tx);text-decoration:none;white-space:nowrap;border:1px solid var(--line2);border-radius:999px;padding:6px 13px;background:var(--bg);line-height:1.4}
+.emg-nums a:hover{border-color:var(--gold)}
+.emg-nums a span{color:var(--tx2);font-weight:500}
+.emg-nums a b{color:var(--gold);font-weight:800}
+.emg-nums a span,.emg-nums a b{pointer-events:none}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--tx);color:var(--bg);font-size:13px;font-weight:700;padding:11px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- stays / hotels ---------- */
+.tierpick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.tierpick span.tlab{font-size:12px;color:var(--tx3);margin-right:2px}
+.tierpick button{padding:8px 16px;font-size:12.5px}
+.tierpick button.cur{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.warnbox{background:var(--bg2);border:1px solid var(--line);border-left:2px solid var(--coral);border-radius:4px;padding:14px 17px;font-size:13px;color:var(--tx2);margin-bottom:22px;line-height:1.85}
+.warnbox b{color:var(--coral)}
+.stay-city{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px 24px 8px;margin-bottom:22px}
+.stay-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin-bottom:8px}
+.stay-head h3{font-family:var(--serif);font-size:20px;margin:0;color:var(--tx)}
+.stay-head .sm{font-size:11.5px;color:var(--gold);font-weight:700;letter-spacing:.08em}
+.stay-head .dt{font-size:12px;color:var(--tx3);margin-left:auto}
+.stay-why{font-size:13.5px;color:var(--tx2);margin:0 0 14px;line-height:1.85}
+.stay-why b{color:var(--gold)}
+.tierblock{border-top:1px solid var(--line);padding:16px 0 18px}
+.tierblock.sel{background:transparent;border-left:2px solid var(--gold);padding-left:16px;margin-left:-17px;padding-right:0}
+.tierhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px;font-size:12px;color:var(--tx3)}
+.tierhead b{color:var(--tx2);font-size:13px}
+.tierhead .cur{color:var(--gold);font-weight:700;font-size:11px;letter-spacing:.1em}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:14px}
+.hcard{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.tierblock.sel .hcard{border-color:var(--line2)}
+.hcard h4{font-family:var(--serif);font-size:16px;margin:0 0 3px;color:var(--tx);line-height:1.45}
+.hcard h4 small{display:block;font-size:11.5px;color:var(--tx3);font-weight:500;letter-spacing:.01em;margin-top:3px;font-family:var(--sans)}
+.hprice{font-family:var(--serif);font-size:16px;font-weight:600;color:var(--gold);margin:9px 0 12px}
+.hprice em{font-style:normal;font-size:11px;font-weight:500;color:var(--tx3);margin-left:6px;font-family:var(--sans)}
+.hrow{display:grid;grid-template-columns:36px 1fr;gap:8px;font-size:13px;color:var(--tx2);line-height:1.75;margin-bottom:8px}
+.hrow>span{color:var(--gold);font-weight:700;font-size:11.5px}
+.hrow.risk>span{color:var(--coral)}
+.qstar{color:var(--gold);letter-spacing:1px;font-size:12px}
+.hlinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.hlinks .lnk{font-size:12px;padding:6px 11px}
+.hlinks .cp{font-size:11px;padding:6px 10px}
+@media(max-width:640px){
+  .hgrid{grid-template-columns:1fr}
+  .stay-city{padding:18px 16px 6px}
+  .tierblock.sel{padding-left:12px;margin-left:-13px}
+  .stay-head .dt{margin-left:0;flex-basis:100%}
+  .ogrid{grid-template-columns:1fr}
+  .oprow{grid-template-columns:1fr;gap:3px}
+  .ophead{display:none}
+}
+
+/* 国内 OTA 可订清单 */
+.ogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.ocard{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.ocard h4{font-size:14px;margin:0 0 4px;color:var(--tx);line-height:1.5}
+.ocard h4 small{display:block;font-size:11.5px;color:var(--tx3);font-weight:500;margin-top:3px}
+.ometa{font-size:12px;color:var(--tx3);margin:7px 0 9px;line-height:1.7}
+.obadge{display:inline-block;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px;margin-right:5px}
+.ob-ok{background:rgba(47,111,106,.12);color:var(--teal)}
+.ob-warn{background:rgba(180,85,45,.12);color:var(--coral)}
+.owhy{font-size:12.5px;color:var(--tx2);line-height:1.8;margin:0 0 12px}
+.olinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:11px;border-top:1px solid var(--line)}
+.olinks .lnk,.olinks .cp{font-size:11.5px;padding:6px 10px}
+.otier{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:20px 0 10px;font-size:12px;color:var(--tx3)}
+.otier b{color:var(--tx2)}
+.ocity{border:1px solid var(--line);border-radius:4px;padding:18px 17px 8px;margin-bottom:20px;background:var(--card)}
+.oprow{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:10px;padding:12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--tx2);align-items:center}
+.oprow:last-child{border-bottom:none}
+.oprow b{color:var(--tx)}
+.ophead{font-size:10px;color:var(--tx3);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+
+@media(max-width:640px){
+  .wrap{padding:0 16px 64px}
+  .hero{padding:36px 0 0}
+  .hero:after{display:none}
+  .panel{padding:20px}
+  .controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .tools{gap:8px}
+  .tools button{padding:9px 13px;font-size:12px}
+  .stickynav{margin:0 -16px;padding:0 16px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;padding:12px 14px;font-size:13px;text-align:left}
+  .emg{padding:18px 16px 8px}
+  .emg-row{flex-direction:column;gap:8px}
+  .emg-c{flex:0 0 auto;padding-top:0}
+  .dayhead{padding:20px 18px 18px;gap:14px;flex-wrap:wrap}
+  .dnum{flex-basis:52px;height:52px}
+  .dnum strong{font-size:21px}
+  .wchip{flex:1 1 100%;margin-left:66px;white-space:normal;font-size:11px}
+  .daybody{padding:4px 18px 16px}
+  .advice{margin:14px 18px 18px}
+  .altbox{margin:14px 18px 18px;padding:14px}
+  .ex-card{padding:15px 16px}
+  .item{grid-template-columns:1fr;gap:4px}
+  .it-time{color:var(--gold);padding-top:0}
+  th,td{padding:10px 9px;font-size:12px}
+}
+@media(max-width:520px){
+  .controls>.fld:nth-child(1),.controls>.fld:nth-child(2),#customFld{grid-column:1/-1}
+  .fld input,.fld select{font-size:16px}
+  .controls{row-gap:14px}
+}
+/* ---------- a11y: focus-visible / skip-link / reduced-motion ---------- */
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:0 0 8px 0;font-weight:700;z-index:100;text-decoration:none}
+.skip-link:focus{left:0}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,.pane{animation:none!important;transition:none!important}
+}
+@media print{
+  body{background:#fff;color:#111}
+  :root,body.light{--bg:#fff;--card:#fff;--card2:#f6f6f6;--line:#ddd;--line2:#ccc;--tx:#111;--tx2:#333;--tx3:#666;--gold:#8a5511;--gold2:#8a5511;--teal:#0f7c76;--coral:#c04a34;--blue:#2c5fae;--purple:#6d4bb0;--orange:#a65d13;--green:#2f7a4c}
+  .hero{background:#fff !important}
+  .tools,.tabs,.cp,.toast,.topbar,.skip-link{display:none !important}
+  .pane{display:block !important;page-break-before:always}
+  .pane:first-of-type{page-break-before:auto}
+  .day,.chk,.note,.altbox,table{box-shadow:none;page-break-inside:avoid}
+  .wrap{max-width:100%}
+  a{text-decoration:none}
+}
+
+
+/* ---------- 世界旅行计划库 · 大洲菜单（右上角三条杠） ---------- */
+.lib-menu-btn{position:absolute;top:18px;right:18px;z-index:10020;width:46px;height:46px;padding:0;border:none;border-radius:0;background:transparent;box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer;transition:opacity .18s ease,visibility .18s ease}
+.lib-menu-btn span{display:block;width:18px;height:2px;background:var(--tx);border-radius:2px;transition:transform .2s,opacity .2s}
+.lib-menu-btn:hover span{background:var(--gold)}
+.lib-menu-btn[aria-expanded="true"]{opacity:0;visibility:hidden;pointer-events:none}
+.lib-menu-btn:focus-visible,.lib-close:focus-visible,a.lib-item:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.lib-backdrop{position:fixed;inset:0;z-index:10018;background:rgba(24,19,12,.45);backdrop-filter:blur(2px);cursor:pointer}
+.lib-drawer{position:fixed;top:0;right:0;z-index:10019;width:min(420px,94vw);height:100dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;cursor:auto;user-select:text;background:var(--bg);color:var(--tx);border-left:1px solid var(--line2);box-shadow:-24px 0 60px -24px rgba(60,45,20,.45);padding:26px 24px 40px;transform:translateX(105%);transition:transform .28s ease}
+.lib-drawer.open{transform:translateX(0)}
+.lib-drawer-head{position:sticky;top:-26px;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin:-26px -24px 18px;padding:26px 24px 18px;background:var(--bg);border-bottom:1px solid var(--line)}
+.lib-kicker{font-size:10px;letter-spacing:.28em;color:var(--tx3);font-weight:700}
+.lib-drawer-head h2{font-family:var(--serif);font-size:28px;line-height:1.25;margin:6px 0 6px;font-weight:600}
+.lib-drawer-head p{margin:0;font-size:13px;color:var(--tx2);line-height:1.7}
+.lib-close{flex:0 0 auto;width:40px;height:40px;padding:0;border:none;border-radius:0;font-size:24px;line-height:1;background:transparent;box-shadow:none;color:var(--tx);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lib-close:hover{color:var(--gold)}
+.lib-pinned{margin-bottom:8px}
+.lib-sec{margin-top:24px}
+.lib-sec-h{display:flex;align-items:baseline;gap:10px;font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.lib-sec-h small{font-family:var(--sans);font-size:10px;letter-spacing:.24em;color:var(--tx3);font-weight:700}
+.lib-list{display:flex;flex-direction:column}
+.lib-item{display:flex;align-items:center;gap:12px;padding:11px 10px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--tx);border-radius:6px}
+a.lib-item{cursor:pointer}
+a.lib-item:hover{background:var(--card)}
+a.lib-item:hover .lib-item-name{color:var(--gold)}
+.lib-item.is-soon{opacity:.58;cursor:default}
+.lib-item.is-sub{margin-left:18px;padding:9px 10px;border-left:2px solid var(--line2);border-radius:0 6px 6px 0}
+.lib-item.is-sub .lib-item-name{font-size:14px}
+.lib-item.is-pinned{border:1px solid var(--gold);background:var(--card);padding:14px 14px}
+.lib-num{font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:800}
+.lib-item-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.lib-item-name{font-weight:700;font-size:15px;line-height:1.45}
+.lib-item-sub{font-size:12.5px;color:var(--tx2);line-height:1.6}
+.lib-badge{flex:0 0 auto;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--tx3);background:var(--card2)}
+.lib-badge.live{color:var(--gold);border-color:var(--gold);background:var(--card)}
+.lib-foot{margin-top:28px;font-size:12.5px;color:var(--tx3);line-height:1.8;border-left:2px solid var(--line2);padding-left:12px}
+body.lib-open{overflow:hidden}
+@media (max-width:640px){.lib-menu-btn{top:12px;right:12px;width:44px;height:44px}.lib-drawer{width:100vw;border-left:none;padding:22px 18px 36px}.lib-drawer-head{top:-22px;margin:-22px -18px 18px;padding:22px 18px 16px}}
+@media (prefers-reduced-motion:reduce){.lib-drawer,.lib-menu-btn,.lib-menu-btn span{transition:none}}
+@media print{.lib-menu-btn,.lib-backdrop,.lib-drawer{display:none !important}}
+</style>
+<style id="glowfx-css">
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Palette is fixed to sand (earthy yellow to golden yellow, no red) so the
+   trail stays visible on this light paper background and matches the guide's
+   gold theme. The settings panel was removed at the owner's request;
+   parameters are hardcoded in the script below. */
+#canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998}
+#cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:10002;border-radius:50%;display:none}
+#cursor-dot{width:8px;height:8px;background:hsl(var(--hue,45),95%,52%);box-shadow:0 0 12px 2px hsla(var(--hue,45),95%,52%,.8)}
+@media (pointer:fine){
+  body.mouse-effect-on #cursor-dot{display:block}
+  body.mouse-effect-on,body.mouse-effect-on a,body.mouse-effect-on button{cursor:none}
+}
+#subtitle{position:fixed;left:12px;bottom:12px;z-index:10003;padding:6px 12px;border-radius:999px;background:rgba(20,16,10,.75);color:#e8e2d4;font-size:12px;pointer-events:none;transition:opacity .4s}
+#subtitle.hidden{opacity:0}
+@media (prefers-reduced-motion:reduce){
+  #canvas,#cursor-dot,#subtitle{display:none}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">跳转到正文</a>
+<!-- 世界旅行计划库 · 大洲菜单（排序规则：土耳其×埃及固定置顶第一，日本归亚洲，其余按大洲；此规则只写在代码里，界面不展示） -->
+<button type="button" id="libMenuBtn" class="lib-menu-btn" aria-label="打开世界旅行计划库菜单" aria-expanded="false" aria-controls="libDrawer"><span></span><span></span><span></span></button>
+<div id="libBackdrop" class="lib-backdrop" hidden></div>
+<aside id="libDrawer" class="lib-drawer" role="dialog" aria-modal="true" aria-labelledby="libDrawerTitle" hidden>
+  <div class="lib-drawer-head">
+    <div><div class="lib-kicker">WORLD TRAVEL LIBRARY</div><h2 id="libDrawerTitle">世界旅行计划库</h2></div>
+    <button type="button" id="libCloseBtn" class="lib-close" aria-label="关闭菜单">×</button>
+  </div>
+  <div class="lib-pinned">
+    <a class="lib-item is-live is-pinned" href="index.html"><span class="lib-num">01</span><span class="lib-item-main"><span class="lib-item-name">土耳其 × 埃及 13 天</span><span class="lib-item-sub">伊斯坦布尔 · 开罗 / 吉萨 · 卢克索 · 赫尔格达</span></span><span class="lib-badge live">已上线</span></a>
+  </div>
+  <section class="lib-sec" aria-label="亚洲"><h3 class="lib-sec-h"><span>亚洲</span><small>ASIA</small></h3><div class="lib-list"><a class="lib-item is-live" href="xinjiang.html"><span class="lib-item-main"><span class="lib-item-name">中国 · 新疆</span><span class="lib-item-sub">乌鲁木齐 · 伊犁 · 独库 · 喀什 · 帕米尔</span></span><span class="lib-badge live">已上线</span></a><a class="lib-item is-live" href="japan.html"><span class="lib-item-main"><span class="lib-item-name">日本</span><span class="lib-item-sub">東京 · 箱根 · 京都 · 大阪</span></span><span class="lib-badge live">已上线</span></a><a class="lib-item is-live" href="thailand.html"><span class="lib-item-main"><span class="lib-item-name">泰国</span><span class="lib-item-sub">曼谷 · 清迈 · 甲米</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">韩国</span><span class="lib-item-sub">首尔 · 釜山 · 济州</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">越南</span><span class="lib-item-sub">河内 · 岘港 · 胡志明</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">马来西亚</span><span class="lib-item-sub">吉隆坡 · 槟城 · 沙巴</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">新加坡</span><span class="lib-item-sub">滨海湾 · 圣淘沙 · 牛车水</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">印度尼西亚</span><span class="lib-item-sub">巴厘岛 · 日惹</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿联酋</span><span class="lib-item-sub">迪拜 · 阿布扎比</span></span><span class="lib-badge">待制作</span></span><a class="lib-item is-live" href="index.html"><span class="lib-item-main"><span class="lib-item-name">土耳其</span><span class="lib-item-sub">伊斯坦布尔老城 · 海峡两岸 · 与埃及合册</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">格鲁吉亚</span><span class="lib-item-sub">第比利斯 · 卡兹别克</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">俄罗斯</span><span class="lib-item-sub">贝加尔湖 · 阿尔泰 · 堪察加</span></span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">贝加尔湖</span><span class="lib-item-sub">伊尔库茨克 · 奥利洪岛</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿尔泰</span><span class="lib-item-sub">山地风光</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">堪察加</span><span class="lib-item-sub">火山 · 棕熊 · 间歇泉</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="欧洲"><h3 class="lib-sec-h"><span>欧洲</span><small>EUROPE</small></h3><div class="lib-list"><a class="lib-item is-live" href="france.html"><span class="lib-item-main"><span class="lib-item-name">法国</span><span class="lib-item-sub">巴黎 · 普罗旺斯 · 尼斯</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">意大利</span><span class="lib-item-sub">罗马 · 佛罗伦萨 · 威尼斯</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">西班牙</span><span class="lib-item-sub">巴塞罗那 · 马德里 · 塞维利亚</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">葡萄牙</span><span class="lib-item-sub">里斯本 · 波尔图</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">希腊</span><span class="lib-item-sub">雅典 · 圣托里尼 · 克里特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">瑞士</span><span class="lib-item-sub">卢塞恩 · 因特拉肯 · 采尔马特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">英国</span><span class="lib-item-sub">伦敦 · 爱丁堡 · 湖区</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">德国</span><span class="lib-item-sub">柏林 · 慕尼黑</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">荷兰</span><span class="lib-item-sub">阿姆斯特丹 · 风车村</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">冰岛</span><span class="lib-item-sub">雷克雅未克 · 黄金圈</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">挪威</span><span class="lib-item-sub">奥斯陆 · 卑尔根 · 罗弗敦</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">克罗地亚</span><span class="lib-item-sub">杜布罗夫尼克 · 斯普利特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">俄罗斯</span><span class="lib-item-sub">莫斯科 · 圣彼得堡 · 摩尔曼斯克 · 高加索</span></span></span><a class="lib-item is-live is-sub" href="russia-classic.html"><span class="lib-item-main"><span class="lib-item-name">经典线</span><span class="lib-item-sub">莫斯科 · 圣彼得堡</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">摩尔曼斯克</span><span class="lib-item-sub">极光 · 捷里别尔卡</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">高加索</span><span class="lib-item-sub">山地风光</span></span><span class="lib-badge">待制作</span></span><a class="lib-item is-live" href="belarus.html"><span class="lib-item-main"><span class="lib-item-name">白俄罗斯</span><span class="lib-item-sub">明斯克 · 涅斯维日 · 布列斯特</span></span><span class="lib-badge live">已上线</span></a></div></section><section class="lib-sec" aria-label="非洲"><h3 class="lib-sec-h"><span>非洲</span><small>AFRICA</small></h3><div class="lib-list"><a class="lib-item is-live" href="index.html"><span class="lib-item-main"><span class="lib-item-name">埃及</span><span class="lib-item-sub">开罗 · 卢克索 · 赫尔格达 · 与土耳其合册</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">摩洛哥</span><span class="lib-item-sub">马拉喀什 · 菲斯 · 舍夫沙万</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">肯尼亚</span><span class="lib-item-sub">内罗毕 · 马赛马拉</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">坦桑尼亚</span><span class="lib-item-sub">塞伦盖蒂 · 桑给巴尔</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">南非</span><span class="lib-item-sub">开普敦 · 约翰内斯堡</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">塞舌尔</span><span class="lib-item-sub">海岛</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="北美洲"><h3 class="lib-sec-h"><span>北美洲</span><small>NORTH AMERICA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">美国</span><span class="lib-item-sub">纽约 · 洛杉矶 · 黄石 · 大峡谷</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">加拿大</span><span class="lib-item-sub">温哥华 · 班夫 · 多伦多</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">墨西哥</span><span class="lib-item-sub">墨西哥城 · 坎昆</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="南美洲"><h3 class="lib-sec-h"><span>南美洲</span><small>SOUTH AMERICA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">秘鲁</span><span class="lib-item-sub">利马 · 库斯科 · 马丘比丘</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">智利</span><span class="lib-item-sub">圣地亚哥 · 阿塔卡马</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿根廷</span><span class="lib-item-sub">布宜诺斯艾利斯 · 乌斯怀亚</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">巴西</span><span class="lib-item-sub">里约 · 伊瓜苏</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="大洋洲"><h3 class="lib-sec-h"><span>大洋洲</span><small>OCEANIA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">澳大利亚</span><span class="lib-item-sub">悉尼 · 墨尔本 · 凯恩斯</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">新西兰</span><span class="lib-item-sub">奥克兰 · 皇后镇</span></span><span class="lib-badge">待制作</span></span></div></section>
+</aside>
+
+
+<div class="hero">
+  <div class="wrap">
+    <h1>泰国 <span>12</span> 天 · 曼谷进甲米出</h1><p style="max-width:760px;color:var(--tx2);line-height:1.8;margin:10px 0 18px">为什么 12 天三站：曼谷看王朝与运河、清迈看兰纳与山地、甲米看安达曼海，三种泰国各留 3–4 晚才不赶；国内两段航班加一次大城火车，12 天是把转场日摊开的下限。短版砍法见「出行须知」第一篇：8 天只走曼谷+清迈或曼谷+甲米，不要三站硬压缩。</p>
+
+    <div class="panel">
+      <div class="controls">
+        <div class="fld"><label for="start">出发日期（D1）</label><div class="datewrap"><input type="date" id="start" value=""><span class="dateph" id="dateph">选择出发日期</span></div></div>
+        <div class="fld"><label for="from">出发城市（当前所在地）</label><select id="from"></select></div>
+        <div class="fld" id="customFld" style="display:none"><label for="fromCustom">自定义机场 · IATA 三字码</label><input type="text" id="fromCustom" maxlength="3" placeholder="如 DXB / LHR / SIN" autocomplete="off"></div>
+        <div class="fld"><label for="pax">同行人数</label><input type="number" id="pax" min="1" max="12" value="2"></div>
+        <div class="fld"><label for="rooms">房间数</label><input type="number" id="rooms" min="1" max="12" value="1"></div><div class="fld"><label for="tier">预算档位</label><select id="tier"><option value="1" selected>经济档</option><option value="2">舒适档</option></select></div>
+      </div>
+      <div class="tools">
+        <button class="primary" onclick="downloadICS()">加入日历（.ics）</button>
+        <button onclick="copyICS()">复制 .ics 文本</button>
+        <button onclick="copyAll()">复制全文行程</button>
+        <button onclick="toggleTheme()">切换浅色 / 深色</button>
+        <button onclick="window.print()">打印 / 存 PDF</button>
+        <button onclick="resetChecks()">清空勾选记录</button>
+        <button onclick="clearLocal()">清除本地设置</button>
+      </div>
+      <p class="hint" style="margin:12px 2px 0">通用模板说明：本页不含任何一次具体出行的航班号、出发日期与人数。上面的设置只保存在本机浏览器（localStorage），不会上传；共用电脑时别人能看到填写内容，清浏览器数据会丢失，换设备不会同步。点「清除本地设置」可一键删掉本页保存的全部内容。</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap" id="main">
+  <div class="stickynav">
+  <div class="route" id="route"></div>
+  <div class="tabs" role="tablist" aria-label="手册页签">
+    <button class="tab on" role="tab" aria-selected="true" data-p="it">每日行程</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="ex">备选景点</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="st">住宿方案</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="ot">订房渠道</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="bk">预订清单</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="bg">预算表</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="nt">出行须知</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="src">官方核验</button>
+  </div>
+  </div>
+
+  <section class="pane on" id="p-it"><div id="seasonTip" class="warnbox" style="display:none"></div><div id="days"></div></section>
+
+  <section class="pane" id="p-ex">
+    <h2 class="sec-h">备选景点 · 值得去，但不一定塞得进主线</h2>
+    <p class="sec-p">只列真有价值的加项，每张卡写清塞哪天、换掉什么、时间与钱的代价。丹嫩沙多、芭提雅这类打卡税项目也列明为什么不推荐。</p>
+    <div id="extras"></div>
+  </section>
+
+  <section class="pane" id="p-st">
+    <h2 class="sec-h">住宿方案 · 3 段 × 2 档 × 3 家</h2>
+    <p class="sec-p"><b>选房标准：</b>双床房可订、清洁口碑过关、安静优先、位置对应行程、优先含早和免费取消。曼谷避考山正街，清迈住古城小巷，甲米住奥南后排。</p>
+    <div class="tierpick" id="tierpick"></div>
+    
+    <div id="stays"></div>
+    <h2 class="sec-h" style="margin-top:26px">住宿信息核实口径</h2>
+    <p class="sec-p">酒店名称、区位、评分按公开预订页交叉核对，核实日期 2026-12-13；价格为参考区间，旺季更高。复核方法：点卡片按钮带日期人数查含税总价，确认 twin beds 双床、含早与取消截止。</p>
+    <div class="note-grid" id="staySrc"></div>
+  </section>
+
+  <section class="pane" id="p-ot">
+    <h2 class="sec-h">订房渠道 · Booking / Agoda / 携程 / 官网</h2>
+    <p class="sec-p">泰国订房以 Booking、Agoda 为主，携程比价；下面 3 段 × 2 档 × 3 家同批酒店多渠道动态链接带日期人数。</p>
+    <div class="warnbox"><b>旺季泰国酒店涨价快。</b>先订可免费取消再比价；双床认准 twin beds 两张单人床，下单备注安静高楼层。</div>
+    <div class="note-grid" id="otaGuide"></div>
+    <div id="otaList"></div>
+    <h2 class="sec-h" style="margin-top:26px">渠道对照 · 同一家店，不同平台结果不同</h2>
+    <p class="sec-p">同一家店在不同渠道的房型、早餐、取消政策经常不同。下单前把含税总价、房型（双床/大床）、早餐、取消截止四项逐一对齐。</p>
+    <div id="otaProof"></div>
+    <h2 class="sec-h" style="margin-top:26px">各城市订房入口</h2>
+    <p class="sec-p">按当前日期与人数直达各城市检索页。若没自动带出城市，把酒店中文名粘进搜索框即可（每张卡附复制条件）。</p>
+    <div id="otaCity"></div>
+  </section>
+
+  <section class="pane" id="p-bk">
+    <h2 class="sec-h">出发前要订的东西</h2>
+    <p class="sec-p">按最晚安全预订时间排序：机票、TDAC、大象庇护所、船团等硬截止在前，灵活项在后。</p>
+    <div class="prog"><span>完成进度</span><div class="bar"><i id="barfill"></i></div><b id="progtxt">0 / 0</b></div>
+    <div id="checklist"></div>
+  </section>
+
+  <section class="pane" id="p-bg">
+    <h2 class="sec-h">人均预算估算</h2>
+    <p class="sec-p">单位为人民币，按人数与房间分摊；2026-12-13 核验参考区间，泰铢价÷5粗算。酒店行随档位人数重算。<b>两档拉开的主因</b>是机票与酒店，门票船费相对固定。</p>
+    <div id="budget"></div>
+    <p class="hint" id="bgfoot"></p>
+    <h2 class="sec-h" style="margin-top:26px">当前档位的住宿明细</h2>
+    <p class="sec-p">按本档 3 家均价估算，3 段共 11 晚。换档内任意一家实际金额会变，这里给量级。</p>
+    <div id="stayBudget"></div>
+  </section>
+
+  <section class="pane" id="p-nt">
+    <h2 class="sec-h">出发前必读</h2>
+    <p class="sec-p">下面是季风分工、免签入境、寺庙礼仪、骗局与海岛安全等最容易踩坑的细节。</p>
+    <div class="note-grid" id="notes"></div>
+    <details class="changelog"><summary>更新日志 · 2026-12-13 修订（点开查看）</summary><div class="log-body"><b>修订：</b>12 天曼谷进、甲米出；每日条目、备选与出行须知加深，动态预订链接与复制条件补齐到每一天；18 家酒店补官网/品牌官方页；官方源去重，寺庙开放时间按官网复核。砍芭提雅、丹嫩沙多打卡、骑象与芭东；海岛段按西岸干季设计，5–9 月换苏梅变体。</div></details>
+  </section>
+
+  <section class="pane" id="p-src">
+    <h2 class="sec-h">当地官网核验结果</h2>
+    <p class="sec-p">数据以泰国官方、景区与承运方公开信息为准，核验于 2026-12-13。下面是常见转述与核实口径不一致、会影响行程的地方。</p>
+    <div class="cmp" id="compare"></div>
+    <h2 class="sec-h" style="margin-top:26px">官方信息源清单</h2>
+    <p class="sec-p">每一条都点开核对过，可直达原文。建议出行前一周按这里再刷一遍——政策、票价、班次都会变。</p>
+    <div class="src-grid" id="sources"></div>
+  </section>
+
+  <div class="foot" id="foot"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
+
+<script>
+/* ============================================================
+   工具函数
+   ============================================================ */
+const CITIES=[
+ ["","选择出发城市（未选）"],
+ ["pvg","上海 浦东 PVG"],["pek","北京 首都 PEK"],["can","广州 CAN"],["tfu","成都 天府 TFU"],["szx","深圳 SZX"],["hkg","中国香港 HKG"],["hgh","杭州 HGH"],["xiy","西安 XIY"],["ckg","重庆 CKG"],
+ ["dxb","迪拜 DXB"],["auh","阿布扎比 AUH"],["doh","多哈 DOH"],["ruh","利雅得 RUH"],["jed","吉达 JED"],["sin","新加坡 SIN"],["bkk","曼谷 BKK"],["kul","吉隆坡 KUL"],["nrt","东京 成田 NRT"],["icn","首尔 仁川 ICN"],
+ ["lhr","伦敦 LHR"],["cdg","巴黎 CDG"],["fra","法兰克福 FRA"],["ams","阿姆斯特丹 AMS"],["jfk","纽约 JFK"],["yyz","多伦多 YYZ"],["syd","悉尼 SYD"],
+ ["custom","其他机场（手填 IATA 代码）"]
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const q=s=>encodeURIComponent(s);
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const addDays=(s,n)=>{const d=new Date(s+"T12:00:00");d.setDate(d.getDate()+n);return d;};
+const fmt=(s,opt)=>s?new Intl.DateTimeFormat("zh-CN",opt||{month:"long",day:"numeric",weekday:"short"}).format(new Date(s+"T12:00:00")):"日期待选";
+const weekday=s=>s?new Date(s+"T12:00:00").getDay():-1; // 0=Sun；未选日期返回 -1
+/* 月均温（气候常年值，不是天气预报）：用于未选具体日期时按出发月份给量级 */
+const CLIMATE={"bkk": [[21, 32], [23, 34], [25, 35], [26, 36], [26, 35], [26, 34], [26, 34], [26, 34], [25, 33], [24, 33], [22, 32], [20, 31]], "cnx": [[14, 30], [16, 33], [19, 36], [22, 37], [23, 35], [23, 33], [23, 32], [23, 32], [22, 32], [21, 31], [18, 30], [15, 29]], "kbv": [[23, 33], [24, 34], [24, 34], [25, 34], [25, 33], [25, 32], [25, 32], [25, 32], [24, 32], [24, 32], [24, 32], [23, 32]]};
+const monthTemp=(city,isoDate)=>{const m=Number((isoDate||"").slice(5,7));const a=CLIMATE[city];if(!a||!m)return null;const v=a[m-1];return v[0]+"–"+v[1]+"°C";};
+/* 季节提示按出发月份显示 */
+
+
+/* 出发日期留空：不预设、不写入任何示例日期，完全由使用者自己选择 */
+let C={from:"",custom:"",pax:2,rooms:1,start:"",tier:1};
+const hasDate=()=>/^\d{4}-\d{2}-\d{2}$/.test(C.start);
+const d=n=>hasDate()?iso(addDays(C.start,n-1)):"";
+const fromCode=()=>C.from==="custom"?((C.custom||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3).toLowerCase()):C.from;
+const fromLabel=()=>{const x=CITIES.find(v=>v[0]===C.from&&v[0]!=="custom"&&v[0]);return x?x[1]:(fromCode()?fromCode().toUpperCase()+" · 自定义机场":"出发城市待选")};
+const ctx=()=>({from:fromCode()||"出发地待选",fromCode:fromCode(),pax:C.pax,rooms:roomsOf(C.pax),start:C.start,d,q,
+  ci:n=>d(n), co:n=>d(n)});
+
+const ctrip=(f,t,dt)=>(/^[a-z]{3}$/.test(f||"")&&/^[a-z]{3}$/.test(t||""))?"https://flights.ctrip.com/online/list/oneway-"+f+"-"+t+"?depdate="+dt:"https://flights.ctrip.com/";
+const sky=(f,t,dt)=>(/^[a-z]{3}$/.test(f||"")&&/^[a-z]{3}$/.test(t||""))?"https://www.skyscanner.com/transport/flights/"+f+"/"+t+"/"+(dt?dt.slice(2).replace(/-/g,""):"")+"/":"https://www.skyscanner.com/";
+const bk=(name,ci,co,pax)=>"https://www.booking.com/searchresults.zh-cn.html?ss="+q(name)+"&checkin="+ci+"&checkout="+co+"&group_adults="+pax+"&no_rooms="+roomsOf(pax);
+const ag=(name,ci,co,pax)=>"https://www.agoda.com/search?text="+q(name)+"&checkIn="+ci+"&checkOut="+co+"&adults="+pax+"&rooms="+roomsOf(pax);
+const gyg=s=>"https://www.getyourguide.com/s/?q="+q(s);
+const klook=s=>"https://www.klook.com/zh-CN/search/result/?query="+q(s);
+
+/* ===== 订房渠道链接（2026-12-13 核验） ===== */
+const OTA_CITY={bkk:[0,"bangkok","曼谷"],cnx:[0,"chiangmai","清迈"],kbv:[0,"krabi","甲米"]};
+const roomsOf=p=>Math.max(1,parseInt((typeof C!=="undefined"&&C.rooms),10)||Math.ceil((p||2)/2));
+const ctripCity=(key,ci,co,pax)=>{const v=OTA_CITY[key]||OTA_CITY.bkk;return "https://hotels.ctrip.com/hotels/list?flexType=1&fixedDate=0&cityName="+q(v[2])+"&destName="+q(v[2])+"&checkin="+ci+"&checkout="+co+"&crn="+roomsOf(pax)+"&curr=CNY&locale=zh-CN";};
+const ctripDetail=(id,ci,co,pax)=>"https://hotels.ctrip.com/hotels/detail/?hotelId="+id+"&checkIn="+ci+"&checkOut="+co+"&adult="+pax+"&crn="+roomsOf(pax);
+const ctripByName=(key,name,ci,co,pax)=>{const v=OTA_CITY[key]||OTA_CITY.bkk;return "https://hotels.ctrip.com/hotels/list?flexType=1&fixedDate=0&cityName="+q(v[2])+"&destName="+q(v[2])+"&searchWord="+q(name)+"&searchType=CT&checkin="+ci+"&checkout="+co+"&crn="+roomsOf(pax)+"&listFilters=29~1*29*1~"+pax+"*2&curr=CNY&locale=zh-CN&old=1&v2_mod=11&v2_version=E";};
+const lyCity=(ci,co,pax)=>"https://m.ly.com/hotel/hotellist?inDate="+ci+"&outDate="+co+"&adult="+pax;
+const qunarHome=()=>"https://hotel.qunar.com/";
+
+const L=(label,kind,url,copy)=>({label,kind,url,copy});
+const FLIGHT=(f,t,n,label)=>[
+  L(label||"携程 · "+f.toUpperCase()+" → "+t.toUpperCase(),"flight",c=>ctrip(f,t,c.d(n)),c=>f.toUpperCase()+" → "+t.toUpperCase()+"，"+c.d(n)+"，单程"),
+  L("Skyscanner 比价","flight",c=>sky(f,t,c.d(n))),
+  L("泰国航空官网","info",()=>"https://www.thaiairways.com/"),
+  L("亚洲航空官网","info",()=>"https://www.airasia.com/")
+];
+const HOTEL=(name,ci,co)=>[
+  L("Booking 查这间","hotel",c=>bk(name,c.d(ci),c.d(co),c.pax),c=>name+"，入住 "+c.d(ci)+"，退房 "+c.d(co)+"，"+c.pax+" 人"),
+  L("Agoda 比价","hotel",c=>ag(name,c.d(ci),c.d(co),c.pax)),
+  L("携程酒店","hotel",()=>"https://hotels.ctrip.com/")
+];
+
+/* ============================================================
+   住宿方案：3 段 × 2 档 × 3 家 = 18 家
+   q = 安静度 1-5（区位 + 住客反馈综合，非实测分贝）
+   mid = 该档预算估算用的每间夜中位价（人民币）
+   ============================================================ */
+const STAYS=[{"key": "bkk", "city": "曼谷", "en": "Bangkok, Thailand", "days": "D1–D4", "ci": 1, "co": 5, "nights": 4, "spans": [[1, 5]], "why": "住河畔或老城支巷：去大皇宫靠船和步行，夜里安静；避开考山路正街和夜生活巷口。", "tiers": [[{"n": "Nouvo City Hotel", "cn": "曼谷新城酒店", "zone": "老城 · 考山一带支巷", "loc": "步行大皇宫约15分钟", "env": "评分 8.4 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 4, "qn": "支巷夜里较静", "exp": "经济档位置稳", "fit": "早出晚归看老城的人", "price": "¥280–450", "mid": 360, "risk": "旺季涨价，确认双床保证；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://www.nouvocityhotel.com/"}, {"n": "Casa Nithra Bangkok", "cn": "卡萨尼特拉酒店", "zone": "老城 · 民主纪念碑", "loc": "近大皇宫和考山", "env": "评分 8.6 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 4, "qn": "避开主街房型", "exp": "精品小酒店口碑好", "fit": "喜欢小而美的人", "price": "¥320–520", "mid": 420, "risk": "房量少早订；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://www.casanithra.com/main/"}, {"n": "ibis Bangkok Riverside", "cn": "宜必思曼谷河畔酒店", "zone": "河畔 · Charoen Nakhon", "loc": "近 BTS Krung Thon Buri", "env": "评分 8.5 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 4, "qn": "河畔夜里安静", "exp": "品牌稳定含早可选", "fit": "求稳妥的人", "price": "¥300–480", "mid": 390, "risk": "去老城靠船/打车；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://all.accor.com/a/en/destination/country/hotels-thailand-pth/budget-friendly.html"}], [{"n": "Riva Surya Bangkok", "cn": "里瓦苏里亚酒店", "zone": "河畔 · Phra Athit", "loc": "步行大皇宫，河景泳池", "env": "评分 8.9 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 5, "qn": "河畔安静", "exp": "舒适档河景首推", "fit": "想住得有氛围的人", "price": "¥650–1,050", "mid": 850, "risk": "河景房溢价，确认房型；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://www.rivasuryabangkok.com/en/"}, {"n": "Chatrium Hotel Riverside Bangkok", "cn": "察殿河畔酒店", "zone": "河畔 · Charoen Krung", "loc": "酒店船接驳 BTS", "env": "评分 8.8 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 5, "qn": "高层安静", "exp": "套房大、河景好", "fit": "家庭和长住", "price": "¥600–980", "mid": 790, "risk": "离老城靠船；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://www.chatrium.com/chatriumbangkokriverside"}, {"n": "Sala Rattanakosin Bangkok", "cn": "萨拉拉达那哥欣酒店", "zone": "老城 · 郑王庙对岸", "loc": "房间看郑王庙", "env": "评分 9.0 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 4, "qn": "河边夜里静", "exp": "景观无敌", "fit": "摄影和情侣", "price": "¥800–1,300", "mid": 1050, "risk": "房量极少，提前订；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://www.salahospitality.com/rattanakosin-bangkok/"}]]}, {"key": "cnx", "city": "清迈", "en": "Chiang Mai, Thailand", "days": "D5–D8", "ci": 5, "co": 9, "nights": 4, "spans": [[5, 9]], "why": "住古城内小巷：寺庙夜市步行可达，选避开主干道的酒店；宁曼适合咖啡逛街但去寺庙要打车。", "tiers": [[{"n": "De Lanna Hotel", "cn": "德兰纳酒店", "zone": "古城内", "loc": "步行契迪龙寺", "env": "评分 8.7 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 4, "qn": "小巷安静", "exp": "经济档古城首推", "fit": "步行逛古城的人", "price": "¥240–400", "mid": 320, "risk": "确认双床和含早；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://www.delannahotel.com/"}, {"n": "Bodhi Serene Chiang Mai", "cn": "菩提静心酒店", "zone": "古城内", "loc": "近塔佩门", "env": "评分 8.8 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 5, "qn": "庭院安静", "exp": "禅意庭院", "fit": "浅眠求静的人", "price": "¥300–480", "mid": 390, "risk": "旺季满房快；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://bodhiserene.com/"}, {"n": "Hotel YaYee", "cn": "雅伊酒店", "zone": "宁曼", "loc": "近宁曼路咖啡馆", "env": "评分 8.6 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 4, "qn": "支巷较静", "exp": "设计感小酒店", "fit": "爱咖啡逛街的人", "price": "¥260–430", "mid": 345, "risk": "去古城打车；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://yayee.co.th/"}], [{"n": "Tamarind Village", "cn": "罗望子村酒店", "zone": "古城内", "loc": "古城中心庭院", "env": "评分 9.0 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 5, "qn": "庭院极安静", "exp": "舒适档古城首推", "fit": "想住出清迈感的人", "price": "¥550–900", "mid": 720, "risk": "房量少，提前订；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://www.tamarindvillage.com/en/"}, {"n": "Rachamankha", "cn": "拉查曼卡酒店", "zone": "古城内", "loc": "兰纳风格庭院", "env": "评分 9.1 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 5, "qn": "安静私密", "exp": "精品兰纳建筑", "fit": "重体验的人", "price": "¥700–1,150", "mid": 920, "risk": "价格旺季上浮；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://www.rachamankha.com/"}, {"n": "U Nimman Chiang Mai", "cn": "U 宁曼酒店", "zone": "宁曼", "loc": "宁曼核心，泳池", "env": "评分 8.9 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；下单要点：双床选 twin beds 两张单人床并备注安静高楼层，含早看所选房价与早餐时段，优先免费取消档并记下截止（泰国时间）。", "q": 4, "qn": "高层安静", "exp": "现代舒适", "fit": "喜欢新酒店的人", "price": "¥520–850", "mid": 680, "risk": "主路堵，预留打车时间；官网直订价与平台价同条件比（双床、含早、取消三项对齐），不要只比裸房价。", "site": "https://www.uhotelsresorts.com/our-hotels"}]]}, {"key": "kbv", "city": "甲米", "en": "Krabi, Thailand", "days": "D9–D11", "ci": 9, "co": 12, "nights": 3, "spans": [[9, 12]], "why": "住奥南主街后排或北端：船团餐厅步行可达，夜里安静；莱利景色最佳但只能坐船进出，赶早班机慎选。", "tiers": [[{"n": "Ao Nang Cliff Beach Resort", "cn": "奥南海滩悬崖度假村", "zone": "奥南", "loc": "步行海滩和船码头", "env": "评分 8.4 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；海岛下单要点：双床选 twin beds 房型并备注安静高楼层，含早看所选房价与早餐时段，免费取消截止按泰国时间记；确认机场接送是否另收费。", "q": 4, "qn": "后排房安静", "exp": "经济档位置好", "fit": "跳岛方便的人", "price": "¥320–520", "mid": 420, "risk": "确认双床和楼层；官网/品牌页核房型与取消政策，奥南海滩悬崖现以 Avani 名义运营，下单时核对店名与地址一致。", "site": "https://www.avanihotels.com/en/ao-nang-krabi"}, {"n": "Holiday Inn Resort Krabi Ao Nang Beach", "cn": "假日酒店甲米奥南", "zone": "奥南", "loc": "近海滩，泳池大", "env": "评分 8.7 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；海岛下单要点：双床选 twin beds 房型并备注安静高楼层，含早看所选房价与早餐时段，免费取消截止按泰国时间记；确认机场接送是否另收费。", "q": 4, "qn": "度假村内安静", "exp": "品牌稳定", "fit": "家庭和求稳的人", "price": "¥380–620", "mid": 500, "risk": "旺季涨价；官网/品牌页核房型与取消政策，奥南海滩悬崖现以 Avani 名义运营，下单时核对店名与地址一致。", "site": "https://www.ihg.com/holidayinnresorts/hotels/us/en/krabi/kbvab/hoteldetail"}, {"n": "Railay Bay Resort & Spa", "cn": "莱利湾度假村", "zone": "莱利西滩", "loc": "只能坐船到达", "env": "评分 8.5 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；莱利下单要点：只能坐船进出，确认双床房型、含早人数、免费取消截止，并问清码头接送与行李搬运；赶早班机不要住莱利。", "q": 5, "qn": "无车极安静", "exp": "住进风景里", "fit": "不赶早班机的人", "price": "¥450–750", "mid": 600, "risk": "行李搬运和船班受天气影响；官网直订先核船班与接送条款，海况不好时船班会变，预留回奥南的机动时间。", "site": "https://www.krabi-railaybay.com/?lang=en"}], [{"n": "Centara Ao Nang Beach Resort & Spa Krabi", "cn": "盛泰乐奥南海滩度假村", "zone": "奥南", "loc": "海滩边，泳池", "env": "评分 8.8 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；海岛下单要点：双床选 twin beds 房型并备注安静高楼层，含早看所选房价与早餐时段，免费取消截止按泰国时间记；确认机场接送是否另收费。", "q": 4, "qn": "度假村安静", "exp": "舒适档奥南首推", "fit": "想住海边的人", "price": "¥650–1,050", "mid": 850, "risk": "确认海景房型；官网/品牌页核房型与取消政策，奥南海滩悬崖现以 Avani 名义运营，下单时核对店名与地址一致。", "site": "https://www.centarahotelsresorts.com/centara/cnk"}, {"n": "Dusit Thani Krabi Beach Resort", "cn": "都喜天丽甲米海滩度假村", "zone": "空穆昂海滩", "loc": "长海滩，安静", "env": "评分 8.9 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；海岛下单要点：双床选 twin beds 房型并备注安静高楼层，含早看所选房价与早餐时段，免费取消截止按泰国时间记；确认机场接送是否另收费。", "q": 5, "qn": "海滩长而静", "exp": "度假感最强", "fit": "躺平度假的人", "price": "¥700–1,150", "mid": 920, "risk": "离奥南需接送；官网/品牌页核房型与取消政策，奥南海滩悬崖现以 Avani 名义运营，下单时核对店名与地址一致。", "site": "https://www.dusit.com/dusitthani-krabibeachresort/"}, {"n": "Sand Sea Resort Railay", "cn": "沙海度假村莱利", "zone": "莱利西滩", "loc": "西滩日落位", "env": "评分 8.6 量级（公开预订页，2026-12-13 核验）；双床房型以预订页为准，下单备注 twin beds、安静高楼层；莱利下单要点：只能坐船进出，确认双床房型、含早人数、免费取消截止，并问清码头接送与行李搬运；赶早班机不要住莱利。", "q": 5, "qn": "日落后极静", "exp": "莱利舒适选", "fit": "看日落的人", "price": "¥600–980", "mid": 790, "risk": "船进出，赶机慎选；官网直订先核船班与接送条款，海况不好时船班会变，预留回奥南的机动时间。", "site": "https://www.krabisandsea.com/"}]]}];
+const STAY_LABELS=["","经济档","舒适档"];
+const stayOf=(k,t)=>{const s=STAYS.find(x=>x.key===k);return s?s.tiers[t-1]:[]};
+const spanLabel=(ci,co)=>ci===co-1?("D"+ci):("D"+ci+"–D"+(co-1));
+const staySpans=s=>s.spans||[[s.ci,s.co]];
+const stayAvg=(k,t)=>Math.round(stayOf(k,t).reduce((a,h)=>a+h.mid,0)/stayOf(k,t).length);
+const stayRoomTotal=t=>STAYS.reduce((a,s)=>a+stayAvg(s.key,t)*s.nights,0);
+const roomsNeeded=()=>roomsOf(C.pax);
+const hotelPerCap=t=>Math.round(stayRoomTotal(t)*roomsNeeded()/C.pax);
+const mapsUrl=(n,city)=>"https://www.google.com/maps/search/?api=1&query="+q(n+" "+city);
+const STAY_SOURCES=[["平台评价", "Booking/Agoda公开页（2026-12-13）", "评分与房型来自公开页，价格参考区间，旺季更高", "https://www.booking.com/"], ["官方", "泰国旅游局", "目的地与住宿区域信息", "https://www.tourismthailand.org/"], ["渠道", "Agoda", "东南亚酒店比价", "https://www.agoda.com/"], ["渠道", "携程酒店", "中文订房入口", "https://hotels.ctrip.com/"]];
+const stayQuick=(k,ci,co)=>c=>{
+  const s=STAYS.find(x=>x.key===k),arr=stayOf(k,C.tier);
+  const a=ci||s.ci,b=co||s.co,lab=spanLabel(a,b);
+  const out=arr.map(h=>L("订 "+lab+" · "+h.cn,"hotel",cc=>bk(h.n,cc.d(a),cc.d(b),cc.pax),cc=>h.n+"，入住 "+(cc.d(a)||"待选")+"，退房 "+(cc.d(b)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
+  out.push(L("携程 · "+s.city+"房源 "+lab,"hotel",cc=>ctripCity(k,cc.d(a),cc.d(b),cc.pax),cc=>s.city+"，入住 "+(cc.d(a)||"待选")+"，退房 "+(cc.d(b)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床+含早+免费取消筛选"));
+  out.push(L("Agoda 比价首推 "+lab,"hotel",cc=>ag(arr[0].n,cc.d(a),cc.d(b),cc.pax),cc=>arr[0].n+"，"+cc.pax+" 人 / "+cc.rooms+" 间"));
+  out.push(L("地图看这一带","info",()=>mapsUrl(arr[0].n,s.en),cc=>s.city+" 住宿片区导航"));
+  return out;
+};
+
+/* ============================================================
+   行程数据
+   ============================================================ */
+/* Thailand data — 2026-12-13 */
+const ROUTE=[["D1–D4", "曼谷", 1], ["D4", "大城", 4], ["D5–D8", "清迈", 5], ["D9–D11", "甲米", 9], ["D12", "返程", 12]];
+const W=(city,label)=>c=>c.start?(label+" "+monthTemp(city,c.start)):"选日期后显示天气";
+const hotelDyn=(key)=>c=>"当前档位 · "+STAY_LABELS[C.tier]+"："+stayOf(key,C.tier).map(h=>h.cn+"（安静 "+h.q+"★）").join(" / ")+"。点「订」直达带入住日期与人数的查询页；想换档用顶部下拉框，两档能混搭。";
+const DAYS=[{n:1,city:"曼谷 กรุงเทพมหานคร",tag:"抵达 · 河畔慢入",title:"抵达曼谷，住河畔或老城，第一天只逛夜市和河边",desc:"长途落地不排硬景点：入境、办通信、进城入住，傍晚去河边和夜市把时差与暑气卸掉。",w:W("bkk","曼谷"),advice:"第一天只做三件事：顺利入境进城、换好泰铢小钞、早点睡。明天大皇宫要赶早场。",items:[{t:"出发前",name:"国际机票 · 去程曼谷",badge:"必订",badgeC:"b-must",desc:"开口线：所在地飞曼谷 BKK/DMK 进，甲米 KBV 或曼谷出。两机场相距约50公里，跨机场转机至少留3小时；廉航看清托运行李是否另收费。为什么开口线：曼谷进、甲米出把安达曼海放在最后，不用为回程再横穿一次泰国。比价时把托运行李、到达机场（BKK 素万那普还是 DMK 廊曼）和到达时段一起算，深夜到 DMK 的便宜票进城成本和疲惫都要计入。",cost:"参考 ¥1,200–2,500/人往返量级，旺季上浮",tip:"订票时确认到达机场是 BKK 还是 DMK，进城方式完全不同，别在机场临时纠结。",tipC:"warn",links:c=>[L("携程 · 所在地 → 曼谷","flight",c=>ctrip("pek","bkk",c.d(1)),c=>"PEK → BKK，"+c.d(1)+"，单程，2人起查含行李总价"),L("Skyscanner 比价","flight",c=>sky("pek","bkk",c.d(1)))]},{t:"出发前",name:"免签与 TDAC 入境卡",badge:"必办",badgeC:"b-must",desc:"中国普通护照免签单次停留不超过30天、每180天累计不超过90天；抵达前3天内在官方站 tdac.immigration.go.th 免费提交 TDAC。备回程票与首晚住宿信息，移民官可能抽查。怎么办：出发前 3 天内在官方站提交 TDAC 并截图，护照有效期、回程票、首晚住宿地址随身可查。坑是点进收费代办网站，TDAC 官方免费；免签停留上限与累计天数以中国驻泰使领馆最新说明为准，不要按旧攻略的 60 天规划。",cost:"免费",tip:"TDAC 只有官方站免费，收费站都是仿冒；护照有效期留足6个月。",tipC:"warn",links:c=>[L("TDAC 官方站","info",()=>"https://tdac.immigration.go.th/")]},{t:"15:00",name:"机场进城 · 入住",badge:"交通",badgeC:"b-rec",desc:"BKK 机场快线15–45泰铢到 Phaya Thai/Makkasan 换 BTS/MRT，约30分钟；DMK 红线约33泰铢到中央站。行李多用 Grab/Bolt，BKK 到市中心约300–600泰铢。怎么选：行李少走机场快线换 BTS/MRT 最准时，行李多或多人同行用 Grab/Bolt 分摊更省力，提前在 App 里绑好支付方式。入住后先确认次日大皇宫出发时间和着装要求，第一天不要再排硬景点透支体力。",cost:"快线 15–45 泰铢；打车 300–600 泰铢",tip:"出租车坚持打表 meter，机场出租车另加50泰铢服务费和高速费是正常的。",tipC:"gold",loc:{l:"สนามบินสุวรรณภูมิ",q:"Suvarnabhumi Airport Bangkok"}},{t:"18:30",name:"湄南河畔 · 唐人街夜食",badge:"免费",badgeC:"b-rec",desc:"傍晚坐公交船看河景，再去唐人街 เยาวราช 吃夜宵：粿条、烤海鲜、芒果糯米饭。第一晚吃热闹的，不吃排长队的。为什么第一晚去唐人街：เยาวราช 的夜宵密度和烟火气是曼谷最快的入境仪式，粿条、烤海鲜、芒果糯米饭一圈吃全。怎么吃：先逛一圈看排队和价格再坐下，热门店排长队就换隔壁，唐人街同类选择极多。",cost:"人均 300–600 泰铢",tip:"唐人街夜里拥挤，包背前面；热门摊先问价再坐下。",tipC:"gold",loc:{l:"เยาวราช",q:"Yaowarat Chinatown Bangkok"},dyn:hotelDyn("bkk")}],opts:[{name:"考山路夜逛",stars:2,when:"D1 晚上顺路",why:"背包客街氛围，看看就好，背包客街氛围看看就好，酒吧噪音大、消费陷阱多；住河畔或老城支巷，逛完回安静处睡觉才是正确用法。",cost:"打车约100泰铢",risk:"正街吵到凌晨，不建议住这里",loc:{l:"ถนนข้าวสาร",q:"Khao San Road Bangkok"}},{name:"河畔爵士/屋顶吧",stars:3,when:"D1 晚上替换夜市",why:"看河景夜色，节奏慢，看河景夜色节奏慢，适合落地日不想挤夜市的人；价格高于街边小店，为景观买单要提前订位。",cost:"饮品200–400泰铢",risk:"着装有要求，查最低消费",loc:{l:"แม่น้ำเจ้าพระยา",q:"Chao Phraya River Bangkok"}}]},{n:2,city:"曼谷 กรุงเทพมหานคร",tag:"老城三寺 · 赶早场",title:"大皇宫、卧佛寺、郑王庙，一天看完曼谷的根",desc:"三寺都在河边步行+渡轮范围，关键是赶大皇宫开门、避开正午暴晒和旅行团。",w:W("bkk","曼谷"),advice:"着装遮肩遮膝一次到位，省得在门口租围裙；大皇宫外有人说今天关闭，一律不信，自己走到入口。",items:[{t:"08:00",name:"大皇宫 · 玉佛寺 พระบรมมหาราชวัง",badge:"必去",badgeC:"b-must",desc:"08:30开门即入场，外国人500泰铢含玉佛寺和纺织博物馆，15:30后停止售票。先看玉佛寺再逛宫殿群，预留2–2.5小时。为什么赶早场：08:30 开门即入场能避开旅行团和正午暴晒，外国人 500 泰铢含玉佛寺与纺织博物馆，15:30 停止售票、16:30 关门（官网口径，2026-12-13 核验）。着装必须遮肩遮膝，门口租借衣物要排队，自备薄长裤最省事。",cost:"500 泰铢/人",tip:"门口免费中文导览册拿一份；禁无袖短裤破洞裤，进殿脱鞋摘帽不踩门槛。",tipC:"warn",loc:{l:"พระบรมมหาราชวัง",q:"Grand Palace Bangkok"},links:c=>[L("大皇宫官网","info",()=>"https://www.royalgrandpalace.th/en/visit/practical-information")]},{t:"11:00",name:"卧佛寺 วัดโพธิ์",badge:"必去",badgeC:"b-must",desc:"大皇宫南侧步行5分钟，46米卧佛和泰式按摩发源地，外国人300泰铢。正午在寺里树荫和凉亭躲太阳，比回酒店划算。为什么中午排它：卧佛寺 08:00–19:30 开放、外国人 300 泰铢（2026-12-13 核验），树荫凉亭多，正午躲太阳比回酒店划算。46 米卧佛和 108 个脚底图案慢慢看，按摩学校体验要提前排号，不要被门口拉客带去别家。",cost:"300 泰铢/人；按摩另计",tip:"寺内按摩学校正规但要排队，先登记再逛。",tipC:"gold",loc:{l:"วัดโพธิ์",q:"Wat Pho Bangkok"}},{t:"15:30",name:"郑王庙 วัดอรุณ",badge:"推荐",badgeC:"b-rec",desc:"Tha Tien 码头渡轮过河约5泰铢，外国人200泰铢，08:00–18:00。下午光线打在瓷塔上最好，爬陡梯看河对岸老城。为什么下午去：瓷塔在斜阳下层次最清楚，08:00–18:00 开放、外国人 200 泰铢（2026-12-13 核验）。Tha Tien 码头渡轮过河只要几泰铢，爬陡梯看河对岸老城注意防滑；穿遮肩遮膝，租泰服拍照先谈价和时长。",cost:"200 泰铢/人 + 渡轮约5泰铢",tip:"台阶陡且晒，穿防滑鞋，裙装注意走光。",tipC:"gold",loc:{l:"วัดอรุณ",q:"Wat Arun Bangkok"}},{t:"18:00",name:"河对岸看郑王庙日落",badge:"推荐",badgeC:"b-rec",desc:"回河东岸找河景餐厅或码头看郑王庙亮灯，这是曼谷最值的一顿晚饭背景。为什么这顿晚饭值：郑王庙亮灯加湄南河晚霞是曼谷最经典的画面，河景餐厅或码头都能看，不必订最贵的。提前订靠河位置，18:00 前到店占光线；吃完坐船或打车回酒店，明天运河船要早起。",cost:"晚餐人均 400–900 泰铢",tip:"河景位提前订，说明要看郑王庙一侧。",tipC:"gold",loc:{l:"ท่าเตียน",q:"Tha Tien Pier Bangkok"},dyn:hotelDyn("bkk")}],opts:[{name:"国家博物馆",stars:4,when:"D2 下午替换郑王庙",why:"泰国历史一次看懂，空调避暑，泰国历史一次看懂且有空调避暑，适合雨天或大皇宫排队太久时替换；周一二闭馆口径以官网为准。",cost:"外国人200泰铢量级",risk:"周一二闭馆口径以官网为准",loc:{l:"พิพิธภัณฑสถานแห่งชาติ พระนคร",q:"Bangkok National Museum"}},{name:"金山寺日落",stars:3,when:"D2 傍晚顺路加",why:"登高看老城屋顶，登高看老城屋顶和运河，日落光线最好；台阶多费体力，换掉一顿河景晚饭要提前决定。",cost:"门票约100泰铢",risk:"台阶多，膝盖不好慎选",loc:{l:"วัดสระเกศ",q:"Wat Saket Bangkok"}}]},{n:3,city:"曼谷 กรุงเทพมหานคร",tag:"运河 · 市场 · 本地生活",title:"坐船进吞武里运河，看曼谷人原来的日子",desc:"今天不看大景点：运河、水上社区、本地市场和一顿好饭，是这趟趣味性的底盘。",w:W("bkk","曼谷"),advice:"运河船选小船慢行，不选赶场的购物船；所有购物停靠点都可以拒绝。",items:[{t:"08:30",name:"吞武里运河长尾船 คลองบางกอกน้อย",badge:"推荐",badgeC:"b-rec",desc:"从河边码头包小船进运河，看水上人家、寺庙和果园，约2小时。比丹嫩沙多水上市场更本地、少购物陷阱。为什么选本地运河：吞武里运河看水上人家、寺庙和果园，是曼谷人原来的日子，比丹嫩沙多少购物陷阱。怎么包船：码头谈清路线、时长、是否停靠寺庙和总价再上船，约 2 小时；防晒和防水袋备好，船行水花会溅。",cost:"包船约 800–1,500 泰铢/船",tip:"上船前谈清路线时长和总价，写在手机上确认。",tipC:"warn",loc:{l:"คลองบางกอกน้อย",q:"Bangkok Noi Canal"}},{t:"11:30",name:"王朗市场 ตลาดวังหลัง",badge:"免费",badgeC:"b-rec",desc:"本地人市场吃午饭：船面、烤猪颈肉、泰式甜点，价格是游客区的零头。为什么在市场吃午饭：王朗是本地人市场，船面、烤猪颈肉、泰式甜点价格是游客区的零头，味道却更地道。怎么吃：看哪家本地人排队就吃哪家，现金小额备足；市场通道窄，贵重物品贴身放。",cost:"人均 100–250 泰铢",tip:"现金小钞备好，热门摊排队就是好吃的信号。",tipC:"gold",loc:{l:"ตลาดวังหลัง",q:"Wang Lang Market Bangkok"}},{t:"15:00",name:"吉姆·汤普森故居或曼谷艺术文化中心",badge:"二选一",badgeC:"b-opt",desc:"下午躲暑：泰丝大王故居看园林建筑，或 BACC 看当代艺术，两个都比商场有意思。怎么二选一：喜欢园林建筑和泰丝故事选汤普森故居，导览场次提前看；喜欢当代艺术和空调避暑选 BACC，展览免费或小额。两个都比商场有意思，下午躲暑两小时，傍晚再出来活动。",cost:"门票 100–250 泰铢量级",tip:"故居导览按语言场次，提前查中文场时间。",tipC:"gold",loc:{l:"บ้านจิม ทอมป์สัน",q:"Jim Thompson House Bangkok"}},{t:"19:00",name:"泰拳或爵士夜",badge:"可选",badgeC:"b-opt",desc:"拉差达慕泰拳馆看一场，或河畔小酒馆听爵士。选一个把曼谷的夜过完整。为什么选一个夜生活：拉差达慕泰拳馆看一场是泰式仪式感，河畔小酒馆听爵士是慢节奏，选与体力匹配的。泰拳票提前在官方或正规平台订，场馆周边拉客票价虚高；明天大城火车早出发，不要玩到太晚。",cost:"泰拳票 1,000–2,500 泰铢量级",tip:"只在官方/正规平台买票，黄牛票真假难辨。",tipC:"gold",loc:{l:"สนามมวยราชดำเนิน",q:"Rajadamnern Stadium Bangkok"},dyn:hotelDyn("bkk")}],opts:[{name:"乍都乍周末市场",stars:4,when:"恰逢周末替换运河",why:"全球最大周末市场，淘货天堂，全球最大周末市场淘货天堂，只在周末值得专程；它会吃掉半天，放弃运河慢船要想清楚。",cost:"免费入场，购物另计",risk:"只有周末全开，防晒防扒",loc:{l:"ตลาดนัดจตุจักร",q:"Chatuchak Weekend Market"}},{name:"美功铁道+安帕瓦",stars:3,when:"整日替换",why:"火车穿市场+萤火虫夜船，火车穿市场加萤火虫夜船画面感强，但往返车程长、商业化重；第一次来优先本地运河和大城。",cost:"包车/团约1,200泰铢起",risk:"路程长购物点多，趣味打折",loc:{l:"ตลาดร่มหุบ",q:"Maeklong Railway Market"}}]},{n:4,city:"大城 พระนครศรีอยุธยา",tag:"古都一日 · 火车往返",title:"坐火车去大城，看暹罗古都的塔林",desc:"大城是曼谷最值得的一日游：火车1小时，遗迹密度高，傍晚回曼谷不换酒店。",w:W("bkk","曼谷"),advice:"火车去、火车回，不包车不跟团；遗迹联票先算好要看几个点再买。",items:[{t:"08:00",name:"火车去大城 รถไฟไปอยุธยา",badge:"必订",badgeC:"b-rec",desc:"Krung Thep Aphiwat 中央站快车50–80分钟，二等风扇约44–61泰铢，空调特快约261泰铢；2026年新开空调通勤车约50泰铢。为什么坐火车：曼谷到大城火车本身就是体验，Krung Thep Aphiwat 中央站出发 50–80 分钟，空调车舒适、风扇车便宜。怎么订：泰国国铁 D-Ticket 官方渠道提前订往返，选早去晚回；到站后包嘟嘟车谈清路线总价再出发。",cost:"15–261 泰铢/人",tip:"北上长途车在中央站不在华南蓬，别跑错站。",tipC:"warn",loc:{l:"สถานีกลางกรุงเทพอภิวัฒน์",q:"Krung Thep Aphiwat Central Station"}},{t:"09:30",name:"玛哈泰寺 · 树抱佛头 วัดมหาธาตุ",badge:"必去",badgeC:"b-must",desc:"大城标志：菩提树根抱佛头。外国人单点约80泰铢，七点联票约300泰铢。拍照时蹲下与佛头同高，是当地规矩。为什么它是标志：菩提树根抱佛头是大城最出名的画面，背后是古都陷落的历史。外国人单点约 80 泰铢、联票约 300 泰铢量级，以现场公示为准；拍照蹲下与佛头同高是当地规矩，不要攀爬遗迹。",cost:"80 泰铢/点或联票约300泰铢",tip:"不要站着俯拍佛头，工作人员会提醒。",tipC:"gold",loc:{l:"วัดมหาธาตุ",q:"Wat Mahathat Ayutthaya"}},{t:"13:00",name:"柴瓦塔那兰寺 วัดไชยวัฒนาราม",badge:"推荐",badgeC:"b-rec",desc:"河边高棉式塔群，泰剧取景地，下午光线最好。租泰服拍照在这里最出片。为什么下午去：河边高棉式塔群在斜阳下最出片，也是泰剧取景地，租泰服拍照在这里效果最好。怎么安排：大城遗迹分散，包车串联玛哈泰、帕司山碧和柴瓦塔那兰三处即可，不要贪多赶火车。",cost:"80 泰铢/人量级",tip:"租车/突突谈清等待时间和总价。",tipC:"gold",loc:{l:"วัดไชยวัฒนาราม",q:"Wat Chaiwatthanaram Ayutthaya"}},{t:"17:30",name:"火车回曼谷 · 夜市晚饭",badge:"免费",badgeC:"b-rec",desc:"傍晚火车回曼谷，晚上去本地夜市收尾，明天飞清迈早点睡。为什么傍晚回：大城遗迹下午光线最好，傍晚火车回曼谷正好赶夜市晚饭。提前确认回程车次和站台，遗迹到车站预留接驳时间；明天飞清迈，今晚收行李早点睡，不要再加夜生活。怎么选夜市：周日步行街规模最大、周六 Wua Lai 更本地、Night Bazaar 每晚都有，按星期几对号入座。泰北菜必吃咖喱面、酸肉肠、青辣椒酱；夜市人多看好随身物品，现金小额方便找零。",cost:"火车同去程",tip:"回程票上午到站先买好，傍晚班次容易满。",tipC:"gold",loc:{l:"สถานีรถไฟอยุธยา",q:"Ayutthaya Railway Station"},dyn:hotelDyn("bkk")}],opts:[{name:"邦芭茵夏宫",stars:3,when:"D4 顺路加",why:"河边行宫，建筑混搭有趣，河边行宫建筑混搭有趣，顺路大城可加；它会压缩遗迹时间，第一次来先保玛哈泰和柴瓦塔那兰。",cost:"门票约100泰铢",risk:"着装要求严，时间加1.5小时",loc:{l:"พระราชวังบางปะอิน",q:"Bang Pa-In Palace"}},{name:"大城夜宿一晚",stars:3,when:"替换回曼谷",why:"遗迹亮灯后无游客，遗迹亮灯后无游客、清晨光线好，适合历史爱好者；代价是多一次换酒店和行李搬运。",cost:"多一晚住宿约800泰铢起",risk:"行李搬运，次日衔接变复杂",loc:{l:"อยุธยา",q:"Ayutthaya"}}]},{n:5,city:"清迈 เชียงใหม่",tag:"飞清迈 · 古城慢逛",title:"飞到清迈，住古城，傍晚逛寺和夜市",desc:"曼谷飞清迈约1小时15分，落地先安顿，古城寺庙步行串联，不赶双龙寺。",w:W("cnx","清迈"),advice:"清迈节奏比曼谷慢一档，今天只逛古城，把体力留给后面。",items:[{t:"09:00",name:"曼谷飞清迈",badge:"必订",badgeC:"b-must",desc:"国内航班提前订约1,000–2,800泰铢，临近涨至3,300+。廉航托运行李另收费，手提多为7公斤。夜火车9次18:40出发次日07:15是备选体验，二等卧铺941/1,041泰铢。为什么飞而不是夜火车：航班一小时把白天还给清迈古城，夜火车适合想体验卧铺且不赶时间的人。怎么订：廉航看清托运行李和手提 7 公斤限制，提前订便宜很多；确认出发机场 BKK 还是 DMK，别跑错机场误机。",cost:"机票 1,000–2,800 泰铢",tip:"选上午班次，下午还能逛古城；夜火车适合想省一晚住宿的人。",tipC:"gold",links:c=>[L("携程 · 曼谷 → 清迈","flight",c=>ctrip("bkk","cnx",c.d(5)),c=>"BKK → CNX，"+c.d(5)+"，单程，2人起查含行李总价"),L("Skyscanner 比价","flight",c=>sky("bkk","cnx",c.d(5)))]},{t:"13:00",name:"古城寺庙步行圈 วัดเจดีย์หลวง",badge:"推荐",badgeC:"b-rec",desc:"契迪龙寺、帕辛寺、清曼寺步行串联，门票多为免费或小额。古城小巷咖啡馆密度极高，走累就坐。为什么步行串联：契迪龙寺、帕辛寺、清曼寺都在古城步行圈，兰纳建筑一次看懂，小巷咖啡馆密度极高。门票多为免费或小额，着装遮肩遮膝；走累就坐咖啡馆，清迈的慢本身就是景点。",cost:"门票 0–50 泰铢/寺",tip:"进寺遮肩遮膝，古城内步行比打车快。",tipC:"gold",loc:{l:"วัดเจดีย์หลวง",q:"Wat Chedi Luang Chiang Mai"}},{t:"17:00",name:"塔佩门 · 古城墙",badge:"推荐",badgeC:"b-rec",desc:"塔佩门 ประตูท่าแพ 喂鸽拍照、看古城墙，傍晚光线柔和。为什么傍晚去：塔佩门 ประตูท่าแพ 的红砖城墙在柔和光线下最好拍，喂鸽拍照注意别被收费拍照套路。古城墙沿护城河散步一圈，傍晚本地人跑步遛狗，是清迈日常感最强的一段。",cost:"免费",tip:"喂鸽收费拍照先问价，可拒绝。",tipC:"gold",loc:{l:"ประตูท่าแพ",q:"Tha Phae Gate Chiang Mai"}},{t:"19:00",name:"夜市晚饭",badge:"推荐",badgeC:"b-rec",desc:"周日步行街（周日16:00–22:00）或周六 Wua Lai 或每晚 Night Bazaar，吃泰北菜：咖喱面、酸肉肠、青辣椒酱。夜市先逛一圈再下单，热门摊排队不一定最好吃；现金小额、纸巾自备，辣度从小辣起步，清迈夜里凉快适合慢慢吃。",cost:"人均 200–450 泰铢",tip:"周日街18:00–20:00最挤，早到或晚到。",tipC:"gold",loc:{l:"ถนนคนเดินวันอาทิตย์",q:"Sunday Walking Street Chiang Mai"},dyn:hotelDyn("cnx")}],opts:[{name:"宁曼路咖啡逛街",stars:3,when:"D5 下午替换古城",why:"设计小店和咖啡馆，设计小店和咖啡馆密度高，适合下午放空；它和古城气质不同，不要用它替代古城寺庙步行圈。",cost:"消费自理",risk:"去古城要打车，主路堵",loc:{l:"นิมมานเหมินท์",q:"Nimman Chiang Mai"}},{name:"清迈大学+素贴山脚",stars:2,when:"D5 顺路加",why:"校园湖景看山，校园湖景看山很本地，适合慢日散步；离古城有距离，打车往返预留时间，别赶双龙寺同日。",cost:"免费",risk:"校内摆渡规则以现场为准",loc:{l:"มหาวิทยาลัยเชียงใหม่",q:"Chiang Mai University"}}]},{n:6,city:"清迈 เชียงใหม่",tag:"双龙寺 · 烹饪课",title:"上午双龙寺，下午学做一桌泰菜",desc:"清迈两个标志体验放同一天：山上看城，灶台上学吃。",w:W("cnx","清迈"),advice:"双龙寺赶早避团，烹饪课选含市场采购的，学完直接当晚饭。",items:[{t:"07:30",name:"双龙寺 วัดพระธาตุดอยสุเทพ",badge:"必去",badgeC:"b-must",desc:"古城北门拼红色双条车上山约50–100泰铢/人、30–40分钟。外国人门票30泰铢，爬300级纳迦台阶或乘电车。山顶看清迈全城。为什么早上去：清晨山顶凉快、能见度好，古城北门拼红色双条车上山约 30–40 分钟。外国人门票 30 泰铢量级，爬 300 级纳迦台阶或乘电车；着装遮肩遮膝，山顶看清迈全城预留一小时。",cost:"门票30泰铢+车费50–100泰铢",tip:"双条车先谈价人满发车；按06:00–18:00规划别卡晚场。",tipC:"warn",loc:{l:"วัดพระธาตุดอยสุเทพ",q:"Wat Phra That Doi Suthep Chiang Mai"}},{t:"11:00",name:"蒲屏皇宫或苗族村（二选一）",badge:"二选一",badgeC:"b-opt",desc:"顺路加一个：皇宫花园清净，或山上村落看手工艺。时间紧就直接下山吃饭。怎么选：皇宫花园清净适合慢慢逛，苗族村看手工艺但商业化较重；时间紧就直接下山吃饭，把下午留给烹饪课。两个都是顺路加项，不要为它们压缩双龙寺和烹饪课的主线时间。",cost:"门票小额",tip:"二选一不贪多，下午烹饪课别迟到。",tipC:"gold",loc:{l:"พระตำหนักภูพิงคราชนิเวศน์",q:"Bhubing Palace Chiang Mai"}},{t:"15:00",name:"泰式烹饪课",badge:"需预约",badgeC:"b-must",desc:"半日约900–1,400泰铢含接送、市场采购和4–6道菜：冬阴功、青咖喱、芒果糯米饭自己做自己吃。为什么值得半天：从市场采购到自己做冬阴功、青咖喱、芒果糯米饭，是回家还能复刻的旅行记忆。怎么订：选含接送、市场环节和食谱的正规学校，提前预约并说明辣度和过敏；做完自己吃，晚饭自动解决。",cost:"900–1,400 泰铢/人",tip:"选农场/小班课，确认接送范围和辣度可调。",tipC:"gold",loc:{l:"เชียงใหม่",q:"Chiang Mai cooking class"},links:c=>[L("Klook 清迈烹饪课","hotel",()=>klook("Chiang Mai cooking class"))]},{t:"20:00",name:"古城按摩 · 早休息",badge:"可选",badgeC:"b-opt",desc:"正规按摩店放松，明天大象营要早起。为什么今晚按摩：连续步行和上山后放松肌肉，明天大象营要早起长途车。正规按摩店明码标价，提前预约时段；不要在路边拉客店消费，价格和卫生都不可控，早点回酒店休息。",cost:"按摩 250–450 泰铢/小时",tip:"选明码标价店，不去拉客的。",tipC:"gold",loc:{l:"เมืองเก่าเชียงใหม่",q:"Chiang Mai Old City"},dyn:hotelDyn("cnx")}],opts:[{name:"素贴山徒步僧侣小径",stars:4,when:"替换双条车上山",why:"森林小径走到帕拉寺，森林小径走到帕拉寺再上双龙寺，徒步爱好者会爱；体力门槛和蚊虫都要考虑，雨季路滑慎选。",cost:"免费",risk:"雨后路滑，穿徒步鞋",loc:{l:"วัดผาลาด",q:"Wat Pha Lat Chiang Mai"}},{name:"清迈夜间动物园",stars:2,when:"D6 晚上替换按摩",why:"夜行观兽，夜行观兽对亲子友好，但门票偏高、动物福利口碑参差；成人优先烹饪课和按摩，性价比更高。",cost:"门票偏高",risk:"评价两极，时间紧可跳过",loc:{l:"เชียงใหม่ไนท์ซาฟารี",q:"Chiang Mai Night Safari"}}]},{n:7,city:"清迈 เชียงใหม่",tag:"大象庇护所 · 伦理观察",title:"去看大象，不骑不演不强迫洗澡",desc:"选救援型庇护所：观察大象自己生活，这才是值得去的一天。",w:W("cnx","清迈"),advice:"能骑能洗澡不等于伦理；选无骑乘无表演、观景台看象下河的机构。",items:[{t:"08:00",name:"Elephant Nature Park 半日",badge:"需预约",badgeC:"b-must",desc:"代表性救援机构：不骑乘、不共浴，观景台看象自己下河。半日约2,500泰铢含古城接送，车程约1.5小时，提前官网订。为什么选伦理机构：不骑乘、不共浴、不表演，观景台看大象自己下河，才是负责任的近距离接触。半日含古城接送、车程约 1.5 小时，提前官网订并看清集合点；穿耐脏鞋，听工作人员指挥不要擅自喂食。",cost:"约 2,500 泰铢/成人",tip:"只在官网订，路边低价大象营多为骑乘表演。",tipC:"warn",loc:{l:"ปางช้าง",q:"Elephant Nature Park Chiang Mai"},links:c=>[L("Elephant Nature Park 官网","info",()=>"https://elephantnaturepark.org/book-now/")]},{t:"14:00",name:"回古城 · 咖啡馆放空",badge:"推荐",badgeC:"b-rec",desc:"下午不排景点：古城咖啡馆、书店、寺庙树荫，把清迈的慢过足。为什么留白：清迈的魅力一半在慢，古城咖啡馆、书店和寺庙树荫放空一下午，比再塞一个景点更值。顺手买伴手礼、洗衣服、确认明天甲米航班和船团，把不确定性清零。",cost:"咖啡 60–120 泰铢",tip:"这半天空白是故意留的，别塞购物团。",tipC:"gold",loc:{l:"เมืองเก่าเชียงใหม่",q:"Chiang Mai Old City"}},{t:"17:30",name:"萍河畔日落",badge:"推荐",badgeC:"b-rec",desc:"去萍河东岸看日落吃晚饭，滨河区安静漂亮。为什么去河东岸：萍河东岸滨河区安静漂亮，餐厅和酒吧沿河排开，日落光线打在水面和老桥上。提前订靠河位置，18:00 前到；吃完散步回古城或打车，不要酒后骑摩托。",cost:"晚餐人均 350–700 泰铢",tip:"雨季滨河曾洪水，订餐厅前确认营业。",tipC:"gold",loc:{l:"แม่น้ำปิง",q:"Ping River Chiang Mai"}},{t:"20:00",name:"夜市补逛",badge:"可选",badgeC:"b-opt",desc:"补逛 Night Bazaar 或回酒店打包，明天飞甲米。为什么补逛而不是新景点：把没买的伴手礼和没吃的小吃收尾，明天飞甲米要打包。Night Bazaar 每晚开放，砍价先问价再还，贵重物品贴身；早点回酒店收行李，湿衣服提前晾干。",cost:"消费自理",tip:"纪念品先比价三家，夜市可小幅议价。",tipC:"gold",loc:{l:"ไนท์บาซาร์",q:"Chiang Mai Night Bazaar"},dyn:hotelDyn("cnx")}],opts:[{name:"茵他侬国家公园",stars:4,when:"整日替换大象",why:"泰国最高峰+双塔+瀑布，泰国最高峰、双塔和瀑布一次看全，但车程长要整天；放弃大象庇护所才排得进，提前订团。",cost:"团费约1,500泰铢起",risk:"车程长，山顶冷带外套",loc:{l:"ดอยอินทนนท์",q:"Doi Inthanon"}},{name:"清莱白庙一日",stars:3,when:"整日替换",why:"白庙蓝庙黑屋，白庙蓝庙黑屋视觉冲击强，但往返车程约 6 小时；它吃掉清迈慢日，第一次来不建议硬塞。",cost:"团费约1,200泰铢起",risk:"往返6小时，坐车比看景久",loc:{l:"วัดร่องขุน",q:"Wat Rong Khun Chiang Rai"}}]},{n:8,city:"清迈 เชียงใหม่",tag:"慢日 · 补漏与准备",title:"清迈慢日：补想去的，准备去海边",desc:"留一天弹性：睡到自然醒，补寺庙/市场/按摩，确认明天航班和船。",w:W("cnx","清迈"),advice:"弹性日不排硬景点，雨天或累了就把这天当缓冲。",items:[{t:"09:30",name:"瓦洛洛市场 ตลาดวโรรส",badge:"免费",badgeC:"b-rec",desc:"本地人市场买干货、香料、泰北小吃，比夜市便宜真实。为什么逛本地市场：瓦洛洛是清迈人买干货、香料和泰北小吃的地方，价格比夜市便宜真实。买香料、茶叶、干果先尝后买，密封包装方便托运；市场清晨最热闹，现金备足。",cost:"消费自理",tip:"买食品看保质期，榴莲山竹不能带进酒店和飞机。",tipC:"gold",loc:{l:"ตลาดวโรรส",q:"Warorot Market Chiang Mai"}},{t:"13:00",name:"松德寺或银庙",badge:"二选一",badgeC:"b-opt",desc:"补一座没看的寺：松德寺柚木殿，或银庙看银匠手艺。怎么二选一：松德寺柚木殿看兰纳木构，银庙看银匠手艺和银饰建筑；补一座没看的寺即可，不要贪多。着装遮肩遮膝，银庙部分区域女性游客有限制，以现场告示为准。",cost:"门票小额",tip:"银庙主殿女性入内有限制，以现场牌为准。",tipC:"gold",loc:{l:"วัดศรีสุพรรณ",q:"Wat Sri Suphan Chiang Mai"}},{t:"16:00",name:"确认甲米船团与接送",badge:"必办",badgeC:"b-must",desc:"确认明天航班、甲米机场到奥南海滩接送、四岛/宏岛船团集合点和国家公园费现金。为什么今天确认：明天航班、甲米机场到奥南接送、四岛船团集合点和国家公园费现金，任何一项没确认都会在海边放大。把船团确认单、集合定位和司机电话截图存好，泳衣防晒放随身包。",cost:"—",tip:"船团确认含不含公园费和接送，写清集合时间地点。",tipC:"warn",links:c=>[L("Klook 甲米跳岛","hotel",()=>klook("Krabi island tour"))]},{t:"19:00",name:"泰北菜告别晚饭",badge:"推荐",badgeC:"b-rec",desc:"吃一顿正经泰北菜：杭莱咖喱、酸汤、炸猪皮配青辣椒酱。为什么吃正经泰北菜：杭莱咖喱、酸汤、炸猪皮配青辣椒酱是清迈的味道总结，选本地人多的餐厅慢慢吃。辣度提前说明，配糯米饭解辣；今晚打包行李，明天转场去海边。为什么吃泰南海鲜咖喱：甲米的海鲜加南部咖喱是这趟旅行的味道收尾，选本地人多的店慢慢吃。辣度提前说明，配冰饮解辣；吃完回酒店确认闹钟和接送车电话。",cost:"人均 300–600 泰铢",tip:"辣度提前说 mai phet 不辣或 phet nit noi 微辣。",tipC:"gold",loc:{l:"เชียงใหม่",q:"Chiang Mai northern Thai food"},dyn:hotelDyn("cnx")}],opts:[{name:"拜县一日",stars:3,when:"整日替换慢日",why:"山间小镇咖啡馆，山间小镇咖啡馆氛围好，但山路 762 弯晕车风险高；适合多住一晚，单日往返太赶。",cost:"包车约2,500泰铢",risk:"山路762弯，晕车慎选",loc:{l:"ปาย",q:"Pai Thailand"}},{name:"粘粘瀑布",stars:4,when:"D8 上午替换市场",why:"可攀爬的石灰岩瀑布，可攀爬的石灰岩瀑布好玩又凉快，适合亲子和玩水；要放弃市场半天，带换洗衣物和防滑鞋。",cost:"包车/团约800泰铢起",risk:"穿防滑鞋，保管手机防水",loc:{l:"น้ำตกบัวตอง",q:"Bua Tong Sticky Waterfall"}}]},{n:9,city:"甲米 กระบี่",tag:"飞甲米 · 莱利日落",title:"飞到甲米，住奥南，傍晚去莱利看日落",desc:"清迈飞甲米多经曼谷中转或直飞班次少，落地陆路30–40分钟到奥南。",w:W("kbv","甲米"),advice:"海岛段节奏放慢：今天只看日落，不跳岛。",items:[{t:"09:00",name:"清迈飞甲米",badge:"必订",badgeC:"b-must",desc:"提前订约1,200–2,400泰铢量级，班次少于普吉；中转留足1.5小时。甲米机场到奥南约30–40分钟。为什么提前订：清迈到甲米班次少于普吉，提前订价格差一倍，中转留足 1.5 小时防延误。廉航行李额看清，甲米机场到奥南约 30–40 分钟，接送提前订好不要落地现谈高价车。",cost:"1,200–2,400 泰铢",tip:"中转别买不同机场换乘的票，行李直挂确认好。",tipC:"warn",links:c=>[L("携程 · 清迈 → 甲米","flight",c=>ctrip("cnx","kbv",c.d(9)),c=>"CNX → KBV，"+c.d(9)+"，单程，2人起查含行李总价"),L("Skyscanner 比价","flight",c=>sky("cnx","kbv",c.d(9)))]},{t:"14:00",name:"入住奥南 อ่าวนาง",badge:"推荐",badgeC:"b-rec",desc:"住奥南主街后排或北端更安静，船团餐厅都在步行圈。先确认明天船团接送。为什么住奥南：船团、餐厅、长尾船码头都在步行圈，去莱利和跳岛都方便；主街后排或北端更安静。入住先确认明天船团接送时间和集合点，泳衣防晒今晚备好，海边节奏从慢开始。",cost:"—",tip:"奥南本滩一般，游泳去莱利或跳岛。",tipC:"gold",loc:{l:"อ่าวนาง",q:"Ao Nang Krabi"}},{t:"16:30",name:"长尾船去莱利 หาดไร่เลย์",badge:"推荐",badgeC:"b-rec",desc:"奥南长尾拼船100–150泰铢/人单程约15分钟，莱利无公路只能坐船。西滩看日落，石灰岩悬崖压海。为什么傍晚去莱利：西滩日落加石灰岩悬崖压海，是甲米最经典的画面，长尾拼船约 15 分钟。注意末班船回奥南时间，错过只能包船高价回；莱利无公路，穿涉水鞋上下船。",cost:"船 100–150 泰铢/人单程",tip:"末班船约18:00量级，回程先问清，错过只能包船。",tipC:"warn",loc:{l:"หาดไร่เลย์",q:"Railay Beach Krabi"}},{t:"19:30",name:"奥南海鲜晚饭",badge:"推荐",badgeC:"b-rec",desc:"海鲜先问斤价再下单，泰式酸辣蒸鱼和冬阴功收尾。怎么点海鲜：先问斤价和做法再下单，泰式酸辣蒸鱼和冬阴功收尾，称重时盯着看。奥南主街餐厅价格参差，本地人多的店更稳；吃完早点休息，明天跳岛要早起防晒。",cost:"人均 500–1,000 泰铢",tip:"活海鲜称重拍照确认，防掉包。",tipC:"gold",loc:{l:"อ่าวนาง",q:"Ao Nang seafood"},dyn:hotelDyn("kbv")}],opts:[{name:"镜湖皮划艇",stars:3,when:"D9 下午替换莱利",why:"淡水湖划船看山，淡水湖划船看石灰岩山，清净不晒；它替代莱利日落要提前选，雨天水位和开放以现场为准。",cost:"约500泰铢量级",risk:"雨天水浑，确认营业",loc:{l:"คลองหรูด",q:"Klong Root Krabi"}},{name:"虎窟寺登高",stars:3,when:"D9 下午替换",why:"1,260级看甲米全景，1260 级台阶看甲米全景，免费但体力门槛高；膝盖不好或跳岛后疲劳就跳过，日落时段最值。",cost:"免费",risk:"膝盖和体力门槛高，猴子抢食",loc:{l:"วัดถ้ำเสือ",q:"Tiger Cave Temple Krabi"}}]},{n:10,city:"甲米 กระบี่",tag:"跳岛日 · 四岛或宏岛",title:"跳岛一天：四岛近而稳，宏岛远而美",desc:"二选一不贪多：四岛长尾500–990泰铢，宏岛快艇更远。国家公园费现金另付。",w:W("kbv","甲米"),advice:"出海看天气和海况，红旗禁泳就改陆地行程，不跟海较劲。",items:[{t:"08:30",name:"四岛游 ทัวร์ 4 เกาะ",badge:"需预约",badgeC:"b-must",desc:"帕南海滩、鸡岛、塔岛、波达岛：长尾约500–990泰铢、快艇1,000–1,600泰铢，另付国家公园费现金。浮潜看珊瑚鱼群。为什么选四岛：帕南海滩、鸡岛、塔岛、波达岛距离近、海况稳，第一次来甲米最不容易翻车。长尾与快艇差价在速度和舒适，另付国家公园费现金；订团确认含午餐、浮潜装备、保险和接送。",cost:"500–1,600 泰铢 + 公园费",tip:"订团确认含接送午餐浮潜装备和公园费，防晒用物理防晒护珊瑚。",tipC:"warn",loc:{l:"เกาะปอดะ",q:"Koh Poda Krabi"},links:c=>[L("Klook 甲米四岛游","hotel",()=>klook("Krabi 4 islands tour"))]},{t:"12:30",name:"岛上午餐 · 浮潜",badge:"推荐",badgeC:"b-rec",desc:"船上午餐后浮潜，不碰珊瑚不喂鱼，救生衣穿好。怎么浮潜不伤珊瑚：不碰珊瑚不喂鱼、救生衣穿好、跟紧船员指定区域。午餐后先休息再下水防抽筋，防晒用物理遮挡加珊瑚友好防晒；贵重物品放防水袋，手机拍照系好挂绳。",cost:"含团费",tip:"不会游泳也穿救生衣下水，听船员指挥。",tipC:"gold",loc:{l:"เกาะไก่",q:"Chicken Island Krabi"}},{t:"16:00",name:"回奥南 · 按摩",badge:"可选",badgeC:"b-opt",desc:"回程洗澡按摩，晒后芦荟护理。为什么回程按摩：跳岛晒一天后洗澡按摩加芦荟护理，皮肤和肌肉一起恢复。选明码标价正规店，晒伤严重不要用力按；今晚早点睡，明天莱利慢日不用赶。",cost:"按摩 300–500 泰铢",tip:"晒伤别再暴晒，明天选阴凉行程。",tipC:"gold",loc:{l:"อ่าวนาง",q:"Ao Nang Krabi"}},{t:"19:00",name:"奥南夜市",badge:"免费",badgeC:"b-rec",desc:"夜市吃小吃买纪念品，早点休息。为什么夜市收尾：小吃和纪念品一圈解决，价格比主街餐厅友好。买纪念品先比价，吃的选现做热食；明天莱利攀岩或躺平，今晚控制酒量早点休息。",cost:"人均 250–500 泰铢",tip:"纪念品比价，贝壳珊瑚制品不要买。",tipC:"gold",loc:{l:"อ่าวนาง",q:"Ao Nang night market"},dyn:hotelDyn("kbv")}],opts:[{name:"宏岛一日",stars:5,when:"替换四岛",why:"泻湖+观景台，甲米最佳海景，泻湖加观景台是甲米最佳海景之一，适合海况好时升级；它比四岛远，放弃近岛稳妥性要想清。",cost:"快艇约1,500泰铢起+公园费300",risk:"海况差时取消，提前确认",loc:{l:"เกาะห้อง",q:"Hong Island Krabi"}},{name:"皮皮岛一日",stars:4,when:"替换四岛",why:"玛雅湾名气大，玛雅湾名气最大但游客也最多，雨季部分关闭；第一次来四岛或宏岛体验更稳，不必追名气。",cost:"快艇1,500–2,800+公园费400",risk:"玛雅湾8–9月关闭且禁泳，人多",loc:{l:"เกาะพีพี",q:"Phi Phi Islands"}}]},{n:11,city:"甲米 กระบี่",tag:"莱利慢日 · 攀岩或躺平",title:"莱利慢日：攀岩、洞穴、沙滩躺平",desc:"最后完整一天不赶船团，在莱利把海看够。",w:W("kbv","甲米"),advice:"慢日是海岛段的灵魂，别用又一个船团填满。",items:[{t:"09:00",name:"莱利西滩 · 攀岩体验",badge:"可选",badgeC:"b-opt",desc:"石灰岩攀岩圣地，半日体验课含装备教练；不攀就沙滩躺平游泳。为什么莱利攀岩：石灰岩悬崖加海景是世界级攀岩地，半日体验课含装备教练，新手也能上。怎么订：选有保险和持证教练的正规店，提前预约时段；不攀就沙滩躺平游泳，同样值得。",cost:"体验课约1,500泰铢量级",tip:"选有保险和资质的店，确认体重和健康限制。",tipC:"gold",loc:{l:"หาดไร่เลย์",q:"Railay climbing Krabi"}},{t:"13:00",name:"帕南海滩 · 公主洞",badge:"推荐",badgeC:"b-rec",desc:"步行去帕南海滩看洞穴和石灰岩，午饭在东滩小店。为什么步行去帕南：从莱利西滩穿小径到帕南海滩，洞穴、石灰岩和猴子一路看，午饭在东滩小店解决。注意猴子抢食不要投喂，洞穴区域尊重当地习俗，穿防滑鞋走礁石路。",cost:"午餐 200–400 泰铢",tip:"猴子抢食物，包拉链拉好不喂食。",tipC:"gold",loc:{l:"หาดพระนาง",q:"Phra Nang Beach Krabi"}},{t:"16:30",name:"回奥南打包",badge:"必办",badgeC:"b-must",desc:"确认明天去机场车、航班行李额、退房时间；湿泳衣单独装袋。为什么今天打包：确认明天去机场车、航班行李额和退房时间，湿泳衣单独装袋防霉。伴手礼和退税单据整理好，贵重物品随身；最后一晚不要再排夜生活，早点睡赶飞机。",cost:"—",tip:"国际段提前3小时到机场，中转曼谷留足时间。",tipC:"warn",dyn:hotelDyn("kbv")},{t:"19:00",name:"告别晚饭",badge:"推荐",badgeC:"b-rec",desc:"吃一顿好的泰南海鲜咖喱，早点睡。最后的海边晚饭选明码标价的店，海鲜先问斤价再下单；吃完回酒店打包、确认明天机场车和航班，湿泳衣单独装袋防潮。",cost:"人均 600–1,200 泰铢",tip:"账单核对服务费和税，别重复付小费。",tipC:"gold",loc:{l:"กระบี่",q:"Krabi seafood"}}],opts:[{name:"兰塔岛两日",stars:4,when:"替换莱利慢日并加晚",why:"更安静的岛，适合多住，更安静的岛适合多住慢慢玩，渡轮和住宿另计；它替代莱利慢日，适合假期更长的人。",cost:"渡轮+住宿另计",risk:"需加1–2晚，赶飞机慎选",loc:{l:"เกาะลันตา",q:"Koh Lanta"}},{name:"攀牙湾一日",stars:3,when:"替换莱利",why:"007岛石灰岩海湾，007 岛石灰岩海湾经典，团费加公园费不低；它吃掉慢日，第一次来优先莱利和四岛。",cost:"团费约1,800泰铢起+公园费300",risk:"路程长，商业化较重",loc:{l:"อ่าวพังงา",q:"Phang Nga Bay"}}]},{n:12,city:"甲米 กระบี่",tag:"返程 · 甲米出",title:"甲米返程，或经曼谷中转回家",desc:"开口线最后一天只做返程，不排景点。",w:W("kbv","甲米"),advice:"中转票行李直挂和最短衔接确认好，延误预案留一班。",items:[{t:"09:00",name:"退房去甲米机场",badge:"交通",badgeC:"b-rec",desc:"奥南到机场约30–40分钟，提前订车，旺季预留堵车。怎么去机场最稳：奥南到甲米机场约 30–40 分钟，提前订车、旺季预留堵车，提前 2 小时到机场。退房查清押金和遗留物品，护照和登机信息随身，不要放托运行李。",cost:"包车约600–900泰铢量级",tip:"船回奥南再去机场的组合别卡末班船。",tipC:"warn",loc:{l:"สนามบินกระบี่",q:"Krabi Airport"}},{t:"12:00",name:"甲米飞曼谷/所在地",badge:"必订",badgeC:"b-must",desc:"经曼谷中转回程，确认行李直挂和到达机场；跨机场中转至少3小时。怎么中转不翻车：确认行李是否直挂、到达曼谷哪个机场，跨机场中转至少留 3 小时。廉航行李额和登机口提前确认，延误时先找航司改签柜台，不要自己另买票造成重复。",cost:"含往返开口票",tip:"廉航中转自理行李的票，衔接至少4小时。",tipC:"warn",links:c=>[L("携程 · 甲米 → 曼谷","flight",c=>ctrip("kbv","bkk",c.d(12)),c=>"KBV → BKK，"+c.d(12)+"，单程，2人起查含行李总价"),L("Skyscanner 比价","flight",c=>sky("kbv","bkk",c.d(12)))]},{t:"18:00",name:"抵达所在地",badge:"完成",badgeC:"b-opt",desc:"到家整理照片和票据，退税单据如有保留。把船团、酒店和机票确认单归档，保险理赔需要的票据单独存；照片按曼谷、清迈、甲米三站整理，行程结束。",cost:"—",tip:"退税在离境机场办理，预留排队时间。",tipC:"gold"}],opts:[{name:"曼谷多住一晚",stars:3,when:"返程缓冲",why:"中转不稳时住曼谷一晚，中转不稳或航班太早时住曼谷一晚最稳，代价是多一晚房费；跨机场中转别赌两小时。",cost:"多一晚住宿",risk:"适合红眼/跨机场中转",loc:{l:"กรุงเทพมหานคร",q:"Bangkok"}},{name:"苏梅换季线",stars:4,when:"5–9月替换甲米段",why:"东岸雨季更干，5–9 月东岸雨季更干，西岸甲米多浪时改苏梅；直飞贵、船车联票省钱，整线要重排。",cost:"机票船票另算",risk:"10月两岸都湿，慎选",loc:{l:"เกาะสมุย",q:"Koh Samui"}}]}];
+
+/* ============================================================
+\s*预订清单
+   ============================================================ */
+const CHECKS=[{id:"intl",p:1,name:"开口机票（所在地→曼谷 / 甲米→所在地）",when:"提前 4–8 周",why:"曼谷进甲米出不走回头路；确认 BKK/DMK 机场和行李额",links:c=>[L("携程 · 去程曼谷","flight",c=>ctrip("pek","bkk",c.d(1)),c=>"PEK → BKK，"+c.d(1)+"，单程，2人起查含行李总价"),L("Skyscanner 比价","flight",c=>sky("pek","bkk",c.d(1)))]},{id:"tdac",p:1,name:"TDAC 入境卡",when:"抵达前3天内",why:"官方站免费提交，收费站是仿冒",links:c=>[L("TDAC 官方站","info",()=>"https://tdac.immigration.go.th/")]},{id:"hotel-bkk",p:2,name:"酒店① 曼谷 D1–D4（4晚）",when:"提前 4–6 周",why:"河畔/老城支巷，双床含早免费取消优先",links:c=>[]},{id:"palace",p:2,name:"大皇宫门票/着装",when:"提前1周",why:"官网可提前1个月购票，着装遮肩遮膝",links:c=>[L("大皇宫官网","info",()=>"https://www.royalgrandpalace.th/en/buy-ticket")]},{id:"ayutthaya",p:3,name:"大城火车票",when:"提前1周",why:"中央站快车，回程票上午先买",links:c=>[]},{id:"flight-cnx",p:1,name:"曼谷→清迈机票/夜火车",when:"提前 3–6 周",why:"机票1小时15分；夜火车9次卧铺941/1041泰铢",links:c=>[L("携程 · 曼谷→清迈","flight",c=>ctrip("bkk","cnx",c.d(5)),c=>"BKK → CNX，"+c.d(5)+"，单程，2人起查含行李总价"),L("Skyscanner 比价","flight",c=>sky("bkk","cnx",c.d(5)))]},{id:"hotel-cnx",p:2,name:"酒店② 清迈 D5–D8（4晚）",when:"提前 4–6 周",why:"古城小巷，周日街附近但避主干道",links:c=>[]},{id:"elephant",p:1,name:"大象庇护所预约",when:"提前 2–4 周",why:"选无骑乘无表演救援型，官网订",links:c=>[L("Elephant Nature Park","info",()=>"https://elephantnaturepark.org/book-now/")]},{id:"cooking",p:2,name:"烹饪课预约",when:"提前1–2周",why:"含市场采购小班课，确认接送",links:c=>[L("Klook 烹饪课","hotel",()=>klook("Chiang Mai cooking class"))]},{id:"flight-kbv",p:1,name:"清迈→甲米机票",when:"提前 3–6 周",why:"班次少，中转留1.5小时以上",links:c=>[L("携程 · 清迈→甲米","flight",c=>ctrip("cnx","kbv",c.d(9)),c=>"CNX → KBV，"+c.d(9)+"，单程，2人起查含行李总价"),L("Skyscanner 比价","flight",c=>sky("cnx","kbv",c.d(9)))]},{id:"hotel-kbv",p:2,name:"酒店③ 甲米 D9–D11（3晚）",when:"提前 4–6 周",why:"奥南后排安静，莱利赶机慎选",links:c=>[]},{id:"boat",p:2,name:"跳岛船团预约",when:"提前1–2周",why:"确认含接送午餐浮潜和公园费",links:c=>[L("Klook 甲米跳岛","hotel",()=>klook("Krabi island tour"))]},{id:"sim",p:3,name:"SIM/eSIM",when:"出发前",why:"游客套餐8天499泰铢量级，实名带护照",links:c=>[]},{id:"cash",p:3,name:"泰铢现金小钞",when:"出发前",why:"夜市船费公园费要现金，备2000–3000泰铢",links:c=>[]},{id:"insurance",p:2,name:"旅行保险",when:"出发前",why:"含医疗和行程延误，海岛活动看条款",links:c=>[]},{id:"grab",p:3,name:"Grab/Bolt 绑卡",when:"出发前",why:"市内打车防不打表",links:c=>[]},{id:"dress",p:3,name:"寺庙着装",when:"出发前",why:"遮肩遮膝长裤/长裙，脱鞋袜子",links:c=>[]},{id:"sunscreen",p:3,name:"防晒与浮潜装备",when:"出发前",why:"物理防晒护珊瑚，手机防水袋",links:c=>[]},{id:"muaythai",p:3,name:"泰拳票（可选）",when:"提前1周",why:"官方渠道买，防黄牛",links:c=>[]},{id:"massage",p:3,name:"按摩店收藏",when:"灵活",why:"明码标价正规店",links:c=>[]},{id:"weather",p:3,name:"海况与雨季确认",when:"出发前1周",why:"西岸5–10月多雨浪，备陆地替代",links:c=>[]},{id:"maya",p:3,name:"玛雅湾关闭期核对",when:"出发前",why:"每年8月1日–9月30日关闭禁泳",links:c=>[]},{id:"airport-car",p:2,name:"甲米机场接送",when:"提前3天",why:"奥南到机场30–40分钟",links:c=>[]},{id:"return",p:1,name:"返程中转确认",when:"提前1周",why:"行李直挂，跨机场至少3小时",links:c=>[L("携程 · 甲米→曼谷","flight",c=>ctrip("kbv","bkk",c.d(12)),c=>"KBV → BKK，"+c.d(12)+"，单程，2人起查含行李总价"),L("Skyscanner 比价","flight",c=>sky("kbv","bkk",c.d(12)))]},{id:"consulate",p:3,name:"使领馆电话存手机",when:"出发前",why:"旅游警察1155，领保+86-10-12308",links:c=>[]},{id:"copy-docs",p:3,name:"护照证件备份",when:"出发前",why:"照片存云端，复印件与原件分开放",links:c=>[]}];
+
+
+/* ===== 每日动态预订链接表：机票/火车/酒店/门票/船团与复制条件 ===== */
+const TKT=(name,query,n,note)=>c=>[
+  L("Klook 搜 · "+name,"ticket",()=>klook(query),cc=>name+"，"+(cc.d(n)||"日期待选")+"，"+cc.pax+" 人；"+(note||"核对集合点、含接送与取消政策")),
+  L("GetYourGuide 搜 · "+name,"ticket",()=>gyg(query),cc=>name+"，"+(cc.d(n)||"日期待选")+"，"+cc.pax+" 人")
+];
+const OFFL=(label,url,n,note)=>c=>[L(label,"info",()=>url,cc=>note+"；行程第"+n+"天 "+(cc.d(n)||"日期待选")+"，"+cc.pax+" 人")];
+const FLY=(f,t,n,label)=>c=>[
+  L("携程机票 · "+label,"flight",cc=>ctrip(f,t,cc.d(n)),cc=>f.toUpperCase()+" → "+t.toUpperCase()+"，"+(cc.d(n)||"日期待选")+"，"+cc.pax+" 人，含托运行李比价"),
+  L("Skyscanner 比价 · "+label,"flight",cc=>sky(f,t,cc.d(n)),cc=>f.toUpperCase()+" → "+t.toUpperCase()+"，"+(cc.d(n)||"日期待选"))
+];
+const addLinks=(di,ii,fn)=>{const it=DAYS[di].items[ii];if(!it)return;const old=it.links;it.links=c=>[...(old?old(c):[]),...fn(c)];if(!it.copy)it.copy=c=>it.name+"，"+(c.d(di+1)||"日期待选")+"，"+c.pax+" 人 / "+c.rooms+" 间";};
+const addOptLinks=(di,oi,fn)=>{const o=(DAYS[di].opts||[])[oi];if(!o)return;const old=o.links;o.links=c=>[...(old?old(c):[]),...fn(c)];};
+/* D1 曼谷 */
+addLinks(0,0,c=>FLY(c.fromCode,"bkk",1,"所在地→曼谷")(c));
+addLinks(0,1,c=>OFFL("泰国移民局 TDAC 官方站","https://tdac.immigration.go.th/",1,"抵达前3天内免费提交")(c));
+addLinks(0,2,c=>[...OFFL("素万那普机场官方","https://suvarnabhumi.airportthai.co.th/",1,"机场快线与进城交通")(c),...stayQuick("bkk",1,5)(c)]);
+addLinks(0,3,c=>TKT("唐人街夜食","Bangkok Chinatown food tour",1,"夜食团或自由行，现金小额")(c));
+/* D2 曼谷寺庙 */
+addLinks(1,0,c=>[...OFFL("大皇宫官网","https://www.royalgrandpalace.th/en/visit/practical-information",2,"08:30–16:30，15:30停止售票，500泰铢")(c),...TKT("大皇宫导览","Grand Palace Bangkok",2,"含玉佛寺，着装遮肩遮膝")(c)]);
+addLinks(1,1,c=>[...OFFL("卧佛寺官网","https://www.watpho.com/",2,"08:00–19:30，300泰铢")(c),...TKT("卧佛寺按摩","Wat Pho massage",2,"按摩学校提前排号")(c)]);
+addLinks(1,2,c=>[...OFFL("郑王庙官网","https://www.watarun.net/",2,"08:00–18:00，200泰铢")(c),...TKT("郑王庙泰服拍照","Wat Arun Thai costume",2,"先谈价和时长")(c)]);
+addLinks(1,3,c=>TKT("湄南河日落晚餐","Chao Phraya dinner cruise Bangkok",2,"河景餐厅提前订靠河位")(c));
+/* D3 运河 */
+addLinks(2,0,c=>TKT("吞武里运河长尾船","Bangkok canal longtail boat tour",3,"包船谈清路线时长总价")(c));
+addLinks(2,1,c=>TKT("王朗市场美食","Wang Lang Market Bangkok",3,"本地市场现金小额")(c));
+addLinks(2,2,c=>TKT("吉姆汤普森故居","Jim Thompson House Bangkok",3,"导览场次提前看")(c));
+addLinks(2,3,c=>TKT("拉差达慕泰拳","Rajadamnern Muay Thai Bangkok",3,"官方或正规平台订票")(c));
+/* D4 大城 */
+addLinks(3,0,c=>[...OFFL("泰国国铁 SRT D-Ticket","https://dticket.railway.co.th/",4,"曼谷中央站→大城，往返一起订")(c),...TKT("大城一日游","Ayutthaya day trip from Bangkok",4,"火车或包车，含遗迹联票口径")(c)]);
+addLinks(3,1,c=>TKT("玛哈泰寺","Wat Mahathat Ayutthaya",4,"树抱佛头，拍照蹲下同高")(c));
+addLinks(3,2,c=>TKT("柴瓦塔那兰寺泰服","Wat Chaiwatthanaram Thai costume",4,"下午光线最好")(c));
+addLinks(3,3,c=>OFFL("泰国国铁 SRT D-Ticket","https://dticket.railway.co.th/",4,"大城→曼谷回程车次确认")(c));
+/* D5 清迈 */
+addLinks(4,0,c=>FLY("bkk","cnx",5,"曼谷→清迈")(c));
+addLinks(4,1,c=>[...TKT("清迈古城寺庙步行","Chiang Mai old city temples",5,"契迪龙/帕辛/清曼步行串联")(c),...stayQuick("cnx",5,9)(c)]);
+addLinks(4,2,c=>TKT("塔佩门","Tha Phae Gate Chiang Mai",5,"傍晚光线，防收费拍照套路")(c));
+addLinks(4,3,c=>TKT("清迈夜市美食","Chiang Mai night market food",5,"按星期几选步行街")(c));
+/* D6 双龙寺烹饪 */
+addLinks(5,0,c=>TKT("双龙寺半日","Doi Suthep Chiang Mai",6,"双条车或包车，着装遮肩遮膝")(c));
+addLinks(5,1,c=>TKT("蒲屏皇宫/苗族村","Bhubing Palace Chiang Mai",6,"顺路二选一")(c));
+addLinks(5,2,c=>TKT("泰式烹饪课","Chiang Mai Thai cooking class",6,"含接送市场采购，说明辣度过敏")(c));
+addLinks(5,3,c=>TKT("清迈古城按摩","Chiang Mai massage old city",6,"正规店明码标价提前预约")(c));
+/* D7 大象 */
+addLinks(6,0,c=>[...OFFL("Elephant Nature Park 官网预订","https://elephantnaturepark.org/book-now/",7,"不骑不演不共浴，含古城接送")(c),...TKT("大象庇护所半日","Elephant Nature Park Chiang Mai",7,"只选伦理机构")(c)]);
+addLinks(6,1,c=>TKT("清迈古城咖啡馆","Chiang Mai old city cafe",7,"放空半天")(c));
+addLinks(6,2,c=>TKT("萍河畔晚餐","Ping River Chiang Mai dinner",7,"提前订靠河位")(c));
+addLinks(6,3,c=>TKT("清迈 Night Bazaar","Chiang Mai Night Bazaar",7,"伴手礼比价")(c));
+/* D8 清迈慢日 */
+addLinks(7,0,c=>TKT("瓦洛洛市场","Warorot Market Chiang Mai",8,"干货香料先尝后买")(c));
+addLinks(7,1,c=>TKT("松德寺/银庙","Wat Sri Suphan silver temple Chiang Mai",8,"二选一，着装遮肩遮膝")(c));
+addLinks(7,2,c=>[...TKT("甲米四岛船团预订","Krabi 4 islands tour",10,"确认集合点与公园费现金")(c),...FLY("cnx","kbv",9,"清迈→甲米")(c)]);
+addLinks(7,3,c=>TKT("泰北菜餐厅","Northern Thai food Chiang Mai",8,"杭莱咖喱酸汤")(c));
+/* D9 甲米 */
+addLinks(8,0,c=>FLY("cnx","kbv",9,"清迈→甲米")(c));
+addLinks(8,1,c=>stayQuick("kbv",9,12)(c));
+addLinks(8,2,c=>TKT("莱利长尾船日落","Railay Beach longtail boat Ao Nang",9,"确认末班船回奥南")(c));
+addLinks(8,3,c=>TKT("奥南海鲜晚餐","Ao Nang seafood restaurant",9,"先问斤价再下单")(c));
+/* D10 跳岛 */
+addLinks(9,0,c=>[...TKT("甲米四岛游","Krabi four islands tour",10,"长尾/快艇，公园费现金另付")(c),...OFFL("泰国国家公园 DNP","https://portal.dnp.go.th/",10,"公园费与关闭期公告")(c)]);
+addLinks(9,1,c=>TKT("甲米浮潜","Krabi snorkeling tour",10,"救生衣穿好不碰珊瑚")(c));
+addLinks(9,2,c=>TKT("奥南按摩","Ao Nang massage",10,"晒后护理正规店")(c));
+addLinks(9,3,c=>TKT("奥南夜市","Ao Nang night market",10,"小吃纪念品比价")(c));
+/* D11 莱利 */
+addLinks(10,0,c=>TKT("莱利攀岩体验","Railay rock climbing",11,"持证教练含装备保险")(c));
+addLinks(10,1,c=>TKT("帕南海滩公主洞","Phra Nang Beach Railay",11,"步行小径，防猴子抢食")(c));
+addLinks(10,2,c=>TKT("甲米机场接送","Krabi airport transfer Ao Nang",12,"提前订车预留堵车")(c));
+addLinks(10,3,c=>TKT("甲米海鲜咖喱晚餐","Krabi seafood curry dinner",11,"告别晚饭提前订位")(c));
+/* D12 返程 */
+addLinks(11,0,c=>TKT("奥南到甲米机场接送","Ao Nang to Krabi airport transfer",12,"提前2小时到机场")(c));
+addLinks(11,1,c=>[...FLY("kbv","bkk",12,"甲米→曼谷")(c),...FLY("kbv",c.fromCode,12,"甲米→所在地")(c)]);
+addLinks(11,2,c=>OFFL("外交部领事服务网","https://cs.mfa.gov.cn/",12,"退税单据与票据归档")(c));
+/* 弹性备选 */
+DAYS.forEach((D,di)=>{(D.opts||[]).forEach((o,oi)=>{addOptLinks(di,oi,c=>TKT(o.name,o.name,di+1,o.when||"弹性备选")(c).slice(0,1));});});
+const addCheckLinks=(id,fn)=>{const k=CHECKS.find(x=>x.id===id);if(!k)return;const old=k.links;k.links=c=>[...(old?old(c):[]),...fn(c)];};
+CHECKS.forEach(k=>{
+  if(/酒店|曼谷住宿|清迈住宿|甲米住宿/.test(k.name)){
+    if(/曼谷/.test(k.name))addCheckLinks(k.id,c=>stayQuick("bkk",1,5)(c));
+    else if(/清迈/.test(k.name))addCheckLinks(k.id,c=>stayQuick("cnx",5,9)(c));
+    else if(/甲米|奥南/.test(k.name))addCheckLinks(k.id,c=>stayQuick("kbv",9,12)(c));
+  }
+});
+
+
+/* 每日导语与批注加深 */
+const DAY_EXTRA=[
+["曼谷的根在河边：第一天只做入境、进城、河畔夜食三件事，把体力留给明天大皇宫早场。","落地日不要排寺庙，唐人街夜食加早睡，第二天 08:30 大皇宫开门即入场才是正确节奏。"],
+["三座寺庙按售票截止排序：大皇宫最先、卧佛寺中午躲暑、郑王庙下午光线，河对岸日落收尾。","着装遮肩遮膝自备长裤，门口说关闭的不要信，直接去售票口；渡轮过河只要几泰铢。"],
+["运河、市场、故居、夜生活，这一天看的是曼谷人原来的日子，不是打卡清单。","包船先谈路线时长总价，王朗市场现金小额；下午躲暑两小时，晚上二选一不要贪多。"],
+["火车去大城看暹罗古都塔林，遗迹分散包车串联三处即可，傍晚火车回曼谷。","往返火车票提前订，遗迹联票口径现场确认；拍照蹲下与佛头同高，尊重当地规矩。"],
+["飞到清迈节奏立刻慢下来：古城寺庙步行圈、塔佩门日落、夜市泰北菜。","确认出发机场别跑错，廉航行李额看清；古城小巷咖啡馆走累就坐，不用赶景点。"],
+["上午双龙寺看全城，下午亲手做一桌泰菜，晚上按摩早休息。","双条车拼车谈价，烹饪课提前说明辣度过敏；明天大象营早起，今晚不要夜生活。"],
+["去看大象只选伦理机构：不骑不演不强迫洗澡，下午回古城放空。","官网提前订、确认集合点，穿耐脏鞋听指挥；下午留白是清迈体验的一部分。"],
+["清迈慢日补市场和寺庙，确认明天甲米航班船团，泰北菜告别晚饭。","把船团集合点、公园费现金、机场接送全部截图存好，海边段不确定性清零。"],
+["飞到甲米住奥南，傍晚长尾船去莱利看日落，海鲜晚饭收尾。","确认末班船回奥南时间，莱利无公路；海鲜先问斤价再下单，称重盯着看。"],
+["跳岛一天四岛近而稳，浮潜不碰珊瑚，公园费现金另付。","订团确认接送午餐装备保险公园费四项，海况不好听船长改线不要硬出海。"],
+["莱利慢日攀岩、洞穴、沙滩躺平，回奥南打包确认返程。","攀岩选持证教练含保险，帕南海滩防猴子抢食；湿泳衣单独装袋，确认机场车。"],
+["甲米返程经曼谷中转，跨机场至少留三小时，行李直挂确认清。","提前两小时到机场，退税单据保留；延误先找航司改签，不要自己重复买票。"]
+];
+DAYS.forEach((D,i)=>{if(DAY_EXTRA[i]){D.desc+=DAY_EXTRA[i][0];D.advice+=DAY_EXTRA[i][1];}});
+
+/* ============================================================
+\s*预算
+   ============================================================ */
+const BUDGET=[["往返开口机票（所在地↔曼谷/甲米）", 1400, 2200, "旺季上浮，提前4–8周"], ["国内机票2段（曼谷→清迈→甲米）", 700, 1100, "廉航行李另计"], ["酒店 11 晚（人均，按档位重算）", 1800, 3200, "按所选档位与人数重算", "hotel"], ["餐饮（夜市+餐厅）", 1500, 2400, "泰铢÷5≈人民币粗算"], ["市内交通（BTS/船/Grab）", 500, 900, "曼谷堵车预留打车"], ["跳岛船团+公园费", 900, 1600, "公园费现金另付"], ["景点门票（大皇宫等）", 350, 500, "大皇宫500泰铢为大头"], ["大象庇护所+烹饪课", 700, 1100, "伦理机构不便宜但值得"], ["按摩/泰拳/娱乐", 400, 800, "可选项目"], ["SIM/保险/杂费", 250, 400, "游客SIM 8天499泰铢量级"], ["应急预留", 500, 800, "天气改船/改签缓冲"]];
+const NOTES=[{h:"住哪一带 · 三站选址",html:"<p>曼谷住河畔或老城支巷：大皇宫、卧佛寺、郑王庙靠船和步行，夜里安静；避开考山路正街和夜生活巷口，噪音会毁掉第二天早场。清迈住古城小巷：寺庙、夜市、烹饪课接送都方便；宁曼路咖啡馆多但主路堵，去古城要打车。甲米住奥南主街后排或北端：船团、餐厅、长尾船码头步行可达，又比主街安静；莱利只能坐船进出，适合慢住不适合赶早班机。</p><p>选房硬标准三项：twin beds 双床房型写进订单、含早人数与时段对齐、免费取消截止记清。官网直订价与 Booking/Agoda/携程同条件比，不要只比裸房价；旺季先锁可退房再慢慢替换。转场日行李尽量托运直挂或寄存在酒店前台，不要拖着箱子逛寺庙和夜市；清迈到甲米、甲米回曼谷两段国内航班，提前在航司 App 值机选座，登机口和行李额截图存好，延误时第一时间找航司柜台改签。</p>"},{"h": "为什么12天 · 短版怎么砍", "html": "<p><b>12 天三站的理由：</b>曼谷是王朝、寺庙与运河，清迈是兰纳、山地与慢生活，甲米是安达曼海与石灰岩，三种泰国气质完全不同，每站 3–4 晚才不赶。国内两段航班加一次大城火车，转场本身占掉约两天，12 天是把节奏摊开的下限。</p><p><b>只有 8 天怎么砍：</b>二选一。文化版曼谷 4 晚加清迈 4 晚，放弃海岛；海岛版曼谷 3 晚加大城一日再飞甲米 4 晚，放弃清迈。不要把三站压缩进 8 天，结果是每天转场、每处只打卡。</p><p><b>有 15 天怎么加：</b>清莱或拜县多住两晚、兰塔岛两日，或雨季改苏梅东岸线，加法都比赶路强。</p>"},{"h": "适用季节 · 季风分工", "html": "<p>本线按 11 月–次年 4 月西岸干季设计：甲米海况稳、跳岛船班正常。5–9 月西南季风西岸多雨多浪，斯米兰关闭、皮皮部分海湾受限，应改苏梅、涛岛东岸线；10 月两岸都湿，海岛段预留机动。</p><p>清迈 2–4 月烧山雾霾，出发前查 AQI，敏感人群避开；4 月中旬泼水节热闹但酒店涨价、人挤、贵重品要防水。曼谷全年湿热，寺庙和大城安排在上午，午后用博物馆、咖啡馆和按摩躲暑。</p>"},{"h": "免签与入境 · TDAC", "html": "<p>中国普通护照免签单次停留不超过 30 天、每 180 天累计不超过 90 天（双边协定口径，以中国驻泰使领馆最新说明为准，不要按旧攻略 60 天规划）。抵达前 3 天内在官方站 tdac.immigration.go.th 免费提交数字入境卡 TDAC 并截图，收费代办网站不要点。</p><p>备好回程票、首晚住宿地址和足够资金证明，移民官可能抽查。护照有效期、空白页提前检查；入境章日期拍照存档，离境前核对停留天数不要逾期。</p>"},{"h": "钱与支付 · 现金小额", "html": "<p>泰铢现金在市场、夜市、长尾船、国家公园费和嘟嘟车场景仍是刚需，小额面值多备。商场、酒店和正规餐厅可刷卡或移动支付，但汇率和手续费要算清；ATM 取现选银行机、拒绝动态货币转换更划算。</p><p>海鲜、包船、包车先谈总价再消费，称重盯着看。给小费不是强制，服务好时给纸币小额即可，不要给硬币。贵重物品酒店保险箱存放，夜市和码头贴身保管。</p>"},{"h": "寺庙礼仪 · 着装与时间", "html": "<p>进寺庙遮肩遮膝、脱鞋、不踩门槛、不指佛像、不背对佛像拍照，女性不要触碰僧侣。热门寺庙时间（2026-12-13 核验）：大皇宫 08:30–16:30、15:30 停止售票，外国人 500 泰铢；卧佛寺 08:00–19:30、300 泰铢；郑王庙 08:00–18:00、200 泰铢；双龙寺清晨去人少凉快。</p><p>门口说寺庙今天关闭、带你去别处买东西的，基本是骗局，直接走到售票口核实。租泰服拍照先谈价和时长，尊重正在礼佛的本地人，不要在佛殿内喧哗摆拍。</p>"},{"h": "常见骗局 · 怎么躲", "html": "<p>高频套路：大皇宫门口说关闭带去珠宝店、嘟嘟车低价绕购物点、码头包船不谈总价上船加价、夜市海鲜称重做手脚、按摩路边拉客。共同点是先用低价或热心把你带离正规渠道。</p><p>对策只有一条：所有消费先谈总价、写清包含项再付款，官方售票口和正规平台优先。打车用 Grab/Bolt 明码标价，包船包车确认路线时长和公园费是否包含，保留确认单截图。</p>"},{"h": "交通 · 船比车靠谱", "html": "<p>曼谷堵车严重，老城景点靠湄南河公交船和步行最准时，BTS/MRT 串联商圈，Grab/Bolt 适合行李多和夜间。两机场 BKK 与 DMK 相距约 50 公里，跨机场中转至少留 3 小时，订票先看机场代码。</p><p>清迈古城步行加双条车足够，租摩托必须有驾照和保险，头盔必戴；甲米奥南步行圈解决吃住，莱利只能坐长尾船，末班船时间每天确认。国内廉航行李额看清，手提多为 7 公斤。</p>"},{"h": "大象伦理 · 不骑不演", "html": "<p>选大象机构看三条：不骑乘、不表演、不强迫共浴，游客以观察和喂食（工作人员指导下）为主。Elephant Nature Park 是代表性救援机构，半日含古城接送，提前官网订。</p><p>能骑能洗澡能画画的营地，背后多是强迫训练，价格便宜也不是理由。穿耐脏鞋、听指挥、不擅自喂食、不开闪光灯惊吓动物；把这笔钱花在伦理机构，体验和心安都更好。</p>"},{"h": "海岛安全 · 船与浮潜", "html": "<p>跳岛先看海况预报，风浪大时船团会改线或取消，不要为打卡硬出海。国家公园费多为现金另付，订团时确认包含项：接送、午餐、浮潜装备、保险、公园费，逐项对齐。</p><p>浮潜穿救生衣、不碰珊瑚不喂鱼、跟紧船员区域；莱利和奥南之间长尾船末班时间确认好，错过只能高价包船。防晒用物理遮挡加珊瑚友好防晒，防水袋装手机和现金，晕船药提前吃。</p>"},{"h": "吃辣与卫生 · 量力而行", "html": "<p>泰国菜辣度分级直接说：不辣、少辣、本地辣，肠胃弱从少辣开始。夜市选现做热食、本地人排队的摊位，生腌和凉拌量力，冰饮选正规店。</p><p>备好肠胃药和电解质，腹泻先补水休息，严重就医不要硬撑行程。海鲜先问斤价再下单，称重盯着看；过敏食材提前用泰语卡片说明，烹饪课也要提前告知。</p>"},{"h": "通信与退税 · 实用项", "html": "<p>游客 SIM 或 eSIM 落地前买好，AIS、TrueMove 套餐按天数选，热点和地图导航够用即可；酒店 Wi-Fi 备份。离线地图、船团确认单、酒店地址泰文截图提前存好。</p><p>退税在贴有 VAT Refund 标志的商店消费达标后索取退税单，离境时在机场先盖章再托运、过关后领钱，预留排队时间。贵重物品随身携带以备查验，单据拍照备份。</p>"},{"h": "紧急电话 · 使领馆", "html": "<p>泰国报警 191、急救 1669、旅游警察 1155（有中文服务量级）。中国驻泰国大使馆 +66-2-245-7010，驻清迈总领馆 +66-53-280-618，全球领事保护热线 +86-10-12308。护照丢失先报警拿证明，再联系使领馆补办旅行证。</p><p>把护照、保险单、机票酒店确认单拍照存云端和手机相册，纸质复印件与原件分开放。旅行保险选含医疗、延误和行李的，海岛和攀岩活动确认在保障范围内。出发前把紧急联系人、保险救援电话和使领馆电话存进手机通讯录，并告诉同行人存放位置；证件丢失、受伤或船班取消时，先联系保险救援和旅游警察，再处理改签退费，顺序不要反。所有重要确认单离线保存一份，机场和码头信号拥堵时能直接出示给工作人员核对。</p>"},{"h": "价格口径 · 怎么复核", "html": "<p>本页价格为 2026-12-13 核验的参考区间，泰铢价按约 5 泰铢兑 1 元人民币粗算，旺季酒店和机票上浮明显。没实测的价格不编，区间加复核方法才是正确用法。</p><p>复核方法：顶部选好日期、人数和房间数，点动态链接查含税总价；酒店把 twin beds 双床、含早人数、免费取消截止三项对齐再比，官网直订价与平台价同条件比较；船团确认公园费现金另付多少。</p>"},{"h": "住宿分段 · 11晚怎么订", "html": "<p>11 晚分布：曼谷 D1–D4 四晚住河畔或老城支巷，清迈 D5–D8 四晚住古城小巷或宁曼，甲米 D9–D11 三晚住奥南主街后排。莱利只能坐船进出，赶早班机不要住莱利，奥南步行圈对船团和餐厅最友好。</p><p>每段先订可免费取消档锁房，再慢慢比价替换；下单备注 twin beds、安静高楼层，入住前邮件或电话再确认双床保证。海岛段确认机场接送和船团集合点，雨季预留改船机动。</p>"}];
+const COMPARE=[["免签", "泰国免签60天", "中国走双边协定单次30天、180天累计90天"], ["入境卡", "落地填纸质TM.6", "2025-05-01起TDAC在线免费提交，抵达前3天内"], ["大皇宫", "下午也能进", "15:30停止售票，赶早场"], ["大象", "能骑能洗澡才好玩", "伦理机构不骑不演不共浴"], ["海岛季节", "泰国海岛全年一样", "西岸11–4月、东岸5–9月，10月两岸湿"], ["玛雅湾", "随时能游泳", "8–9月关闭，湾内禁泳"], ["夜火车", "华南蓬出发", "北上长途在Krung Thep Aphiwat中央站"], ["BTS/MRT", "一张卡全通", "支付不互通，MRT可刷非接银行卡"], ["ATM", "随便取", "每笔220泰铢手续费，一次多取避DCC"], ["公园费", "团费全含", "多为现金另付，订团确认"], ["双床房", "双人房就是双床", "认准twin beds两张单人床备注确认"], ["水上市场", "必去打卡", "丹嫩沙多商业化，运河本地线更值得"], ["普吉", "海岛首选", "甲米石灰岩海景性价比更高，芭东最吵"], ["小费", "必须给很多", "非强制，满意时小额即可"]];
+const SOURCES=[["官方", "泰国移民局 TDAC", "数字入境卡官方站", "https://tdac.immigration.go.th/"], ["官方", "中国驻孔敬总领馆", "中泰互免签证说明", "https://khonkaen.china-consulate.gov.cn/eng/lsgz/visa/"], ["官方", "大皇宫官网", "开放时间票价着装", "https://www.royalgrandpalace.th/en/visit/practical-information"], ["官方", "泰国旅游局 TAT", "郑王庙/双龙寺信息", "https://www.tourismthailand.org/"], ["官方", "中国驻泰国大使馆", "安全提醒与领保电话", "https://th.china-embassy.gov.cn/"], ["机构", "Elephant Nature Park", "大象庇护所预订与伦理标准", "https://elephantnaturepark.org/book-now/"], ["交通", "泰国国铁 SRT D-Ticket", "火车票官方渠道", "https://dticket.railway.co.th/"], ["交通", "BTS 曼谷空铁", "线路票价", "https://www.bts.co.th/"], ["交通", "MRT 曼谷地铁", "线路票价", "https://www.bemplc.co.th/"], ["机场", "素万那普机场", "航班与进城交通", "https://suvarnabhumi.airportthai.co.th/"], ["机场", "廊曼机场", "航班与进城交通", "https://donmueang.airportthai.co.th/"], ["天气", "泰国气象厅 TMD", "季风与预报", "https://www.tmd.go.th/"], ["公园", "泰国国家公园 DNP", "公园费与关闭期", "https://portal.dnp.go.th/"], ["活动", "Klook", "船团烹饪课预订", "https://www.klook.com/zh-CN/"], ["活动", "GetYourGuide", "一日游预订", "https://www.getyourguide.com/"], ["酒店", "Booking.com", "酒店房型价格复核", "https://www.booking.com/"], ["酒店", "Agoda", "东南亚酒店比价", "https://www.agoda.com/"], ["酒店", "携程酒店", "中文订房入口", "https://hotels.ctrip.com/"], ["机票", "携程机票", "国内国际航班", "https://flights.ctrip.com/"], ["机票", "Skyscanner", "航班比价", "https://www.skyscanner.com/"], ["地图", "Google Maps", "地点导航", "https://www.google.com/maps/"], ["通信", "AIS", "游客SIM套餐", "https://www.ais.th/"], ["通信", "TrueMove H", "游客SIM套餐", "https://www.true.th/"], ["打车", "Grab", "市内打车", "https://www.grab.com/th/"], ["打车", "Bolt", "市内打车", "https://bolt.eu/en/cities/bangkok/"], ["寺庙", "卧佛寺", "开放与按摩学校", "https://www.watpho.com/"], ["古迹", "大城历史公园", "遗迹门票信息", "https://www.finearts.go.th/"], ["寺庙", "郑王庙官网 Wat Arun", "开放时间与门票", "https://www.watarun.net/"], ["汇率", "XE 汇率", "泰铢汇率复核", "https://www.xe.com/zh-cn/currencyconverter/"], ["领保", "外交部领事服务网", "全球领保12308", "https://cs.mfa.gov.cn/"]];
+const EXTRAS=[{g:"曼谷",name:"乍都乍周末市场",en:"Chatuchak",loc:{l:"ตลาดนัดจตุจักร",q:"Chatuchak Weekend Market"},stars:5,fit:"可顺路加",slot:"周末替换运河",swap:"放弃运河慢船",why:"全球最大周末市场，淘货、植物、宠物和古着一站看全，周末才完整；它吃掉半天，放弃运河慢船前先想清更想要本地生活还是购物。",cost:"免费入场，购物另计"},{g:"曼谷",name:"金山寺日落",en:"Wat Saket",loc:{l:"วัดสระเกศ",q:"Wat Saket Bangkok"},stars:3,fit:"可顺路加",slot:"D2傍晚",swap:"少一顿河景晚饭",why:"登高看老城，登高看老城屋顶和运河是曼谷少有的俯瞰视角；台阶费体力，换掉河景晚饭要提前订好日落时段。",cost:"约100泰铢"},{g:"曼谷",name:"国家博物馆",en:"National Museum",loc:{l:"พิพิธภัณฑสถานแห่งชาติ",q:"Bangkok National Museum"},stars:4,fit:"二选一",slot:"D2下午",swap:"替换郑王庙",why:"泰国历史一次看懂，王朝文物和历史脉络一次看懂，空调避暑也舒服；闭馆日以官网为准，适合替换郑王庙或雨天备选。",cost:"约200泰铢"},{g:"曼谷",name:"丹嫩沙多水上市场",en:"Damnoen Saduak",loc:{l:"ตลาดน้ำดำเนินสะดวก",q:"Damnoen Saduak Floating Market"},stars:2,fit:"二选一",slot:"整日替换运河",swap:"放弃本地运河",why:"名气大但商业化，名气大但商业化重、包车团购物陷阱多；本地吞武里运河更真实，第一次来不推荐为它早起赶路。",cost:"包车团约1200泰铢起"},{g:"曼谷",name:"芭提雅",en:"Pattaya",loc:{l:"พัทยา",q:"Pattaya"},stars:2,fit:"整日替换",slot:"不建议塞进主线",swap:"放弃大城或运河",why:"夜生活出名，海滩一般，夜生活出名但海滩一般，往返车程三小时以上；它会吃掉大城或运河，家庭和文化线游客可直接跳过。",cost:"往返车程3小时+"},{g:"清迈",name:"茵他侬国家公园",en:"Doi Inthanon",loc:{l:"ดอยอินทนนท์",q:"Doi Inthanon"},stars:4,fit:"整日替换",slot:"替换大象日",swap:"放弃大象庇护所",why:"泰国最高峰双塔瀑布，最高峰、双塔、瀑布和云雾森林一次看全；整天车程长，放弃大象庇护所才排得进，提前订正规团。",cost:"团约1500泰铢起"},{g:"清迈",name:"清莱白庙",en:"Wat Rong Khun",loc:{l:"วัดร่องขุน",q:"Wat Rong Khun"},stars:3,fit:"整日替换",slot:"整日往返",swap:"放弃清迈慢日",why:"白庙视觉冲击强，白庙视觉冲击强、蓝庙黑屋各有特色；往返约六小时车程，适合多住清迈时单独一天，不适合硬塞。",cost:"团约1200泰铢起，车程6小时"},{g:"清迈",name:"粘粘瀑布",en:"Bua Tong",loc:{l:"น้ำตกบัวตอง",q:"Bua Tong Waterfall"},stars:4,fit:"可顺路加",slot:"D8上午",swap:"放弃市场",why:"可攀爬石灰岩瀑布，石灰岩瀑布可攀爬不滑，玩水体验独特；要带换洗衣物，放弃市场半天，雨季水量大时听现场指挥。",cost:"约800泰铢起"},{g:"清迈",name:"拜县",en:"Pai",loc:{l:"ปาย",q:"Pai Thailand"},stars:3,fit:"整日替换",slot:"整日或加晚",swap:"放弃慢日",why:"山间小镇咖啡馆，山间小镇咖啡馆和慢生活氛围好；762 弯山路晕车风险真实，多住一晚才值得，单日往返太赶。",cost:"山路762弯"},{g:"清迈",name:"清迈夜间动物园",en:"Night Safari",loc:{l:"เชียงใหม่ไนท์ซาฟารี",q:"Chiang Mai Night Safari"},stars:2,fit:"二选一",slot:"D6晚上",swap:"放弃按摩",why:"夜行观兽，夜行观兽对亲子有吸引力；门票偏高且动物福利口碑参差，成人优先烹饪课、按摩和夜市。",cost:"门票偏高"},{g:"甲米",name:"宏岛",en:"Hong Island",loc:{l:"เกาะห้อง",q:"Hong Island Krabi"},stars:5,fit:"二选一",slot:"替换四岛",swap:"放弃四岛近岛",why:"泻湖观景台最佳海景，泻湖和观景台是甲米海景天花板，海况好时升级首选；比四岛远，公园费现金另付，提前订快艇团。",cost:"快艇约1500+公园费300"},{g:"甲米",name:"皮皮岛玛雅湾",en:"Phi Phi",loc:{l:"เกาะพีพี",q:"Phi Phi Islands"},stars:4,fit:"二选一",slot:"替换四岛",swap:"放弃四岛",why:"名气最大，名气最大但游客最多，雨季部分海湾关闭；第一次来四岛或宏岛更稳，不要只为打卡名气买单。",cost:"快艇1500–2800+公园费400，8–9月关闭"},{g:"甲米",name:"兰塔岛",en:"Koh Lanta",loc:{l:"เกาะลันตา",q:"Koh Lanta"},stars:4,fit:"整日替换",slot:"加1–2晚",swap:"放弃莱利慢日",why:"更安静的岛，更安静、更本地，适合多住两天慢慢玩；渡轮加住宿另计，替代莱利慢日要提前订船票酒店。",cost:"渡轮住宿另计"},{g:"甲米",name:"攀牙湾007岛",en:"Phang Nga Bay",loc:{l:"อ่าวพังงา",q:"Phang Nga Bay"},stars:3,fit:"整日替换",slot:"替换莱利",swap:"放弃慢日",why:"石灰岩海湾，石灰岩海湾和海上村庄经典，适合喜欢地貌的人；团费加公园费不低，吃掉慢日要提前取舍。",cost:"团约1800+公园费300"},{g:"甲米",name:"虎窟寺",en:"Tiger Cave Temple",loc:{l:"วัดถ้ำเสือ",q:"Tiger Cave Temple Krabi"},stars:3,fit:"可顺路加",slot:"D9下午",swap:"放弃莱利日落",why:"1260级看全景，1260 级看甲米全景免费且震撼，日落时段最值；体力门槛高，膝盖不好或跳岛疲劳就果断跳过。",cost:"免费，体力门槛高"},{g:"换季线",name:"苏梅岛（5–9月）",en:"Koh Samui",loc:{l:"เกาะสมุย",q:"Koh Samui"},stars:4,fit:"整日替换",slot:"替换甲米段",swap:"放弃西岸",why:"东岸雨季更干，东岸在西南季风期相对更干，是雨季换季线的核心；直飞贵，船车联票省钱但要预留转场时间。",cost:"直飞贵，船车联票省钱"},{g:"换季线",name:"涛岛潜水",en:"Koh Tao",loc:{l:"เกาะเต่า",q:"Koh Tao"},stars:4,fit:"整日替换",slot:"苏梅线加岛",swap:"放弃甲米跳岛",why:"潜水考证圣地，潜水考证圣地，水下能见度和课程密度高；船程和课程天数另计，适合把海岛段改成潜水专线。",cost:"船程和课程另计"},{g:"换季线",name:"斯米兰群岛",en:"Similan Islands",loc:{l:"หมู่เกาะสิมิลัน",q:"Similan Islands"},stars:5,fit:"二选一",slot:"11–4月普吉出发",swap:"替换甲米一日",why:"泰国顶级浮潜，泰国顶级浮潜和白沙滩，只在 10 月中到 5 月中开放；公园费高、船程长，替换甲米一日要看海况。",cost:"仅10月中–5月中开放，公园费500"},{g:"换季线",name:"泼水节清迈",en:"Songkran",loc:{l:"สงกรานต์",q:"Songkran Chiang Mai"},stars:4,fit:"可顺路加",slot:"4月中旬",swap:"酒店涨价人挤",why:"泰国新年全城水战，泰国新年全城水战氛围拉满，清迈是主战场；酒店涨价人挤，贵重品密封防水，怕湿就避开档期。",cost:"防水装备，贵重品密封"}];
+
+/* ============================================================
+\s*渲染
+   ============================================================ */
+let checks={};
+try{checks=JSON.parse(localStorage.getItem("thailand_checks_v1")||"{}")}catch(e){checks={}}
+try{const s=JSON.parse(localStorage.getItem("thailand_cfg_v1")||"null");if(s)C=Object.assign(C,s)}catch(e){}
+/* 主题：用户手动选择优先，否则跟随系统 prefers-color-scheme，并同步地址栏 theme-color */
+function applyTheme(t,persist){
+  const light=t==="light";
+  document.body.classList.toggle("light",light);
+  const m=document.getElementById("themeColor");
+  if(m)m.setAttribute("content",light?"#17140f":"#faf7f0");
+  if(persist){try{localStorage.setItem("thailand_theme_v1",light?"light":"dark")}catch(e){}}
+}
+try{let t=localStorage.getItem("thailand_theme_v1");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"dark":"light";applyTheme(t,false)}catch(e){}
+/* 不再预设、不自动顺延任何日期：打开页面时日期框为空，完全由使用者自己选择 */
+function save(){
+  localStorage.setItem("thailand_cfg_v1",JSON.stringify(C));
+  localStorage.setItem("thailand_checks_v1",JSON.stringify(checks));
+}
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1600);}
+function copy(text,msg){
+  const done=()=>toast(msg||"已复制到剪贴板");
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done).catch(()=>fallback(text,done));}
+  else fallback(text,done);
+}
+function fallback(text,cb){const ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");cb()}catch(e){toast("复制失败，请长按选择")}document.body.removeChild(ta);}
+function linkHTML(l,c){
+  let url="";try{url=typeof l.url==="function"?l.url(c):l.url}catch(e){url=""}
+  if(!url)return "";
+  const cp=l.copy?`<button class="cp" data-copy="${esc(typeof l.copy==="function"?l.copy(c):l.copy)}">复制条件</button>`:"";
+  return `<a class="lnk ${l.kind||"info"}" href="${esc(url)}" rel="noopener noreferrer"><span class="dot"></span>${esc(l.label)}</a>${cp}`;
+}
+function bindCopies(root){
+  root.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>copy(b.getAttribute("data-copy")));
+}
+const stayLinks=(h,s,c)=>{
+  const spans=staySpans(s),out=[];
+  spans.forEach(([ci,co])=>{
+    const lab=spans.length>1?spanLabel(ci,co)+" · ":"";
+    out.push(L(lab+"Booking 查这间","hotel",cc=>bk(h.n,cc.d(ci),cc.d(co),cc.pax),cc=>h.n+"，入住 "+(cc.d(ci)||"待选")+"，退房 "+(cc.d(co)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
+    out.push(L(lab+"携程 · 搜这间","hotel",cc=>ctripByName(s.key,h.cn,cc.d(ci),cc.d(co),cc.pax),cc=>h.cn+" / "+h.n+"，入住 "+(cc.d(ci)||"待选")+"，退房 "+(cc.d(co)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
+  });
+  const [ci0,co0]=spans[0];
+  out.push(L("Agoda 比价","hotel",cc=>ag(h.n,cc.d(ci0),cc.d(co0),cc.pax),cc=>h.n+"，"+cc.pax+" 人 / "+cc.rooms+" 间"));
+  out.push(L("携程 · 本城房源","hotel",cc=>ctripCity(s.key,cc.d(ci0),cc.d(co0),cc.pax),cc=>s.city+"，入住 "+(cc.d(ci0)||"待选")+"，退房 "+(cc.d(co0)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间"));
+  out.push(L("同程比价","hotel",cc=>lyCity(cc.d(ci0),cc.d(co0),cc.pax),cc=>h.cn+" / "+h.n));
+  out.push(L("去哪儿比价","hotel",()=>qunarHome(),cc=>h.cn+" / "+h.n));
+  out.push(L("地图看位置","info",()=>mapsUrl(h.n,s.en),cc=>h.cn+" 导航"));
+  if(h.site)out.push(L("官网/品牌官方页","info",()=>h.site,cc=>h.cn+" 官网核对双床、含早与取消政策"));
+  return out;
+};
+function setTier(t){
+  C.tier=Math.min(2,parseInt(t,10)||2);
+  const el=$("#tier");if(el)el.value=String(C.tier);
+  save();renderAll();toast("已切到"+STAY_LABELS[C.tier]+"，酒店 / 清单 / 预算已重算");
+}
+/* ============================================================
+   国内 OTA 可订清单（2026-12-04 携程桌面端 + 移动端实测）
+   v:"list"   = 携程移动端列表页显示可订
+   v:"detail" = 携程酒店详情页逐个打开验证过（未出现在城市列表快照）
+   每家 id 都用 hotels.ctrip.com/hotels/detail/?hotelId=<id> 反查过酒店名
+   ============================================================ */
+const OTA_VERIFIED="2026-12-13";
+const OTA=STAYS.map(s=>({key:s.key,city:s.city,ci:s.ci,co:s.co,spans:staySpans(s),why:s.why.replace(/<[^>]+>/g,""),tiers:s.tiers.map(arr=>arr.map(h=>({n:h.cn,en:h.n,star:"",score:(h.env.match(/评分\s*([\d.]+)/)||h.env.match(/Trip\.com\s*([\d.]+)/)||[])[1]||"",pos:h.zone,v:"list",why:h.exp+"。"+h.risk})))}));
+const OTA_GUIDE=[{"h": "酒店预订", "html": "<p>Booking/Agoda/携程按入住日期筛选双床房+含早+免费取消，看近3个月卫生安静点评。旺季提前1–2个月锁免费取消档，下单备注 twin beds、安静高楼层。</p>"}, {"h": "机票预订", "html": "<p>开口票曼谷进甲米出，携程/Skyscanner/航司官网比价。国内段廉航行李另收费，确认到达机场 BKK 或 DMK。</p>"}, {"h": "火车与船", "html": "<p>大城火车和夜火车用 SRT D-Ticket；跳岛船团 Klook/GetYourGuide 比价，确认含接送午餐浮潜与国家公园费。</p>"}, {"h": "活动预订", "html": "<p>大象庇护所只在官网订；烹饪课、泰拳票选正规平台，路边低价团多带购物。</p>"}];
+const OTA_PROOF=[["双床房型", "各城", "双人房可能是大床", "认准 twin beds，备注确认"], ["旺季涨价", "曼谷/甲米", "旺季上浮明显", "免费取消档提前锁房"], ["公园费", "甲米跳岛", "团费不含公园费", "现金另付，订团确认"], ["莱利住宿", "甲米", "只能坐船进出", "赶早班机慎选"], ["早餐", "各城", "含早口径不一", "看清含几人早餐"], ["取消政策", "各城", "免费取消截止不同", "看清截止时间再付"], ["含税总价", "各平台", "低价未含税费", "比含税总价不比裸价"]];
+function renderOta(){
+  const c=ctx();
+  $("#otaGuide").innerHTML=OTA_GUIDE.map(g=>`<div class="note"><h3>${esc(g.h)}</h3>${g.html}</div>`).join("");
+  $("#otaList").innerHTML=OTA.map(o=>{
+    const ci=c.d(o.ci),co=c.d(o.co);
+    const blocks=o.tiers.map((arr,i)=>{
+      const cards=arr.map(h=>{
+        const lh=(o.spans||[[o.ci,o.co]]).flatMap(([a,b])=>[
+          L(spanLabel(a,b)+" 携程 · 搜这间","hotel",cc=>ctripByName(o.key,h.n,cc.d(a),cc.d(b),cc.pax),cc=>h.n+" / "+h.en+"，入住 "+(cc.d(a)||"待选")+"，退房 "+(cc.d(b)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"),
+          L(spanLabel(a,b)+" Booking 比这间","hotel",cc=>bk(h.en,cc.d(a),cc.d(b),cc.pax),cc=>h.en+" / "+h.n+"，"+cc.pax+" 人 / "+cc.rooms+" 间")
+        ]).concat([L("同程 / 去哪儿","hotel",cc=>lyCity(cc.d(o.ci),cc.d(o.co),cc.pax),cc=>h.n+" / "+h.en)]).map(l=>linkHTML(l,c)).join("");
+        return `<div class="ocard">
+          <h4>${esc(h.n)}<small>${esc(h.en)}</small></h4>
+          <div class="ometa"><span class="obadge ${h.v==="list"?"ob-ok":"ob-warn"}">${"多渠道可查"}</span>${h.score?"评分 "+esc(h.score)+" · ":""}${esc(h.pos)}</div>
+          <p class="owhy">${esc(h.why)}</p>
+          <div class="olinks">${lh}</div>
+        </div>`;
+      }).join("");
+      return `<div class="otier"><span class="pill p${i+1}">${STAY_LABELS[i+1]}</span><b>3 家可选</b><span>入住 ${esc(ci)} → 退房 ${esc(co)}</span></div><div class="ogrid">${cards}</div>`;
+    }).join("");
+    return `<div class="stay-city"><div class="stay-head"><h3>${esc(o.city)}</h3><span class="sm">6 家备选</span><span class="dt">${(o.spans||[[o.ci,o.co]]).map(([a,b])=>spanLabel(a,b)+" 入住 "+esc(c.d(a)||"待选")+" → 退房 "+esc(c.d(b)||"待选")).join("；")}</span></div><p class="stay-why">${esc(o.why)}</p>${blocks}</div>`;
+  }).join("");
+  bindCopies($("#otaList"));
+  $("#otaProof").innerHTML='<div class="ocity"><div class="oprow ophead"><span>酒店</span><span>原清单档位</span><span>携程 '+OTA_VERIFIED+' 状态</span><span>建议动作</span></div>'+
+    OTA_PROOF.map(r=>`<div class="oprow"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><span>${esc(r[2])}</span><span>${esc(r[3])}</span></div>`).join("")+'</div>';
+  $("#otaCity").innerHTML=STAYS.flatMap(s=>staySpans(s).map(([a,b])=>{
+    const ls=[
+      L("携程 · "+s.city+"全部房源","hotel",cc=>ctripCity(s.key,cc.d(a),cc.d(b),cc.pax),cc=>s.city+"，入住 "+(cc.d(a)||"待选")+"，退房 "+(cc.d(b)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床+含早+免费取消筛选"),
+      L("Booking · "+s.city,"hotel",cc=>bk(s.city,cc.d(a),cc.d(b),cc.pax),cc=>s.city+"，"+cc.pax+" 人 / "+cc.rooms+" 间"),
+      L("Agoda · "+s.city,"hotel",cc=>ag(s.city,cc.d(a),cc.d(b),cc.pax),cc=>s.city+"，"+cc.pax+" 人 / "+cc.rooms+" 间"),
+      L("同程 · 本城","hotel",cc=>lyCity(cc.d(a),cc.d(b),cc.pax),cc=>s.city+" 酒店"),
+      L("去哪儿 · 酒店频道","hotel",()=>qunarHome(),cc=>s.city+" 酒店")
+    ].map(l=>linkHTML(l,c)).join("");
+    return `<div class="ocity"><h3 style="font-size:14px;margin:0 0 6px;color:var(--tx)">${esc(s.city)} <span style="font-size:11.5px;color:var(--tx3);font-weight:500">${esc(spanLabel(a,b))} · 入住 ${esc(c.d(a)||"待选")} → 退房 ${esc(c.d(b)||"待选")} · ${c.pax} 人 / ${roomsOf(c.pax)} 间</span></h3><div class="olinks" style="border-top:none;padding-top:2px">${ls}</div></div>`;
+  })).join("");
+  bindCopies($("#otaCity"));
+}
+function renderStays(){
+  const t=parseInt(C.tier,10),c=ctx();
+  $("#tierpick").innerHTML='<span class="tlab">当前档位</span>'+[1,2].map(i=>`<button class="${i===t?"cur":""}" onclick="setTier(${i})">${STAY_LABELS[i]} · 3 家</button>`).join("")+'<span class="tlab">切换后本页高亮、每日行程、清单与预算一起重算；两档卡片始终全部可见，可以混搭</span>';
+  $("#stays").innerHTML=STAYS.map(s=>{
+    const blocks=s.tiers.map((arr,i)=>{
+      const tier=i+1;
+      const cards=arr.map(h=>{
+        const lh=stayLinks(h,s,c).map(l=>linkHTML(l,c)).join("");
+        return `<div class="hcard">
+          <h4>${esc(h.cn)}<small>${esc(h.n)}</small></h4>
+          <div class="hprice">${esc(h.price)} <em>/ 间夜 · 2026-12-13 参考</em></div>
+          <div class="hrow"><span>位置</span><div>${esc(h.loc)}</div></div>
+          <div class="hrow"><span>环境</span><div>${esc(h.env)}</div></div>
+          <div class="hrow"><span>安静</span><div><span class="qstar">${"★".repeat(h.q)}${"☆".repeat(5-h.q)}</span> ${esc(h.qn)}</div></div>
+          <div class="hrow"><span>体验</span><div>${esc(h.exp)}</div></div>
+          <div class="hrow"><span>适合</span><div>${esc(h.fit)}</div></div>
+          <div class="hrow risk"><span>注意</span><div>${esc(h.risk)}</div></div>
+          <div class="hrow"><span>官网</span><div>${h.site?esc(h.site):"未核实到可直订的酒店官网（不编链接）；用上方平台下单，入住前电话确认双床、含早与取消截止"}</div></div>
+          <div class="hlinks">${lh}</div>
+        </div>`;
+      }).join("");
+      return `<div class="tierblock ${tier===t?"sel":""}">
+        <div class="tierhead"><span class="pill p${tier}">${STAY_LABELS[tier]}</span><b>3 家可选</b><span>均价 ¥${stayAvg(s.key,tier).toLocaleString()} / 间夜</span>${tier===t?'<span class="cur">● 当前档位</span>':""}</div>
+        <div class="hgrid">${cards}</div></div>`;
+    }).join("");
+    return `<div class="stay-city">
+      <div class="stay-head"><h3>${esc(s.city)}</h3><span class="sm">${esc(s.days)} · ${s.nights} 晚 · 6 家备选</span><span class="dt">${staySpans(s).map(([a,b])=>spanLabel(a,b)+" 入住 "+esc(c.d(a)||"待选")+" → 退房 "+esc(c.d(b)||"待选")).join("；")}</span></div>
+      <p class="stay-why">${s.why}</p>${blocks}</div>`;
+  }).join("");
+  bindCopies($("#stays"));
+  $("#staySrc").innerHTML=STAY_SOURCES.map(x=>`<div class="note"><h3>${esc(x[1])}</h3><p><b style="color:var(--teal);font-size:11px">${esc(x[0])}</b>　${esc(x[2])}</p><p><a href="${esc(x[3])}" target="_blank" rel="noopener noreferrer">${esc(x[3])}</a></p></div>`).join("");
+}
+function renderRoute(){
+  $("#route").innerHTML=ROUTE.map((r,i)=>`<button type="button" class="node" onclick="gotoDay(${r[2]})" aria-label="跳到 ${esc(r[0])} ${esc(r[1])} 行程" title="点我直达 ${esc(r[0])} 行程"><b>${esc(r[0])}</b>${esc(r[1])}</button>`+(i<ROUTE.length-1?'<span class="arw">→</span>':"")).join("");
+}
+function gotoDay(n){
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const sn=document.querySelector(".stickynav");
+  const hh=sn?sn.offsetHeight:0;
+  const scrollToEl=(el)=>{window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-hh,behavior:reduce?"auto":"smooth"});};
+  const scrollPill=()=>{
+    const row=document.getElementById("route");
+    const btn=row?[...row.querySelectorAll(".node")].find(b=>b.getAttribute("onclick")==="gotoDay("+n+")"):null;
+    if(row&&btn){
+      const r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
+      if(r.left<rr.left||r.right>rr.right)row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-8,behavior:reduce?"auto":"smooth"});
+    }
+  };
+  const cur=document.querySelector(".tab.on");
+  const curP=cur?cur.dataset.p:"it";
+  const seg=(typeof ROUTE!=="undefined"?ROUTE:[]).find(r=>r[2]===n);
+  const label=seg?seg[0]:"";
+  const city=seg?seg[1]:"";
+  let stay=(typeof STAYS!=="undefined"?STAYS:[]).find(s=>s.days===label);
+  let effCity=city;
+  if(!stay&&seg){
+    const idx=ROUTE.indexOf(seg);
+    for(let i=idx-1;i>=0;i--){
+      const s=(typeof STAYS!=="undefined"?STAYS:[]).find(x=>x.days===ROUTE[i][0]);
+      if(s){stay=s;effCity=ROUTE[i][1];break;}
+    }
+  }
+  const stayCity=stay?stay.city:effCity;
+  const findH3=(sel)=>{const h=[...document.querySelectorAll(sel)].find(x=>x.textContent.trim()===stayCity);return h||null;};
+  let target=null;
+  if(curP==="it"){
+    target=document.getElementById("day-"+n);
+  }else if(curP==="ex"&&effCity){
+    target=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===effCity)||null;
+  }else if(curP==="st"&&stay){
+    target=findH3("#stays .stay-head h3");
+  }else if(curP==="ot"&&stay){
+    target=findH3("#otaList .stay-head h3");
+  }else if(curP==="bg"&&stay){
+    const rows=[...document.querySelectorAll("#stayBudget tbody tr")];
+    target=rows.find(r=>{const td=r.querySelector("td");return td&&td.childNodes[0]&&td.childNodes[0].textContent.trim()===stayCity;})||null;
+  }
+  if(!target){
+    const pane=document.querySelector(".pane.on");
+    target=pane||document.getElementById("main");
+  }
+  if(target){scrollToEl(target);scrollPill();}
+
+}
+function locHTML(loc){
+  if(!loc)return "";
+  const rtl=/[\u0600-\u06FF]/.test(loc.l);
+  return `<span class="loc-row"><button type="button" class="speak-btn" data-speak="${esc(loc.l)}" data-lang="th-TH" title="点一下，听当地语言念这个地名" aria-label="听当地语言发音">\u{1F50A}</button><a class="it-loc" href="${mapsUrl(loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="zh-CN"${rtl?' dir="rtl"':''}>${esc(loc.l)}</span><span class="loc-go">\u{1F4CD} 地图</span></a></span>`;
+}
+function speakText(btn){
+  if(!("speechSynthesis" in window)){toast("这台设备不支持语音朗读");return;}
+  const txt=btn.dataset.speak,lang=btn.dataset.lang||"ar-EG";
+  if(window.speechSynthesis.speaking){
+    window.speechSynthesis.cancel();
+    document.querySelectorAll(".speak-btn.playing").forEach(b=>b.classList.remove("playing"));
+    if(speakText._last===txt){speakText._last="";return;}
+  }
+  const u=new SpeechSynthesisUtterance(txt);u.lang=lang;u.rate=.85;
+  const v=window.speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().indexOf(lang.slice(0,2))===0);
+  if(v)u.voice=v;
+  speakText._last=txt;btn.classList.add("playing");
+  u.onend=u.onerror=()=>{btn.classList.remove("playing");speakText._last="";};
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".speak-btn");if(!b)return;e.preventDefault();e.stopPropagation();speakText(b);});
+function renderDays(){
+  const c=ctx();
+  $("#days").innerHTML=DAYS.map(D=>{
+    const items=D.items.map(it=>{
+      const badge=it.badge?`<span class="badge ${it.badgeC||"b-opt"}">${esc(it.badge)}</span>`:"";
+      const cost=typeof it.cost==="function"?it.cost(c):it.cost;
+      const costH=cost?`<p class="it-cost"><b>费用</b> · ${esc(cost)}</p>`:"";
+      let tips="";
+      if(it.tip)tips+=`<div class="tip ${it.tipC||""}">${esc(it.tip)}</div>`;
+      if(it.dyn){const dyn=it.dyn(c);if(dyn)tips+=`<div class="tip warn">${esc(dyn)}</div>`;}
+      let links=[];
+      try{links=(typeof it.links==="function"?it.links(c):(it.links||[]))}catch(e){links=[]}
+      const lh=links.map(l=>linkHTML(l,c)).join("");
+      const cpH=it.copy?`<button class="cp" data-copy="${esc(it.copy(c))}">复制搜索条件</button>`:"";
+      const locH=locHTML(it.loc);
+      return `<div class="item"><div class="it-time">${esc(it.t)}</div><div class="it-main">
+        <div class="it-top"><span class="it-name">${esc(it.name)}</span>${badge}</div>
+        ${locH}<p class="it-desc">${esc(it.desc)}</p>${costH}${tips}
+        ${(lh||cpH)?`<div class="links">${lh}${cpH}</div>`:""}</div></div>`;
+    }).join("");
+    const alts=(D.opts||[]).map(o=>{
+      const stars=Math.max(1,Math.min(5,Number(o.stars)||3));
+      const starH="★".repeat(stars)+"☆".repeat(5-stars);
+      let links=[];try{links=(typeof o.links==="function"?o.links(c):(o.links||[]))}catch(e){links=[]}
+      const lh=links.map(l=>linkHTML(l,c)).join("");
+      let txt="";
+      if(o.when)txt+=`<p class="alt-text"><b>什么时候换：</b>${esc(o.when)}</p>`;
+      if(o.why)txt+=`<p class="alt-text"><b>换什么 / 为什么：</b>${esc(o.why)}</p>`;
+      if(o.cost)txt+=`<p class="alt-text"><b>代价：</b>${esc(o.cost)}</p>`;
+      if(o.risk)txt+=`<p class="alt-text"><b>注意：</b>${esc(o.risk)}</p>`;
+      const locH=locHTML(o.loc);
+      return `<div class="alt-row"><div class="alt-top"><span class="alt-name">${esc(o.name)}</span><span class="alt-stars" aria-label="推荐指数 ${stars} 星">${starH}</span></div>${locH}${txt}${lh?`<div class="links alt-links">${lh}</div>`:""}</div>`;
+    }).join("");
+    const altH=alts?`<div class="altbox"><div class="alt-head">弹性备选 · ★ 越多越推荐（按第一次去 / 同等预算体力排序，不是商家评分）</div>${alts}</div>`:"";
+    return `<article class="day" id="day-${D.n}">
+      <div class="dayhead">
+        <div class="dnum"><small>DAY</small><strong>${D.n}</strong></div>
+        <div class="dh-txt"><div class="dmeta">${esc(fmt(c.d(D.n)))} · ${esc(D.city)} · ${esc(D.tag)}</div>
+          <h2 class="dtitle">${esc(D.title)}</h2><p class="ddesc">${esc(D.desc)}</p></div>
+        <span class="wchip">${esc(typeof D.w==="function"?D.w(c):D.w)}</span>
+      </div>
+      <div class="daybody">${items}</div>
+      <div class="advice"><span class="lab">旅行社批注</span><b>我的建议 · </b>${esc(D.advice)}</div>
+      ${altH}
+    </article>`;
+  }).join("");
+  bindCopies($("#days"));
+}
+function renderChecks(){
+  const c=ctx();
+  $("#checklist").innerHTML=CHECKS.map(k=>{
+    const done=!!checks[k.id];
+    const lh=(typeof k.links==="function"?k.links(c):k.links).map(l=>linkHTML(l,c)).join("");
+    return `<div class="chk ${done?"done":""}">
+      <input type="checkbox" data-id="${k.id}" ${done?"checked":""} aria-label="${esc(k.name)}">
+      <div><div class="ch-top"><span class="pill p${k.p}">${k.p===1?"最优先":k.p===2?"提前订":"灵活订"}</span>
+        <span class="ch-name">${esc(k.name)}</span><span class="ch-when">${esc(k.when)}</span></div>
+        <p class="ch-why">${esc(k.why)}</p><div class="ch-links">${lh}</div></div></div>`;
+  }).join("");
+  bindCopies($("#checklist"));
+  $("#checklist").querySelectorAll("input[type=checkbox]").forEach(i=>i.onchange=()=>{checks[i.dataset.id]=i.checked;save();renderChecks();});
+  const n=CHECKS.filter(k=>checks[k.id]).length;
+  $("#barfill").style.width=(n/CHECKS.length*100)+"%";
+  $("#progtxt").textContent=n+" / "+CHECKS.length;
+}
+function renderBudget(){
+  const t=parseInt(C.tier,10);
+  const val=(r,i)=>r[4]==="hotel"?hotelPerCap(i):r[i];
+  const sum=i=>BUDGET.reduce((s,r)=>s+val(r,i),0);
+  const rows=BUDGET.map(r=>`<tr><td>${esc(r[0])}<br><span style="font-size:11px;color:var(--tx3)">${esc(r[3])}</span></td><td>¥${val(r,1).toLocaleString()}</td><td>¥${val(r,2).toLocaleString()}</td></tr>`).join("");
+  $("#budget").innerHTML=`<table><thead><tr><th>项目（人均）</th><th>经济档</th><th>舒适档</th></tr></thead><tbody>${rows}</tbody>
+    <tfoot><tr><td>人均合计</td><td>¥${sum(1).toLocaleString()}</td><td>¥${sum(2).toLocaleString()}</td></tr></tfoot></table>`;
+  const label=STAY_LABELS[t],tot=sum(t);
+  $("#bgfoot").innerHTML=`当前显示：<b>${label}</b>，人均约 <b>¥${tot.toLocaleString()}</b>，${C.pax} 人全队约 <b>¥${(tot*C.pax).toLocaleString()}</b>（未含购物）。<b>酒店行需按实际房价重算</b>：这里只按「${label} 3 段各 3 家中位价 × 11 晚 × ${roomsNeeded()} 间房 ÷ ${C.pax} 人」= 人均 <b>¥${hotelPerCap(t).toLocaleString()}</b> 估算，换成档内任意一家都会变。暑期旺季机票酒店可上浮 30–60%，以预订当日含税价为准。`;
+  const detail=STAYS.map(s=>{
+    const avg=stayAvg(s.key,t),first=stayOf(s.key,t)[0];
+    return `<tr><td>${esc(s.city)}<br><span style="font-size:11px;color:var(--tx3)">${esc(s.days)} · ${s.nights} 晚</span></td><td>¥${avg.toLocaleString()}</td><td>¥${(avg*s.nights*roomsNeeded()).toLocaleString()}</td><td>${esc(first.cn)} 等 3 家</td></tr>`;
+  }).join("");
+  $("#stayBudget").innerHTML=`<table><thead><tr><th>城市 / 晚数</th><th>本档均价（间夜）</th><th>该段房费合计</th><th>本档首推</th></tr></thead><tbody>${detail}</tbody>
+    <tfoot><tr><td>11 晚房费合计</td><td>—</td><td>¥${(stayRoomTotal(t)*roomsNeeded()).toLocaleString()}</td><td>人均 ¥${hotelPerCap(t).toLocaleString()}</td></tr></tfoot></table>`;
+}
+function renderSources(){
+  $("#compare").innerHTML=COMPARE.map(r=>`<div class="row"><div><b>常见转述</b>${esc(r[1])}</div><div><b class="ok">官网核实 · 2026-12-13</b>${esc(r[2])}</div></div>`).join("");
+  $("#sources").innerHTML=SOURCES.map(s=>`<div class="src"><span class="tag">${esc(s[0])}</span><h4>${esc(s[1])}</h4><p>${esc(s[2])}</p><a href="${esc(s[3])}" target="_blank" rel="noopener noreferrer">${esc(s[3])}</a></div>`).join("");
+}
+function renderNotes(){
+  $("#notes").innerHTML=NOTES.map(n=>`<div class="note"><h3>${esc(n.h)}</h3>${n.html}</div>`).join("");
+  $("#foot").innerHTML=`<div class="emg"><div class="emg-h">紧急电话</div><div class="emg-row"><span class="emg-c">泰国</span><span class="emg-nums"><a href="tel:191"><span>报警</span><b>191</b></a><a href="tel:1669"><span>急救</span><b>1669</b></a><a href="tel:1155"><span>旅游警察</span><b>1155</b></a></span></div><div class="emg-row"><span class="emg-c">中国使领馆</span><span class="emg-nums"><a href="tel:+6622457010"><span>驻泰国大使馆</span><b>+66-2-245-7010</b></a><a href="tel:+6653280618"><span>驻清迈总领馆</span><b>+66-53-280-618</b></a><a href="tel:+861012308"><span>全球领保</span><b>+86-10-12308</b></a></span></div></div><div class="qr-share"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAcIAAAHCAQAAAABUY/ToAAADr0lEQVR4nO2cTW7bPBCGn/koIEsK6AFyFOkG35GKHqk3kI6SAxSQlgEovF3wR7LiVWqjsTuzYGLJD2gCg+H8cGjiczL/90kQnHTSSSeddNJJJ78eaUU6YDUz6zdjNjNYO5j3F2Zm41/+tU5+SXKQJC1g1gPDUt/PPdh3JYAgSdIl+fk5nXwSsit/1x6Gn/vzIIalx4gLgq0TgEFIfzynk89Fdh+exF+d5n7BiCm/NeKvW87p5HOTmggCNssb2rBsxvD2IhvvNqeTj01WOxQFrMDwZoj1RbB+y4MRE2KFY0Lysdbp5N3J2czMerCRIPu+gI2UAdYOG9lyWHarOZ18EjLboaN9ie92HNjqEC/LIo+1TifvRxaveZgA1m8JCDIIyrEahMTcg2YLiXlsCvdY63TyfiQ556MlCKJUUkNRh1yQtICmmHLiKL+ZHmudTt6PrBoRU3sSpGnXoVgVaWpfGFyHnDxKNTdBEFOxOVJquesgBhUDpSlKrkNOXiE1AdLbi5h7gPVFmtjMxpiAtUVjt5vTyWchix3K+USl7PYct7b2cX/r/pCTF1IcH+1Kc7FvlUprqv5QTO4POXmVzDtYlDStZvrRB9m4dq2CH6pjvb543d7Jk6hJtT5l3yrmJjaPO9fycTvk5En2vaxE9EuQJspw9ock94ecPMshDVQSiLv/LFWLlEpBf6ihvuuQk032/FDNWEP5uMBBr7J4fsjJD1Lz1NIeee2xfQ3J6tY2LFXXXIecvCDLYY+Y0LR2wNrljHU5js9meVcrZfy/+2ud/Fpk84cSpa6x7PXVoP1Z0SHPDzl5lnJ+aP4/yIbpPRsZIwYBCSMmIAqbT+WOx1qnk/cjL85+0M557EnFPThbjskkt0NOXpI2Qt6jmPtQz9/n9GJxgLI25Xz2TeZ08lnIWnPdjVGL3kvuOtTiRgvd3B9y8hq5mjG/phqN9S38aoV6LZtdIz8/p5NPRgbZuJrZyGaaCMpd06zdoRvfxpvO6eRTkEc3uW1eNVlNq5KpHmZ0n9rJs9Ru6CwhaX59NwGly3621mWfuz62jtwE8ljrdPLu5NBKZcNb2bLyVTLFLG2W04vtJNGDrtPJO5Jru1eIIP14TTXUf03lPplyHZH3uTp5kiv3fiRsWJC1zUvzCJRuxZDsT+d08snJdudZ7ZUOyndYlZNE726HnDzJKcdYzgpFlf9yhWMJrQXNzw85eZZSt88SDrWxQxzfvuI9ik5+FPM7zp100kknnXTSyX+c/A289gEa4/RcLQAAAABJRU5ErkJggg==" alt="扫码打开泰国手册"><div><h3>扫码分享这本手册</h3><p>用手机扫一下，直接在浏览器里打开泰国 12 天手册。</p></div></div><div style="margin-top:16px">泰国 12 天 · 曼谷进甲米出 | 住宿 18 家（3 段 × 2 档 × 3 家）| 信息核验于 2026-12-13，价格与余量以预订当日为准。本手册不代下单、不代付款；个人设置只存本机。免责声明：价格、班次、开放时间与入境政策核验于 2026-12-13，出发前请以官方与预订当日信息为准；海况、船班与天气风险请结合实时公告判断。</div>`;
+}
+function renderExtras(){
+  const box=$("#extras");if(!box)return;
+  const c=ctx();let html="",last="";
+  EXTRAS.forEach(e=>{
+    if(e.g!==last){html+=`<h3 class="ex-group">${esc(e.g)}</h3>`;last=e.g;}
+    const stars=Math.max(1,Math.min(5,Number(e.stars)||3));
+    const fitCls=e.fit==="可顺路加"||e.fit==="天气备选"?"add":e.fit==="整日替换"?"day":"swap";
+    let links=[];try{links=(typeof e.links==="function"?e.links(c):(e.links||[]))}catch(err){links=[]}
+    const lh=links.map(l=>linkHTML(l,c)).join("");
+    const locH=locHTML(e.loc);
+    html+=`<article class="ex-card">
+      <div class="ex-top"><span class="ex-name">${esc(e.name)}</span><span class="ex-en">${esc(e.en||"")}</span><span class="ex-stars" aria-label="推荐指数 ${stars} 星">${"★".repeat(stars)+"☆".repeat(5-stars)}</span><span class="ex-fit ${fitCls}">${esc(e.fit)}</span></div>
+      ${locH}<p class="ex-line"><b>塞哪天：</b>${esc(e.slot)}</p>
+      <p class="ex-line"><b>要换掉：</b>${esc(e.swap)}</p>
+      <p class="ex-line"><b>为什么值得：</b>${esc(e.why)}</p>
+      <p class="ex-line"><b>时间 / 钱 / 风险：</b>${esc(e.cost)}</p>
+      ${lh?`<div class="links">${lh}</div>`:""}
+    </article>`;
+  });
+  box.innerHTML=html;
+}
+function renderSeasonTip(){
+const box=$("#seasonTip");if(!box)return;
+if(!C.start){box.style.display="none";return;}
+const m=Number(C.start.slice(5,7));let msg="";
+if(m===11||m===12||m===1||m===2)msg="凉季提示：西岸甲米海况最稳，曼谷清迈相对凉爽，旺季酒店船团提前订。";
+else if(m===3||m===4)msg="热季提示：曼谷清迈酷热，清迈烧山雾霾查AQI；4月中旬泼水节热闹但涨价，海岛西岸仍可。";
+else if(m===5||m===6||m===7||m===8||m===9)msg="雨季提示：西岸甲米多雨多浪，本线海岛段建议换苏梅东岸；船团看海况，留陆地替代。";
+else if(m===10)msg="10月提示：两岸都湿，海岛段慎选，城市线为主，船团随时可能取消。";
+if(msg){box.style.display="";box.innerHTML="<b>季节提示：</b>"+msg;}else{box.style.display="none";}
+}
+function syncDatePh(){
+  const inp=$("#start"),wrap=inp.parentElement,ph=$("#dateph");
+  const v=inp.value;
+  if(wrap)wrap.classList.toggle("has",!!v);
+  if(ph)ph.textContent=v||"选择出发日期";
+}
+function renderAll(){renderRoute();renderDays();renderStays();renderOta();renderChecks();renderBudget();renderNotes();renderSources();renderExtras();renderSeasonTip();}
+
+/* ============================================================
+   导出 / 工具
+   ============================================================ */
+function buildICS(){
+  if(!hasDate()){toast("请先在顶部选择出发日期，再导出日历");return null;}
+  const stamp=s=>s.replace(/-/g,"");
+  const next=s=>iso(addDays(s,1));
+  const escapeICS=s=>String(s).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+  let out=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Travel Guide//Trip Planner//ZH","CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:泰国 12 天行程"];
+  const stayDay={1:"bkk",5:"cnx",9:"kbv"};
+  DAYS.forEach(D=>{
+    const dt=d(D.n);
+    const body=D.items.map(i=>i.t+" "+i.name+"｜"+i.desc.replace(/<[^>]+>/g,"")).join("\\n");
+    const sk=stayDay[D.n];
+    const stayTxt=sk?"\\n\\n住宿（"+STAY_LABELS[C.tier]+" 3 选 1）："+stayOf(sk,C.tier).map(h=>h.cn).join(" / "):"";
+    const tm=(D.items.find(i=>/^\d{2}:\d{2}$/.test(i.t))||{}).t||"09:00";
+    out.push("BEGIN:VEVENT","UID:thailand-d"+D.n+"-"+stamp(dt)+"@travel-guide.local","DTSTAMP:"+stamp(iso(new Date()))+"T000000Z",
+      "DTSTART;TZID=Asia/Bangkok:"+stamp(dt)+"T"+tm.replace(":","")+"00","DTEND;TZID=Asia/Bangkok:"+stamp(dt)+"T210000",
+      "SUMMARY:"+escapeICS("D"+D.n+" "+D.city+"｜"+D.title),
+      "DESCRIPTION:"+escapeICS(body+stayTxt)+"\\n\\n旅行社批注："+escapeICS(D.advice),
+      "LOCATION:"+escapeICS(D.city),"END:VEVENT");
+  });
+  out.push("END:VCALENDAR");
+  return "\ufeff"+out.join("\r\n");
+}
+function downloadICS(){
+  const ics=buildICS();if(!ics)return;
+  const name="泰国12天行程_"+C.start+".ics";
+  const a=document.createElement("a");a.download=name;a.style.display="none";
+  // file:// 与内嵌预览是「不透明源」，blob: 下载会被浏览器拦截；改用 data: URI 兜底
+  if(location.protocol==="file:"||location.protocol==="about:"||location.protocol===""){
+    a.href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+  }else{
+    const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"});
+    a.href=URL.createObjectURL(blob);
+    setTimeout(()=>{try{URL.revokeObjectURL(a.href)}catch(e){}},60000);
+  }
+  document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),1500);
+  toast("日历文件已生成；若没弹出下载，点「复制 .ics 文本」");
+}
+function copyICS(){const ics=buildICS();if(ics)copy(ics,".ics 文本已复制，粘贴保存为 .ics 即可导入日历");}
+function copyAll(){
+  const c=ctx(),lines=["泰国 12 天（曼谷进 / 甲米出） | 出发 "+(C.start||"待选择（请在页面顶部选日期）")+" | "+C.pax+" 人",""];
+  DAYS.forEach(D=>{
+    lines.push("【D"+D.n+" · "+fmt(c.d(D.n))+" · "+D.city+"】"+D.title);
+    D.items.forEach(i=>{
+      lines.push("  "+i.t+"  "+i.name+(i.cost?"（"+(typeof i.cost==="function"?i.cost(c):i.cost)+"）":""));
+      let ls=[];try{ls=typeof i.links==="function"?i.links(c):(i.links||[])}catch(e){}
+      ls.forEach(l=>{let u="";try{u=typeof l.url==="function"?l.url(c):l.url}catch(e){}if(u)lines.push("      · "+l.label+": "+u);});
+    });
+    lines.push("  建议："+D.advice.replace(/<[^>]+>/g,""));
+    (D.opts||[]).forEach(o=>lines.push("  弹性备选 ★"+o.stars+" "+o.name+"｜"+o.when+"｜"+o.why+"｜代价："+o.cost));
+    lines.push("");
+  });
+  lines.push("","【备选景点库 · 值得去但不一定塞得进主线】");
+  EXTRAS.forEach(e=>lines.push("  · "+e.g+"｜★"+e.stars+" "+e.name+"｜"+e.fit+"｜塞哪天："+e.slot+"｜换掉："+e.swap+"｜"+e.why+"｜"+e.cost));
+  lines.push("","【住宿方案 · "+STAY_LABELS[C.tier]+" · 每段 3 家（共 18 家，3 段 × 2 档 × 3 家）】");
+  STAYS.forEach(s=>{
+    lines.push("  "+s.city+" "+s.days+" "+staySpans(s).map(([a,b])=>spanLabel(a,b)+" 入住 "+(c.d(a)||"待选")+" 退房 "+(c.d(b)||"待选")).join("；")+"｜"+s.nights+" 晚｜均价 ¥"+stayAvg(s.key,C.tier)+" / 间夜｜"+C.pax+" 人 / "+roomsOf(C.pax)+" 间");
+    stayOf(s.key,C.tier).forEach(h=>{
+      lines.push("    · "+h.cn+" / "+h.n+"｜"+h.price+"｜安静 "+h.q+"★｜"+h.loc+"｜"+h.qn);
+      stayLinks(h,s,c).slice(0,2).forEach(l=>{let u="";try{u=typeof l.url==="function"?l.url(c):l.url}catch(e){}if(u)lines.push("        "+l.label+": "+u);});
+    });
+  });
+  lines.push("","【订房渠道 · "+OTA_VERIFIED+" 核验 · 3 段 × 2 档 × 3 家】");
+  OTA.forEach(o=>{
+    lines.push("  "+o.city+" "+(o.spans||[[o.ci,o.co]]).map(([a,b])=>spanLabel(a,b)+" 入住 "+(c.d(a)||"待选")+" 退房 "+(c.d(b)||"待选")).join("；")+"｜"+o.why);
+    o.tiers.forEach((arr,i)=>arr.forEach(h=>{
+      lines.push("    · ["+STAY_LABELS[i+1]+"] "+h.n+" / "+h.en+"｜"+(h.score?"评分 "+h.score+"｜":"")+h.pos);
+      (o.spans||[[o.ci,o.co]]).forEach(([a,b])=>lines.push("        Booking "+spanLabel(a,b)+": "+bk(h.en,c.d(a),c.d(b),c.pax)));
+      lines.push("        Agoda: "+ag(h.en,c.d(o.ci),c.d(o.co),c.pax));
+    }));
+  });
+  lines.push("信息核实于 2026-12-13，按泰国官方与景区公开信息复核；价格与余量以预订当日为准。","","【官方信息源】");
+  SOURCES.forEach(s=>lines.push("  · "+s[1]+"：" +s[3]));
+  copy(lines.join("\n"),"全文行程 + 全部链接已复制");
+}
+function toggleTheme(){const on=!document.body.classList.contains("light");applyTheme(on?"light":"dark",true);toast(on?"已切深色":"已切浅色");}
+function resetChecks(){checks={};save();renderChecks();toast("勾选记录已清空");}
+function clearLocal(){try{localStorage.removeItem("thailand_cfg_v1");localStorage.removeItem("thailand_checks_v1");localStorage.removeItem("thailand_theme_v1");}catch(e){} C={from:"",custom:"",pax:2,rooms:1,start:"",tier:1};checks={};$("#start").value="";$("#fromCustom").value="";syncDatePh();$("#from").value=C.from;$("#pax").value=2;$("#rooms").value=1;$("#tier").value="1";syncCustom();renderAll();toast("本地设置已清除");}
+
+/* ============================================================
+   初始化
+   ============================================================ */
+$("#from").innerHTML=CITIES.map(x=>`<option value="${x[0]}" ${x[0]===C.from?"selected":""}>${esc(x[1])}</option>`).join("");
+$("#fromCustom").value=C.custom||"";
+const syncCustom=()=>{$("#customFld").style.display=C.from==="custom"?"":"none";};
+syncCustom();
+$("#start").value=C.start;syncDatePh();
+$("#start").addEventListener("input",syncDatePh);$("#start").addEventListener("change",syncDatePh);$("#start").addEventListener("blur",syncDatePh);
+$("#pax").value=C.pax;$("#rooms").value=C.rooms||roomsOf(C.pax);$("#tier").value=String(C.tier);
+["start","from","fromCustom","pax","rooms","tier"].forEach(id=>$("#"+id).addEventListener("change",()=>{
+  C.start=$("#start").value;syncDatePh();
+  C.from=$("#from").value;
+  C.custom=($("#fromCustom").value||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);
+  $("#fromCustom").value=C.custom;
+  C.pax=Math.max(1,Math.min(12,parseInt($("#pax").value,10)||2));C.rooms=Math.max(1,Math.min(12,parseInt($("#rooms").value,10)||roomsOf(C.pax)));$("#rooms").value=C.rooms;
+  C.tier=parseInt($("#tier").value,10);
+  $("#pax").value=C.pax;syncCustom();save();renderAll();toast("已按新设置重算全部链接");
+}));
+$("#fromCustom").addEventListener("input",()=>{
+  C.custom=($("#fromCustom").value||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);
+  save();renderAll();
+});
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
+  document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
+  t.classList.add("on");$("#p-"+t.dataset.p).classList.add("on");
+  const m=document.getElementById("main");if(m)window.scrollTo({top:m.offsetTop,behavior:"smooth"});
+});
+renderAll();
+/* 打开页面永远从最顶端开始：不从地址栏的 #day-N 恢复到某一天，也不恢复上次的滚动位置 */
+try{if(/^#day-\d+$/.test(location.hash||""))history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+window.scrollTo(0,0);
+window.addEventListener("load",()=>window.scrollTo(0,0));
+
+/* 手机上点预订链接：同页跳转触发 App 通用链接（装了 App 进 App，没装进网页）；电脑上新开标签 */
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a.lnk");if(!a)return;
+  const mobile=/iPhone|iPad|Android/i.test(navigator.userAgent);
+  if(!mobile){a.target="_blank";}
+});
+/* 滚动联动：划到哪一天，上方路线条高亮对应段并横向滚到可见处 */
+(function(){
+  const row=document.getElementById("route");if(!row)return;
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
+  let cur=-1,ticking=false;
+  function setActive(idx){
+    const btns=[...row.querySelectorAll(".node")];
+    if(idx===cur&&(idx<0||(btns[idx]&&btns[idx].classList.contains("active"))))return;cur=idx;
+    btns.forEach((b,i)=>{
+      const on=i===idx;
+      b.classList.toggle("active",on);
+      if(on)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current");
+    });
+    if(idx<0||!btns[idx])return;
+    const btn=btns[idx],r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
+    if(r.left<rr.left+4||r.right>rr.right-4){
+      row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-(rr.width-r.width)/2,behavior:reduce.matches?"auto":"smooth"});
+    }
+  }
+  function update(){
+    ticking=false;
+    const tab=document.querySelector(".tab.on");
+    if(!tab||tab.dataset.p!=="it"){setActive(-1);return;}
+    const nav=document.querySelector(".stickynav");
+    const navH=nav?nav.offsetHeight:0;
+    const probe=navH+(window.innerHeight-navH)*0.28;
+    const total=(typeof DAYS!=="undefined"?DAYS.length:0);
+    let day=0;
+    for(let n=1;n<=total;n++){
+      const el=document.getElementById("day-"+n);if(!el)continue;
+      if(el.getBoundingClientRect().top<=probe)day=n;else break;
+    }
+    if(day===0){setActive(-1);return;}
+    let idx=ROUTE.length-1;
+    for(let i=0;i<ROUTE.length;i++){
+      const start=ROUTE[i][2],end=(i+1<ROUTE.length?ROUTE[i+1][2]-1:total);
+      if(day>=start&&day<=end){idx=i;break;}
+    }
+    setActive(idx);
+  }
+  function queue(){if(!ticking){ticking=true;requestAnimationFrame(update);}}
+  window.addEventListener("scroll",queue,{passive:true});
+  window.addEventListener("resize",queue);
+  document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>requestAnimationFrame(queue)));
+  const days=document.getElementById("days");
+  if(days&&"MutationObserver" in window)new MutationObserver(queue).observe(days,{childList:true});
+  requestAnimationFrame(update);
+})();
+</script>
+<!-- 金色沙粒拖尾特效：手指/鼠标滑过处洒落金色微粒 -->
+<canvas id="canvas"></canvas>
+<div id="cursor-dot"></div>
+<div id="subtitle">点击有爆裂</div>
+<script>
+(function(){
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Adapted for this light page: default palette sand (earthy yellow to
+   golden yellow, no red); the particle core is drawn opaque so it stays
+   visible on paper-white. */
+const MOUSE_EFFECT=false; /* 鼠标特效开关：false=关掉（代码保留，改 true 并给 body 加 mouse-effect-on 类即可恢复） */
+if(!MOUSE_EFFECT){document.querySelectorAll("#canvas,#cursor-dot,#subtitle").forEach(function(e){e.style.display="none";});return;}
+if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+let canvas = document.querySelector("#canvas");
+let ctx = canvas.getContext("2d");
+let cursorDot = document.querySelector("#cursor-dot");
+let subtitle = document.querySelector("#subtitle");
+if (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) {
+  subtitle.textContent = "手指滑动有拖尾";
+}
+let width = 0;
+let height = 0;
+let particlesArr = [];
+let poolArr = [];
+let wavesArr = [];
+let maxParticles = 2500;
+let time = 0;
+let hasMoved = false;
+// Parameters fixed by the owner (his screenshot, 2026-12-11): Amount 4, Size 1, Gravity 1, Trail 24, palette sand.
+let settings = { amount: 4, size: 1, gravity: 0.03, trail: 0.24, palette: "sand" };
+let mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2, prevX: 0, prevY: 0, isDown: false };
+let ghost = { x: mouse.x, y: mouse.y };
+// Hue for each palette: s = speed (0 slow, 1 fast), t = time
+let palettesObj = {
+  mint: (s, t) => 160 + s * 140,
+  sand: (s, t) => 38 + s * 12,
+  ice: (s, t) => 185 + s * 45,
+  neon: (s, t) => 300 - s * 120,
+  rainbow: (s, t) => (t * 40 + s * 120) % 360
+};
+// Canvas size (sharp on retina)
+let resize = () => {
+  let dpr = Math.min(window.devicePixelRatio || 1, 2);
+  width = window.innerWidth;
+  height = window.innerHeight;
+  canvas.width = width * dpr;
+  canvas.height = height * dpr;
+  canvas.style.width = width + "px";
+  canvas.style.height = height + "px";
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+};
+// Particles come from a pool, so nothing is created or garbage collected while moving
+let spawn = (x, y, vx, vy, speedNorm, sizeMult = 1) => {
+  if (particlesArr.length >= maxParticles) return;
+  let p = poolArr.pop() || {};
+  p.x = x;
+  p.y = y;
+  p.vx = vx;
+  p.vy = vy;
+  p.maxLife = 50 + Math.random() * 60;
+  p.life = p.maxLife;
+  p.size = (0.5 + Math.random()) * settings.size * sizeMult;
+  p.hue = palettesObj[settings.palette](speedNorm, time) + (Math.random() * 30 - 15);
+  p.wobble = Math.random() * Math.PI * 2;
+  particlesArr.push(p);
+};
+// Trail: particles inherit the speed and direction of the mouse
+let emitTrail = (x, y, vx, vy) => {
+  let speed = Math.hypot(vx, vy);
+  let speedNorm = Math.min(speed / 40, 1);
+  let count = Math.round(settings.amount * (1 + speedNorm * 3));
+  for (let i = 0; i < count; i++) {
+    let angle = Math.random() * Math.PI * 2;
+    let spread = 0.4 + Math.random() * 1.4 + speedNorm * 2;
+    let k = Math.random();
+    spawn(
+      x - vx * k,
+      y - vy * k,
+      vx * 0.12 + Math.cos(angle) * spread,
+      vy * 0.12 + Math.sin(angle) * spread,
+      speedNorm
+    );
+  }
+};
+// Click: ring of particles and a shockwave
+let burst = (x, y) => {
+  let count = 50 + settings.amount * 12;
+  for (let i = 0; i < count; i++) {
+    let angle = (i / count) * Math.PI * 2 + Math.random() * 0.2;
+    let force = 4 + Math.random() * 8;
+    spawn(x, y, Math.cos(angle) * force, Math.sin(angle) * force, Math.random(), 1.2);
+  }
+  wavesArr.push({ x, y, r: 4, alpha: 1, hue: palettesObj[settings.palette](0.5, time) });
+};
+let drawParticles = () => {
+  for (let i = particlesArr.length - 1; i >= 0; i--) {
+    let p = particlesArr[i];
+    p.life--;
+    if (p.life <= 0) {
+      particlesArr[i] = particlesArr[particlesArr.length - 1];
+      particlesArr.pop();
+      poolArr.push(p);
+      continue;
+    }
+    p.vx *= 0.96;
+    p.vy *= 0.96;
+    p.vy += settings.gravity;
+    p.wobble += 0.1;
+    p.x += p.vx + Math.sin(p.wobble) * 0.3;
+    p.y += p.vy;
+    let progress = p.life / p.maxLife;
+    let r = p.size * progress;
+    // soft glow (additive, as in the pen)
+    ctx.globalCompositeOperation = "lighter";
+    ctx.fillStyle = `hsla(${p.hue}, 90%, 52%, ${progress * 0.16})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r * 2.6, 0, Math.PI * 2);
+    ctx.fill();
+    // core (opaque, so it stays visible on this light page)
+    ctx.globalCompositeOperation = "source-over";
+    ctx.fillStyle = `hsla(${p.hue}, 95%, 58%, ${progress})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+};
+let drawWaves = () => {
+  ctx.globalCompositeOperation = "source-over";
+  for (let i = wavesArr.length - 1; i >= 0; i--) {
+    let w = wavesArr[i];
+    w.r += (230 - w.r) * 0.08;
+    w.alpha -= 0.025;
+    if (w.alpha <= 0) {
+      wavesArr.splice(i, 1);
+      continue;
+    }
+    ctx.strokeStyle = `hsla(${w.hue}, 90%, 55%, ${w.alpha})`;
+    ctx.lineWidth = 2.5 * w.alpha + 0.5;
+    ctx.beginPath();
+    ctx.arc(w.x, w.y, w.r, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+};
+// Before the first move, a ghost cursor draws on its own
+let runGhost = () => {
+  let nextX = width / 2 + Math.cos(time * 1.1) * width * 0.3;
+  let nextY = height / 2 + Math.sin(time * 1.9) * height * 0.25;
+  emitTrail(nextX, nextY, nextX - ghost.x, nextY - ghost.y);
+  ghost.x = nextX;
+  ghost.y = nextY;
+  mouse.x = nextX;
+  mouse.y = nextY;
+};
+let updateCursor = () => {
+  cursorDot.style.transform = `translate(${mouse.x}px, ${mouse.y}px) translate(-50%, -50%)`;
+  let hue = palettesObj[settings.palette](0, time);
+  document.documentElement.style.setProperty("--hue", Math.round(hue));
+};
+let loop = () => {
+  time += 1 / 60;
+  // Fade old frame (keeps the canvas transparent over the background)
+  ctx.globalCompositeOperation = "destination-out";
+  ctx.fillStyle = `rgba(0, 0, 0, ${1 - settings.trail})`;
+  ctx.fillRect(0, 0, width, height);
+  // Overlapping particles add up into a glow
+  ctx.globalCompositeOperation = "lighter";
+  if (!hasMoved) runGhost();
+  drawParticles();
+  drawWaves();
+  updateCursor();
+  requestAnimationFrame(loop);
+};
+// Mouse and touch
+window.addEventListener("pointermove", (e) => {
+  // touch is handled by the touchmove listener below, so the trail survives page scrolling
+  if (e.pointerType === "touch") return;
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = e.clientX;
+    mouse.prevY = e.clientY;
+  }
+  mouse.x = e.clientX;
+  mouse.y = e.clientY;
+  emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+});
+// Touch: keep drawing the trail while the finger slides, even while the page scrolls.
+  // (Once scrolling starts the browser cancels pointermove, but touchmove keeps firing.)
+  window.addEventListener("touchmove", (e) => {
+  let t = e.touches[0];
+  if (!t) return;
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = t.clientX;
+    mouse.prevY = t.clientY;
+  }
+  mouse.x = t.clientX;
+  mouse.y = t.clientY;
+  emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+}, { passive: true });
+window.addEventListener("pointerdown", (e) => {
+  mouse.isDown = true;
+  hasMoved = true;
+  mouse.x = mouse.prevX = e.clientX;
+  mouse.y = mouse.prevY = e.clientY;
+  if (e.pointerType === "touch") {
+    // mobile: no explosion on tap, just a gentle puff; sliding draws the smooth trail
+    emitTrail(e.clientX, e.clientY, 0, 0);
+  } else {
+    burst(e.clientX, e.clientY);
+  }
+  subtitle.classList.add("hidden");
+});
+window.addEventListener("pointerup", () => (mouse.isDown = false));
+window.addEventListener("pointercancel", () => (mouse.isDown = false));
+window.addEventListener("resize", resize);
+resize();
+loop();
+})();
+</script>
+
+
+<script>
+(function(){
+  var btn=document.getElementById('libMenuBtn'),drawer=document.getElementById('libDrawer'),backdrop=document.getElementById('libBackdrop'),closeBtn=document.getElementById('libCloseBtn');
+  if(!btn||!drawer||!backdrop||!closeBtn)return;
+  var lastFocus=null,isOpen=false,closeTimer=null;
+  function openMenu(){
+    if(isOpen)return;isOpen=true;if(closeTimer){clearTimeout(closeTimer);closeTimer=null;}
+    lastFocus=document.activeElement;
+    backdrop.hidden=false;drawer.hidden=false;
+    requestAnimationFrame(function(){drawer.classList.add('open');});
+    btn.setAttribute('aria-expanded','true');
+    document.body.classList.add('lib-open');
+    closeBtn.focus();
+  }
+  function closeMenu(){
+    if(!isOpen)return;isOpen=false;
+    drawer.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');
+    document.body.classList.remove('lib-open');
+    closeTimer=setTimeout(function(){if(!isOpen){drawer.hidden=true;backdrop.hidden=true;}},280);
+    if(lastFocus&&lastFocus.focus&&lastFocus!==document.body)lastFocus.focus();else btn.focus();
+  }
+  btn.addEventListener('click',function(){isOpen?closeMenu():openMenu();});
+  closeBtn.addEventListener('click',closeMenu);
+  backdrop.addEventListener('click',closeMenu);
+  drawer.addEventListener('click',function(e){if(e.target.closest('a.lib-item'))closeMenu();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&isOpen)closeMenu();
+    if(e.key==='Tab'&&isOpen){
+      var f=drawer.querySelectorAll('a[href],button:not([disabled])');
+      if(!f.length)return;
+      var first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+    }
+  });
+})();
+</script>
+<script>(function(){try{var payload=JSON.stringify({path:location.pathname,referrer:document.referrer});if(navigator.sendBeacon){navigator.sendBeacon("https://travel-visits.zhangchenyu8888.workers.dev/collect",new Blob([payload],{type:"text/plain"}));}else{fetch("https://travel-visits.zhangchenyu8888.workers.dev/collect",{method:"POST",body:payload,keepalive:true});}}catch(e){}})();</script>
+</body>
+</html>

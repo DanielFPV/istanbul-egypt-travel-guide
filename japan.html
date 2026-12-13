@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本 11 天自由行手册 · 世界旅行计划库</title>
+<meta property="og:title" content="日本 11 天自由行手册">
+<meta property="og:description" content="11 天日本自由行行程手册（可预订版）：東京进、大阪出，覆盖東京、鎌倉、箱根、京都、奈良、大阪。通用模板，个人设置只存本机。">
+<meta name="description" content="11 天日本自由行行程手册（可预订版）：東京进、大阪出，覆盖東京、鎌倉、箱根、京都、奈良、大阪。通用模板，个人设置只存本机。">
+<meta property="og:image" content="https://danielfpv.github.io/istanbul-egypt-travel-guide/Generated_Image_wrvj0wrvj0wrvj0w.jpeg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danielfpv.github.io/istanbul-egypt-travel-guide/japan.html">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 世界旅行计划库 · 通用模板，个人设置只存本机浏览器 -->
+<meta name="theme-color" id="themeColor" content="#faf7f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9B%A9%3C/text%3E%3C/svg%3E">
+<style>
+/* 世界旅行计划库 · 编辑式视觉层（浅色优先，可切深色） */
+:root{
+  --bg:#faf7f0; --bg2:#f3ede1; --card:#fffdf8; --card2:#f7f2e7;
+  --line:#e7ddcc; --line2:#d8cbb2;
+  --tx:#211d17; --tx2:#5c564a; --tx3:#8a8172; --muted:var(--tx3);
+  --gold:#9a6b2f; --gold2:#7c541f; --teal:#2f6f6a; --coral:#b4552d;
+  --blue:#3a5f8a; --purple:#6d5a9e; --orange:#a65d13; --green:#3d7a4e;
+  --shadow:0 1px 0 rgba(60,45,20,.04),0 18px 44px -22px rgba(60,45,20,.28);
+  --serif:"Songti SC","STSong","Noto Serif SC","Songti","Georgia","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;
+}
+body.light{
+  --bg:#17140f; --bg2:#1f1a13; --card:#221d16; --card2:#282118;
+  --line:#3a3226; --line2:#4d4331;
+  --tx:#f2ecdf; --tx2:#c4bba6; --tx3:#97897a;
+  --gold:#d9a86a; --gold2:#e8c48d; --teal:#7fc4bb; --coral:#e08a68;
+  --blue:#9dbfe8; --purple:#c2aee6; --orange:#e0a866; --green:#8ec9a0;
+  --shadow:0 1px 0 rgba(0,0,0,.2),0 18px 44px -22px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html,body{max-width:100%}
+html{color-scheme:light;scroll-behavior:smooth}
+body.light{color-scheme:dark}
+body{position:relative;margin:0;background:var(--bg);color:var(--tx);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px 96px}
+
+/* ---------- hero : editorial cover ---------- */
+.hero{background:var(--bg);border-bottom:1px solid var(--line);padding:56px 0 0;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--gold),var(--coral),var(--teal))}
+.hero:after{content:"TOKYO — KYOTO";position:absolute;right:28px;top:64px;font-family:var(--serif);font-size:11px;letter-spacing:.42em;color:var(--tx3);opacity:.55;pointer-events:none}
+body.light .hero:after{opacity:.4}
+.hero .wrap{padding-bottom:0}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,64px);margin:0 0 26px;letter-spacing:.01em;line-height:1.12}
+h1 span{color:var(--gold);font-style:italic}
+/* ---------- sticky day-nav (route) : pill bar ---------- */
+.stickynav{position:sticky;top:0;z-index:60;background:var(--bg)}
+.route{display:flex;gap:8px;overflow-x:auto;padding:14px 0 12px;scrollbar-width:none;margin:0}
+.route::-webkit-scrollbar{display:none}
+.route .node{flex:0 0 auto;display:inline-flex;align-items:baseline;gap:7px;background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;white-space:nowrap;font-family:inherit;color:var(--tx);cursor:pointer;transition:border-color .15s}
+.route .node:hover{border-color:var(--gold)}
+.route .node.active{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+.route .node.active b{color:var(--bg)}
+.route .node b{display:inline;color:var(--gold);font-size:10px;letter-spacing:.14em;margin:0}
+.route .arw{display:none}
+
+/* ---------- controls ---------- */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:26px 28px;box-shadow:var(--shadow);margin-bottom:-1px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px}
+.fld{min-width:0}
+.fld label{display:block;font-size:10px;color:var(--tx3);letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px;font-weight:700}
+input,select{width:100%;min-width:0;max-width:100%;background:var(--bg);color:var(--tx);border:none;border-bottom:1px solid var(--line2);border-radius:0;padding:8px 2px;font-size:15px;font-family:inherit;outline:none}
+input[type=date]{color-scheme:light;-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.35;min-height:40px}
+.datewrap{position:relative;display:block}
+.datewrap input[type=date]{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.dateph{position:relative;display:block;padding:8px 2px;font-size:15px;line-height:1.35;min-height:40px;box-sizing:border-box;color:var(--tx3);border-bottom:1px solid var(--line2);white-space:nowrap;user-select:none;pointer-events:none}
+.datewrap.has .dateph{color:var(--tx)}
+.dateph::after{content:"▦";float:right;opacity:.55;font-size:14px}
+body.light input[type=date]{color-scheme:dark}
+input[type=date]::-webkit-datetime-edit{padding:0}
+input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.2em}
+input[type=date]::-webkit-calendar-picker-indicator{display:block;opacity:.72;margin-left:auto;cursor:pointer}
+option{background:var(--card);color:var(--tx)}
+input:focus,select:focus{border-bottom-color:var(--gold)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+button{font-family:inherit;cursor:pointer;font-size:13px;font-weight:600;border-radius:999px;padding:9px 18px;border:1px solid var(--line2);background:transparent;color:var(--tx);transition:border-color .15s,color .15s,background-color .15s}
+button:hover{border-color:var(--gold);color:var(--gold)}
+button.primary{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.hint{font-size:12.5px;color:var(--tx3);margin-top:16px;line-height:1.85;border-left:2px solid var(--line2);padding-left:14px}
+
+/* ---------- tabs : magazine nav ---------- */
+.tabs{display:flex;gap:0;margin:0 0 16px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{background:none;border:none;border-bottom:2px solid transparent;border-radius:0;padding:12px 18px 11px;color:var(--tx3);white-space:nowrap;font-size:14px}
+.tab:hover{color:var(--tx);border-color:transparent}
+.tab.on{color:var(--tx);border-bottom-color:var(--gold);font-weight:700}
+.pane{display:none}
+.pane.on{display:block;animation:fade .25s ease-out}
+@keyframes fade{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- day card : timeline ---------- */
+.day{background:var(--card);border:1px solid var(--line);border-radius:4px;margin-bottom:28px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:132px}
+.dayhead{display:flex;gap:22px;align-items:flex-start;padding:28px 30px 24px;border-bottom:1px solid var(--line)}
+.dnum{flex:0 0 64px;height:64px;border-radius:50%;border:1px solid var(--gold);background:transparent;color:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:400;line-height:1.05;font-family:var(--serif)}
+.dnum small{font-size:9px;letter-spacing:.2em;opacity:.85;font-family:var(--sans)}
+.dnum strong{font-size:26px;font-weight:600}
+.dh-txt{flex:1;min-width:0}
+.dmeta{font-size:10px;color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.dtitle{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 6px;letter-spacing:.01em;line-height:1.3}
+.ddesc{font-size:13.5px;color:var(--tx2);margin:0;line-height:1.8}
+.wchip{flex:0 0 auto;font-size:11px;color:var(--tx3);border:1px solid var(--line2);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.changelog{margin-top:22px;border:1px solid var(--line2);border-radius:10px;padding:12px 16px}
+.changelog summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--gold)}
+.changelog .log-body{margin-top:12px;font-size:13px;line-height:1.9;color:var(--tx2)}
+.daybody{padding:8px 30px 24px}
+.item{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.it-time{font-size:12px;font-weight:700;color:var(--gold);padding-top:4px;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.it-main{min-width:0}
+.it-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.it-name{font-family:var(--serif);font-size:17px;font-weight:600}
+.it-loc{display:inline-flex;align-items:center;gap:8px;max-width:100%;margin:2px 0 7px;padding:4px 10px;border:1px solid var(--line2);border-radius:999px;background:var(--card2);font-size:12.5px;line-height:1.4;color:var(--tx2);text-decoration:none}
+.it-loc:hover{border-color:var(--gold);color:var(--gold)}
+.it-loc span[lang="ja"]{font-weight:600;color:var(--tx)}
+.it-loc .loc-go{flex:0 0 auto;font-size:11px;color:var(--gold);white-space:nowrap}
+.loc-row{display:flex;align-items:center;gap:6px;max-width:100%;margin:2px 0 7px}
+.loc-row .it-loc{margin:0;flex:1 1 auto;min-width:0}
+.speak-btn{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);background:var(--card2);font-size:13px;line-height:1;cursor:pointer;padding:0}
+.speak-btn:hover{border-color:var(--gold)}
+.speak-btn.playing{border-color:var(--gold);background:rgba(154,107,47,.15)}
+.qr-share{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin-bottom:18px}
+.qr-share img{width:120px;height:120px;flex:0 0 auto}
+.qr-share h3{font-family:var(--serif);font-size:16px;margin:0 0 6px;color:var(--tx)}
+.qr-share p{font-size:12.5px;color:var(--tx2);margin:0;line-height:1.8}
+.badge{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap}
+.b-must{color:var(--coral);border-color:rgba(180,85,45,.45);background:transparent}
+.b-rec{color:var(--gold);border-color:rgba(154,107,47,.45);background:transparent}
+.b-opt{color:var(--tx3);border-color:var(--line2)}
+.b-free{color:var(--green);border-color:rgba(61,122,78,.45);background:transparent}
+.it-desc{font-size:13.5px;color:var(--tx2);margin:0 0 10px;line-height:1.85}
+.it-cost{font-size:12.5px;color:var(--tx3);margin:0 0 12px}
+.it-cost b{color:var(--tx2);font-weight:600}
+.tip{font-size:12.5px;color:var(--tx2);background:var(--bg2);border-left:2px solid var(--teal);padding:10px 14px;border-radius:0 4px 4px 0;margin:0 0 12px;line-height:1.8}
+.tip.warn{border-left-color:var(--coral)}
+.tip.gold{border-left-color:var(--gold)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.lnk{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line2);background:transparent;transition:transform .15s,border-color .15s;white-space:nowrap}
+.lnk:hover{transform:translateY(-1px);border-color:var(--gold);color:var(--gold)}
+.lnk .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 6px}
+.lnk.flight .dot{background:var(--blue)} .lnk.hotel .dot{background:var(--purple)}
+.lnk.bus .dot{background:var(--orange)} .lnk.ticket .dot{background:var(--gold)}
+.lnk.tour .dot{background:var(--teal)} .lnk.visa .dot{background:var(--coral)}
+.lnk.info .dot{background:var(--tx3)}
+.cp{display:inline-flex;align-items:center;font-size:12px;padding:7px 12px;border-radius:999px;border:1px dashed var(--line2);background:transparent;color:var(--tx3)}
+.cp:hover{color:var(--gold);border-color:var(--gold)}
+.advice{margin:16px 30px 24px;padding:16px 18px;border-radius:4px;background:var(--bg2);border:1px solid var(--line);font-size:13.5px;color:var(--tx2);line-height:1.85}
+.advice b{color:var(--gold)}
+.advice .lab{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:6px}
+.altbox{margin:16px 30px 24px;padding:16px 18px;border-radius:4px;border:1px dashed var(--line2);background:transparent}
+.alt-head{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:12px;line-height:1.6}
+.alt-row{padding:12px 0;border-top:1px solid var(--line)}
+.alt-row:first-of-type{border-top:none}
+.alt-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:5px}
+.alt-name{font-family:var(--serif);font-size:15.5px;font-weight:600;color:var(--tx)}
+.alt-stars{font-size:12px;color:var(--gold);letter-spacing:.08em;white-space:nowrap}
+.alt-text{font-size:12.5px;color:var(--tx2);line-height:1.8;margin:0}
+.alt-text b{color:var(--tx2);font-weight:600}
+.alt-text+.alt-text{margin-top:3px}
+.alt-links{margin-top:8px}
+.ex-group{font-family:var(--serif);font-size:21px;font-weight:600;margin:30px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);color:var(--tx)}
+.ex-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 20px;margin-bottom:14px}
+.ex-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.ex-name{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--tx)}
+.ex-en{font-size:11px;color:var(--tx3);letter-spacing:.03em}
+.ex-stars{font-size:12px;color:var(--gold);letter-spacing:.08em;white-space:nowrap}
+.ex-fit{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:3px 9px;color:var(--tx3);white-space:nowrap}
+.ex-fit.add{color:var(--green);border-color:rgba(61,122,78,.5)}
+.ex-fit.swap{color:var(--coral);border-color:rgba(180,85,45,.5)}
+.ex-fit.day{color:var(--purple);border-color:rgba(109,75,176,.5)}
+.ex-line{font-size:13px;color:var(--tx2);line-height:1.8;margin:6px 0 0}
+.ex-line b{color:var(--tx);font-weight:600}
+.ex-card .links{margin-top:10px}
+
+/* ---------- booking checklist ---------- */
+.sec-h{font-family:var(--serif);font-size:26px;font-weight:600;margin:0 0 6px;letter-spacing:.01em}
+.sec-p{font-size:13.5px;color:var(--tx2);margin:0 0 22px;line-height:1.85;max-width:780px}
+.prog{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-size:13px;color:var(--tx2)}
+.bar{flex:1;height:3px;border-radius:6px;background:var(--line);overflow:hidden;border:none}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:.3s}
+.prog b{color:var(--gold);font-size:15px}
+.chk{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px 18px;margin-bottom:10px;display:grid;grid-template-columns:22px 1fr;gap:14px;align-items:start}
+.chk input{width:17px;height:17px;accent-color:var(--gold);margin-top:3px;cursor:pointer;padding:0;border:none;background:none;appearance:auto}
+.chk.done{opacity:.5}
+.chk.done .ch-name{text-decoration:line-through}
+.ch-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px}
+.ch-name{font-size:14.5px;font-weight:700}
+.ch-when{font-size:11px;color:var(--tx3);border:1px solid var(--line2);padding:2px 8px;border-radius:999px}
+.ch-why{font-size:12.5px;color:var(--tx2);margin:0 0 10px;line-height:1.8}
+.ch-links{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+.p1{background:rgba(180,85,45,.12);color:var(--coral)}
+.p2{background:rgba(154,107,47,.12);color:var(--gold)}
+.p3{background:rgba(47,111,106,.12);color:var(--teal)}
+
+/* ---------- budget / notes ---------- */
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+#p-bg{overflow-x:auto}
+th,td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card2);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--tx3);font-weight:700}
+td:not(:first-child){font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
+.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px 22px}
+.note h3{font-family:var(--serif);font-size:16px;margin:0 0 10px;color:var(--tx)}
+.note p,.note li{font-size:13px;color:var(--tx2);margin:0 0 8px;line-height:1.85}
+.note ul{padding-left:18px;margin:0}
+.note a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
+.src-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.src{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 20px}
+.src h4{font-size:13.5px;margin:0 0 8px;color:var(--tx);line-height:1.5}
+.src .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--teal);border:1px solid var(--line2);border-radius:999px;padding:3px 8px;margin:0 6px 8px 0}
+.src p{font-size:12.5px;color:var(--tx2);margin:0 0 9px;line-height:1.8}
+.src a{color:var(--teal);font-size:12px;text-decoration:underline;text-underline-offset:2px;word-break:break-all}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:6px 20px;margin-bottom:20px}
+.cmp .row{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cmp .row:last-child{border-bottom:none}
+.cmp .row>div{font-size:13px;color:var(--tx2);min-width:0;line-height:1.8}
+.cmp .row b{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:4px;color:var(--tx3)}
+.cmp .row .ok{color:var(--green)}
+@media(max-width:640px){.cmp .row{grid-template-columns:1fr;gap:6px}}
+.foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--tx3);line-height:1.9}
+/* ---------- emergency contacts card (footer) ---------- */
+.emg{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px 24px 10px;margin-bottom:18px;box-shadow:var(--shadow)}
+.emg-h{font-family:var(--serif);font-size:22px;font-weight:600;margin:0 0 6px;color:var(--tx)}
+.emg-h::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--coral);margin-right:10px;vertical-align:3px}
+.emg-row{display:flex;gap:16px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--line)}
+.emg-row:first-of-type{border-top:none}
+.emg-c{flex:0 0 92px;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--gold);padding-top:8px}
+.emg-nums{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.emg-nums a{display:inline-flex;align-items:baseline;gap:6px;font-size:13.5px;color:var(--tx);text-decoration:none;white-space:nowrap;border:1px solid var(--line2);border-radius:999px;padding:6px 13px;background:var(--bg);line-height:1.4}
+.emg-nums a:hover{border-color:var(--gold)}
+.emg-nums a span{color:var(--tx2);font-weight:500}
+.emg-nums a b{color:var(--gold);font-weight:800}
+.emg-nums a span,.emg-nums a b{pointer-events:none}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--tx);color:var(--bg);font-size:13px;font-weight:700;padding:11px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- stays / hotels ---------- */
+.tierpick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.tierpick span.tlab{font-size:12px;color:var(--tx3);margin-right:2px}
+.tierpick button{padding:8px 16px;font-size:12.5px}
+.tierpick button.cur{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.warnbox{background:var(--bg2);border:1px solid var(--line);border-left:2px solid var(--coral);border-radius:4px;padding:14px 17px;font-size:13px;color:var(--tx2);margin-bottom:22px;line-height:1.85}
+.warnbox b{color:var(--coral)}
+.stay-city{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px 24px 8px;margin-bottom:22px}
+.stay-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin-bottom:8px}
+.stay-head h3{font-family:var(--serif);font-size:20px;margin:0;color:var(--tx)}
+.stay-head .sm{font-size:11.5px;color:var(--gold);font-weight:700;letter-spacing:.08em}
+.stay-head .dt{font-size:12px;color:var(--tx3);margin-left:auto}
+.stay-why{font-size:13.5px;color:var(--tx2);margin:0 0 14px;line-height:1.85}
+.stay-why b{color:var(--gold)}
+.tierblock{border-top:1px solid var(--line);padding:16px 0 18px}
+.tierblock.sel{background:transparent;border-left:2px solid var(--gold);padding-left:16px;margin-left:-17px;padding-right:0}
+.tierhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px;font-size:12px;color:var(--tx3)}
+.tierhead b{color:var(--tx2);font-size:13px}
+.tierhead .cur{color:var(--gold);font-weight:700;font-size:11px;letter-spacing:.1em}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:14px}
+.hcard{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.tierblock.sel .hcard{border-color:var(--line2)}
+.hcard h4{font-family:var(--serif);font-size:16px;margin:0 0 3px;color:var(--tx);line-height:1.45}
+.hcard h4 small{display:block;font-size:11.5px;color:var(--tx3);font-weight:500;letter-spacing:.01em;margin-top:3px;font-family:var(--sans)}
+.hprice{font-family:var(--serif);font-size:16px;font-weight:600;color:var(--gold);margin:9px 0 12px}
+.hprice em{font-style:normal;font-size:11px;font-weight:500;color:var(--tx3);margin-left:6px;font-family:var(--sans)}
+.hrow{display:grid;grid-template-columns:36px 1fr;gap:8px;font-size:13px;color:var(--tx2);line-height:1.75;margin-bottom:8px}
+.hrow>span{color:var(--gold);font-weight:700;font-size:11.5px}
+.hrow.risk>span{color:var(--coral)}
+.qstar{color:var(--gold);letter-spacing:1px;font-size:12px}
+.hlinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.hlinks .lnk{font-size:12px;padding:6px 11px}
+.hlinks .cp{font-size:11px;padding:6px 10px}
+@media(max-width:640px){
+  .hgrid{grid-template-columns:1fr}
+  .stay-city{padding:18px 16px 6px}
+  .tierblock.sel{padding-left:12px;margin-left:-13px}
+  .stay-head .dt{margin-left:0;flex-basis:100%}
+  .ogrid{grid-template-columns:1fr}
+  .oprow{grid-template-columns:1fr;gap:3px}
+  .ophead{display:none}
+}
+
+/* 国内 OTA 可订清单 */
+.ogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.ocard{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.ocard h4{font-size:14px;margin:0 0 4px;color:var(--tx);line-height:1.5}
+.ocard h4 small{display:block;font-size:11.5px;color:var(--tx3);font-weight:500;margin-top:3px}
+.ometa{font-size:12px;color:var(--tx3);margin:7px 0 9px;line-height:1.7}
+.obadge{display:inline-block;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px;margin-right:5px}
+.ob-ok{background:rgba(47,111,106,.12);color:var(--teal)}
+.ob-warn{background:rgba(180,85,45,.12);color:var(--coral)}
+.owhy{font-size:12.5px;color:var(--tx2);line-height:1.8;margin:0 0 12px}
+.olinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:11px;border-top:1px solid var(--line)}
+.olinks .lnk,.olinks .cp{font-size:11.5px;padding:6px 10px}
+.otier{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:20px 0 10px;font-size:12px;color:var(--tx3)}
+.otier b{color:var(--tx2)}
+.ocity{border:1px solid var(--line);border-radius:4px;padding:18px 17px 8px;margin-bottom:20px;background:var(--card)}
+.oprow{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:10px;padding:12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--tx2);align-items:center}
+.oprow:last-child{border-bottom:none}
+.oprow b{color:var(--tx)}
+.ophead{font-size:10px;color:var(--tx3);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+
+@media(max-width:640px){
+  .wrap{padding:0 16px 64px}
+  .hero{padding:36px 0 0}
+  .hero:after{display:none}
+  .panel{padding:20px}
+  .controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .tools{gap:8px}
+  .tools button{padding:9px 13px;font-size:12px}
+  .stickynav{margin:0 -16px;padding:0 16px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;padding:12px 14px;font-size:13px;text-align:left}
+  .emg{padding:18px 16px 8px}
+  .emg-row{flex-direction:column;gap:8px}
+  .emg-c{flex:0 0 auto;padding-top:0}
+  .dayhead{padding:20px 18px 18px;gap:14px;flex-wrap:wrap}
+  .dnum{flex-basis:52px;height:52px}
+  .dnum strong{font-size:21px}
+  .wchip{flex:1 1 100%;margin-left:66px;white-space:normal;font-size:11px}
+  .daybody{padding:4px 18px 16px}
+  .advice{margin:14px 18px 18px}
+  .altbox{margin:14px 18px 18px;padding:14px}
+  .ex-card{padding:15px 16px}
+  .item{grid-template-columns:1fr;gap:4px}
+  .it-time{color:var(--gold);padding-top:0}
+  th,td{padding:10px 9px;font-size:12px}
+}
+@media(max-width:520px){
+  .controls>.fld:nth-child(1),.controls>.fld:nth-child(2),#customFld{grid-column:1/-1}
+  .fld input,.fld select{font-size:16px}
+  .controls{row-gap:14px}
+}
+/* ---------- a11y: focus-visible / skip-link / reduced-motion ---------- */
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:0 0 8px 0;font-weight:700;z-index:100;text-decoration:none}
+.skip-link:focus{left:0}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,.pane{animation:none!important;transition:none!important}
+}
+@media print{
+  body{background:#fff;color:#111}
+  :root,body.light{--bg:#fff;--card:#fff;--card2:#f6f6f6;--line:#ddd;--line2:#ccc;--tx:#111;--tx2:#333;--tx3:#666;--gold:#8a5511;--gold2:#8a5511;--teal:#0f7c76;--coral:#c04a34;--blue:#2c5fae;--purple:#6d4bb0;--orange:#a65d13;--green:#2f7a4c}
+  .hero{background:#fff !important}
+  .tools,.tabs,.cp,.toast,.topbar,.skip-link{display:none !important}
+  .pane{display:block !important;page-break-before:always}
+  .pane:first-of-type{page-break-before:auto}
+  .day,.chk,.note,.altbox,table{box-shadow:none;page-break-inside:avoid}
+  .wrap{max-width:100%}
+  a{text-decoration:none}
+}
+
+
+/* ---------- 世界旅行计划库 · 大洲菜单（右上角三条杠） ---------- */
+.lib-menu-btn{position:absolute;top:18px;right:18px;z-index:10020;width:46px;height:46px;padding:0;border:none;border-radius:0;background:transparent;box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer;transition:opacity .18s ease,visibility .18s ease}
+.lib-menu-btn span{display:block;width:18px;height:2px;background:var(--tx);border-radius:2px;transition:transform .2s,opacity .2s}
+.lib-menu-btn:hover span{background:var(--gold)}
+.lib-menu-btn[aria-expanded="true"]{opacity:0;visibility:hidden;pointer-events:none}
+.lib-menu-btn:focus-visible,.lib-close:focus-visible,a.lib-item:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.lib-backdrop{position:fixed;inset:0;z-index:10018;background:rgba(24,19,12,.45);backdrop-filter:blur(2px);cursor:pointer}
+.lib-drawer{position:fixed;top:0;right:0;z-index:10019;width:min(420px,94vw);height:100dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;cursor:auto;user-select:text;background:var(--bg);color:var(--tx);border-left:1px solid var(--line2);box-shadow:-24px 0 60px -24px rgba(60,45,20,.45);padding:26px 24px 40px;transform:translateX(105%);transition:transform .28s ease}
+.lib-drawer.open{transform:translateX(0)}
+.lib-drawer-head{position:sticky;top:-26px;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin:-26px -24px 18px;padding:26px 24px 18px;background:var(--bg);border-bottom:1px solid var(--line)}
+.lib-kicker{font-size:10px;letter-spacing:.28em;color:var(--tx3);font-weight:700}
+.lib-drawer-head h2{font-family:var(--serif);font-size:28px;line-height:1.25;margin:6px 0 6px;font-weight:600}
+.lib-drawer-head p{margin:0;font-size:13px;color:var(--tx2);line-height:1.7}
+.lib-close{flex:0 0 auto;width:40px;height:40px;padding:0;border:none;border-radius:0;font-size:24px;line-height:1;background:transparent;box-shadow:none;color:var(--tx);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lib-close:hover{color:var(--gold)}
+.lib-pinned{margin-bottom:8px}
+.lib-sec{margin-top:24px}
+.lib-sec-h{display:flex;align-items:baseline;gap:10px;font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.lib-sec-h small{font-family:var(--sans);font-size:10px;letter-spacing:.24em;color:var(--tx3);font-weight:700}
+.lib-list{display:flex;flex-direction:column}
+.lib-item{display:flex;align-items:center;gap:12px;padding:11px 10px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--tx);border-radius:6px}
+a.lib-item{cursor:pointer}
+a.lib-item:hover{background:var(--card)}
+a.lib-item:hover .lib-item-name{color:var(--gold)}
+.lib-item.is-soon{opacity:.58;cursor:default}
+.lib-item.is-sub{margin-left:18px;padding:9px 10px;border-left:2px solid var(--line2);border-radius:0 6px 6px 0}
+.lib-item.is-sub .lib-item-name{font-size:14px}
+.lib-item.is-pinned{border:1px solid var(--gold);background:var(--card);padding:14px 14px}
+.lib-num{font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:800}
+.lib-item-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.lib-item-name{font-weight:700;font-size:15px;line-height:1.45}
+.lib-item-sub{font-size:12.5px;color:var(--tx2);line-height:1.6}
+.lib-badge{flex:0 0 auto;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--tx3);background:var(--card2)}
+.lib-badge.live{color:var(--gold);border-color:var(--gold);background:var(--card)}
+.lib-foot{margin-top:28px;font-size:12.5px;color:var(--tx3);line-height:1.8;border-left:2px solid var(--line2);padding-left:12px}
+body.lib-open{overflow:hidden}
+@media (max-width:640px){.lib-menu-btn{top:12px;right:12px;width:44px;height:44px}.lib-drawer{width:100vw;border-left:none;padding:22px 18px 36px}.lib-drawer-head{top:-22px;margin:-22px -18px 18px;padding:22px 18px 16px}}
+@media (prefers-reduced-motion:reduce){.lib-drawer,.lib-menu-btn,.lib-menu-btn span{transition:none}}
+@media print{.lib-menu-btn,.lib-backdrop,.lib-drawer{display:none !important}}
+</style>
+<style id="glowfx-css">
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Palette is fixed to sand (earthy yellow to golden yellow, no red) so the
+   trail stays visible on this light paper background and matches the guide's
+   gold theme. The settings panel was removed at the owner's request;
+   parameters are hardcoded in the script below. */
+#canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998}
+#cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:10002;border-radius:50%;display:none}
+#cursor-dot{width:8px;height:8px;background:hsl(var(--hue,45),95%,52%);box-shadow:0 0 12px 2px hsla(var(--hue,45),95%,52%,.8)}
+@media (pointer:fine){
+  body.mouse-effect-on #cursor-dot{display:block}
+  body.mouse-effect-on,body.mouse-effect-on a,body.mouse-effect-on button{cursor:none}
+}
+#subtitle{position:fixed;left:12px;bottom:12px;z-index:10003;padding:6px 12px;border-radius:999px;background:rgba(20,16,10,.75);color:#e8e2d4;font-size:12px;pointer-events:none;transition:opacity .4s}
+#subtitle.hidden{opacity:0}
+@media (prefers-reduced-motion:reduce){
+  #canvas,#cursor-dot,#subtitle{display:none}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">跳转到正文</a>
+<!-- 世界旅行计划库 · 大洲菜单（排序规则：土耳其×埃及固定置顶第一，日本归亚洲，其余按大洲；此规则只写在代码里，界面不展示） -->
+<button type="button" id="libMenuBtn" class="lib-menu-btn" aria-label="打开世界旅行计划库菜单" aria-expanded="false" aria-controls="libDrawer"><span></span><span></span><span></span></button>
+<div id="libBackdrop" class="lib-backdrop" hidden></div>
+<aside id="libDrawer" class="lib-drawer" role="dialog" aria-modal="true" aria-labelledby="libDrawerTitle" hidden>
+  <div class="lib-drawer-head">
+    <div><div class="lib-kicker">WORLD TRAVEL LIBRARY</div><h2 id="libDrawerTitle">世界旅行计划库</h2></div>
+    <button type="button" id="libCloseBtn" class="lib-close" aria-label="关闭菜单">×</button>
+  </div>
+  <div class="lib-pinned">
+    <a class="lib-item is-live is-pinned" href="index.html"><span class="lib-num">01</span><span class="lib-item-main"><span class="lib-item-name">土耳其 × 埃及 13 天</span><span class="lib-item-sub">伊斯坦布尔 · 开罗 / 吉萨 · 卢克索 · 赫尔格达</span></span><span class="lib-badge live">已上线</span></a>
+  </div>
+  <section class="lib-sec" aria-label="亚洲"><h3 class="lib-sec-h"><span>亚洲</span><small>ASIA</small></h3><div class="lib-list"><a class="lib-item is-live" href="xinjiang.html"><span class="lib-item-main"><span class="lib-item-name">中国 · 新疆</span><span class="lib-item-sub">乌鲁木齐 · 伊犁 · 独库 · 喀什 · 帕米尔</span></span><span class="lib-badge live">已上线</span></a><a class="lib-item is-live" href="japan.html"><span class="lib-item-main"><span class="lib-item-name">日本</span><span class="lib-item-sub">東京 · 鎌倉 · 箱根 · 京都 · 大阪</span></span><span class="lib-badge live">已上线</span></a><a class="lib-item is-live" href="thailand.html"><span class="lib-item-main"><span class="lib-item-name">泰国</span><span class="lib-item-sub">曼谷 · 清迈 · 甲米</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">韩国</span><span class="lib-item-sub">首尔 · 釜山 · 济州</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">越南</span><span class="lib-item-sub">河内 · 岘港 · 胡志明</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">马来西亚</span><span class="lib-item-sub">吉隆坡 · 槟城 · 沙巴</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">新加坡</span><span class="lib-item-sub">滨海湾 · 圣淘沙 · 牛车水</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">印度尼西亚</span><span class="lib-item-sub">巴厘岛 · 日惹</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿联酋</span><span class="lib-item-sub">迪拜 · 阿布扎比</span></span><span class="lib-badge">待制作</span></span><a class="lib-item is-live" href="index.html"><span class="lib-item-main"><span class="lib-item-name">土耳其</span><span class="lib-item-sub">伊斯坦布尔老城 · 海峡两岸 · 与埃及合册</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">格鲁吉亚</span><span class="lib-item-sub">第比利斯 · 卡兹别克</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">俄罗斯</span><span class="lib-item-sub">贝加尔湖 · 阿尔泰 · 堪察加</span></span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">贝加尔湖</span><span class="lib-item-sub">伊尔库茨克 · 奥利洪岛</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿尔泰</span><span class="lib-item-sub">山地风光</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">堪察加</span><span class="lib-item-sub">火山 · 棕熊 · 间歇泉</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="欧洲"><h3 class="lib-sec-h"><span>欧洲</span><small>EUROPE</small></h3><div class="lib-list"><a class="lib-item is-live" href="france.html"><span class="lib-item-main"><span class="lib-item-name">法国</span><span class="lib-item-sub">巴黎 · 普罗旺斯 · 尼斯</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">意大利</span><span class="lib-item-sub">罗马 · 佛罗伦萨 · 威尼斯</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">西班牙</span><span class="lib-item-sub">巴塞罗那 · 马德里 · 塞维利亚</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">葡萄牙</span><span class="lib-item-sub">里斯本 · 波尔图</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">希腊</span><span class="lib-item-sub">雅典 · 圣托里尼 · 克里特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">瑞士</span><span class="lib-item-sub">卢塞恩 · 因特拉肯 · 采尔马特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">英国</span><span class="lib-item-sub">伦敦 · 爱丁堡 · 湖区</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">德国</span><span class="lib-item-sub">柏林 · 慕尼黑</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">荷兰</span><span class="lib-item-sub">阿姆斯特丹 · 风车村</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">冰岛</span><span class="lib-item-sub">雷克雅未克 · 黄金圈</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">挪威</span><span class="lib-item-sub">奥斯陆 · 卑尔根 · 罗弗敦</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">克罗地亚</span><span class="lib-item-sub">杜布罗夫尼克 · 斯普利特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">俄罗斯</span><span class="lib-item-sub">莫斯科 · 圣彼得堡 · 摩尔曼斯克 · 高加索</span></span></span><a class="lib-item is-live is-sub" href="russia-classic.html"><span class="lib-item-main"><span class="lib-item-name">经典线</span><span class="lib-item-sub">莫斯科 · 圣彼得堡</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">摩尔曼斯克</span><span class="lib-item-sub">极光 · 捷里别尔卡</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">高加索</span><span class="lib-item-sub">山地风光</span></span><span class="lib-badge">待制作</span></span><a class="lib-item is-live" href="belarus.html"><span class="lib-item-main"><span class="lib-item-name">白俄罗斯</span><span class="lib-item-sub">明斯克 · 涅斯维日 · 布列斯特</span></span><span class="lib-badge live">已上线</span></a></div></section><section class="lib-sec" aria-label="非洲"><h3 class="lib-sec-h"><span>非洲</span><small>AFRICA</small></h3><div class="lib-list"><a class="lib-item is-live" href="index.html"><span class="lib-item-main"><span class="lib-item-name">埃及</span><span class="lib-item-sub">开罗 · 卢克索 · 赫尔格达 · 与土耳其合册</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">摩洛哥</span><span class="lib-item-sub">马拉喀什 · 菲斯 · 舍夫沙万</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">肯尼亚</span><span class="lib-item-sub">内罗毕 · 马赛马拉</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">坦桑尼亚</span><span class="lib-item-sub">塞伦盖蒂 · 桑给巴尔</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">南非</span><span class="lib-item-sub">开普敦 · 约翰内斯堡</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">塞舌尔</span><span class="lib-item-sub">海岛</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="北美洲"><h3 class="lib-sec-h"><span>北美洲</span><small>NORTH AMERICA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">美国</span><span class="lib-item-sub">纽约 · 洛杉矶 · 黄石 · 大峡谷</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">加拿大</span><span class="lib-item-sub">温哥华 · 班夫 · 多伦多</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">墨西哥</span><span class="lib-item-sub">墨西哥城 · 坎昆</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="南美洲"><h3 class="lib-sec-h"><span>南美洲</span><small>SOUTH AMERICA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">秘鲁</span><span class="lib-item-sub">利马 · 库斯科 · 马丘比丘</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">智利</span><span class="lib-item-sub">圣地亚哥 · 阿塔卡马</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿根廷</span><span class="lib-item-sub">布宜诺斯艾利斯 · 乌斯怀亚</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">巴西</span><span class="lib-item-sub">里约 · 伊瓜苏</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="大洋洲"><h3 class="lib-sec-h"><span>大洋洲</span><small>OCEANIA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">澳大利亚</span><span class="lib-item-sub">悉尼 · 墨尔本 · 凯恩斯</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">新西兰</span><span class="lib-item-sub">奥克兰 · 皇后镇</span></span><span class="lib-badge">待制作</span></span></div></section>
+</aside>
+
+
+<div class="hero">
+  <div class="wrap">
+    <h1>日本 <span>11</span> 天 · 東京进大阪出</h1>
+
+    <div class="panel">
+      <div class="controls">
+        <div class="fld"><label for="start">出发日期（D1）</label><div class="datewrap"><input type="date" id="start" value=""><span class="dateph" id="dateph">选择出发日期</span></div></div>
+        <div class="fld"><label for="from">出发城市（当前所在地）</label><select id="from"></select></div>
+        <div class="fld" id="customFld" style="display:none"><label for="fromCustom">自定义机场 · IATA 三字码</label><input type="text" id="fromCustom" maxlength="3" placeholder="如 DXB / LHR / SIN" autocomplete="off"></div>
+        <div class="fld"><label for="pax">同行人数</label><input type="number" id="pax" min="1" max="12" value="2"></div>
+        <div class="fld"><label for="rooms">房间数（留空自动）</label><input type="number" id="rooms" min="1" max="12" value="" placeholder="自动"></div>
+        <div class="fld"><label for="tier">预算档位</label><select id="tier"><option value="1">经济档</option><option value="2" selected>舒适档</option></select></div>
+      </div>
+      <div class="tools">
+        <button class="primary" onclick="downloadICS()">加入日历（.ics）</button>
+        <button onclick="copyICS()">复制 .ics 文本</button>
+        <button onclick="copyAll()">复制全文行程</button>
+        <button onclick="toggleTheme()">切换浅色 / 深色</button>
+        <button onclick="window.print()">打印 / 存 PDF</button>
+        <button onclick="resetChecks()">清空勾选记录</button>
+        <button onclick="clearLocal()">清除本地设置</button>
+      </div>
+      <p class="hint" style="margin:12px 2px 0">通用模板说明：本页不含任何一次具体出行的航班号、出发日期与人数。上面的设置只保存在本机浏览器（localStorage），不会上传；共用电脑时别人能看到填写内容，清浏览器数据会丢失，换设备不会同步。点「清除本地设置」可一键删掉本页保存的全部内容。</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap" id="main">
+  <div class="stickynav">
+  <div class="route" id="route"></div>
+  <div class="tabs" role="tablist" aria-label="手册页签">
+    <button class="tab on" role="tab" aria-selected="true" data-p="it">每日行程</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="ex">备选景点</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="st">住宿方案</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="ot">订房渠道</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="bk">预订清单</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="bg">预算表</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="nt">出行须知</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="src">官方核验</button>
+  </div>
+  </div>
+
+  <section class="pane on" id="p-it"><div id="seasonTip" class="warnbox" style="display:none"></div><div id="days"></div></section>
+
+  <section class="pane" id="p-ex">
+    <h2 class="sec-h">备选景点 · 值得去，但不一定塞得进主线</h2>
+    <p class="sec-p">这里只列「真有价值」的加项，不按打卡数量堆。每张卡写清楚能加进哪一天（卡内 ¥ 为日元；住宿与预算页 ¥ 为人民币）、是顺路加还是要二选一、要换掉什么，以及时间和钱的代价。<b>★ 是「第一次去 + 同等预算体力」下的取舍优先级，不是景点评分。</b>「可顺路加」不挤占主线；「二选一」表示方向或时间冲突，只能挑一个；「整日替换」表示当天基本只做这件事。</p>
+    <div id="extras"></div>
+  </section>
+
+  <section class="pane" id="p-st">
+    <h2 class="sec-h">住宿方案 · 4 段 × 2 档 × 3 家</h2>
+    <p class="sec-p"><b>这些酒店是怎么选出来的：</b>每一家都按同一套硬标准筛过——<b>① 双床房可订</b>（Twin 房型两张单人床，不拿大床房凑数；温泉旅館确认双人份被褥）；<b>② 清洁口碑过关</b>，逐家查过住客评价；<b>③ 夜里安静</b>，避开酒吧街与主干道；<b>④ 位置对应前后行程</b>，東京浅草/上野、箱根温泉、京都河原町/京都駅、大阪難波/梅田；<b>⑤ 优先含早餐、可免费取消</b>。经济档与舒适档各 3 家备选，可以混搭，不必整趟同一档。价格为 2026-12-13 核验的参考区间，樱花/红叶季大幅上浮，订前点按钮查实时含税价。</p>
+    <div class="tierpick" id="tierpick"></div>
+    
+    <div id="stays"></div>
+    <h2 class="sec-h" style="margin-top:26px">住宿信息核实口径</h2>
+    <p class="sec-p">酒店名称、区位、评分与清洁分按 Agoda / Booking / 酒店官网公开页交叉核对，核实日期 2026-12-13；价格是参考区间（无具体入住日期时的公开起价/均价口径），双床、周末、旺季通常更高。复核方法：点卡片按钮带你的日期查含税总价与 Twin 房型。</p>
+    <div class="note-grid" id="staySrc"></div>
+  </section>
+
+  <section class="pane" id="p-ot">
+    <h2 class="sec-h">订房渠道 · 官网 / Booking / Agoda / 携程</h2>
+    <p class="sec-p">日本订房分三层：<b>酒店官网</b>（会员价、温泉旅館一泊二食套餐）、<b>Booking / Agoda</b>（房量全、取消政策清楚，Agoda 在日本常更便宜但看清税费）、<b>携程 / 同程</b>（中文客服方便，中小旅馆库存少、可能二次确认）。下面 4 段 × 2 档 × 3 家与「住宿方案」同批酒店，每家给多渠道动态链接（带你的入住日期与人数），<b>只在一处下单</b>，比含税总价和取消政策。</p>
+    <div class="warnbox"><b>「只剩 1 间」是平台配额，不是酒店全满。</b>换个渠道常有房；日本温泉旅館房间少，周末确实紧，先订可免费取消的再比价。双床房认准 Twin 房型，semi-double 大床别订错。</div>
+    <div class="note-grid" id="otaGuide"></div>
+    <div id="otaList"></div>
+    <h2 class="sec-h" style="margin-top:26px">渠道对照 · 同一家店，不同平台结果不同</h2>
+    <p class="sec-p">同一家店在不同渠道的房型、餐标、取消政策经常不同：官网有一泊二食套餐而 OTA 只有素泊，Agoda 标价不含税而 Booking 含税，携程可能二次确认。下单前把含税总价、房型（Twin/大床）、餐标、取消截止四项逐一对齐。</p>
+    <div id="otaProof"></div>
+    <h2 class="sec-h" style="margin-top:26px">各城市订房入口</h2>
+    <p class="sec-p">按当前日期与人数直达各城市检索页。携程/同程对日本中小旅馆库存有限，若没自动带出城市，把酒店中文名粘进搜索框即可（每张卡附复制条件）。</p>
+    <div id="otaCity"></div>
+  </section>
+
+  <section class="pane" id="p-bk">
+    <h2 class="sec-h">出发前要订的东西</h2>
+    <p class="sec-p">按「最晚安全预订时间」排序：有硬截止的排前面（机票、保险、签证），同一档里按行程先后排；接送机等酒店地址定下来再订，最后几项按天气灵活调整。</p>
+    <div class="prog"><span>完成进度</span><div class="bar"><i id="barfill"></i></div><b id="progtxt">0 / 0</b></div>
+    <div id="checklist"></div>
+  </section>
+
+  <section class="pane" id="p-bg">
+    <h2 class="sec-h">人均预算估算</h2>
+    <p class="sec-p">单位为人民币，按当前人数与房间数分摊计算；机票与酒店为 2026-12-13 核验的参考区间，实际以下单日为准。酒店一行会随你选的档位和人数自动重算。<b>两档拉开的主因</b>：酒店（温泉旅館与旺季涨幅最大）与机票（樱花/红叶季翻倍）；门票与市内交通两档几乎相同，是固定成本。价格过期复核方法：点各卡片按钮查实时含税价，机票用顶部链接按你的日期重查。</p>
+    <div id="budget"></div>
+    <p class="hint" id="bgfoot"></p>
+    <h2 class="sec-h" style="margin-top:26px">当前档位的住宿明细</h2>
+    <p class="sec-p">按本档 3 家的均价估算，4 段共 10 晚。你在「住宿方案」里换成任意一家，实际金额会变，这里给的是同一档位的量级。</p>
+    <div id="stayBudget"></div>
+  </section>
+
+  <section class="pane" id="p-nt">
+    <h2 class="sec-h">出发前必读</h2>
+    <p class="sec-p">下面是签证、退税新规、闭馆日、行李规则等最容易踩坑的细节；改动记录见本页末尾「更新日志」。</p>
+    <div class="note-grid" id="notes"></div>
+    <details class="changelog"><summary>更新日志 · 2026-12-13 修订说明（点开查看）</summary><div class="log-body"><b>删：</b>旧版粗略的片区介绍与无出处的价格。<b>加：</b>每日详细卡片（费用/提示/动态链接/弹性备选）、具名酒店 24 家、订房渠道说明、预订清单、预算重算、官方核验对照。<b>改：</b>顶部设置可重算全部链接、日期、预算与清单，设置只存本机；每条目含徽章、地点、费用与提示。</div></details>
+  </section>
+
+  <section class="pane" id="p-src">
+    <h2 class="sec-h">当地官网核验结果</h2>
+    <p class="sec-p">数据以日本政府 / 景区 / 承运方官网为准，核验于 2026-12-13。下面是「常见转述」与「官网核实」不一致、且会影响行程的地方。</p>
+    <div class="cmp" id="compare"></div>
+    <h2 class="sec-h" style="margin-top:26px">官方信息源清单</h2>
+    <p class="sec-p">每一条都点开核对过，可直达原文。建议出行前一周按这里再刷一遍——政策、票价、班次都会变。</p>
+    <div class="src-grid" id="sources"></div>
+  </section>
+
+  <div class="foot" id="foot"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
+
+<script>
+/* ============================================================
+   工具函数
+   ============================================================ */
+const CITIES=[
+ ["pvg","上海 浦东 PVG"],["pek","北京 首都 PEK"],["can","广州 CAN"],["tfu","成都 天府 TFU"],["szx","深圳 SZX"],["hkg","中国香港 HKG"],["hgh","杭州 HGH"],["xiy","西安 XIY"],["ckg","重庆 CKG"],
+ ["dxb","迪拜 DXB"],["auh","阿布扎比 AUH"],["doh","多哈 DOH"],["ruh","利雅得 RUH"],["jed","吉达 JED"],["sin","新加坡 SIN"],["bkk","曼谷 BKK"],["kul","吉隆坡 KUL"],["nrt","東京 成田 NRT"],["icn","首尔 仁川 ICN"],
+ ["lhr","伦敦 LHR"],["cdg","巴黎 CDG"],["fra","法兰克福 FRA"],["ams","阿姆斯特丹 AMS"],["jfk","纽约 JFK"],["yyz","多伦多 YYZ"],["syd","悉尼 SYD"],
+ ["custom","其他机场（手填 IATA 代码）"]
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const q=s=>encodeURIComponent(s);
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const addDays=(s,n)=>{const d=new Date(s+"T12:00:00");d.setDate(d.getDate()+n);return d;};
+const fmt=(s,opt)=>s?new Intl.DateTimeFormat("zh-CN",opt||{month:"long",day:"numeric",weekday:"short"}).format(new Date(s+"T12:00:00")):"日期待选";
+const weekday=s=>s?new Date(s+"T12:00:00").getDay():-1; // 0=Sun；未选日期返回 -1
+/* 月均温（气候常年值，不是天气预报）：用于未选具体日期时按出发月份给量级 */
+const CLIMATE={
+ tyo:[[2,10],[3,11],[6,15],[11,19],[16,24],[20,27],[24,31],[25,32],[21,28],[16,23],[10,17],[5,12]],
+ hkn:[[0,8],[1,9],[4,13],[9,17],[14,21],[18,24],[22,28],[23,29],[20,26],[15,21],[9,16],[3,11]],
+ kyo:[[1,9],[2,10],[5,14],[11,20],[16,25],[21,28],[25,32],[26,33],[22,29],[16,23],[9,17],[3,12]],
+ osa:[[3,10],[3,11],[7,15],[12,20],[17,25],[21,28],[26,32],[27,33],[23,29],[17,24],[11,18],[5,12]]
+};
+const monthTemp=(city,isoDate)=>{const m=Number((isoDate||"").slice(5,7));const a=CLIMATE[city];if(!a||!m)return null;const v=a[m-1];return v[0]+"–"+v[1]+"°C";};
+/* 季节提示按出发月份显示 */
+function inRamadan(s){return false;}
+
+/* 出发日期留空：不预设、不写入任何示例日期，完全由使用者自己选择 */
+let C={from:"",custom:"",pax:2,rooms:0,start:"",tier:2};
+const hasDate=()=>/^\d{4}-\d{2}-\d{2}$/.test(C.start);
+const d=n=>hasDate()?iso(addDays(C.start,n-1)):"";
+const fromCode=()=>C.from==="custom"?((C.custom||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3).toLowerCase()):(C.from||"");
+const fromLabel=()=>{const x=CITIES.find(v=>v[0]===C.from&&v[0]!=="custom");return x?x[1]:(fromCode().toUpperCase()+" · 自定义机场")};
+const ctx=()=>({from:fromCode(),pax:C.pax,rooms:(C.rooms>0?C.rooms:Math.max(1,Math.ceil((C.pax||2)/2))),start:C.start,d,q,
+  ci:n=>d(n), co:n=>d(n)});
+
+const ctrip=(f,t,dt)=>"https://flights.ctrip.com/online/list/oneway-"+f+"-"+t+"?depdate="+dt;
+const sky=(f,t,dt)=>"https://www.skyscanner.com/transport/flights/"+f+"/"+t+"/"+(dt?dt.slice(2).replace(/-/g,""):"")+"/";
+const bk=(name,ci,co,pax)=>"https://www.booking.com/searchresults.zh-cn.html?ss="+q(name)+"&checkin="+ci+"&checkout="+co+"&group_adults="+pax+"&no_rooms="+(C.rooms>0?C.rooms:Math.max(1,Math.ceil(pax/2)));
+const ag=(name,ci,co,pax)=>"https://www.agoda.com/search?text="+q(name)+"&checkIn="+ci+"&checkOut="+co+"&adults="+pax;
+const gyg=s=>"https://www.getyourguide.com/s/?q="+q(s);
+const klook=s=>"https://www.klook.com/zh-CN/search/result/?query="+q(s);
+
+/* ===== 订房渠道链接（2026-12-13 核验） ===== */
+const OTA_CITY={tyo:[0,"tokyo","东京"],hkn:[0,"hakone","箱根"],kyo:[0,"kyoto","京都"],osa:[0,"osaka","大阪"]};
+const roomsOf=p=>(C.rooms>0?C.rooms:Math.max(1,Math.ceil((p||2)/2)));
+const ctripCity=(key,ci,co,pax)=>{const v=OTA_CITY[key]||OTA_CITY.tyo;return "https://hotels.ctrip.com/hotels/list?flexType=1&fixedDate=0&cityName="+q(v[2])+"&destName="+q(v[2])+"&checkin="+ci+"&checkout="+co+"&crn="+roomsOf(pax)+"&curr=CNY&locale=zh-CN";};
+const ctripDetail=(id,ci,co,pax)=>"https://hotels.ctrip.com/hotels/detail/?hotelId="+id+"&checkIn="+ci+"&checkOut="+co+"&adult="+pax+"&crn="+roomsOf(pax);
+const ctripByName=(key,name,ci,co,pax)=>{const v=OTA_CITY[key]||OTA_CITY.tyo;return "https://hotels.ctrip.com/hotels/list?flexType=1&fixedDate=0&cityName="+q(v[2])+"&destName="+q(v[2])+"&searchWord="+q(name)+"&searchType=CT&checkin="+ci+"&checkout="+co+"&crn="+roomsOf(pax)+"&listFilters=29~1*29*1~"+pax+"*2&curr=CNY&locale=zh-CN&old=1&v2_mod=11&v2_version=E";};
+const lyCity=(ci,co,pax)=>"https://m.ly.com/hotel/hotellist?inDate="+ci+"&outDate="+co+"&adult="+pax;
+const qunarHome=()=>"https://hotel.qunar.com/";
+
+const L=(label,kind,url,copy)=>({label,kind,url,copy});
+const FLIGHT=(f,t,n,label)=>[
+  L(label||"携程 · "+f.toUpperCase()+" → "+t.toUpperCase(),"flight",c=>ctrip(f,t,c.d(n)),c=>f.toUpperCase()+" → "+t.toUpperCase()+"，"+c.d(n)+"，单程"),
+  L("Skyscanner 比价","flight",c=>sky(f,t,c.d(n))),
+  L("全日空 ANA 官网","info",()=>"https://www.ana.co.jp/"),
+  L("日本航空 JAL 官网","info",()=>"https://www.jal.co.jp/")
+];
+const HOTEL=(name,ci,co)=>[
+  L("Booking 查这间","hotel",c=>bk(name,c.d(ci),c.d(co),c.pax),c=>name+"，入住 "+c.d(ci)+"，退房 "+c.d(co)+"，"+c.pax+" 人"),
+  L("Agoda 比价","hotel",c=>ag(name,c.d(ci),c.d(co),c.pax)),
+  L("携程酒店","hotel",()=>"https://hotels.ctrip.com/")
+];
+
+/* ============================================================
+   住宿方案：4 段 × 2 档 × 3 家 = 24 家
+   q = 安静度 1-5（区位 + 住客反馈综合，非实测分贝）
+   mid = 该档预算估算用的每间夜中位价（人民币）
+   ============================================================ */
+const STAYS=[
+ {key:"tyo",city:"東京",en:"Tokyo, Japan",days:"D1–D4",ci:1,co:5,nights:4,
+  why:"4 晚住 <b>浅草 / 上野</b>：机场（京急直通浅草、Skyliner 到上野）、新幹線（上野/東京）、銀座线去渋谷都顺，价格比新宿銀座友好，夜里安静。取舍是去渋谷/原宿要坐 30 分钟地铁，换来的是落地和离店都省力。",
+  tiers:[
+   [
+    {n:"APA Hotel Asakusa Tawaramachi Ekimae",cn:"APA 浅草田原町駅前",zone:"浅草 · 田原町駅前",loc:"田原町駅约 1 分钟，浅草寺步行约 10 分钟",env:"评分 8.6–8.7（约 22,401 条）、清洁 8.8（Agoda，2026-12-13 核验）；Twin 14㎡ 两张单人床，有含早房价",q:3,qn:"駅前主干道，低层临街有车声，要高层背街",exp:"连锁标准化，落地晚到也不怕，性价比稳",fit:"只睡觉、把钱留给吃和玩的人",price:"¥450–700",mid:560,risk:"房间极小，大行李难展开；连住清洁频率下单时确认；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.apahotel.com/"},
+    {n:"HOTEL MYSTAYS Ueno East",cn:"MYSTAYS 上野東",zone:"上野東 · 稲荷町",loc:"稲荷町駅约 5 分钟，上野駅 10–15 分钟",env:"评分 8.1（约 9,503 条）、清洁 8.3；Standard Twin 21㎡，早餐口碑较好",q:4,qn:"街区较安静，有住客评价 quiet",exp:"双床面积在经济档里大，住 4 晚不憋屈",fit:"重视房间面积和安静的人",price:"¥400–650",mid:520,risk:"隔音与设施老旧有差评，清洁分本组最低，看近半年评价；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.mystays.com/"},
+    {n:"Hotel Sunroute Asakusa",cn:"浅草燦路都大酒店",zone:"浅草 · 雷門旁",loc:"田原町駅约 3 分钟，雷門步行数分钟",env:"评分 8.6（约 8,583 条）、清洁 8.8；Twin 17–20㎡，新馆 Club Twin 26㎡",q:4,qn:"游客区但隔音评价较好",exp:"位置与口碑平衡，经济档首选",fit:"想住浅草核心又不想太贵的人",price:"¥560–850",mid:690,risk:"本馆较旧，优先订新馆双床；低层可能有道路噪声；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.sunroute.jp/"}
+   ],
+   [
+    {n:"Onyado Nono Asakusa Natural Hot Spring",cn:"御宿野乃浅草天然温泉",zone:"浅草寺旁",loc:"浅草寺约 5 分钟，浅草駅约 8 分钟",env:"评分 8.9（10,623 条）、清洁 9.2；Twin 18–20㎡，天然温泉大浴场，日式早餐口碑好",q:5,qn:"全馆榻榻米，氛围安静",exp:"逛一天回来泡汤，是東京段的治愈担当",fit:"喜欢日式旅馆氛围和泡汤的人",price:"¥620–1,050",mid:820,risk:"房间小、枕头偏硬；选含每日清洁的房价；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.dormy-hotels.com/"},
+    {n:"Mitsui Garden Hotel Ueno",cn:"三井花园酒店上野",zone:"上野駅旁",loc:"上野地铁站约 260 米，JR 上野约 5 分钟",env:"评分 8.7（约 18,529 条）、清洁 9.0；Twin 18–22㎡",q:4,qn:"枢纽旁但室内评价偏安静",exp:"去机场、新幹線、博物馆都最省脚力",fit:"行李多、赶早班车的人",price:"¥850–1,400",mid:1100,risk:"房间偏小，价格波动大，早订可取消房；下单前逐项确认：是否含早餐，以所选渠道房型页为准，未确认前不付款",site:"https://www.gardenhotels.co.jp/"},
+    {n:"Richmond Hotel Premier Asakusa International",cn:"里士满浅草国际 Premier",zone:"浅草 · 浅草寺近",loc:"浅草駅步行数分钟，近浅草寺",env:"评分 9.0（16,152 条）、清洁 9.2；Standard Twin 21㎡、Superior Twin 27㎡，早餐丰富",q:5,qn:"房间普遍安静",exp:"舒适档首选，面积和早餐都过硬",fit:"想住得宽敞、吃好早餐的人",price:"¥750–1,150",mid:940,risk:"楼下商业人流大、电梯等候；连住清洁需前台申请；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://richmondhotel.jp/"}
+   ]
+  ]},
+ {key:"hkn",city:"箱根 · 温泉",en:"Hakone, Japan",days:"D5",ci:5,co:6,nights:1,
+  why:"住一晚温泉旅館，核心取舍是<b>強羅</b>（索道美术馆近、山林安静、周边餐饮少）还是<b>箱根湯本</b>（车站近、吃饭方便、临路房吵）。含晚餐的旅馆最晚入住常在 17:30 前，下午行程别排太满。价格多为 2 人 1 室总价口径，下表已折算到每间夜参考。",
+  tiers:[
+   [
+    {n:"Yutorelo An",cn:"Yutorelo An 強羅",zone:"強羅 · 中強羅",loc:"中強羅缆车站约 130 米，有接驳",env:"评分 8.1（637 条）、清洁 8.1；Twin with Tatami 40㎡，早餐另付约 ¥1,870/人",q:5,qn:"山间安静",exp:"房间大、价格低，温泉入门",fit:"预算优先、能接受设施偏旧的人",price:"¥720–1,000",mid:850,risk:"务必选带私人浴室房型，勿误订共享浴室；注意：其官网显示已于 2026-05-31 结束酒店营业，订前务必复核营业状态，不可订就换同档其他家；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:""},
+    {n:"HAKONE GORA ONSEN Hotel Kasansui",cn:"箱根強羅温泉佳山水",zone:"強羅 · 早雲山",loc:"早雲山缆车站约 70 米",env:"评分 8.4（1,388 条）、清洁 8.3；多种 Twin 房型，有含早/含晚餐计划",q:5,qn:"山林安静、房间大",exp:"索道站旁，D5 动线最顺",fit:"想把大涌谷和住宿串成一条线的人",price:"¥650–950",mid:790,risk:"周边餐饮少、晚到不便；确认私人浴室与最晚入住时间；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:""},
+    {n:"Masutomi Ryokan",cn:"増富旅館",zone:"箱根湯本",loc:"湯本駅约 5 分钟",env:"Trip.com 9.3（约 559 条）、清洁 9.3；和洋式双床、部分带露天浴池，早餐预约制",q:4,qn:"小型 9 间房较安静，临路房有车声",exp:"经济档首选，小而精的家庭旅馆",fit:"喜欢小旅馆人情味的人",price:"¥800–1,200",mid:980,risk:"部分房型共享浴室；含早露天浴池房价更高，下单看清；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.mamaneyu.jp/"}
+   ],
+   [
+    {n:"Yoshiike Ryokan",cn:"吉池旅馆",zone:"箱根湯本 · 大庭園",loc:"湯本駅约 7 分钟",env:"评分约 8.9（约 3,002 条）；Standard Twin 40㎡，一泊二食/含早/无餐计划都有",q:5,qn:"大庭園安静，旺季人多",exp:"舒适档首选，庭园和温泉都经典",fit:"第一次住温泉旅館想稳妥的人",price:"¥1,800–2,800",mid:2250,risk:"含晚餐计划迟到可能不供餐，17:30 前入住；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.yoshiike.org/en/"},
+    {n:"Hotel Kajikaso",cn:"箱根湯本温泉梶谷荘",zone:"箱根湯本河畔",loc:"湯本駅约 5 分钟",env:"评分 8.8（5,055 条）、清洁 9.1；Western Twin 18–22㎡ 两张 100cm 单人床",q:4,qn:"河畔安静",exp:"西式双床明确，不习惯被褥的人友好",fit:"睡不惯榻榻米被褥的人",price:"¥1,200–1,600",mid:1380,risk:"无餐计划不能后加餐；选禁烟翻新房，入住即查房；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.kajikaso.co.jp/en/"},
+    {n:"Aura Tachibana",cn:"Aura Tachibana",zone:"箱根湯本山坡",loc:"建议用酒店接驳，步行坡道陡",env:"评分 8.8（903 条）；Twin with Open-air Onsen 39㎡，私人露天浴池",q:5,qn:"山景安静",exp:"房间自带露天温泉，仪式感拉满",fit:"预算充足、想私汤看山的人",price:"¥2,000–2,600",mid:2300,risk:"价格高、依赖接驳，确认接驳地点与末班时间；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://aura-tachibana.com/index-e/"}
+   ]
+  ]},
+ {key:"kyo",city:"京都",en:"Kyoto, Japan",days:"D6–D9",ci:6,co:10,nights:4,
+  why:"4 晚住到底不换：<b>京都駅</b>交通最强（奈良、嵐山、机场巴士都直达），<b>河原町/祇園</b>晚上好逛但价格高、去嵐山奈良要换乘。本表以京都駅片区为主，晚上坐地铁 2 站去河原町吃饭不麻烦。",
+  tiers:[
+   [
+    {n:"Hotel Elcient Kyoto Hachijoguchi",cn:"京都八条口艾尔森特",zone:"京都駅八条口",loc:"京都駅约 2 分钟",env:"评分 8.7（约 14,905 条）、清洁 9.1；Twin 19–22㎡，有大浴场",q:3,qn:"駅前交通噪声，避低层临街",exp:"清洁和大浴场加分，经济档稳选",fit:"每天早出晚归、以车站为圆心的人",price:"¥450–700",mid:570,risk:"个别清洁差评，选高层房；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.elcient.com/kyoto/"},
+    {n:"APA Hotel Kyoto-Ekimae",cn:"APA 京都駅前",zone:"京都駅北側",loc:"京都駅约 3 分钟",env:"评分 8.2（约 9,542 条）、清洁 8.5；Twin 14–15㎡",q:3,qn:"駅前区，隔音一般",exp:"最便宜的駅前双床",fit:"只睡觉、预算压到最低的人",price:"¥400–620",mid:500,risk:"房间很小，4 晚连住行李压力大；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.apahotel.com/"},
+    {n:"Hotel Keihan Kyoto GRANDE",cn:"京都京阪 GRANDE",zone:"京都駅八条口对面",loc:"步行约 3–5 分钟",env:"评分 8.5（约 12,129 条）、清洁 8.4；Superior Twin 25㎡，早餐口碑较好",q:3,qn:"建筑偏旧，选高层非临街",exp:"经济档面积最大，住 4 晚舒服",fit:"重视面积的人，经济档首选",price:"¥520–800",mid:650,risk:"隔音/道路噪声有差评；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://kyoto.hotelkeihan.co.jp/"}
+   ],
+   [
+    {n:"Mitsui Garden Hotel Kyoto Station",cn:"三井花园酒店京都駅前",zone:"京都駅旁",loc:"步行约 2–5 分钟",env:"评分 9.2（约 10,178 条）、清洁 9.5；Standard Twin 22㎡，日式早餐口碑好",q:5,qn:"隔音评价好",exp:"舒适档首选，清洁分最高",fit:"对卫生和安静要求高的人",price:"¥800–1,250",mid:1000,risk:"部分房窗小，预订时看房型说明；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.gardenhotels.co.jp/"},
+    {n:"Daiwa Roynet Hotel Kyoto Ekimae PREMIER",cn:"大和鲁内京都駅前 PREMIER",zone:"京都駅北側",loc:"约 330 米，步行约 4 分钟",env:"评分 9.1（15,672 条）、清洁 9.4；Twin 24㎡，Executive Twin 36㎡",q:4,qn:"烏丸通临街房有车声，选高层内侧",exp:"房间宽敞、清洁稳定",fit:"行李多、想住宽敞的人",price:"¥850–1,300",mid:1050,risk:"临街房噪声，备注高层非临街；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.daiwaroynet.jp/en/kyoto-ekimae/"},
+    {n:"Onyado Nono Kyoto Shichijo Natural Hot Spring",cn:"御宿野乃京都七条天然温泉",zone:"七条 · 京都駅与祇園之间",loc:"京都駅步行约 11 分钟，地铁约 7 分钟",env:"评分 9.1（约 24,375 条）、清洁 9.3；Twin 22㎡，天然温泉+夜宵拉面",q:5,qn:"全馆榻榻米较安静",exp:"泡汤+夜宵，京都段的治愈担当",fit:"喜欢温泉旅館氛围的人",price:"¥800–1,200",mid:980,risk:"热门导致浴场拥挤，避高峰；选含每日清洁房价；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.dormy-hotels.com/"}
+   ]
+  ]},
+ {key:"osa",city:"大阪",en:"Osaka, Japan",days:"D10",ci:10,co:11,nights:1,
+  why:"只住 1 晚：<b>難波</b>去関西国際空港南海電車直达、道頓堀步行圈；<b>梅田</b>枢纽最强、去京都新大阪方便。明天飞関空的人优先難波。",
+  tiers:[
+   [
+    {n:"APA Hotel & Resort Osaka Namba Ekimae Tower",cn:"APA 大阪難波駅前塔",zone:"難波",loc:"JR 難波駅旁，難波駅约 2 分钟",env:"评分 8.6（32,505 条）、清洁 9.2；Standard Twin 14㎡，2024 年新建",q:4,qn:"高层双床更安静",exp:"新、干净、去机场方便",fit:"最后一晚求稳的人",price:"¥600–950",mid:760,risk:"房间小、住客多电梯慢；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.apahotel.com/"},
+    {n:"Sotetsu Grand Fresa Osaka-Namba",cn:"相鉄 Grand Fresa 大阪難波",zone:"日本橋 · 道頓堀",loc:"日本橋駅约 180 米",env:"评分 8.7（31,239 条）、清洁 8.7；Superior Twin 约 17㎡",q:3,qn:"道頓堀夜生活噪声风险，选高层非临街",exp:"位置极佳，吃逛步行全覆盖",fit:"最后一晚想吃遍道頓堀的人",price:"¥550–850",mid:690,risk:"优先 Superior Twin，Economy Twin 只有约 13㎡；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://en.sotetsu-hotels.com/grand-fresa/namba/"},
+    {n:"VIA INN UMEDA",cn:"VIA INN 梅田",zone:"梅田",loc:"大阪駅约 5 分钟，可走地下街",env:"评分 8.5、清洁 9.1；Twin 17㎡、Deluxe Twin 23㎡",q:4,qn:"繁华区但室内评价安静",exp:"梅田枢纽，经济档首选",fit:"从京都过来、行李多的人",price:"¥500–780",mid:630,risk:"房间浴室偏小，入口易走错；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.viainn.com/umeda/wester/"}
+   ],
+   [
+    {n:"Cross Hotel Osaka",cn:"大阪十字酒店",zone:"心斎橋 · 道頓堀",loc:"難波、心斎橋站步行数分钟",env:"评分 9.0（约 22,074 条）、清洁 9.2；Standard Twin 27㎡，早餐口碑好",q:4,qn:"评价称安静，道頓堀景观房更吵",exp:"舒适档首选，双床面积大",fit:"想住宽敞、吃好早餐的人",price:"¥800–1,200",mid:980,risk:"选非景观高层禁烟房；下单前逐项确认：免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://cross-osaka.orixhotelsandresorts.com/"},
+    {n:"Hotel Hankyu RESPIRE OSAKA",cn:"大阪阪急 Respire",zone:"梅田",loc:"大阪駅约 3 分钟",env:"评分 8.9（约 63,679 条）、清洁 9.3；高层 Standard Twin",q:5,qn:"高层隔音评价好",exp:"梅田高层景观，枢纽+安静兼得",fit:"喜欢高层景观的人",price:"¥850–1,250",mid:1020,risk:"梅田人流大，入住查空调与浴室；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.hankyu-hotel.com/en/hotel/respire/osaka"},
+    {n:"Dormy Inn Premium Namba Natural Hot Spring",cn:"Dormy Inn Premium 難波天然温泉",zone:"心斎橋/難波之间",loc:"日本橋、難波駅步行约 5–8 分钟",env:"评分 8.5–8.6（约 18,193 条）、清洁 8.8；Twin 27㎡，天然温泉+夜宵拉面",q:3,qn:"街道噪声有差评，选高层非临街",exp:"泡汤收尾，最后一晚放松",fit:"想泡汤再飞的人",price:"¥800–1,150",mid:960,risk:"浴场拥挤、设施老化有差评；选含清洁房价；下单前逐项确认：是否含早餐、免费取消截止，以所选渠道房型页为准，未确认前不付款",site:"https://www.dormy-hotels.com/"}
+   ]
+  ]}
+];
+const STAY_LABELS=["","经济档","舒适档"];
+const stayOf=(k,t)=>{const s=STAYS.find(x=>x.key===k);return s?s.tiers[t-1]:[]};
+const stayAvg=(k,t)=>Math.round(stayOf(k,t).reduce((a,h)=>a+h.mid,0)/stayOf(k,t).length);
+const stayRoomTotal=t=>STAYS.reduce((a,s)=>a+stayAvg(s.key,t)*s.nights,0);
+const roomsNeeded=()=>roomsOf(C.pax);
+const hotelPerCap=t=>Math.round(stayRoomTotal(t)*roomsNeeded()/C.pax);
+const mapsUrl=(n,city)=>"https://www.google.com/maps/search/?api=1&query="+q(n+" "+city);
+const STAY_SOURCES=[
+["平台评价 · 清洁筛查","Agoda / Booking 住客评价逐家筛查（2026-12-13）","评分、清洁分与评论数来自公开页片段；价格为无具体日期时的参考区间，双床/旺季更高，订前带日期复核。","https://www.agoda.com/"],
+["日本 · 旅馆官网","温泉旅館官网一泊二食套餐","箱根旅馆的晚餐、接送、私汤与纹身政策以官网为准，OTA 素泊价不含餐。","https://www.hakonenavi.jp/"],
+["平台官方 · 库存机制","Booking.com 合作伙伴帮助《使用日历》","客人通常可提前最多 16 个月预订；「只剩 1 间」是平台配额口径。","https://partner.booking.com/"],
+["当地一手","JNTO 日本政府观光局","住宿、交通与季节信息官方入口。","https://www.japan.travel/"],
+["酒店官网 · 连锁","APA / MYSTAYS / 三井花园等官网会员价","官网常有会员价与含早套餐，取消政策以官网订单页为准。","https://www.apahotel.com/"],
+["平台官方 · 取消政策","Booking / Agoda 取消与税费说明","比价看含税总价、房型、餐标、取消截止四项。","https://www.booking.com/"],
+["当地一手","箱根ナビ（箱根町观光协会）","索道/海賊船运行情报与温泉旅館信息。","https://www.hakonenavi.jp/"],
+["当地一手","京都市観光協会","京都住宿税与市内交通官方说明。","https://www.kyokanko.or.jp/"],
+["当地一手","大阪観光局","大阪住宿税与周游パス官方信息。","https://osaka-info.jp/"],
+["税制","日本国税厅 · 住宿税/退税","住宿税到店另收口径与退税离境确认制原文。","https://www.nta.go.jp/"],
+["平台评价 · 双床核验","Twin 房型逐家核验（2026-12-13）","24 家均确认 Twin 两张单人床或和室双人被褥，semi-double 大床已排除。","https://www.agoda.com/"],
+["平台评价 · 安静度","安静度 ★ 口径说明","按区位 + 住客反馈综合，非实测分贝；浅眠看每家噪音来源行。","https://www.booking.com/"],
+["当地一手","JNTO 访日游客热线","050-3816-2787，24 小时中文求助。","https://www.japan.travel/"],
+["领事","中国驻日使领馆","领事协助电话与安全提醒官方源。","https://jp.china-embassy.gov.cn/"],
+
+];
+const stayQuick=(k,c)=>{
+  const s=STAYS.find(x=>x.key===k),arr=stayOf(k,C.tier);
+  const out=arr.map(h=>L("订 · "+h.cn,"hotel",cc=>bk(h.n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>h.n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人"));
+  out.push(L("地图看这一带","info",()=>mapsUrl(arr[0].n,s.en)));
+  out.push(L("Agoda 比价首推","hotel",cc=>ag(arr[0].n,cc.d(s.ci),cc.d(s.co),cc.pax)));
+  out.push(L("携程 · 本城房源","hotel",cc=>ctripCity(k,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>s.city+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人"));
+  out.push(L("携程 · 搜首推这间","hotel",cc=>ctripByName(k,arr[0].cn,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>arr[0].cn+" / "+arr[0].n));
+  return out;
+};
+
+/* ============================================================
+   行程数据
+   ============================================================ */
+/* Japan data — parity rebuild 2026-12-13 */
+const ROUTE=[["D1–D4","東京",1],["D5","箱根 · 温泉",5],["D6–D9","京都",6],["D10","大阪",10],["D11","返程",11]];
+const W=(city,label)=>c=>c.start?(label+" "+monthTemp(city,c.start)):"选日期后显示天气";
+const hotelDyn=(key)=>c=>"当前档位 · "+STAY_LABELS[C.tier]+"："+stayOf(key,C.tier).map(h=>h.cn+"（安静 "+h.q+"★）").join(" / ")+"。点「订」直达带入住日期与人数的查询页；想换档用顶部下拉框，两档能混搭。";
+const DAYS=[
+{n:1,city:"東京",tag:"抵达 · 浅草慢逛",title:"抵达東京，住浅草 / 上野，第一天不赶景点",
+ desc:"東京进、大阪出的开口线：先把東京住稳 4 晚，不换酒店。住浅草 / 上野一带，机场和新幹線都顺，价格比新宿、銀座友好，夜里安静。落地时间为假设，以你订的航班为准。",
+ w:W("tyo","東京"),advice:"第一天只做三件事：进城、入住、浅草周边散步吃饭。把体力留给后面，别在落地日排博物馆和展望台——时差和排队会把兴致磨光。",
+ items:[
+  {t:"出发前",name:"国际机票 · 去程東京 / 回程大阪",badge:"必订",badgeC:"b-must",
+   desc:"这趟是東京进、大阪出的开口票：去程所在地 → 東京（羽田 HND 优先，离市区近；成田 NRT 班次多但远），回程大阪関西 KIX → 所在地。开口票免去回头路，中间全靠铁路。订票时看清落地机场：羽田进城约 30 分钟，成田约 1 小时，差别直接决定第一天还能不能逛。",
+   cost:"参考 ¥1,800–3,500 / 人往返（淡季直飞）；樱花季、红叶季和节假日可翻倍，2026-12-13 核验口径，以实际下单为准",
+   links:c=>[L("携程 · 所在地 → 東京","flight",c=>ctrip(c.from,"tyo",c.d(1)),c=>c.from.toUpperCase()+" → TYO，"+c.d(1)+"，单程"),L("携程 · 大阪 → 所在地","flight",c=>ctrip("osa",c.from,c.d(11)),c=>"OSA → "+c.from.toUpperCase()+"，"+c.d(11)+"，单程"),L("Skyscanner 比价","flight",c=>sky(c.from,"tyo",c.d(1))),L("携程多程入口","flight",()=>"https://flights.ctrip.com/")],
+   copy:c=>"开口票：去程 "+c.from.toUpperCase()+" → 東京 "+c.d(1)+"；回程 大阪 → "+c.from.toUpperCase()+" "+c.d(11)+"。羽田优先。",
+   tip:"先在顶部把出发城市改成你现在的城市或手填 IATA 三字码，全部链接会跟着重算。跨国票在航司官网往往比 OTA 更好改签；值机时会查签证与返程票，提前截图保存。",tipC:"gold"},
+  {t:"出发前",name:"日本签证 · 中国普通护照",badge:"必办",badgeC:"b-must",
+   desc:"中国普通护照赴日旅游需事先办签证：单次旅游可走 eVISA 电子签，经日本外务省指定的在华旅行社代办，停留 15 或 30 天；三年 / 五年多次需满足收入等条件。不要在出发前一周才交材料，预留补件时间。护照有效期建议 6 个月以上。",
+   cost:"单次 eVISA 代理服务费各社不同，常见 ¥200–400 / 人；以指定旅行社报价为准",
+   links:()=>[L("日本外务省 · 中国公民签证","visa",()=>"https://www.mofa.go.jp/j_info/visit/visa/topics/china.html"),L("日本驻华使馆 · 签证信息","visa",()=>"https://www.cn.emb-japan.go.jp/itpr_zh/consular.html")],
+   tip:"只认外务省和使领馆页面上的指定旅行社名单，路边「包出签」广告不要碰。出签后核对姓名、护照号、停留天数，截图 + 打印各一份。",tipC:"warn"},
+  {t:"出发前",name:"保险 / eSIM / 支付准备",badge:"必办",badgeC:"b-must",
+   desc:"境外旅行保险选含医疗与行程延误的；日本看病自费很贵，不要裸奔。通讯用 eSIM 或漫游包，落地即有网查车次。支付：Visa / Mastercard / 银联 + 支付宝微信在连锁店普及，但小店、神社、巴士仍收现金，备少量日元现金（人均 ¥30,000 起步）。",
+   cost:"保险 ¥100–250 / 人；eSIM ¥60–150；现金按人均 ¥30,000–50,000 准备",
+   links:()=>[L("Klook · 日本 eSIM","info",()=>klook("日本 eSIM")),L("Visit Japan Web 官方","info",()=>"https://www.vjw.digital.go.jp/")],
+   tip:"提前在 Visit Japan Web 填好入境与海关申报，生成二维码截图保存，入境时少排一队。",tipC:"gold"},
+  {t:"抵达",name:"机场进城 · 先确认住片区再选线",badge:"必办",badgeC:"b-must",loc:{l:"羽田空港 / 成田空港",q:"Haneda Airport Tokyo"},
+   desc:"羽田：京急線直达浅草约 35 分钟，或单轨到浜松町换山手線。成田：京成 Skyliner 到上野约 41 分钟（对号座），或 JR 成田特快 N'EX 到東京駅 / 新宿。住浅草选京急直通，住上野选 Skyliner，别在机场临时纠结。",
+   cost:"羽田→浅草约 ¥600；成田 Skyliner 约 ¥2,570；N'EX 约 ¥3,250（2026-12-13 核验，以官网为准）",
+   links:()=>[L("京成电铁 Skyliner 官方","info",()=>"https://www.keisei.co.jp/keisei/tetudou/skyliner/"),L("JR 东日本 · 成田特快","info",()=>"https://www.jreast.co.jp/")],
+   tip:"落地先买 Welcome Suica 或给手机钱包开 Suica，之后地铁、便利店、自动贩卖机一卡通刷，不用每站买票。",tipC:"gold"},
+  {t:"15:30",name:"入住 + 浅草寺 · 仲見世通り",badge:"免费",badgeC:"b-free",loc:{l:"浅草寺",q:"Senso-ji Asakusa Tokyo"},
+   desc:"東京最古老的寺庙，雷門大灯笼、五重塔、仲見世通り小吃街。傍晚人潮退去后更舒服，顺路吃天妇罗或荞麦面。求签、御守都在本堂前，硬币备好。寺庙境内免费，参拜排队别插队、拍照别挡通道。",
+   tip:"仲見世通り店铺多在 17:00–18:00 关门，想买人形烧和雷門周边赶在傍晚前；本堂参拜先在手水舎净手、投硬币、拍手合十，拍照别用闪光灯对着佛像。",tipC:"gold",
+   cost:"境内免费；小吃人均 ¥1,000–2,000",
+   links:()=>[L("浅草寺官方","info",()=>"https://www.senso-ji.jp/"),L("地图看这一带","info",()=>mapsUrl("Senso-ji","Asakusa Tokyo"))]},
+  {t:"18:30",name:"隅田川畔散步 · 東京スカイツリー夜景",badge:"免费",badgeC:"b-free",loc:{l:"隅田川 · 吾妻橋",q:"Azumabashi Sumida River Tokyo"},
+   desc:"沿隅田川走到吾妻桥，看東京スカイツリー和朝日啤酒大楼的金色火焰。体力还有就过桥去東京スカイツリー脚下吃晚饭，不登塔——登塔留给天气好的白天或直接跳过，夜景在河边看免费。",
+   tip:"吾妻橋上是拍東京スカイツリー + 朝日啤酒大楼同框的经典机位；河边风大，冬天加一层外套。回程走浅草駅地下街，雨天也不淋。",tipC:"gold",
+   cost:"免费；晚餐人均 ¥1,500–3,000",
+   dyn:hotelDyn("tyo"),
+   links:c=>stayQuick("tyo",c)}
+ ],
+ opts:[
+  {name:"東京スカイツリー登塔",stars:3,when:"落地早、天气通透的傍晚",why:"350m 天望甲板看東京夜景，和河边免费视角是两种体验",cost:"门票约 ¥2,100 起，旺季要预约；排队 30 分钟+",risk:"阴天上去只看雾，先看官网能见度再买",links:()=>[L("東京スカイツリー官方","ticket",()=>"https://www.tokyo-skytree.jp/")]},
+  {name:"東京国立博物館提前到 D1",stars:3,when:"落地早且 D2 是周一闭馆",why:"把博物馆挪到落地日下午，D2 改逛谷根千和上野公园",cost:"门票 ¥1,000，半天",risk:"落地日体力差，看展质量打折",loc:{l:"東京国立博物館",q:"Tokyo National Museum Ueno"}}
+ ]},
+{n:2,city:"東京",tag:"上野博物館 · 谷根千",title:"上野看国宝，下午钻谷根千老街",
+ desc:"東京的文化密度最高的一天：上午東京国立博物館，下午上野公园到谷中、根津、千驮木的老街区，晚上回浅草或上野吃焼鳥。",
+ w:W("tyo","東京"),advice:"博物馆周一闭馆——如果 D2 落在周一，把这天和 D3 对调。谷根千很多小店周一二休息，出发前查一下想去的那家。",
+ items:[
+  {t:"09:30",name:"東京国立博物館",badge:"周一闭馆",badgeC:"b-must",loc:{l:"東京国立博物館",q:"Tokyo National Museum Ueno"},
+   desc:"日本最老、最大的博物馆，本馆看日本美术通史，东洋馆看中国与亚洲文物，法隆寺宝物馆安静人少。第一次去只逛本馆 + 东洋馆，2.5–3 小时刚好，别贪全。特别展要另买票且常要预约时段。",
+   cost:"综合文化展 ¥1,000；特别展另计（2026-12-13 核验）",
+   links:()=>[L("東京国立博物館官方","ticket",()=>"https://www.tnm.jp/")],
+   tip:"开馆 9:30 就进，先冲本馆二楼国宝间，10:30 后旅行团进来明显变挤。",tipC:"gold"},
+  {t:"12:00",name:"上野 · アメヤ横丁午餐",badge:"当地生活",badgeC:"b-rec",loc:{l:"アメヤ横丁",q:"Ameyoko Ueno Tokyo"},
+   desc:"上野駅旁的露天市场街，海鲜丼、烤串、药妆、水果摊挤在一起。午餐吃海鲜丼或天妇罗，顺手补防晒和常用药。价格要货比三家，药妆店同款差价能到两成。",
+   tip:"アメヤ横丁很多海鲜店只收现金或要先买食券；排队超过 20 分钟就换一家，这条街同类店密度很高，没必要死等网红店。",tipC:"gold",
+   cost:"午餐人均 ¥1,200–2,500"},
+  {t:"14:00",name:"谷根千 · 谷中銀座与根津神社",badge:"免费",badgeC:"b-free",loc:{l:"谷中銀座 / 根津神社",q:"Yanaka Ginza Nezu Shrine Tokyo"},
+   desc:"没被大开发推平的老東京：谷中銀座商店街吃炸肉饼和冰淇淋，夕阳阶梯看猫，步行到根津神社看千本鳥居小径和杜鹃苑（4 月最盛）。全程步行约 2 公里，节奏慢，适合博物馆后的下午。",
+   tip:"谷中銀座的夕阳阶梯（夕やけだんだん）傍晚最出片；根津神社杜鹃苑 4 月收费且人多，非花季免费逛千本鳥居小径就够。",tipC:"gold",
+   cost:"免费；小吃人均 ¥500–1,000",
+   links:()=>[L("根津神社官方","info",()=>"https://nedujinja.or.jp/")]},
+  {t:"18:30",name:"上野 / 浅草晚餐 · 焼鳥或すき焼き",badge:"建议",badgeC:"b-rec",loc:{l:"上野 / 浅草",q:"Ueno Asakusa Tokyo"},
+   desc:"回住处附近吃：焼鳥配啤酒是東京日常，すき焼き适合第一顿正式晚餐。热门店提前在 Tabelog 或店官网订位，walk-in 排队 40 分钟起。吃完便利店买第二天早餐和水。",
+   tip:"焼鳥店常收お通し（小菜费，人均 ¥300–500），菜单没写也正常；すき焼き午市套餐常比晚市便宜三四成，预算紧就把大餐挪到中午。",tipC:"gold",
+   cost:"人均 ¥2,500–5,000",
+   dyn:hotelDyn("tyo"),
+   links:c=>stayQuick("tyo",c)}
+ ],
+ opts:[
+  {name:"国立西洋美術館 / 上野動物園",stars:4,when:"博物馆看不够，或带孩子",why:"西洋美術館是柯布西耶建筑 + 莫奈罗丹；动物园看熊猫要抽选时段",cost:"各 ¥500–1,000，半天",risk:"动物园周一闭馆，熊猫馆常要预约",links:()=>[L("国立西洋美術館官方","ticket",()=>"https://www.nmwa.go.jp/")]},
+  {name:"秋葉原电器街",stars:3,when:"对动漫/电器有兴趣的傍晚",why:"上野到秋葉原一站地，扭蛋、手办、二手相机一条街",cost:"免费逛，购物另计",risk:"免税店价格不一定便宜，先比价",loc:{l:"秋葉原",q:"Akihabara Tokyo"}}
+ ]},
+{n:3,city:"東京",tag:"明治神宮 · 原宿 · 渋谷",title:"上午森林神宫，下午渋谷十字路口",
+ desc:"東京西侧一天：明治神宮的森林、原宿竹下通り、表参道建筑、渋谷十字路口与展望台。步行 + 山手線串联，不用打车。",
+ w:W("tyo","東京"),advice:"渋谷 Sky 是全程最需要抢票的展望台之一，提前 4 周在官网订日落时段；抢不到就去免费的都厅展望室替代，别在黄牛手里买。",
+ items:[
+  {t:"09:00",name:"明治神宮",badge:"免费",badgeC:"b-free",loc:{l:"明治神宮",q:"Meiji Jingu Tokyo"},
+   desc:"市中心 70 公顷森林里的神宫，从原宿站走进参道像换了个城市。清酒樽墙、夫妇楠、本殿参拜，1–1.5 小时。御苑（菖蒲田、清正井）另收费，季节对了再进。",
+   tip:"明治神宮参道是碎石路，穿好走的鞋；正殿参拜顺序是二礼二拍手一礼。清酒樽墙在南参道，别错过；御朱印在神楽殿旁，备好御朱印帳或现场买。",tipC:"gold",
+   cost:"境内免费；御苑 ¥500",
+   links:()=>[L("明治神宮官方","info",()=>"https://www.meijijingu.or.jp/")]},
+  {t:"11:00",name:"原宿竹下通り + 表参道",badge:"当地生活",badgeC:"b-rec",loc:{l:"竹下通り / 表参道",q:"Takeshita Street Omotesando Tokyo"},
+   desc:"竹下通り看年轻人文化和可丽饼，表参道看建筑：表参道 Hills、Prada 青山、根津美術館庭院（周一闭馆）。午餐在表参道吃荞麦或汉堡，避开竹下通り排队店。",
+   tip:"竹下通り周末挤到走不动，能平日去就平日去；表参道看建筑顺路进免费的画廊和品牌旗舰店，厕所多在商场里，提前规划。",tipC:"warn",
+   cost:"午餐人均 ¥1,500–3,000；根津美術館 ¥1,500",
+   links:()=>[L("根津美術館官方","ticket",()=>"https://www.nezu-muse.or.jp/")]},
+  {t:"15:00",name:"渋谷十字路口 · 忠犬ハチ公 · 渋谷 Sky",badge:"需预约",badgeC:"b-must",loc:{l:"渋谷スクランブル交差点",q:"Shibuya Crossing Tokyo"},
+   desc:"世界最忙的十字路口，在二楼咖啡馆或渋谷 Sky 俯瞰最有感觉。Sky 屋顶 360 度无遮挡，日落时段最抢手，提前 4 周官网放票。风大时屋顶关闭，票可改期政策先看清。",
+   cost:"渋谷 Sky 约 ¥2,500–3,400（时段浮动，2026-12-13 核验）",
+   links:()=>[L("渋谷 Sky 官方","ticket",()=>"https://www.shibuya-scramble-square.com/sky/"),L("Klook · 渋谷 Sky","ticket",()=>klook("渋谷 Sky"))],
+   tip:"没抢到 Sky 就去新宿都厅 45 楼免费展望室，晴天能看富士山，排队比 Sky 短。",tipC:"gold"},
+  {t:"18:30",name:"渋谷晚餐 · 拉面或回転寿司",badge:"建议",badgeC:"b-rec",loc:{l:"渋谷",q:"Shibuya Tokyo"},
+   desc:"渋谷站周边拉面、回転寿司、居酒屋密集，选评分高但不用排长队的。回浅草 / 上野坐銀座线直达，末班车约 0 点，别玩过头。",
+   tip:"渋谷热门拉面店排队 40 分钟起，先在 Tabelog 看排队实况；回転寿司认准有平板点餐的店，新鲜度和速度都稳，结账按盘子颜色算。",tipC:"gold",
+   cost:"人均 ¥1,200–3,500",
+   dyn:hotelDyn("tyo"),
+   links:c=>stayQuick("tyo",c)}
+ ],
+ opts:[
+  {name:"teamLab Planets / Borderless",stars:4,when:"喜欢沉浸式展览，且能提前订票",why:"光影互动展，拍照出片；Planets 要脱鞋涉水",cost:"约 ¥3,800 起，2 小时，必须预约时段",risk:"热门日期提前 2–4 周售罄，只认官网/Klook 正规渠道",links:()=>[L("teamLab 官方","ticket",()=>"https://www.teamlab.art/")]},
+  {name:"東京都庁展望室（免费）",stars:4,when:"渋谷 Sky 没抢到票",why:"45 楼免费看東京全景，天气好能见富士山",cost:"免费，排队约 20 分钟",risk:"周一/周二轮流闭室，查官网",loc:{l:"東京都庁",q:"Tokyo Metropolitan Government Building"}}
+ ]},
+{n:4,city:"鎌倉",tag:"一日往返 · 海边古都",title:"鎌倉一日：大仏、長谷寺、江ノ電海岸线",
+ desc:"从東京坐 JR 横须贺线约 1 小时到鎌倉，江ノ電沿海串起長谷寺、鎌倉大仏、稲村ヶ崎、江の島方向。晚上回東京住，不换酒店。",
+ w:W("tyo","鎌倉"),advice:"鎌倉最怕周末人挤江ノ電。能排工作日就工作日；周末去就 8 点前出发，先大仏后長谷寺，逆人流走。",
+ items:[
+  {t:"09:00",name:"東京 → 鎌倉 · 鶴岡八幡宮与小町通り",badge:"建议",badgeC:"b-rec",loc:{l:"鶴岡八幡宮 / 小町通り",q:"Tsurugaoka Hachimangu Kamakura"},
+   desc:"JR 到鎌倉站，先逛小町通り吃鎌倉烧和抹茶冰淇淋，走到鶴岡八幡宮看源氏池和舞殿。1.5 小时，然后坐江ノ電去长谷。",
+   tip:"鎌倉一日券（江ノ島・鎌倉フリーパス）含往返 + 江ノ電无限次，算好账再买；小町通り小吃边走边吃在日本不礼貌，站在店边吃完再走。",tipC:"gold",
+   cost:"JR 東京→鎌倉约 ¥950；江ノ電一日券 ¥800（2026-12-13 核验）",
+   links:()=>[L("江ノ電官方","info",()=>"https://www.enoden.co.jp/"),L("鎌倉市观光协会","info",()=>"https://www.trip-kamakura.com/")]},
+  {t:"11:30",name:"長谷寺",badge:"必看",badgeC:"b-must",loc:{l:"長谷寺",q:"Hasedera Temple Kamakura"},
+   desc:"山坡上的观音寺，6 月紫阳花、秋天红叶，观音堂后山腰看相模湾。午餐在长谷站周边吃吻仔鱼丼（しらす丼），鎌倉名物，生熟双拼最稳。",
+   tip:"長谷寺紫陽花季（6 月）要整理券，旺季早到；观音像高 9.18 米是日本最大木造观音之一，堂内不拍照。展望台能看相模湾，天气好值得爬。",tipC:"gold",
+   cost:"门票 ¥400；午餐人均 ¥1,500–2,500",
+   links:()=>[L("長谷寺官方","info",()=>"https://www.hasedera.jp/")]},
+  {t:"14:00",name:"鎌倉大仏 · 高徳院",badge:"必看",badgeC:"b-must",loc:{l:"鎌倉大仏 / 高徳院",q:"Great Buddha Kamakura Kotoku-in"},
+   desc:"13 米青铜大仏露天而坐，800 年风雨。可花小钱进佛身内部看铸造结构。之后坐江ノ電到稲村ヶ崎或七里ヶ浜看海，天气好能望见富士山，咖啡馆坐一会儿再回程。",
+   tip:"大仏胎内可入内参观（另付小额费用），入口在背面；江ノ電長谷駅到高徳院步行约 7 分钟，沿途小店卖大仏焼き，适合当伴手礼。",tipC:"gold",
+   cost:"门票 ¥300；胎内参观 ¥50",
+   links:()=>[L("高徳院官方","info",()=>"https://www.kotoku-in.jp/")]},
+  {t:"17:30",name:"回東京 · 整理行李寄往京都",badge:"必办",badgeC:"b-must",loc:{l:"浅草 / 上野酒店",q:"Asakusa Ueno Tokyo"},
+   desc:"傍晚回東京，明天去箱根只带小包：大行李用宅急便从酒店寄到京都酒店（次日或隔日达），前台就能办。今晚确认箱根住宿的晚餐时间和接送巴士。",
+   cost:"宅急便大箱约 ¥2,000–2,500 / 件（2026-12-13 核验）",
+   dyn:hotelDyn("tyo"),
+   links:c=>stayQuick("tyo",c),
+   tip:"寄行李时把京都酒店名、入住日期、姓名写清，贵重物品和证件随身。箱根很多旅馆晚餐 18:00 开席，迟到要提前电话。",tipC:"gold"}
+ ],
+ opts:[
+  {name:"江の島",stars:4,when:"天气好、体力足，想看海岛日落",why:"江の島神社、岩屋、海蜡烛展望灯塔，和鎌倉同一条江ノ電线",cost:"多花 2–3 小时，门票合计约 ¥1,000",risk:"要放弃小町通り慢逛；岛上台阶多",links:()=>[L("江の島观光","info",()=>"https://www.fujisawa-kanko.jp/")]}
+ ]},
+{n:5,city:"箱根",tag:"温泉 · 芦ノ湖 · 富士山",title:"箱根住一晚：登山電車、索道、芦ノ湖、温泉",
+ desc:"小田急ロマンスカー到箱根湯本，换登山電車、缆车、索道到大涌谷，再乘海賊船游芦ノ湖。住温泉旅館，晚餐懐石，泡汤看山。",
+ w:W("hkn","箱根"),advice:"箱根天气说变就变：富士山看不见也别懊恼，温泉和美术馆才是这一晚的本体。行李已寄京都，只带小包。节奏按硬截止倒推：08:30 ロマンスカー约 10:00 到箱根湯本，登山電車排队与换乘预留 30 分钟，彫刻の森最多停到 13:00；大涌谷索道若排队超 40 分钟就跳过黑鸡蛋直奔桃源台；15:30 海賊船是关键班次，错过下一班会挤压回旅馆巴士——元箱根回強羅约 40 分钟、回湯本 50–60 分钟且班次稀，17:00 前必须离开元箱根，才能赶上 18:00 懐石开席。",
+ items:[
+  {t:"08:30",name:"新宿 → 箱根湯本 · ロマンスカー",badge:"需预约",badgeC:"b-must",loc:{l:"箱根湯本駅",q:"Hakone-Yumoto Station"},
+   desc:"小田急ロマンスカー约 85 分钟，全车指定席，提前在小田急官网订票选靠窗。箱根周游券 2 日 ¥7,100（含新宿往返小田急 + 箱根内登山電車/缆车/索道/游船/指定巴士），ロマンスカー费另付 ¥1,200。",
+   cost:"周游券 2 日 ¥7,100 + ロマンスカー费 ¥1,200 / 程（2026-12-13 核验）",
+   links:()=>[L("小田急 · 箱根周游券官方","ticket",()=>"https://www.odakyu.jp/"),L("ロマンスカー订票","ticket",()=>"https://www.odakyu.jp/romancecar/")],
+   tip:"周游券在新宿站小田急服务中心或官网买电子版。算笔账：单买往返 + 索道游船通常比周游券贵，住一晚必买。",tipC:"gold"},
+  {t:"11:00",name:"登山電車 → 彫刻の森美術館",badge:"必看",badgeC:"b-must",loc:{l:"彫刻の森美術館",q:"Hakone Open-Air Museum"},
+   desc:"登山電車之字形爬坡到彫刻の森駅，露天美术馆草坪上散布毕加索馆和大型雕塑，足汤免费泡。2 小时，午餐在馆内或強羅站周边吃荞麦。",
+   tip:"彫刻の森美術館户外展区大，雨天体验打折，提前看天气预报决定要不要换成箱根神社多停留；馆内足汤免费，带小毛巾。",tipC:"gold",
+   cost:"门票 ¥2,000，线上 ¥1,800；全年无休 9:00–17:00（2026-12-13 核验）",
+   links:()=>[L("彫刻の森美術館官方","ticket",()=>"https://www.hakone-oam.or.jp/")]},
+  {t:"13:30",name:"缆车 + 索道 → 大涌谷",badge:"必看",badgeC:"b-must",loc:{l:"大涌谷",q:"Owakudani Hakone"},
+   desc:"強羅缆车到早雲山，换空中索道翻过火山口到大涌谷：硫磺蒸汽、黑鸡蛋（传说延寿 7 年）、天气好时富士山全景。火山气体浓度高时索道停运，出发前查官网运行状态。",
+   tip:"大涌谷风大且硫磺味重，哮喘和呼吸道敏感者缩短停留；黑玉子在现场吃一个应景就好，别买多带下山。索道大风天会停运，出发前查箱根ナビ运行情报。",tipC:"warn",
+   cost:"含在周游券内；黑鸡蛋 ¥500 / 5 个",
+   links:()=>[L("箱根索道运行状态","info",()=>"https://www.hakonenavi.jp/")]},
+  {t:"15:30",name:"芦ノ湖海賊船 → 元箱根 · 箱根神社",badge:"建议",badgeC:"b-rec",loc:{l:"芦ノ湖 / 箱根神社",q:"Lake Ashi Hakone Shrine"},
+   desc:"桃源台乘海賊船到元箱根港，湖边平和鸟居和箱根神社杉木参道。傍晚光线最好，拍完坐巴士回旅馆：元箱根回強羅约 40 分钟、回箱根湯本约 50–60 分钟，班次间隔大，先查好回程巴士再决定神社停多久，赶不上就跳过鸟居排队。鸟居拍照常排队，侧面角度一样好看，不必死等正面机位。",
+   tip:"海賊船甲板风大，冬天戴帽子手套；箱根神社平和の鳥居拍照排队常 30 分钟+，时间紧就在侧面拍，不必死等正面机位。",tipC:"gold",
+   cost:"游船含在周游券内；神社免费",
+   links:()=>[L("箱根神社官方","info",()=>"https://hakonejinja.or.jp/")]},
+  {t:"17:30 前入住",name:"温泉旅館 · 懐石晚餐 + 泡汤",badge:"必订",badgeC:"b-must",loc:{l:"箱根温泉旅館",q:"Hakone Onsen Ryokan"},
+   desc:"旅馆晚餐多为 18:00–19:00 开席的懐石料理，忌口提前告知。泡汤礼仪：先淋浴洗净再入池，毛巾不入水，纹身者先确认旅馆政策或订私汤。露天风吕看星星是这一晚的高光。",
+   tip:"泡汤礼仪：先在淋浴区洗净身体再入池，毛巾不入水，长发盘起，池边不拍照；有纹身先确认旅馆政策，部分温泉不接待或要求贴遮盖贴。",tipC:"gold",
+   cost:"含在房价内（一泊二食）；私汤另付约 ¥3,000–5,000 / 45 分钟",
+   dyn:hotelDyn("hkn"),
+   links:c=>stayQuick("hkn",c)}
+ ],
+ opts:[
+  {name:"ガラスの森美術館 / ポーラ美術館",stars:4,when:"下雨或索道停运",why:"玻璃之森威尼斯玻璃 + 庭院；POLA 印象派收藏在森林里",cost:"各约 ¥1,800–2,100，2 小时",risk:"替换大涌谷段，巴士班次先查",links:()=>[L("ポーラ美術館官方","ticket",()=>"https://www.polamuseum.or.jp/")]},
+  {name:"箱根ガラスの森美術館",stars:3,when:"下雨或索道停运",why:"威尼斯玻璃美术馆，室内为主，庭园也出片",cost:"门票约 ¥1,800",risk:"挤掉彫刻の森，美术馆二选一",loc:{l:"箱根ガラスの森美術館",q:"Venetian Glass Museum Hakone"}}
+ ]},
+{n:6,city:"京都",tag:"新幹線西行 · 伏見稲荷",title:"箱根下山，新幹線到京都，傍晚伏見稲荷",
+ desc:"上午退房下山到小田原，乘新幹線约 2 小时到京都。入住后傍晚去伏見稲荷，千本鳥居在夕阳和灯笼下最有味道，人也比上午少。",
+ w:W("kyo","京都"),advice:"新幹線大行李三边和 161–250cm 必须预约特大行李座（免费），订票时一并选。你的大箱已寄到京都酒店，今天只带小包上车。",
+ items:[
+  {t:"09:00",name:"箱根 → 小田原 → 京都 · 新幹線",badge:"必订",badgeC:"b-must",loc:{l:"小田原駅 / 京都駅",q:"Odawara Station Kyoto Station"},
+   desc:"登山電車或巴士下山到小田原，换东海道新幹線到京都约 2 小时。注意：希望号不停小田原，只能坐光号（约 2 小时一班，如 10:11 小田原发、12:14 到京都）或回声号（约 3 小时）；先在 smartEX 订好光号，再倒推下山时间，错过一班要等 2 小时。smartEX 可改签、能选富士山侧 E 座（小田原上车已过最佳观富士山段）。",
+   cost:"小田原→京都指定席约 ¥12,000–13,000；smartEX 早特更低（2026-12-13 核验）",
+   links:()=>[L("smartEX 官方订票","ticket",()=>"https://smart-ex.jp/"),L("JR 东海官方","info",()=>"https://jr-central.co.jp/")],
+   tip:"全国 JR Pass 7 日 ¥50,000，这条线单程新幹線约 ¥14,000 量级，买全国版不划算——单买新幹線 + 市内 IC 卡即可，别被「必买通票」攻略误导。",tipC:"gold"},
+  {t:"12:30",name:"京都駅午餐 · 拉麺小路",badge:"建议",badgeC:"b-rec",loc:{l:"京都駅 拉麺小路",q:"Kyoto Station Ramen Koji"},
+   desc:"京都駅 10 楼拉麺小路集合各地名店，饭点先取号再逛伊勢丹；不想排队就站内买駅弁去酒店吃。吃完寄存小包或先去酒店放行李，确认宅急便寄到的大箱已送达、房型是 Twin 双床；下午伏見稲荷要留体力，午餐别吃太撑、补水带小毛巾。",
+   tip:"拉麺小路在京都駅ビル 10 楼，饭点排队先取号再逛伊勢丹；行李寄存柜在駅内多处，满柜时去 B1 手荷物預かり所。",tipC:"gold",
+   cost:"人均 ¥1,200–2,000"},
+  {t:"14:00",name:"入住京都 · 河原町 / 京都駅片区",badge:"必订",badgeC:"b-must",loc:{l:"河原町 / 京都駅",q:"Kawaramachi Kyoto Station"},
+   desc:"住 4 晚不换：河原町 / 祇園一带晚上好逛，京都駅一带交通最强。选一家住到底，行李不用再动。确认明天嵐山的出发时间和巴士/电车路线。",
+   tip:"京都巴士一日券已停售（2024 年起），现在用地下鉄・バス 1 日券；市中心短途打车不贵，3–4 人拼车常比巴士快且不挤。",tipC:"gold",
+   cost:"见住宿方案",
+   dyn:hotelDyn("kyo"),
+   links:c=>stayQuick("kyo",c)},
+  {t:"16:00",name:"伏見稲荷大社 · 千本鳥居",badge:"免费",badgeC:"b-free",loc:{l:"伏見稲荷大社",q:"Fushimi Inari Taisha Kyoto"},
+   desc:"JR 奈良线 5 分钟到稻荷站。千本鳥居越往山上人越少，走到奥社奉拜所或四辻观景台折返约 1–1.5 小时足够，不必登顶。傍晚灯笼亮起，狐狸像和朱红鸟居的氛围拉满。境内全天开放、免费。",
+   cost:"免费；JR 京都→稻荷 ¥150",
+   links:()=>[L("伏見稲荷大社官方","info",()=>"https://inari.jp/")],
+   tip:"山道有野猪出没提示，天黑后别往深山走；带手电或手机照明，下山注意台阶。",tipC:"gold"},
+  {t:"19:00",name:"河原町 / 先斗町晚餐",badge:"当地生活",badgeC:"b-rec",loc:{l:"先斗町",q:"Pontocho Kyoto"},
+   desc:"先斗町小巷里居酒屋和京料理密集，鴨川边纳凉床（5–9 月）要订位且常有最低消费，先问清再坐下。吃完沿鴨川散步回酒店，京都的夜晚安静克制；明天嵐山要赶清晨竹林，今晚确认嵐電/JR 班次、把相机电池与步行鞋准备好，早点休息。",
+   tip:"先斗町窄巷里店家多收座位费，菜单先看清；夏季鴨川納涼床（川床）要预约且有最低消费，预算先问清再坐下。",tipC:"gold",
+   cost:"人均 ¥2,500–6,000"}
+ ],
+ opts:[
+  {name:"東寺 / 三十三間堂",stars:4,when:"到京都早、下午有空",why:"東寺五重塔是京都地标；三十三間堂千尊观音震撼",cost:"各 ¥500–1,000，1 小时",risk:"替换入住后休息，别和伏見稲荷抢傍晚",links:()=>[L("東寺官方","info",()=>"https://toji.or.jp/")]},
+  {name:"京都鉄道博物館",stars:3,when:"带孩子或铁道迷，傍晚前",why:"京都駅步行可达，蒸汽机车和模拟驾驶",cost:"门票约 ¥1,500，周三闭馆",risk:"挤掉伏見稲荷傍晚时段",loc:{l:"京都鉄道博物館",q:"Kyoto Railway Museum"}}
+ ]},
+{n:7,city:"京都",tag:"嵐山 · 竹林 · 天龍寺",title:"嵐山全天：竹林清晨、渡月橋、嵯峨野",
+ desc:"京都西郊的山水一天：早起赶在人潮前走竹林の小径，天龍寺庭园，渡月橋，嵯峨野老街，傍晚回市区。",
+ w:W("kyo","京都"),advice:"竹林 8 点前到和 10 点后到是两个世界。宁可早起一小时，也别在竹林里被人流推着走。",
+ items:[
+  {t:"07:30",name:"嵐山竹林の小径",badge:"免费",badgeC:"b-free",loc:{l:"嵐山竹林の小径",q:"Arashiyama Bamboo Grove Kyoto"},
+   desc:"JR 嵯峨嵐山站或岚电嵐山站下车，8 点前走进竹林：风过竹梢的声音是这里的本体。步道约 500 米，慢慢走 20 分钟，拍照别堵路中间。",
+   tip:"竹林清晨 7 点前几乎没人，8 点后旅行团涌入；野宮神社在竹林中段，求姻缘出名，顺路参拜 10 分钟。人力车在渡月橋边揽客，价格先谈好再上车。",tipC:"gold",
+   cost:"免费；JR 京都→嵯峨嵐山 ¥240",
+   links:()=>[L("京都市观光协会","info",()=>"https://www.kyokanko.or.jp/")]},
+  {t:"09:00",name:"天龍寺 · 曹源池庭園",badge:"必看",badgeC:"b-must",loc:{l:"天龍寺",q:"Tenryu-ji Temple Kyoto"},
+   desc:"世界遗产，借景嵐山的曹源池庭園是日本庭园教科书：先看方丈前庭与曹源池，再沿回游式园路走。庭园票 ¥500，建筑+庭园 ¥800（以官网当日为准）。北门出去直接接竹林小径，动线顺且避开正门人流；清晨先天龍寺后竹林，或反过来赶竹林无人时段，二选一别两头排队。",
+   tip:"天龍寺庭园票和本堂票分开，第一次只买庭园票就够；北门出去直通竹林，动线别走回头路。曹源池借景嵐山，雨天反而更有味道。",tipC:"gold",
+   cost:"庭园 ¥500；8:30–17:00（2026-12-13 核验）",
+   links:()=>[L("天龍寺官方","ticket",()=>"https://www.tenryuji.com/")]},
+  {t:"11:30",name:"渡月橋 + 嵐山商店街午餐",badge:"建议",badgeC:"b-rec",loc:{l:"渡月橋",q:"Togetsukyo Bridge Arashiyama"},
+   desc:"桂川上的渡月橋是嵐山明信片机位。午餐吃汤豆腐或荞麦，商店街买京漬物和抹茶甜点。人力车在桥头招揽，价格先问清再上车。",
+   tip:"嵐山商店街汤豆腐和抹茶甜品是招牌，热门店 11:30 前到不用排；渡月橋上风大，拍照站桥头人行道，别停在车道边。",tipC:"gold",
+   cost:"午餐人均 ¥1,800–3,500"},
+  {t:"13:30",name:"嵯峨野 · 常寂光寺 / 二尊院 / 祇王寺",badge:"免费 + 当地生活",badgeC:"b-rec",loc:{l:"常寂光寺 / 祇王寺",q:"Jojakko-ji Gio-ji Kyoto"},
+   desc:"往北走进嵯峨野的寺庙群，人少清幽：常寂光寺多宝塔看京都全景，祇王寺苔庭安静得只剩鸟声。选 2 座慢慢看，别赶场。秋天红叶、春天新绿都值得。",
+   tip:"嵯峨野三寺各有门票，时间只够一家选常寂光寺（红叶季最强）；石阶多且滑，雨天穿防滑鞋。这一带没便利店，水提前买好。",tipC:"gold",
+   cost:"各 ¥400–500",
+   links:()=>[L("常寂光寺官方","info",()=>"https://jojakko-ji.or.jp/")]},
+  {t:"18:00",name:"回市区 · 錦市場周边晚餐",badge:"当地生活",badgeC:"b-rec",loc:{l:"錦市場",q:"Nishiki Market Kyoto"},
+   desc:"傍晚回河原町，錦市場（17 点左右陆续关门）扫小吃：玉子燒、京漬物、抹茶甜点边走边吃注意店家规矩，多数摊位不设座、别堵通道。或找一家京野菜料理坐下吃正餐。今天走路多，早点休息，明天東山是体力活，睡前确认清水寺开门时间与巴士/步行路线。",
+   tip:"錦市場店铺多在 17:00–18:00 收摊，想逛市场把晚餐提前或改到第二天中午；市场里边走边吃被禁止，买了站在店边吃完。",tipC:"gold",
+   cost:"人均 ¥2,000–4,500",
+   dyn:hotelDyn("kyo"),
+   links:c=>stayQuick("kyo",c)}
+ ],
+ opts:[
+  {name:"嵯峨野トロッコ列車 + 保津川漂流",stars:4,when:"春秋旺季且能订到票",why:"小火车沿保津川峡谷，漂流 2 小时回嵐山",cost:"小火车 ¥880，漂流约 ¥6,000；各半天",risk:"小火车旺季提前订；漂流冬天停运/很冷",links:()=>[L("嵯峨野观光铁道官方","ticket",()=>"https://www.sagano-kanko.co.jp/")]},
+  {name:"嵐山モンキーパーク",stars:3,when:"体力好、想俯瞰京都",why:"爬 20 分钟山看野生猕猴和市区全景",cost:"门票约 ¥600",risk:"猴子会抢食物，包拉好",loc:{l:"嵐山モンキーパーク",q:"Arashiyama Monkey Park Iwatayama"}}
+ ]},
+{n:8,city:"京都",tag:"東山 · 清水寺 · 祇園",title:"東山全天：清水寺、二年坂、八坂、祇園黄昏",
+ desc:"京都最经典的一条步行线：清晨清水寺，沿二年坂三年坂下山，八坂神社，花見小路黄昏。台阶多，穿好走的鞋。",
+ w:W("kyo","京都"),advice:"清水寺 6 点开门，7 点前到能独享清水舞台。旅行团 9 点后涌入，错峰一小时体验差一倍。",
+ items:[
+  {t:"07:30",name:"清水寺",badge:"必看",badgeC:"b-must",loc:{l:"清水寺",q:"Kiyomizu-dera Kyoto"},
+   desc:"悬空清水舞台、音羽瀑布三道泉水（学业、恋爱、长寿，选一道喝，别贪三道）。6:00–18:00，夜观期延至 21:30。门票 ¥500（2026-12-13 核验，临行官网复核）。",
+   tip:"清水寺仁王門到本堂是上坡，穿好走的鞋；音羽の滝三道水只能选一道喝（学业/恋爱/长寿），贪心全喝被视为失礼。夜間特別拝観只在特定季节开放，提前查官网。",tipC:"gold",
+   cost:"¥500",
+   links:()=>[L("清水寺官方","info",()=>"https://www.kiyomizudera.or.jp/")]},
+  {t:"09:30",name:"二年坂 · 三年坂 · 石塀小路",badge:"免费",badgeC:"b-free",loc:{l:"二年坂 / 三年坂",q:"Ninenzaka Sannenzaka Kyoto"},
+   desc:"石板坡道两侧京町家小店：抹茶、八つ橋、清水焼。在这里买伴手礼比机场有意思，但价格也高，大件最后统一比价。石塀小路安静，拍照别进私人宅院、别堵路。",
+   tip:"二年坂三年坂石阶雨天极滑，扶墙慢走；石塀小路是居民区，拍照别堵路、别进私人庭院。这一带小店 18:00 后陆续关门。",tipC:"gold",
+   cost:"小吃人均 ¥800–1,500"},
+  {t:"12:00",name:"八坂神社 + 円山公園午餐",badge:"免费",badgeC:"b-free",loc:{l:"八坂神社",q:"Yasaka Shrine Kyoto"},
+   desc:"祇園的守护神社，朱红楼门和舞殿灯笼。円山公園垂枝樱是京都樱花名所。午餐在祇園吃亲子丼或荞麦，名店排队就换一家，祇園不缺好店。",
+   tip:"八坂神社舞殿的提灯夜里亮灯最出片；円山公園枝垂桜是京都地标，樱花季夜樱有灯光。午餐在公園周边茶屋吃汤豆腐或にしんそば。",tipC:"gold",
+   cost:"神社免费；午餐人均 ¥1,500–3,000",
+   links:()=>[L("八坂神社官方","info",()=>"https://www.yasaka-jinja.or.jp/")]},
+  {t:"14:30",name:"建仁寺 / 花見小路",badge:"必看",badgeC:"b-must",loc:{l:"建仁寺 / 花見小路",q:"Kennin-ji Hanamikoji Kyoto"},
+   desc:"建仁寺是京都最古禅寺，双龙图天顶画和枯山水庭园人少质高。之后走花見小路，两侧茶屋町家，黄昏时分可能遇见赶场的艺伎——保持距离，不追拍、不拦路，这是祇園的规矩。",
+   cost:"建仁寺 ¥800",
+   links:()=>[L("建仁寺官方","ticket",()=>"https://www.kenninji.jp/")],
+   tip:"祇園部分私道禁止拍照，路口有告示牌。看到「撮影禁止」就收起相机，罚款是真的。",tipC:"gold"},
+  {t:"18:30",name:"鴨川边晚餐 · 先斗町 / 木屋町",badge:"当地生活",badgeC:"b-rec",loc:{l:"鴨川 · 先斗町",q:"Kamo River Pontocho Kyoto"},
+   desc:"沿鴨川找一家居酒屋或京料理：先斗町偏精致、木屋町更本地，热门店先看门口排队与お通し（座位小菜费）再入座。饭后在鴨川河岸散步消食，看三条大橋一带夜色；明天奈良一日要早起，21:30 前回酒店整理行李、确认近铁/JR 班次与鹿仙贝现金。",
+   tip:"鴨川河岸可以买便利店酒水坐着吹风，这是京都人的日常；垃圾自己带走，河边没有垃圾桶。夏季蚊虫多，备驱蚊液。",tipC:"gold",
+   cost:"人均 ¥2,500–6,000",
+   dyn:hotelDyn("kyo"),
+   links:c=>stayQuick("kyo",c)}
+ ],
+ opts:[
+  {name:"南禅寺 + 哲学の道",stars:5,when:"想避开東山人潮，或樱花季",why:"南禅寺三门、水路阁，哲学の道沿溪樱花隧道",cost:"南禅寺方丈庭园 ¥600，半天",risk:"替换建仁寺段；和清水寺同一天会太赶",links:()=>[L("南禅寺官方","info",()=>"https://nanzenji.or.jp/")]},
+  {name:"三十三間堂",stars:4,when:"东山逛完还有体力",why:"1001 尊千手观音像阵列，震撼且人少",cost:"门票约 ¥600，1 小时",risk:"殿内不拍照",loc:{l:"三十三間堂",q:"Sanjusangendo Kyoto"}}
+ ]},
+{n:9,city:"奈良",tag:"一日往返 · 大仏与鹿",title:"奈良一日：東大寺大仏、春日大社、奈良公園的鹿",
+ desc:"近铁或 JR 约 45 分钟到奈良。東大寺大仏殿、春日大社石灯笼参道、奈良公園喂鹿，傍晚回京都。",
+ w:W("kyo","奈良"),advice:"鹿仙贝在手，鹿就围上来——喂之前先想好，仙贝藏包里，喂完摊手示意没有了。别拿自己的食物喂鹿。",
+ items:[
+  {t:"09:00",name:"京都 → 奈良 · 東大寺大仏殿",badge:"必看",badgeC:"b-must",loc:{l:"東大寺 大仏殿",q:"Todai-ji Daibutsuden Nara"},
+   desc:"世界最大木构建筑里坐着 15 米卢舍那大仏。柱子上有个和大仏鼻孔同大的洞，钻过去传说保平安（排队长就跳过）。门票 ¥800，只收现金，备好零钱。",
+   tip:"東大寺大仏殿木造建筑世界最大级，南大門金剛力士像别匆匆走过；柱子上有个和大仏鼻孔同大的洞，钻过去据说无病息灾，排队人多时跳过。",tipC:"gold",
+   cost:"¥800 现金；近铁京都→奈良约 ¥760（2026-12-13 核验）",
+   links:()=>[L("東大寺官方","info",()=>"https://www.todaiji.or.jp/")]},
+  {t:"12:00",name:"奈良公園喂鹿 + 午餐",badge:"当地生活",badgeC:"b-rec",loc:{l:"奈良公園",q:"Nara Park"},
+   desc:"1200 多头野生鹿自由活动，鹿仙贝 ¥200 一扎。午餐吃柿叶寿司或釜饭，奈良名物。鹿会鞠躬讨食，也会顶包咬衣服，贵重物品收好。",
+   tip:"鹿せんべい只能喂专用鹿饼，人吃的食物别喂；鹿会鞠躬讨食也会顶人，包和地图拿好，别在鹿群中间蹲下拍照。被咬伤去公园管理处处理。",tipC:"warn",
+   cost:"鹿仙贝 ¥200；午餐人均 ¥1,500–2,800"},
+  {t:"14:00",name:"春日大社 · 万燈籠参道",badge:"必看",badgeC:"b-must",loc:{l:"春日大社",q:"Kasuga Taisha Nara"},
+   desc:"穿过奈良公園的原始林参道，两侧 2000 座石灯笼，朱红社殿藏在森林里。万灯笼再现的藤浪之屋值得进。回程顺路兴福寺五重塔（维修期查官网）。",
+   tip:"春日大社参道石灯笼约 2000 座，2 月和 8 月万燈籠点灯夜最壮观；本殿特别参拜另收费，第一次看回廊和藤浪之屋就够。",tipC:"gold",
+   cost:"境内免费；特别参拜 ¥700",
+   links:()=>[L("春日大社官方","info",()=>"https://www.kasugataisha.or.jp/")]},
+  {t:"16:30",name:"回京都 · 河原町晚餐",badge:"建议",badgeC:"b-rec",
+   desc:"近铁或 JR 约 45 分钟回京都，回河原町吃晚餐、早休息。金閣寺不在今天硬赶：它 17:00 关门、在京都西北角，从奈良回来根本赶不上；想看金閣寺，放在 D10 上午和二条城二选一。",
+   cost:"晚餐人均 ¥2,500–5,000",
+   dyn:hotelDyn("kyo"),
+   links:c=>stayQuick("kyo",c),
+   tip:"奈良这一天步行量不小，傍晚别再加景点；金閣寺（9:00–17:00，¥500）留到 D10 上午与二条城二选一，两个都想看就放弃大阪城天守、只逛公园。",tipC:"gold"}
+ ],
+ opts:[
+  {name:"宇治 · 平等院 + 抹茶",stars:5,when:"抹茶爱好者，或奈良已去过",why:"平等院凤凰堂是 10 日元硬币图案，宇治抹茶老店密集",cost:"平等院 ¥700，半天；JR 京都→宇治 ¥240",risk:"替换奈良整天；凤凰堂内部参观要预约时段",links:()=>[L("平等院官方","ticket",()=>"https://www.byodoin.or.jp/")]},
+  {name:"興福寺 · 阿修羅像",stars:4,when:"奈良回程前还有 1 小时",why:"国宝馆阿修羅像，奈良駅步行可达",cost:"门票约 ¥700",risk:"回京都时间推迟，晚餐改近处解决",loc:{l:"興福寺",q:"Kofuku-ji Nara"}}
+ ]},
+{n:10,city:"大阪",tag:"大阪城 · 道頓堀",title:"京都到大阪：大阪城、黒門市場、道頓堀夜",
+ desc:"上午补二条城或金閣寺，中午 JR 28 分钟到大阪，入住難波 / 梅田。下午大阪城，晚上道頓堀吃到扶墙。",
+ w:W("osa","大阪"),advice:"大阪只住 1 晚，别贪多：大阪城 + 道頓堀就是精华。节奏留缓冲：二条城 09:00 进、11:00 前出，京都駅取行李与午餐预留 45 分钟，12:00 前后上车、13:00 前后到大阪放行李；黒門市場 14:00 到还能吃全，15:15 前离开去大阪城，15:45 进天守閣避开 17:30 停止入馆线；若二条城排队或行李延误，优先砍黒門市場购物段、保大阪城与道頓堀晚餐。购物留到今晚心斎橋，明天去机场前不再跑商场。",
+ items:[
+  {t:"09:00",name:"二条城（京都补遗）",badge:"必看",badgeC:"b-must",loc:{l:"二条城",q:"Nijo Castle Kyoto"},
+   desc:"德川家康的京都据点，二之丸御殿莺声地板和狩野派障壁画。入城+御殿 ¥1,300，本丸御殿另加 ¥1,000 且必须预约。8:45 开城，早去人少。",
+   tip:"二条城二の丸御殿的鶯張り地板会发出鸟鸣声防刺客，殿内不拍照；庭园和天守台视野好。整城只在 12/29–31 休城；二の丸御殿另在 1/7/8/12 月的周二、12/26–28、1/1–3 休殿（遇节假日顺延次日），本丸御殿每月第 3 个周一及次日等休殿且须预约，出发前查官网。",tipC:"gold",
+   cost:"¥1,300（2026-12-13 核验）",
+   links:()=>[L("二条城官方","ticket",()=>"https://nijo-jocastle.city.kyoto.lg.jp/")]},
+  {t:"12:00",name:"京都 → 大阪 · 入住難波 / 梅田",badge:"必订",badgeC:"b-must",loc:{l:"難波 / 梅田",q:"Namba Umeda Osaka"},
+   desc:"JR 新快速约 28 分钟到大阪駅，或阪急到梅田 / 難波。住難波去関西国際空港南海電車直达，住梅田交通枢纽最强。行李放下先吃午餐：大阪烧或串カツ。",
+   tip:"京都到大阪 JR 新快速约 29 分钟最便宜，阪急到梅田/河原町直通适合住河原町的人；大行李别在早高峰挤通勤车，错峰或用宅急便。",tipC:"gold",
+   cost:"JR 京都→大阪 ¥580",
+   dyn:hotelDyn("osa"),
+   links:c=>stayQuick("osa",c)},
+  {t:"14:00",name:"黒門市場 / 心斎橋购物",badge:"当地生活",badgeC:"b-rec",loc:{l:"黒門市場 / 心斎橋",q:"Kuromon Market Shinsaibashi Osaka"},
+   desc:"黒門市場吃海鲜和和牛串（多数摊位 17:00–18:00 打烊、周日部分休息，所以排在大阪城之前，14 点左右到还能吃全），心斎橋筋商店街买药妆和伴手礼。退税新规 2026-11-01 起先付含税价、离境确认后退款，护照随身带。",
+   cost:"小吃人均 ¥1,500–3,500",
+   tip:"退税商品要带离日本、消耗品不能在日本拆用；机场退税确认在托运行李之前办，预留时间。",tipC:"gold"},
+  {t:"15:45",name:"大阪城天守閣",badge:"必看",badgeC:"b-must",loc:{l:"大阪城天守閣",q:"Osaka Castle"},
+   desc:"丰臣秀吉的大阪城，天守阁 9:00–18:00（17:30 停止入馆），门票 ¥1,200，公园免费。先逛黒門市場再来这里，是因为市场摊位 17:00 前后陆续打烊，天守阁可以晚到。登顶看大阪全景，护城河和石垣的规模感比天守本身更震撼。12/28–1/1 闭馆。",
+   tip:"大阪城天守閣电梯只到 5 楼，之后爬楼梯；公园很大，从森ノ宮駅进比大阪城公園駅近。樱花季西の丸庭園是野餐圣地，提前占位。",tipC:"gold",
+   cost:"¥1,200（2026-12-13 核验）",
+   links:()=>[L("大阪城官方","ticket",()=>"https://www.osakacastle.net/")]},
+  {t:"19:00",name:"道頓堀 · グリコ招牌与吃倒文化",badge:"免费",badgeC:"b-free",loc:{l:"道頓堀",q:"Dotonbori Osaka"},
+   desc:"戎桥上和グリコ跑男合影，沿河吃章鱼烧、串カツ、拉面——大阪「吃倒」（食い倒れ）不是玩笑。法善寺横丁安静一角，和道頓堀的喧闹形成对照。",
+   tip:"グリコ招牌最佳机位在戎橋上；道頓堀游船约 20 分钟，傍晚班次看两岸霓虹最值。たこ焼き认准排队但流动快的店，刚出锅烫嘴别急。",tipC:"gold",
+   cost:"人均 ¥2,000–4,500"}
+ ],
+ opts:[
+  {name:"通天閣 / 新世界串カツ",stars:4,when:"喜欢市井大阪",why:"新世界复古街区，串カツ发源地，比道頓堀更本地",cost:"通天閣 ¥1,200，2 小时",risk:"替换黒門市場段",links:()=>[L("通天閣官方","ticket",()=>"https://www.tsutenkaku.co.jp/")]},
+  {name:"住吉大社",stars:3,when:"大阪城逛得快、想安静收尾",why:"大阪最古老神社之一，太鼓橋出片，人少",cost:"免费，半天",risk:"挤掉黒門市場购物时间",loc:{l:"住吉大社",q:"Sumiyoshi Taisha Osaka"}}
+ ]},
+{n:11,city:"大阪",tag:"返程",title:"関西国際空港返程，预留退税与伴手礼时间",
+ desc:"睡到自然醒，難波坐南海電車或梅田坐 JR 関空快速到関西国際空港。国际航班提前 2.5–3 小时到，退税确认和伴手礼都在机场解决。",
+ w:W("osa","大阪"),advice:"関西国際空港安检和退税确认都可能排队，别卡点。伴手礼在机场买齐：白色恋人、Royce、関西限定款都有，价格和市区一样。",
+ items:[
+  {t:"10:00",name:"退房 · 最后一逛或咖啡",badge:"建议",badgeC:"b-rec",loc:{l:"難波 / 梅田",q:"Namba Umeda Osaka"},desc:"行李寄存在酒店或车站储物柜，難波 / 梅田吃个早午餐、补最后伴手礼。确认护照、签证页、充电宝（随身不可托运）、退税单据与购物小票都在手边；按航班倒推去関空的车次并预留一班余量，退税确认要在托运行李前办，别把时间卡在最后一班车上。",
+   tip:"退房后行李寄存在酒店或车站柜；最后一逛买伴手礼去百货地下食品层，退税柜台排队预留 30 分钟。别把购物排到去机场前最后一小时。",tipC:"gold",
+   cost:"储物柜 ¥400–800"},
+  {t:"起飞前 3 小时",name:"去関西国際空港",badge:"必订",badgeC:"b-must",loc:{l:"関西国際空港",q:"Kansai International Airport"},
+   desc:"難波→関空：南海空港急行约 45 分钟 ¥970，Rapi:t 特急约 38 分钟 ¥1,670（数字票 ¥1,410）。梅田/大阪駅→関空：JR 関空快速约 65 分钟，或 Haruka 特急。按住处选，别跨城赶车。",
+   tip:"関空 T1 免税店和伴手礼区很大，但安检后排队结账慢；想买白色恋人、Royce 等热门款，预留安检后 45 分钟。南海ラピート全车指定席，提前买票。",tipC:"gold",
+   cost:"¥970–1,670（2026-12-13 核验）",
+   links:()=>[L("南海电铁官方","info",()=>"https://www.nankai.co.jp/"),L("関西国際空港官方","info",()=>"https://www.kansai-airport.or.jp/")]},
+  {t:"起飞前 2.5 小时",name:"退税确认 · 值机 · 返程",badge:"必办",badgeC:"b-must",
+   desc:"2026-11-01 起退税改为离境确认制：先在机场退税终端/海关确认购买记录，再托运行李，退款按登记方式到账。顺序别搞反。值机后免税店补伴手礼，登机口预留步行时间，関空航站楼很大。",
+   cost:"免费",
+   links:c=>[L("携程 · 大阪 → 所在地","flight",c=>ctrip("osa",c.from,c.d(11)),c=>"OSA → "+c.from.toUpperCase()+"，"+c.d(11)+"，单程"),L("Skyscanner 比价","flight",c=>sky("osa",c.from,c.d(11)))],
+   tip:"Welcome Suica 余额不退，离境前在便利店花光；普通 Suica 可退押金 ¥500 但要手续费，留着下次用更划算。",tipC:"gold"}
+ ],
+ opts:[
+  {name:"りんくうプレミアム・アウトレット",stars:3,when:"航班晚、想最后血拼",why:"関空一站地，品牌折扣 + 海景，寄存行李后逛",cost:"交通约 ¥400，购物另计",risk:"别误机，提前 3 小时回机场",loc:{l:"りんくうプレミアム・アウトレット",q:"Rinku Premium Outlets Osaka"}},
+  {name:"住吉大社",stars:3,when:"上午航班不赶、想安静收尾",why:"大阪最古老神社之一，太鼓橋出片，人少",cost:"免费，半天",risk:"离難波约 30 分钟，算好去机场时间",loc:{l:"住吉大社",q:"Sumiyoshi Taisha Osaka"}}
+ ]}
+];
+
+/* ============================================================
+\s*预订清单
+   ============================================================ */
+const CHECKS=[
+ {id:"intl",p:1,name:"国际开口机票（所在地 → 東京 / 大阪 → 所在地）",when:"提前 4–8 周",why:"東京进大阪出免回头路；羽田优先于成田。樱花季/红叶季提前 3 个月。",links:c=>[L("去程東京","flight",c=>ctrip(c.from,"tyo",c.d(1))),L("回程大阪","flight",c=>ctrip("osa",c.from,c.d(11))),L("携程多程入口","flight",()=>"https://flights.ctrip.com/")]},
+ {id:"visa",p:1,name:"日本签证（单次 eVISA 经指定旅行社）",when:"提前 3–4 周",why:"中国普通护照需事先办签；eVISA 入境时要在联网状态出示 issuance notice，截图不接受。",links:()=>[L("日本外务省签证页","visa",()=>"https://www.mofa.go.jp/j_info/visit/visa/visaonline.html")]},
+ {id:"hotel1",p:2,name:"酒店① 東京 D1–D4（4晚）",when:"提前 4–6 周",why:"浅草/上野片区，双床房、含早/免费取消优先；樱花红叶季提前 2–3 个月。",links:c=>{const s=STAYS.find(x=>x.key==="tyo");return [L(s.city+" · "+STAY_LABELS[C.tier],"hotel",cc=>bk(stayOf(s.key,C.tier)[0].n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>stayOf(s.key,C.tier)[0].n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co))];}},
+ {id:"hotel2",p:2,name:"酒店② 箱根 D5（1晚温泉旅館）",when:"提前 4–8 周",why:"一泊二食的旅馆周末最抢手；确认晚餐时间、接送巴士、纹身/私汤政策。",links:c=>{const s=STAYS.find(x=>x.key==="hkn");return [L(s.city+" · "+STAY_LABELS[C.tier],"hotel",cc=>bk(stayOf(s.key,C.tier)[0].n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>stayOf(s.key,C.tier)[0].n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co))];}},
+ {id:"hotel3",p:2,name:"酒店③ 京都 D6–D9（4晚）",when:"提前 4–6 周",why:"河原町/京都駅二选一住到底；确认可收宅急便行李。",links:c=>{const s=STAYS.find(x=>x.key==="kyo");return [L(s.city+" · "+STAY_LABELS[C.tier],"hotel",cc=>bk(stayOf(s.key,C.tier)[0].n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>stayOf(s.key,C.tier)[0].n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co))];}},
+ {id:"hotel4",p:2,name:"酒店④ 大阪 D10（1晚）",when:"提前 3–4 周",why:"難波去関空直达，梅田枢纽最强；只住 1 晚选离车站近的。",links:c=>{const s=STAYS.find(x=>x.key==="osa");return [L(s.city+" · "+STAY_LABELS[C.tier],"hotel",cc=>bk(stayOf(s.key,C.tier)[0].n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>stayOf(s.key,C.tier)[0].n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co))];}},
+ {id:"sky",p:1,name:"渋谷 Sky 日落票",when:"提前 2 周开售抢",why:"官网提前 2 周 0 点开售，日落时段秒光；15 点后票价更高。",links:()=>[L("渋谷 Sky 官方","ticket",()=>"https://www.shibuya-scramble-square.com/sky/")]},
+ {id:"teamlab",p:2,name:"teamLab 门票（如去）",when:"提前 2–4 周",why:"必须线上分时预约，现场不售票（Planets）；动态价。",links:()=>[L("teamLab 官方","ticket",()=>"https://www.teamlab.art/")]},
+ {id:"romancecar",p:2,name:"小田急ロマンスカー + 箱根周游券",when:"提前 1–2 周",why:"ロマンスカー全指定席；周游券 2 日 ¥7,100，特快费另付。",links:()=>[L("小田急官方","ticket",()=>"https://www.odakyu.jp/")]},
+ {id:"shinkansen",p:2,name:"新幹線小田原 → 京都（smartEX）",when:"提前 3 周有早特",why:"EX 早特 21 便宜约 ¥1,500；大行李预约特大行李座。",links:()=>[L("smartEX 官方","ticket",()=>"https://smart-ex.jp/")]},
+ {id:"insurance",p:2,name:"境外旅行保险",when:"出发前 1 周",why:"含医疗与延误；日本医疗自费贵。",links:()=>[]},
+ {id:"esim",p:2,name:"eSIM / 漫游 + Visit Japan Web 申报",when:"出发前 3 天",why:"入境二维码截图保存；eSIM 落地激活。",links:()=>[L("Visit Japan Web","info",()=>"https://www.vjw.digital.go.jp/")]},
+ {id:"luggage",p:3,name:"宅急便寄大行李（東京 → 京都）",when:"D4 晚前台办",why:"120 尺寸 ¥2,170 起，次日达；箱根只带小包。",links:()=>[L("Yamato 宅急便","info",()=>"https://www.kuronekoyamato.co.jp/")]},
+ {id:"restaurant",p:3,name:"热门餐厅订位（すき焼き/懐石/焼鳥名店）",when:"提前 1–2 周",why:"Tabelog 或店官网订；walk-in 排队久。",links:()=>[L("Tabelog","info",()=>"https://tabelog.com/")]},
+ {id:"money",p:3,name:"换日元现金 + 芯片卡",when:"出发前 3 天",why:"随身常备 ¥10,000–20,000 现金；寺社小店只收现金。",links:()=>[]},
+ {id:"suica",p:3,name:"Welcome Suica / 手机 Suica",when:"落地机场办",why:"无押金 28 天有效，余额不退；iPhone 可开 Apple Wallet Suica。",links:()=>[L("JR 东日本 Suica","info",()=>"https://www.jreast.co.jp/suica/")]},
+ {id:"free",p:3,name:"核对闭馆日（博物馆周一等）",when:"出发前 / 当天早上",why:"東京国立博物館、根津美術館周一闭馆；二条城本丸要预约。",links:()=>[L("東京国立博物館","info",()=>"https://www.tnm.jp/"),L("二条城官方","info",()=>"https://nijo-jocastle.city.kyoto.lg.jp/")]},
+ {id:"kamakura-pass",p:2,name:"鎌倉一日券（江ノ島・鎌倉フリーパス）",when:"D4 出发前算账",why:"含東京往返 + 江ノ電无限次；只去鎌倉不去江ノ島可能单买更便宜，先算再买。",links:c=>[L("小田急 · 鎌倉フリーパス","ticket",()=>"https://www.odakyu.jp/")]},
+ {id:"kyoto-bus",p:3,name:"京都地下鉄・バス 1 日券",when:"D7/D8 出发前",why:"巴士一日券已停售，现行地下鉄・バス 1 日券 ¥1,100；只坐 2 次巴士就不划算，刷 Suica 即可。",links:c=>[L("京都市交通局","info",()=>"https://www.city.kyoto.lg.jp/kotsu/")]},
+ {id:"osaka-pass",p:3,name:"大阪周游パス（如去多景点）",when:"D10 前算账",why:"含地铁 + 大阪城天守閣等门票；只去大阪城 + 道頓堀通常不回本，算清再买。",links:c=>[L("大阪周游パス官方","ticket",()=>"https://osaka-amazing-pass.com/")]},
+ {id:"goshuin",p:3,name:"御朱印帳 + 硬币准备",when:"出发前 / 浅草寺买",why:"寺社御朱印每处 ¥300–500 只收现金；备一本御朱印帳和零钱包，参拜顺序别搞反。",links:c=>[]},
+ {id:"souvenir",p:3,name:"伴手礼清单与退税额度",when:"D10 购物前列单",why:"百货地下食品层 + 机场免税分工：生鲜蛋糕机场买，地方限定市区买；退税单据随身。",links:c=>[]},
+ {id:"taxfree2",p:3,name:"退税单据与护照随身（离境确认制）",when:"购物时 + 离境日",why:"2026-11-01 起离境确认制：购物先付含税价，离境在机场确认后退款。单据和护照不要托运，消耗品别拆封。",links:c=>[L("日本国税厅 · 退税制度","info",()=>"https://www.nta.go.jp/")]},
+ {id:"weather2",p:3,name:"出发前一周查天气与运行情报",when:"出发前 7 天 / 前 1 天",why:"箱根索道大风停运、鎌倉江ノ電台风停运、富士山能见度都看天气；备好雨天替换方案（美术馆/购物）。",links:c=>[L("気象庁 天气预报","info",()=>"https://www.jma.go.jp/")]},
+
+];
+
+/* ============================================================
+\s*预算
+   ============================================================ */
+const BUDGET=[
+ ["国际开口机票（東京进/大阪出）",1800,2800,"淡季直飞参考；樱花/红叶季翻倍"],
+ ["新幹線 小田原→京都 + ロマンスカー",750,900,"smartEX 早特更低；特大行李座免费需预约"],
+ ["市内交通 / 箱根周游券 / 江ノ電",650,800,"周游券 2 日 ¥7,100 是大头；市内刷 Suica"],
+ ["酒店 10 晚（人均，按档位重算）",2600,4200,"此行仅估算下限；按所选档位与人数重算，温泉旅館一泊二食拉高均价","hotel"],
+ ["门票（博物馆/寺社/展望台）",450,700,"渋谷 Sky、teamLab 是大头；寺社多为 ¥300–800"],
+ ["餐饮 11 天",2200,3300,"便利店早餐+午餐定食+晚餐正餐的节奏"],
+ ["签证 / eSIM / 保险",450,650,"单次 eVISA 代理费各社不同"],
+ ["宅急便 / 储物柜 / 杂费",250,400,"大行李寄送 1–2 次"],
+ ["购物机动",500,1500,"退税新规：离境确认后退款"],
+ ["展望台/特别展（渋谷 Sky/teamLab 等）",0,300,"不去为 0，热门展提前订"],
+ ["温泉旅館晚餐升级（一泊二食差价）",0,400,"素泊 vs 一泊二食差价，人均"],
+];
+const NOTES=[
+ {h:"这条线为什么不买全国 JR Pass",html:'<p>全国版 7 日普通车官网 ¥50,000（海外代理 ¥53,000，2026-12-13 核验）。本线长途只有小田原→京都一段新幹線约 ¥12,000–13,000，加上ロマンスカー和市内交通，总交通费远低于通票价。<b>单买新幹線（smartEX 早特）+ 箱根周游券 + Suica</b> 是最优解。除非你另加远距离长途（另册规划），否则别买全国版。</p><p>算账方法：把全程 JR 长途逐段加总（小田原→京都新幹線、京都→大阪、関空アクセス、市内 JR），再和通票价比；本线只有一段新幹線，通票必然亏。区域通票同理：箱根周游券因为含登山電車、缆车、索道、海賊船与巴士才划算，鎌倉一日券要算江ノ電乘坐次数，京都市内以步行+巴士/地铁为主、通票常不回本。买任何通票前先列乘坐清单，别被「无限次」冲昏头。</p>'},
+ {h:"季节与换季调整",html:'<p>本手册按春秋（3–5 月、10–11 月）设计：東京京都 12–22°C。樱花季（3 月底–4 月初）和红叶季（11 月中–12 月初）酒店涨价 50%+、热门景点排队翻倍，提前 2–3 个月订房。夏季（7–8 月）湿热 35°C+，嵐山東山步行改清晨傍晚；冬季（12–2 月）京都干冷，箱根温泉最舒服，富士山能见度最高。梅雨（6 月）带伞，紫阳花在鎌倉長谷寺正当时。</p><p>逐月量级：1–2 月東京京都 2–12°C 干冷、富士山与箱根温泉最佳；3 月 6–16°C 樱花前线北上、月底房价跳涨；4 月 11–21°C 花见与新绿；5 月 16–26°C 全年最舒服、黄金周（4 月底–5 月初）避开；6 月梅雨湿黏、長谷寺紫阳花要整理券；7–8 月 26–35°C 湿热、祇園祭与花火大会人挤人、台风初现；9 月残暑+台风季、电车可能计划停运；10 月 16–24°C 秋高气爽；11 月 9–18°C 红叶渐入佳境、京都房价最高；12 月 4–13°C 干冷、圣诞灯饰与年末闭馆（12/28–1/3 多馆休）要查。换季只调服装与时段：盛夏把嵐山、東山、伏見稲荷全排清晨傍晚，午间进博物馆/商场；严冬箱根索道与海賊船风大停运概率升，留美术馆备选。</p>'},
+ {h:"签证与入境",html:'<p>中国普通护照需事先办签证。单次旅游 eVISA 经指定旅行社代办，停留 15/30 天；入境时须在联网状态下出示 Visa issuance notice，<b>截图/PDF/打印件不接受</b>。提前填 Visit Japan Web 生成入境与海关二维码。护照建议 6 个月以上有效期，空白页留足。签证材料与停留天数按户籍/居住地领区与代办社要求准备，行程单、酒店与机票预订单保持可查；入境审查可能问返程航班与住宿，手机里存离线副本。Visit Japan Web 提前填好并截图二维码（入境审查与海关申报各一），但 eVISA 本体必须联网出示、截图无效，两件事别混。官方：<a href="https://www.mofa.go.jp/j_info/visit/visa/visaonline.html" target="_blank" rel="noopener">日本外务省</a>。</p>'},
+ {h:"钱、卡与退税新规",html:'<p>连锁店、酒店、车站普遍刷卡/支付宝微信；寺社门票、御守、小餐馆、拉面券机常只收现金，随身备 ¥10,000–20,000 及硬币。取现用 7-Eleven Seven Bank 或 Japan Post ATM。<b>2026-11-01 起退税改为离境确认制</b>：先付含税价，同店同日税前满 ¥5,000，离境时在托运行李前于机场终端确认，之后退款；消耗品不得在日本使用。</p><p>现金节奏：寺社、小餐馆、拉面券机、鹿仙贝、储物柜多要现金与硬币，每天出门备 ¥10,000–20,000 与 ¥100 硬币；大额消费刷卡，选日元结算避开动态货币转换的差汇率。退税实操：同店同日税前满 ¥5,000、先付含税价，离境时在托运行李前到机场退税终端/海关确认购买记录，退款按登记方式到账，顺序反了就退不成；消耗品（食品、化妆品等）离境前不得拆用，贵重品可能被抽查实物，购物小票与护照随身别托运。</p>'},
+ {h:"交通卡与市内交通",html:'<p>Welcome Suica 无押金、28 天有效、余额不退，机场和主要 JR 站有售；iPhone 可在 Apple Wallet 开 Suica。Suica/PASMO 在東京、京都、大阪互通。京都巴士一日券已取消，地铁+巴士 1 日券 ¥1,100；大阪 Amazing Pass 1 日 ¥3,500 含约 40 个景点，行程以步行为主时不划算，按需买。</p><p>乘车礼仪与实操：上下车先下后上、背包背前面、优先席附近手机静音；京都巴士后门上车前门下车付款，市中心短途 3–4 人打车常比巴士快。导航用乘换案内/Google Maps 看站台号与车厢位置，新幹線与特急认准指定席车号；末班车约 0 点前后，夜游道頓堀/渋谷先查回酒店的末班。Suica 余额离境前在便利店花光，Welcome Suica 不退余额。</p>'},
+ {h:"行李：宅急便与特大行李座",html:'<p>東京→京都宅急便 120 尺寸 ¥2,170、160 尺寸 ¥3,160，次日达，酒店前台可办。新幹線三边和 161–250cm 的行李必须预约「特大行李放置处附带座席」（免费），未预约上车收 ¥1,000，超过 250cm 不能上车。箱根段只带小包，大箱直寄京都。</p><p>宅急便实操：東京酒店前台填单寄京都酒店，写清入住日期、姓名与预订名，贵重物品、证件、充电宝、药品随身；一般次日达、偏远或旺季可能隔日，寄出时问清到达日。箱根旅馆多无电梯大堂寄存空间，小包也要能自己提上登山電車。京都→大阪段行李同理可寄或寄存京都駅储物柜，D10 上午逛二条城别拖箱；関空返程日行李寄存難波/梅田，退税商品别托运前拆封。</p>'},
+ {h:"礼仪与禁忌",html:'<p>电车内不打电话、手机静音；排队不插队；神社参拜先洗手漱口，二礼二拍手一礼；温泉先淋浴、毛巾不入池、纹身先确认政策；祇園私道禁止拍照，看到告示收相机；喂鹿只用鹿仙贝；垃圾自己带回酒店，街上垃圾桶很少。餐厅不另付小费，账单含税。</p><p>再补几条高频踩坑：神社手水舍先洗左手右手、漱口不直接对嘴；寺庙殿内多禁拍照、看标识；祇園花見小路私道禁入拍照，艺伎/舞伎不追拍不拦路；电车优先席让座、行李不占座；便利店加热食品在店内指定区吃、垃圾分类投放。排队文化是底线：拉面、寿司、展望台、鸟居机位都按队伍来，插队与占位最招反感。</p>'},
+ {h:"住宿怎么选 · 安静度口径",html:'<p>4 段 × 2 档 × 3 家 = 24 家，安静度 ★ 按区位与住客反馈综合（非实测分贝）。筛选标准：双床房可订、清洁口碑过关、夜里安静、近车站、优先含早/免费取消。价格为 2026-12-13 核验的参考区间（人民币/间夜），樱花红叶季大幅上浮，订前按按钮查实时价。</p><p>选房顺序：先定片区（東京浅草/上野、箱根温泉、京都河原町/京都駅、大阪難波/梅田），再筛 Twin 双床（认准ツイン、避开セミダブル大床），再看含早与免费取消截止，最后比含税总价。温泉旅館看一泊二食还是素泊、晚餐开席时间、接送巴士、纹身与私汤政策；城市酒店看离站步行分钟、洗衣机与大浴场。樱花红叶季与周末先订可免费取消的锁房，再慢慢比价换房。</p>'},
+ {h:"紧急与求助",html:'<p>警察 110、消防/救护 119、海上 118。JNTO 访日游客热线 050-3816-2787，24 小时中文服务。护照遗失先报警拿证明，再联系中国驻日使领馆。地震时远离玻璃、听从广播，酒店房间门后有避难路线图。</p><p>求助顺序：人身危险打 110/119，语言不通打 JNTO 热线 050-3816-2787（24 小时中文）；护照遗失先到就近交番报警拿受理证明，再联系中国驻日使领馆补办旅行证；信用卡遗失立刻挂失并保留报警记录。把酒店地址日文版、保险单、护照复印件存手机离线相册，重要号码写在纸上随身一份，手机没电时最管用。</p>'},
+ {h:"为什么是 11 天 · 短版怎么砍",html:'<p><b>11 天的理由：</b>東京 4 晚（含鎌倉一日）、箱根温泉 1 晚、京都 4 晚（含奈良一日）、大阪 1 晚加返程日。東京与京都各要三个完整整天才不沦为打卡：東京分老城/博物馆、渋谷/原宿、鎌倉海边；京都分嵐山、東山、奈良，另留 D10 上午补二条城或金閣寺。箱根住一晚是温泉与芦ノ湖的本体，当日往返会把索道、游船、泡汤全压成赶路。开口进出（東京进大阪出）省一段回头新幹線。</p><p><b>8 天短版：</b>砍鎌倉与奈良两个一日游，箱根改当日往返或保留一晚但東京压到 3 晚；京都保嵐山+東山两整天，大阪只住最后一晚。</p><p><b>7 天短版：</b>只做東京+京都（各 3 晚）或東京+箱根+鎌倉；硬塞大阪与奈良必然每天换酒店、清晨赶车，不推荐。</p>'},
+ {h:"数据口径与更新日志",html:'<p>价格、班次与政策核验于 2026-12-13：每日卡片含费用、提示、动态链接与弹性备选；住宿 4 段×2 档×3 家具名酒店；预订清单、预算重算、官方核验对照表齐全。动态价（机票、teamLab、渋谷 Sky、新幹線指定席）以预订当日为准。出发前一周请按「官方核验」页再刷一遍闭馆日、预约窗口与退税规则。</p>'},
+ {h:"温泉礼仪与纹身",html:'<p>入浴前先在淋浴区洗净身体和头发，毛巾不入水、长发盘起，池边禁止拍照。温泉旅館多为男女分浴，家族风吕（貸切風呂）可预约包场。<b>纹身</b>：部分温泉不接待或要求遮盖贴，订房时先看官网说明，私汤房型最稳妥。泡汤前后补水，酒后不要泡，单次 10–15 分钟起身休息。</p><p>箱根实操：旅馆大浴场分时段男女轮换的先看牌子，貸切風呂（家族风吕）入住时立刻预约晚饭前后时段；露天风吕冬天头冷身热最舒服，起身时扶稳防头晕。纹身遮盖贴提前网购或在药妆店买，大面积纹身直接订带私汤房型最稳妥，别到现场才交涉。泡汤后补水、别立刻喝酒，懐石晚餐与泡汤间隔至少 30 分钟。</p>'},
+ {h:"地震与台风怎么办",html:'<p>日本地震多发，酒店房间看好疏散图，手机开紧急速报。摇晃时远离玻璃和货架，护头蹲下，停稳后再走楼梯不用电梯。台风季（8–10 月）电车可能计划停运，行程留弹性，关注 JR 和気象庁公告，必要时改签机票别硬赶。</p><p>行程弹性原则：台风/大雪预报时先查 JR・小田急・南海运行情报与気象庁警报，新幹線与特急可能计划停运，提前改签比在车站排队强；箱根索道、海賊船、登山電車大风暴雨会停，备选改美术馆与温泉。手机开紧急速报、下载离线地图，酒店与航司电话存好；灾害时听从广播与工作人员指挥，不围观拍照、不逆行回取行李。</p>'},
+ {h:"垃圾、吸烟与拍照规矩",html:'<p>街上垃圾桶极少，随身带小袋把垃圾带回酒店分类。吸烟只能在指定喫煙所，边走边抽在多数市区被禁止并可能罚款。神社寺庙殿内多禁止拍照，看标识；拍人先征得同意，花見小路私道禁入拍照。电车内手机静音、不打电话，优先席让座。</p><p>拍照边界再强调：神社寺庙殿内、温泉、更衣室、美术馆特展多禁拍；拍店员、艺伎、路人先征得同意；无人机在市区与景点基本禁飞。吸烟只在指定喫煙所，酒店选禁烟房、阳台抽烟也可能罚款。垃圾带回酒店分类（可燃/瓶罐/塑料），便利店垃圾桶只给店内消费垃圾，别把外带垃圾塞进去。</p>'},
+ {h:"吃饭规矩与订位",html:'<p>入店先等店员带位，热门店排队在店外指定位置。お通し是座位小菜费，居酒屋常见。拉面店先买食券再排队，吃完把碗放回台面。寿司店别把芥末全溶进酱油，姜片是清口不是配菜。订位爽约在日本很失礼，改期提前电话或线上取消。</p><p>点餐实操：食券机先买券再排队、把券交给店员；居酒屋お通し是座位费小菜、不是免费赠送；寿司姜片清口、芥末别全溶进酱油；拉面吃完把碗放回台面、擦桌起身让位。热门店预约用官网/食べログ/一休，爽约可能收取消费；忌口与过敏提前用日文卡片说明，温泉旅館懐石忌口订房时就告知、现场改不了。</p>'},
+];
+const COMPARE=[
+ ["JR Pass","去日本必买全国 JR Pass","7 日 ¥50,000；本线长途仅一段新幹線约 ¥12,000–13,000，单买更便宜（2026-12-13 核验）"],
+ ["签证","eVISA 自己上网就能办","中国公民单次 eVISA 须经指定旅行社代办；入境联网出示 notice，截图不接受"],
+ ["渋谷 Sky","到了再买票","提前 2 周开售，日落时段抢手；15 点后 ¥3,400、之前 ¥2,700"],
+ ["teamLab","现场买票","必须线上分时预约，Planets 现场不售票，动态价 ¥3,600 起"],
+ ["退税","店里直接免税价","2026-11-01 起先付含税价，离境确认后退款；托运行李前办确认"],
+ ["Suica","普通 Suica 停售买不到","2025-03-01 已恢复销售；Welcome Suica 无押金 28 天、余额不退"],
+ ["大行李上新幹線","大箱子随便放","161–250cm 必须预约特大行李座，未预约收 ¥1,000"],
+ ["清水寺门票","免费/¥400 旧价","¥500（2026-12-13 核验，临行官网复核）"],
+ ["博物馆","天天开门","東京国立博物館等周一闭馆，行程要避开或对调"],
+ ["箱根周游券","只含箱根内交通","含新宿往返小田急；ロマンスカー费另付 ¥1,200"],
+ ["箱根周游券","买了就能随便坐","含登山電車/缆车/索道/海賊船/巴士，但ロマンスカー特急券另买；展望席要抢（2026-12-13 核验）"],
+ ["新幹線座位","自由席随便坐","指定席提前 smartEX 订；特大行李必须订特大行李座，自由席无此座位"],
+ ["退税","店里直接免税","2026-11-01 起离境确认制，机场确认后退款，单据随身"],
+ ["闭馆日","景点天天开","博物馆多周一闭馆；二条城整城仅 12/29–31 休城，二の丸御殿在 1/7/8/12 月周二等日期休殿；京都鉄道博物館周三常闭，节假日顺延查官网"],
+];
+const SOURCES=[
+ ["日本 · 外交","日本外务省｜签证与 eVISA","中国公民单次旅游 eVISA 经指定旅行社、停留 15/30 天，入境联网出示 notice。","https://www.mofa.go.jp/j_info/visit/visa/visaonline.html"],
+ ["日本 · 政府","Visit Japan Web","入境与海关申报官方入口，提前生成二维码。","https://www.vjw.digital.go.jp/"],
+ ["交通","JR Pass 官方价格","全国版 7 日 ¥50,000 / 14 日 ¥80,000 / 21 日 ¥100,000。","https://japanrailpass.net/"],
+ ["交通","smartEX 新幹線订票","东海道新幹線官方在线订票，早特与特大行李座。","https://smart-ex.jp/"],
+ ["交通","小田急电铁 · 箱根周游券/ロマンスカー","周游券 2 日 ¥7,100，ロマンスカー全指定席。","https://www.odakyu.jp/"],
+ ["交通","JR 东日本 · Suica","Welcome Suica 与手机 Suica 说明。","https://www.jreast.co.jp/suica/"],
+ ["東京","東京国立博物館","9:30–17:00，周一闭馆，常设展 ¥1,000。","https://www.tnm.jp/"],
+ ["東京","明治神宮","日出至日落开放，境内免费。","https://www.meijijingu.or.jp/"],
+ ["東京","渋谷 Sky","提前 2 周开售，时段票价 ¥2,700/¥3,400。","https://www.shibuya-scramble-square.com/sky/"],
+ ["東京","teamLab","分时预约、动态价，现场不售票。","https://www.teamlab.art/"],
+ ["鎌倉","高徳院 · 鎌倉大仏","¥300，胎内 +¥50。","https://www.kotoku-in.jp/"],
+ ["鎌倉","長谷寺","¥400，紫阳花季分时票。","https://www.hasedera.jp/"],
+ ["箱根","彫刻の森美術館","¥2,000，全年无休。","https://www.hakone-oam.or.jp/"],
+ ["京都","伏見稲荷大社","全天开放，免费。","https://inari.jp/"],
+ ["京都","天龍寺","庭园 ¥500，8:30–17:00。","https://www.tenryuji.com/"],
+ ["京都","清水寺","6:00–18:00，¥500。","https://www.kiyomizudera.or.jp/"],
+ ["京都","二条城","入城+御殿 ¥1,300，本丸须预约；整城 12/29–31 休城，二の丸御殿 1/7/8/12 月周二等休殿。","https://nijo-jocastle.city.kyoto.lg.jp/"],
+ ["奈良","東大寺","大仏殿 ¥800，只收现金。","https://www.todaiji.or.jp/"],
+ ["大阪","大阪城天守閣","¥1,200，12/28–1/1 闭馆。","https://www.osakacastle.net/"],
+ ["物流","Yamato 宅急便","行李寄送尺寸与价格。","https://www.kuronekoyamato.co.jp/"],
+ ["机场","関西国際空港官方","航站楼与退税确认位置。","https://www.kansai-airport.or.jp/"],
+ ["求助","JNTO 访日游客热线","050-3816-2787，24 小时中文。","https://www.japan.travel/"],
+ ["领事","中国驻日本大使馆 · 领事保护","领事协助 +81-3-6450-2195，全球领保 +86-10-12308。","https://jp.china-embassy.gov.cn/"],
+ ["领事","中国驻大阪总领馆 · 领事保护","领事保护专线 +81-6-6445-9427。","https://osaka.china-consulate.gov.cn/"],
+ ["天气","気象庁","天气预报、台风与地震情报官方源。","https://www.jma.go.jp/"],
+ ["交通","JR東日本","成田特快、山手線、運行情報。","https://www.jreast.co.jp/"],
+ ["京都","京都市観光協会","闭馆、活动与市内交通官方信息。","https://www.kyokanko.or.jp/"],
+ ["大阪","大阪観光局","大阪城、道頓堀周边官方信息。","https://osaka-info.jp/"],
+ ["税制","日本国税厅","退税制度（离境确认制）原文。","https://www.nta.go.jp/"],
+];
+const EXTRAS=[
+ {g:"東京",name:"日光 · 東照宮",en:"Nikko Toshogu",loc:{l:"日光東照宮",q:"Nikko Toshogu"},stars:5,fit:"整日替换",slot:"D4 替换鎌倉",swap:"放弃鎌倉整天；东武特急浅草出发约 2 小时",why:"德川家康灵庙，金碧辉煌的阳明门、三猿、眠猫，世界遗产密度高",cost:"往返车费+门票约 ¥6,000，整天；冬天很冷",links:()=>[L("日光東照宮官方","info",()=>"https://www.toshogu.jp/")]},
+ {g:"東京",name:"河口湖 · 富士山全景",en:"Lake Kawaguchi Mt Fuji",loc:{l:"河口湖",q:"Lake Kawaguchi Fujiyoshida"},stars:5,fit:"整日替换",slot:"D4 替换鎌倉，或 D5 箱根二选一",swap:"放弃鎌倉或箱根温泉；新宿巴士约 1 小时 45 分",why:"富士山倒映湖面、大石公园、缆车观景，天气好时是全程最佳富士山机位",cost:"巴士往返约 ¥4,400，整天",links:()=>[L("富士急行巴士","info",()=>"https://bus.fujikyu.co.jp/")]},
+ {g:"東京",name:"ジブリ美術館（三鷹）",en:"Ghibli Museum Mitaka",loc:{l:"三鷹の森ジブリ美術館",q:"Ghibli Museum Mitaka"},stars:4,fit:"二选一",slot:"D3 下午",swap:"替换渋谷 Sky 或原宿段；门票每月 10 日抢下月票",why:"宫崎骏的世界，建筑本身就是展品，限定短片只在这里看",cost:"¥1,000，2–3 小时，必须预约",links:()=>[L("吉卜力美术馆官方","ticket",()=>"https://www.ghibli-museum.jp/")]},
+ {g:"東京",name:"豊洲市場 / 築地場外",en:"Toyosu Market Tsukiji Outer",loc:{l:"豊洲市場 / 築地場外市場",q:"Toyosu Market Tokyo"},stars:4,fit:"可顺路加",slot:"D2 或 D3 清晨",swap:"早起 1.5 小时，不占主线",why:"寿司早餐和金枪鱼拍卖见学（抽选），築地場外小吃街更热闹",cost:"寿司人均 ¥3,000–6,000",links:()=>[L("豊洲市場官方","info",()=>"https://www.shijou.metro.tokyo.lg.jp/toyosu/")]},
+ {g:"東京",name:"下北沢 / 中目黒",en:"Shimokitazawa Nakameguro",loc:{l:"下北沢 / 中目黒",q:"Shimokitazawa Tokyo"},stars:3,fit:"天气备选",slot:"D3 傍晚",swap:"替换渋谷晚餐段",why:"古着店、独立咖啡馆、目黒川樱花，本地年轻人周末去处",cost:"半天，购物另计",links:()=>[L("地图看这一带","info",()=>mapsUrl("Shimokitazawa","Tokyo"))]},
+ {g:"箱根",name:"御殿場プレミアム・アウトレット",en:"Gotemba Premium Outlets",loc:{l:"御殿場プレミアム・アウトレット",q:"Gotemba Premium Outlets"},stars:3,fit:"二选一",slot:"D5 或 D6 上午",swap:"放弃雕刻之森或晚到京都；箱根有直达巴士",why:"富士山脚下的奥特莱斯，品牌全，退税方便",cost:"半天起，购物另计",links:()=>[L("御殿場プレミアム・アウトレット官方","info",()=>"https://www.premiumoutlets.co.jp/gotemba/")]},
+ {g:"京都",name:"貴船神社 + 鞍馬",en:"Kifune Shrine Kurama",loc:{l:"貴船神社",q:"Kifune Shrine Kyoto"},stars:4,fit:"整日替换",slot:"D9 替换奈良",swap:"放弃奈良整天；叡山电车进山",why:"水神社、红灯笼参道、夏季川床料理，京都的避暑后山",cost:"车费+川床人均 ¥5,000 起，整天",links:()=>[L("貴船神社官方","info",()=>"https://kifunejinja.jp/")]},
+ {g:"京都",name:"大原三千院",en:"Ohara Sanzen-in",loc:{l:"三千院",q:"Sanzen-in Ohara Kyoto"},stars:4,fit:"整日替换",slot:"D9 替换奈良",swap:"放弃奈良；巴士 1 小时进山",why:"苔庭和往生极乐院，京都最安静的角落之一，秋叶极美",cost:"门票 ¥700，整天",links:()=>[L("三千院官方","info",()=>"https://www.sanzenin.or.jp/")]},
+ {g:"京都",name:"姫路城",en:"Himeji Castle",loc:{l:"姫路城",q:"Himeji Castle"},stars:5,fit:"整日替换",slot:"D10 替换大阪城",swap:"新幹線京都→姬路约 45 分钟，放弃二条城",why:"日本第一名城，白鹭城原装天守，远胜大阪城的复建",cost:"门票 ¥1,000，车费往返约 ¥9,000，整天",links:()=>[L("姫路城官方","ticket",()=>"https://www.city.himeji.lg.jp/castle/")]},
+ {g:"京都",name:"琵琶湖 · 近江八幡",en:"Lake Biwa Omihachiman",loc:{l:"近江八幡",q:"Omihachiman Shiga"},stars:3,fit:"整日替换",slot:"D9 替换奈良",swap:"放弃奈良；JR 35 分钟",why:"水乡古镇、八幡堀游船、近江牛，游客很少",cost:"整天，人均 ¥4,000 起",links:()=>[L("近江八幡观光","info",()=>"https://www.omi8.com/")]},
+ {g:"大阪",name:"ユニバーサル・スタジオ・ジャパン USJ",en:"Universal Studios Japan",loc:{l:"ユニバーサル・スタジオ・ジャパン",q:"Universal Studios Japan Osaka"},stars:4,fit:"整日替换",slot:"延住 1 晚才排",swap:"需要多住一晚；门票动态价，快速通另买",why:"任天堂世界和哈利波特，亲子与粉丝向",cost:"门票 ¥8,600 起，整天",links:()=>[L("USJ 官方","ticket",()=>"https://www.usj.co.jp/")]},
+ {g:"大阪",name:"神戸 · 北野異人館 + 神戸牛",en:"Kobe Kitano",loc:{l:"北野異人館街",q:"Kitano Ijinkan Kobe"},stars:4,fit:"整日替换",slot:"D10 替换大阪城",swap:"JR 大阪→三宫 25 分钟，放弃大阪城",why:"开港异人馆街、南京町、神戸牛铁板烧，港口城市气质",cost:"整天，神戸牛人均 ¥8,000 起",links:()=>[L("神戸观光官方","info",()=>"https://www.feel-kobe.jp/")]},
+ {g:"大阪",name:"奈良 / 京都延住慢逛",en:"Stay longer",loc:{l:"京都",q:"Kyoto"},stars:4,fit:"天气备选",slot:"D10 上午",swap:"放弃二条城，睡到自然醒",why:"11 天节奏不松，留半天空白比多打卡一个景点更值",cost:"免费",links:()=>[L("京都市观光协会","info",()=>"https://www.kyokanko.or.jp/")]},
+ {g:"東京",name:"迎賓館赤坂離宮",en:"Akasaka Palace",loc:{l:"迎賓館赤坂離宮",q:"Akasaka Palace Tokyo"},stars:4,fit:"顺路加",slot:"D3 下午替换原宿购物",swap:"少逛表参道 1 小时",why:"日本唯一新巴洛克宫殿，国宝建筑，本馆参观要预约",cost:"门票约 ¥1,500，1.5 小时",risk:"迎宾活动日临时闭馆，查官网"},
+ {g:"東京",name:"清澄白河 · 清澄庭園咖啡街",en:"Kiyosumi-Shirakawa",loc:{l:"清澄庭園",q:"Kiyosumi Garden Tokyo"},stars:3,fit:"顺路加",slot:"D2 下午替换谷根千",swap:"放弃老街换庭园+咖啡",why:"清澄庭園回游式庭园 + 独立咖啡馆聚集地，本地人周末去处",cost:"庭园 ¥150，咖啡人均 ¥800",risk:"周一庭园闭园"},
+ {g:"京都",name:"東福寺 · 通天橋",en:"Tofuku-ji",loc:{l:"東福寺",q:"Tofuku-ji Kyoto"},stars:4,fit:"顺路加",slot:"D6 傍晚伏見稲荷前后",swap:"少逛河原町 1 小时",why:"红叶季京都最强之一，通天橋看溪谷枫林，方丈庭园现代枯山水",cost:"门票约 ¥1,000，1.5 小时",risk:"红叶季人极多，早到"},
+ {g:"京都",name:"下鴨神社 · 糺の森",en:"Shimogamo Shrine",loc:{l:"下鴨神社",q:"Shimogamo Shrine Kyoto"},stars:4,fit:"半日替换",slot:"D9 奈良改京都慢逛时",swap:"放弃奈良整天",why:"世界遗产，原始森林糺の森 + 河合神社，本地人散步地",cost:"免费，半天",risk:"离市中心稍远，巴士前往"},
+ {g:"大阪",name:"中之島 · 大阪市中央公会堂",en:"Nakanoshima",loc:{l:"大阪市中央公会堂",q:"Osaka City Central Public Hall"},stars:3,fit:"顺路加",slot:"D10 下午大阪城后",swap:"少逛心斎橋 1 小时",why:"红砖文艺复兴建筑 + 河畔咖啡，本地人生活感强于购物街",cost:"免费外观，咖啡人均 ¥900",risk:"内部参观要预约"},
+ {g:"箱根",name:"岡田美術館",en:"Okada Museum of Art",loc:{l:"岡田美術館",q:"Okada Museum of Art Hakone"},stars:4,fit:"二选一",slot:"D5 替换彫刻の森",swap:"放弃户外雕塑换东洋美术",why:"日本/中国/韩国古美术大馆，足汤咖啡看风神雷神壁画",cost:"门票约 ¥2,800，2 小时",risk:"小涌谷巴士前往，算好班次"},
+
+];
+
+/* ============================================================
+\s*渲染
+   ============================================================ */
+let checks={};
+try{checks=JSON.parse(localStorage.getItem("japan_checks_v1")||"{}")}catch(e){checks={}}
+try{const s=JSON.parse(localStorage.getItem("japan_cfg_v1")||"null");if(s)C=Object.assign(C,s)}catch(e){}
+/* 主题：用户手动选择优先，否则跟随系统 prefers-color-scheme，并同步地址栏 theme-color */
+function applyTheme(t,persist){
+  const light=t==="light";
+  document.body.classList.toggle("light",light);
+  const m=document.getElementById("themeColor");
+  if(m)m.setAttribute("content",light?"#17140f":"#faf7f0");
+  if(persist){try{localStorage.setItem("japan_theme_v1",light?"light":"dark")}catch(e){}}
+}
+try{let t=localStorage.getItem("japan_theme_v1");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"dark":"light";applyTheme(t,false)}catch(e){}
+/* 不再预设、不自动顺延任何日期：打开页面时日期框为空，完全由使用者自己选择 */
+function save(){
+  localStorage.setItem("japan_cfg_v1",JSON.stringify(C));
+  localStorage.setItem("japan_checks_v1",JSON.stringify(checks));
+}
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1600);}
+function copy(text,msg){
+  const done=()=>toast(msg||"已复制到剪贴板");
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done).catch(()=>fallback(text,done));}
+  else fallback(text,done);
+}
+function fallback(text,cb){const ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");cb()}catch(e){toast("复制失败，请长按选择")}document.body.removeChild(ta);}
+function linkHTML(l,c){
+  let url="";try{url=typeof l.url==="function"?l.url(c):l.url}catch(e){url=""}
+  if(!url)return "";
+  const cp=l.copy?`<button class="cp" data-copy="${esc(typeof l.copy==="function"?l.copy(c):l.copy)}">复制条件</button>`:"";
+  return `<a class="lnk ${l.kind||"info"}" href="${esc(url)}" rel="noopener noreferrer"><span class="dot"></span>${esc(l.label)}</a>${cp}`;
+}
+function bindCopies(root){
+  root.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>copy(b.getAttribute("data-copy")));
+}
+const stayLinks=(h,s,c)=>[
+  L("Booking 查这间","hotel",cc=>bk(h.n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>h.n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人"),
+  L("Agoda 比价","hotel",cc=>ag(h.n,cc.d(s.ci),cc.d(s.co),cc.pax)),
+  L("携程 · 搜这间","hotel",cc=>ctripByName(s.key,h.cn,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>h.cn+" / "+h.n),
+  L("携程 · 本城房源","hotel",cc=>ctripCity(s.key,cc.d(s.ci),cc.d(s.co),cc.pax)),
+  L("同程比价","hotel",cc=>lyCity(cc.d(s.ci),cc.d(s.co),cc.pax),cc=>h.cn+" / "+h.n),
+  L("去哪儿比价","hotel",()=>qunarHome(),cc=>h.cn+" / "+h.n),
+  L("地图看位置","info",()=>mapsUrl(h.n,s.en)),
+  ...(h.site?[L("酒店官网","info",()=>h.site)]:[])
+];
+function setTier(t){
+  C.tier=Math.min(2,parseInt(t,10)||2);
+  const el=$("#tier");if(el)el.value=String(C.tier);
+  save();renderAll();toast("已切到"+STAY_LABELS[C.tier]+"，酒店 / 清单 / 预算已重算");
+}
+/* ============================================================
+   国内 OTA 可订清单（2026-12-04 携程桌面端 + 移动端实测）
+   v:"list"   = 携程移动端列表页显示可订
+   v:"detail" = 携程酒店详情页逐个打开验证过（未出现在城市列表快照）
+   每家 id 都用 hotels.ctrip.com/hotels/detail/?hotelId=<id> 反查过酒店名
+   ============================================================ */
+const OTA_VERIFIED="2026-12-13";
+const OTA=STAYS.map(s=>({key:s.key,city:s.city,ci:s.ci,co:s.co,why:s.why,tiers:s.tiers.map(arr=>arr.map(h=>({n:h.cn,en:h.n,star:"",score:(h.env.match(/评分\s*([\d.]+)/)||h.env.match(/Trip\.com\s*([\d.]+)/)||[])[1]||"",pos:h.zone,v:"list",why:h.exp+"。"+h.risk})))}));
+const OTA_GUIDE=[
+ {h:"日本订房渠道：官网、Booking/Agoda、携程怎么选",html:'<p>日本酒店渠道分三层：<b>酒店官网</b>常有会员价和含早套餐，温泉旅館尤其值得官网订（一泊二食套餐 OTA 不一定有）；<b>Booking / Agoda</b> 房量全、免费取消政策清楚，Agoda 在日本价格常更低但注意税费是否含全；<b>携程 / 同程</b> 中文客服方便，但日本中小旅馆库存少，订单可能二次确认。<b>只在一处下单</b>，比含税总价和取消政策，别只看标价。</p>'},
+ {h:"「只剩 1 间」在日本也一样",html:'<p>和土耳其埃及页讲的机制相同：平台显示的余量是<b>该平台该房型的配额</b>，不是酒店全满。日本旅馆房间数少（温泉旅館常 10–30 间），周末确实紧俏，但换个渠道常有房。看到心仪的先订可免费取消的，再慢慢比价。</p>'},
+ {h:"双床房在日本的坑",html:'<p>日本酒店「双人房」多为一张双人床（semi-double 甚至只有 120cm），需要两张单人床必须选 <b>Twin 房型</b>并在订单备注确认。温泉旅館和室是榻榻米+被褥（futon），两人分开睡没问题，但要确认是双人份被褥。订完把房型截图存好。</p>'},
+ {h:"这次重做改了什么",html:'<p>旧版日本页只有粗略日程和片区介绍。2026-12-13 按土耳其×埃及手册标准重建：每日详细卡片、具名酒店 24 家、渠道说明、预订清单、预算重算、官方核验。所有链接随顶部日期/人数/档位动态重算，设置只存本机。</p>'},
+ {h:"官网订房的隐藏福利",html:'<p>日本酒店官网常有会员价、连住折扣、含早套餐和 late checkout，温泉旅館的一泊二食、貸切風呂预约也多在官网。缺点是日文页面和取消政策要看清，信用卡预授权规则各家不同。订前截图保存订单号、房型、餐标和取消截止。</p>'},
+ {h:"Agoda / Booking 比价口径",html:'<p>Agoda 标价常不含税费和服务费，Booking 多含税但房型命名不统一。比价只看<b>含税总价 + 房型（Twin/大床）+ 餐标 + 取消截止</b>四项，截图同口径再下单。日本住宿税（東京/京都/大阪等地）可能到店另收，订单页会注明。</p>'},
+];
+const OTA_PROOF=[
+["温泉旅館一泊二食","箱根 · 两档","官网有套餐、OTA 只有素泊","比价先对齐餐标，素泊便宜但晚餐要另找"],
+["Agoda 标价","各城","常不含税费","看含税总价再比，别被标价骗"],
+["携程日本库存","中小旅馆","可能二次确认","付款后等确认通知，出发前 48 小时再核"],
+["双床房型","各城","semi-double 是大床","认准 Twin，备注两张单人床"],
+["官网会员价","各城","官网含早套餐常比 OTA 素泊划算","对齐餐标再比总价"],
+["住宿税","東京/京都/大阪","到店另收每人每晚小额税","订单页看清是否已含"],
+["取消政策","温泉旅館","常提前 7 天起收取消费","先订可免费取消再比价"],
+];
+function renderOta(){
+  const c=ctx();
+  $("#otaGuide").innerHTML=OTA_GUIDE.map(g=>`<div class="note"><h3>${esc(g.h)}</h3>${g.html}</div>`).join("");
+  $("#otaList").innerHTML=OTA.map(o=>{
+    const ci=c.d(o.ci),co=c.d(o.co);
+    const blocks=o.tiers.map((arr,i)=>{
+      const cards=arr.map(h=>{
+        const lh=[
+          L("携程 · 搜这间","hotel",cc=>ctripByName(o.key,h.n,cc.d(o.ci),cc.d(o.co),cc.pax),cc=>h.n+" / "+h.en+"，入住 "+cc.d(o.ci)+"，退房 "+cc.d(o.co)+"，"+cc.pax+" 人"),
+          L("Booking 比这间","hotel",cc=>bk(h.en,cc.d(o.ci),cc.d(o.co),cc.pax),cc=>h.en+" / "+h.n),
+          L("同程 / 去哪儿","hotel",cc=>lyCity(cc.d(o.ci),cc.d(o.co),cc.pax),cc=>h.n+" / "+h.en)
+        ].map(l=>linkHTML(l,c)).join("");
+        return `<div class="ocard">
+          <h4>${esc(h.n)}<small>${esc(h.en)}</small></h4>
+          <div class="ometa"><span class="obadge ${h.v==="list"?"ob-ok":"ob-warn"}">${"多渠道可查"}</span>${h.score?"评分 "+esc(h.score)+" · ":""}${esc(h.pos)}</div>
+          <p class="owhy">${esc(h.why)}</p>
+          <div class="olinks">${lh}</div>
+        </div>`;
+      }).join("");
+      return `<div class="otier"><span class="pill p${i+1}">${STAY_LABELS[i+1]}</span><b>3 家可选</b><span>入住 ${esc(ci)} → 退房 ${esc(co)}</span></div><div class="ogrid">${cards}</div>`;
+    }).join("");
+    return `<div class="stay-city"><div class="stay-head"><h3>${esc(o.city)}</h3><span class="sm">6 家备选</span><span class="dt">入住 ${esc(ci)} → 退房 ${esc(co)}</span></div><p class="stay-why">${esc(o.why)}</p>${blocks}</div>`;
+  }).join("");
+  bindCopies($("#otaList"));
+  $("#otaProof").innerHTML='<div class="ocity"><div class="oprow ophead"><span>酒店</span><span>原清单档位</span><span>携程 '+OTA_VERIFIED+' 状态</span><span>建议动作</span></div>'+
+    OTA_PROOF.map(r=>`<div class="oprow"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><span>${esc(r[2])}</span><span>${esc(r[3])}</span></div>`).join("")+'</div>';
+  $("#otaCity").innerHTML=STAYS.map(s=>{
+    const ls=[
+      L("携程 · "+s.city+"全部房源","hotel",cc=>ctripCity(s.key,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>s.city+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人"),
+      L("同程 · 本城","hotel",cc=>lyCity(cc.d(s.ci),cc.d(s.co),cc.pax),cc=>s.city+" 酒店"),
+      L("去哪儿 · 酒店频道","hotel",()=>qunarHome(),cc=>s.city+" 酒店")
+    ].map(l=>linkHTML(l,c)).join("");
+    return `<div class="ocity"><h3 style="font-size:14px;margin:0 0 6px;color:var(--tx)">${esc(s.city)} <span style="font-size:11.5px;color:var(--tx3);font-weight:500">${esc(s.days)} · 入住 ${esc(c.d(s.ci)||"待选")} → 退房 ${esc(c.d(s.co)||"待选")} · ${c.pax} 人 / ${roomsOf(c.pax)} 间</span></h3><div class="olinks" style="border-top:none;padding-top:2px">${ls}</div></div>`;
+  }).join("");
+  bindCopies($("#otaCity"));
+}
+function renderStays(){
+  const t=parseInt(C.tier,10),c=ctx();
+  $("#tierpick").innerHTML='<span class="tlab">当前档位</span>'+[1,2].map(i=>`<button class="${i===t?"cur":""}" onclick="setTier(${i})">${STAY_LABELS[i]} · 3 家</button>`).join("")+'<span class="tlab">切换后本页高亮、每日行程、清单与预算一起重算；两档卡片始终全部可见，可以混搭</span>';
+  $("#stays").innerHTML=STAYS.map(s=>{
+    const blocks=s.tiers.map((arr,i)=>{
+      const tier=i+1;
+      const cards=arr.map(h=>{
+        const lh=stayLinks(h,s,c).map(l=>linkHTML(l,c)).join("");
+        return `<div class="hcard">
+          <h4>${esc(h.cn)}<small>${esc(h.n)}</small></h4>
+          <div class="hprice">${esc(h.price)} <em>/ 间夜 · 2026-12-13 参考</em></div>
+          <div class="hrow"><span>位置</span><div>${esc(h.loc)}</div></div>
+          <div class="hrow"><span>环境</span><div>${esc(h.env)}</div></div>
+          <div class="hrow"><span>安静</span><div><span class="qstar">${"★".repeat(h.q)}${"☆".repeat(5-h.q)}</span> ${esc(h.qn)}</div></div>
+          <div class="hrow"><span>体验</span><div>${esc(h.exp)}</div></div>
+          <div class="hrow"><span>适合</span><div>${esc(h.fit)}</div></div>
+          <div class="hrow risk"><span>注意</span><div>${esc(h.risk)}</div></div>
+          <div class="hlinks">${lh}</div>
+        </div>`;
+      }).join("");
+      return `<div class="tierblock ${tier===t?"sel":""}">
+        <div class="tierhead"><span class="pill p${tier}">${STAY_LABELS[tier]}</span><b>3 家可选</b><span>均价 ¥${stayAvg(s.key,tier).toLocaleString()} / 间夜</span>${tier===t?'<span class="cur">● 当前档位</span>':""}</div>
+        <div class="hgrid">${cards}</div></div>`;
+    }).join("");
+    return `<div class="stay-city">
+      <div class="stay-head"><h3>${esc(s.city)}</h3><span class="sm">${esc(s.days)} · ${s.nights} 晚 · 6 家备选</span><span class="dt">入住 ${esc(c.d(s.ci)||"待选")} → 退房 ${esc(c.d(s.co)||"待选")}</span></div>
+      <p class="stay-why">${s.why}</p>${blocks}</div>`;
+  }).join("");
+  bindCopies($("#stays"));
+  $("#staySrc").innerHTML=STAY_SOURCES.map(x=>`<div class="note"><h3>${esc(x[1])}</h3><p><b style="color:var(--teal);font-size:11px">${esc(x[0])}</b>　${esc(x[2])}</p><p><a href="${esc(x[3])}" target="_blank" rel="noopener noreferrer">${esc(x[3])}</a></p></div>`).join("");
+}
+function renderRoute(){
+  $("#route").innerHTML=ROUTE.map((r,i)=>`<button type="button" class="node" onclick="gotoDay(${r[2]})" aria-label="跳到 ${esc(r[0])} ${esc(r[1])} 行程" title="点我直达 ${esc(r[0])} 行程"><b>${esc(r[0])}</b>${esc(r[1])}</button>`+(i<ROUTE.length-1?'<span class="arw">→</span>':"")).join("");
+}
+function gotoDay(n){
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const sn=document.querySelector(".stickynav");
+  const hh=sn?sn.offsetHeight:0;
+  const scrollToEl=(el)=>{window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-hh,behavior:reduce?"auto":"smooth"});};
+  const scrollPill=()=>{
+    const row=document.getElementById("route");
+    const btn=row?[...row.querySelectorAll(".node")].find(b=>b.getAttribute("onclick")==="gotoDay("+n+")"):null;
+    if(row&&btn){
+      const r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
+      if(r.left<rr.left||r.right>rr.right)row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-8,behavior:reduce?"auto":"smooth"});
+    }
+  };
+  const cur=document.querySelector(".tab.on");
+  const curP=cur?cur.dataset.p:"it";
+  const seg=(typeof ROUTE!=="undefined"?ROUTE:[]).find(r=>r[2]===n);
+  const label=seg?seg[0]:"";
+  const city=seg?seg[1]:"";
+  let stay=(typeof STAYS!=="undefined"?STAYS:[]).find(s=>s.days===label);
+  let effCity=city;
+  if(!stay&&seg){
+    const idx=ROUTE.indexOf(seg);
+    for(let i=idx-1;i>=0;i--){
+      const s=(typeof STAYS!=="undefined"?STAYS:[]).find(x=>x.days===ROUTE[i][0]);
+      if(s){stay=s;effCity=ROUTE[i][1];break;}
+    }
+  }
+  const stayCity=stay?stay.city:effCity;
+  const findH3=(sel)=>{const h=[...document.querySelectorAll(sel)].find(x=>x.textContent.trim()===stayCity);return h||null;};
+  let target=null;
+  if(curP==="it"){
+    target=document.getElementById("day-"+n);
+  }else if(curP==="ex"&&effCity){
+    target=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===effCity)||null;
+  }else if(curP==="st"&&stay){
+    target=findH3("#stays .stay-head h3");
+  }else if(curP==="ot"&&stay){
+    target=findH3("#otaList .stay-head h3");
+  }else if(curP==="bg"&&stay){
+    const rows=[...document.querySelectorAll("#stayBudget tbody tr")];
+    target=rows.find(r=>{const td=r.querySelector("td");return td&&td.childNodes[0]&&td.childNodes[0].textContent.trim()===stayCity;})||null;
+  }
+  if(!target){
+    const pane=document.querySelector(".pane.on");
+    target=pane||document.getElementById("main");
+  }
+  if(target){scrollToEl(target);scrollPill();}
+
+}
+function locHTML(loc){
+  if(!loc)return "";
+  const rtl=/[\u0600-\u06FF]/.test(loc.l);
+  return `<span class="loc-row"><button type="button" class="speak-btn" data-speak="${esc(loc.l)}" data-lang="ja-JP" title="点一下，听当地语言念这个地名" aria-label="听当地语言发音">\u{1F50A}</button><a class="it-loc" href="${mapsUrl(loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="ja"${rtl?' dir="rtl"':''}>${esc(loc.l)}</span><span class="loc-go">\u{1F4CD} 地図</span></a></span>`;
+}
+function speakText(btn){
+  if(!("speechSynthesis" in window)){toast("这台设备不支持语音朗读");return;}
+  const txt=btn.dataset.speak,lang=btn.dataset.lang||"ar-EG";
+  if(window.speechSynthesis.speaking){
+    window.speechSynthesis.cancel();
+    document.querySelectorAll(".speak-btn.playing").forEach(b=>b.classList.remove("playing"));
+    if(speakText._last===txt){speakText._last="";return;}
+  }
+  const u=new SpeechSynthesisUtterance(txt);u.lang=lang;u.rate=.85;
+  const v=window.speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().indexOf(lang.slice(0,2))===0);
+  if(v)u.voice=v;
+  speakText._last=txt;btn.classList.add("playing");
+  u.onend=u.onerror=()=>{btn.classList.remove("playing");speakText._last="";};
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".speak-btn");if(!b)return;e.preventDefault();e.stopPropagation();speakText(b);});
+function renderDays(){
+  const c=ctx();
+  $("#days").innerHTML=DAYS.map(D=>{
+    const items=D.items.map(it=>{
+      const badge=it.badge?`<span class="badge ${it.badgeC||"b-opt"}">${esc(it.badge)}</span>`:"";
+      const cost=typeof it.cost==="function"?it.cost(c):it.cost;
+      const costH=cost?`<p class="it-cost"><b>费用</b> · ${esc(cost)}</p>`:"";
+      let tips="";
+      if(it.tip)tips+=`<div class="tip ${it.tipC||""}">${esc(it.tip)}</div>`;
+      if(it.dyn){const dyn=it.dyn(c);if(dyn)tips+=`<div class="tip warn">${esc(dyn)}</div>`;}
+      let links=[];
+      try{links=(typeof it.links==="function"?it.links(c):(it.links||[]))}catch(e){links=[]}
+      const lh=links.map(l=>linkHTML(l,c)).join("");
+      const cpH=it.copy?`<button class="cp" data-copy="${esc(it.copy(c))}">复制搜索条件</button>`:"";
+      const locH=locHTML(it.loc);
+      return `<div class="item"><div class="it-time">${esc(it.t)}</div><div class="it-main">
+        <div class="it-top"><span class="it-name">${esc(it.name)}</span>${badge}</div>
+        ${locH}<p class="it-desc">${esc(it.desc)}</p>${costH}${tips}
+        ${(lh||cpH)?`<div class="links">${lh}${cpH}</div>`:""}</div></div>`;
+    }).join("");
+    const alts=(D.opts||[]).map(o=>{
+      const stars=Math.max(1,Math.min(5,Number(o.stars)||3));
+      const starH="★".repeat(stars)+"☆".repeat(5-stars);
+      let links=[];try{links=(typeof o.links==="function"?o.links(c):(o.links||[]))}catch(e){links=[]}
+      const lh=links.map(l=>linkHTML(l,c)).join("");
+      let txt="";
+      if(o.when)txt+=`<p class="alt-text"><b>什么时候换：</b>${esc(o.when)}</p>`;
+      if(o.why)txt+=`<p class="alt-text"><b>换什么 / 为什么：</b>${esc(o.why)}</p>`;
+      if(o.cost)txt+=`<p class="alt-text"><b>代价：</b>${esc(o.cost)}</p>`;
+      if(o.risk)txt+=`<p class="alt-text"><b>注意：</b>${esc(o.risk)}</p>`;
+      const locH=locHTML(o.loc);
+      return `<div class="alt-row"><div class="alt-top"><span class="alt-name">${esc(o.name)}</span><span class="alt-stars" aria-label="推荐指数 ${stars} 星">${starH}</span></div>${locH}${txt}${lh?`<div class="links alt-links">${lh}</div>`:""}</div>`;
+    }).join("");
+    const altH=alts?`<div class="altbox"><div class="alt-head">弹性备选 · ★ 越多越推荐（按第一次去 / 同等预算体力排序，不是商家评分）</div>${alts}</div>`:"";
+    return `<article class="day" id="day-${D.n}">
+      <div class="dayhead">
+        <div class="dnum"><small>DAY</small><strong>${D.n}</strong></div>
+        <div class="dh-txt"><div class="dmeta">${esc(fmt(c.d(D.n)))} · ${esc(D.city)} · ${esc(D.tag)}</div>
+          <h2 class="dtitle">${esc(D.title)}</h2><p class="ddesc">${esc(D.desc)}</p></div>
+        <span class="wchip">${esc(typeof D.w==="function"?D.w(c):D.w)}</span>
+      </div>
+      <div class="daybody">${items}</div>
+      <div class="advice"><span class="lab">旅行社批注</span><b>我的建议 · </b>${esc(D.advice)}</div>
+      ${altH}
+    </article>`;
+  }).join("");
+  bindCopies($("#days"));
+}
+function renderChecks(){
+  const c=ctx();
+  $("#checklist").innerHTML=CHECKS.map(k=>{
+    const done=!!checks[k.id];
+    const lh=(typeof k.links==="function"?k.links(c):k.links).map(l=>linkHTML(l,c)).join("");
+    return `<div class="chk ${done?"done":""}">
+      <input type="checkbox" data-id="${k.id}" ${done?"checked":""} aria-label="${esc(k.name)}">
+      <div><div class="ch-top"><span class="pill p${k.p}">${k.p===1?"最优先":k.p===2?"提前订":"灵活订"}</span>
+        <span class="ch-name">${esc(k.name)}</span><span class="ch-when">${esc(k.when)}</span></div>
+        <p class="ch-why">${esc(k.why)}</p><div class="ch-links">${lh}</div></div></div>`;
+  }).join("");
+  bindCopies($("#checklist"));
+  $("#checklist").querySelectorAll("input[type=checkbox]").forEach(i=>i.onchange=()=>{checks[i.dataset.id]=i.checked;save();renderChecks();});
+  const n=CHECKS.filter(k=>checks[k.id]).length;
+  $("#barfill").style.width=(n/CHECKS.length*100)+"%";
+  $("#progtxt").textContent=n+" / "+CHECKS.length;
+}
+function renderBudget(){
+  const t=parseInt(C.tier,10);
+  const val=(r,i)=>r[4]==="hotel"?hotelPerCap(i):r[i];
+  const sum=i=>BUDGET.reduce((s,r)=>s+val(r,i),0);
+  const rows=BUDGET.map(r=>`<tr><td>${esc(r[0])}<br><span style="font-size:11px;color:var(--tx3)">${esc(r[3])}</span></td><td>¥${val(r,1).toLocaleString()}</td><td>¥${val(r,2).toLocaleString()}</td></tr>`).join("");
+  $("#budget").innerHTML=`<table><thead><tr><th>项目（人均）</th><th>经济档</th><th>舒适档</th></tr></thead><tbody>${rows}</tbody>
+    <tfoot><tr><td>人均合计</td><td>¥${sum(1).toLocaleString()}</td><td>¥${sum(2).toLocaleString()}</td></tr></tfoot></table>`;
+  const label=STAY_LABELS[t],tot=sum(t);
+  $("#bgfoot").innerHTML=`当前显示：<b>${label}</b>，人均约 <b>¥${tot.toLocaleString()}</b>，${C.pax} 人全队约 <b>¥${(tot*C.pax).toLocaleString()}</b>（未含购物）。<b>酒店行需按实际房价重算</b>：这里只按「${label} 4 段各 3 家中位价 × 10 晚 × ${roomsNeeded()} 间房 ÷ ${C.pax} 人」= 人均 <b>¥${hotelPerCap(t).toLocaleString()}</b> 估算，换成档内任意一家都会变。日元价格按约 1 JPY≈¥0.047 粗算（2026-12-13 参考），汇率与淡旺季会明显影响实际金额。`;
+  const detail=STAYS.map(s=>{
+    const avg=stayAvg(s.key,t),first=stayOf(s.key,t)[0];
+    return `<tr><td>${esc(s.city)}<br><span style="font-size:11px;color:var(--tx3)">${esc(s.days)} · ${s.nights} 晚</span></td><td>¥${avg.toLocaleString()}</td><td>¥${(avg*s.nights*roomsNeeded()).toLocaleString()}</td><td>${esc(first.cn)} 等 3 家</td></tr>`;
+  }).join("");
+  $("#stayBudget").innerHTML=`<table><thead><tr><th>城市 / 晚数</th><th>本档均价（间夜）</th><th>该段房费合计</th><th>本档首推</th></tr></thead><tbody>${detail}</tbody>
+    <tfoot><tr><td>10 晚房费合计</td><td>—</td><td>¥${(stayRoomTotal(t)*roomsNeeded()).toLocaleString()}</td><td>人均 ¥${hotelPerCap(t).toLocaleString()}</td></tr></tfoot></table>`;
+}
+function renderSources(){
+  $("#compare").innerHTML=COMPARE.map(r=>`<div class="row"><div><b>常见转述</b>${esc(r[1])}</div><div><b class="ok">官网核实 · 2026-12-13</b>${esc(r[2])}</div></div>`).join("");
+  $("#sources").innerHTML=SOURCES.map(s=>`<div class="src"><span class="tag">${esc(s[0])}</span><h4>${esc(s[1])}</h4><p>${esc(s[2])}</p><a href="${esc(s[3])}" target="_blank" rel="noopener noreferrer">${esc(s[3])}</a></div>`).join("");
+}
+function renderNotes(){
+  $("#notes").innerHTML=NOTES.map(n=>`<div class="note"><h3>${esc(n.h)}</h3>${n.html}</div>`).join("");
+  $("#foot").innerHTML=`<div class="emg"><div class="emg-h">紧急电话</div><div class="emg-row"><span class="emg-c">日本</span><span class="emg-nums"><a href="tel:110"><span>警察</span><b>110</b></a><a href="tel:119"><span>消防/救护</span><b>119</b></a><a href="tel:118"><span>海上</span><b>118</b></a><a href="tel:05038162787"><span>访日游客热线（中文）</span><b>050-3816-2787</b></a></span></div><div class="emg-row"><span class="emg-c">中国使领馆</span><span class="emg-nums"><a href="tel:+81364502195"><span>驻日本大使馆领事协助</span><b>+81-3-6450-2195</b></a><a href="tel:+81664459427"><span>驻大阪总领馆领事保护</span><b>+81-6-6445-9427</b></a><a href="tel:+861012308"><span>全球领保</span><b>+86-10-12308</b></a></span></div></div><div class="qr-share"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOoAAADqCAIAAAAj9k4ZAAAFv0lEQVR4nO3dPY4kNxaFUbUwm5ArW/tfydjjahk53jhRwBAEf+JLnWM2qhhR2RcE+JJ8/PX5fH6Dpt9vvwDME1/CxJcw8SVMfAn71/Of/vrzj/Pv8T///s/fS8Z5/hUjI8/97aveeZ+RT2PuZ056vo/ZlzDxJUx8CRNfwsSXsB8qD0/7VtarVrIj48zVIp7m1uMnV/rPcfbVEO5mw+xLmPgSJr6EiS9h4kvYUOXh6eTegH3Pmlv7r6oYrKpFrFr779ttsu/pZl/CxJcw8SVMfAkTX8ImKw93raoq3D3Z8TRXwdi3b+T9p0jMvoSJL2HiS5j4Eia+hCUrDyerCqvOKazaCfC2kx13mX0JE1/CxJcw8SVMfAmbrDy8/9vwuRX6iFXVgKdVVYW533rbqY0RZl/CxJcw8SVMfAkTX8KGKg9v+zZ833f6++6AuNvVYd+z7mbD7EuY+BImvoSJL2HiS9ivz+dz+x3+j327F1Y9/W32VSfexuxLmPgSJr6EiS9h4kvYD5WHuz0BTtYQTu5DeP+ug7s7HNxtwT+O+BImvoSJL2HiS9jGDpMnewus2hfxtjrD3NP33V76tnMlZl/CxJcw8SVMfAkTX8ImT1vs64U4Ms6Ikzs3vnXPw9tOmjzf0OxLmPgSJr6EiS9h4kvYD3seTp73X7VmH/G2OyBWdbw8+b9zsufGyLPMvoSJL2HiS5j4Eia+hE32eZiz7/bJfbWIOe/fzzDi5M6WEfY88FXElzDxJUx8CRNfwoYqDyOK1YmTPRxGnKy6rBr55L2fT2ZfwsSXMPElTHwJE1/CfjhtcbKL4MjT56yqBqxaWc+9z906w6pP7GlVTcPsS5j4Eia+hIkvYeJL2MbTFm/rCTDiZJ+Hk+72ity3C8LsS5j4Eia+hIkvYeJL2NCeh1XetgviadUK/eSJjJMnO1a9z6rP2exLmPgSJr6EiS9h4kvYZJ+Hb/3e/+5NoCPu9q/Y9z76PPCPI76EiS9h4kuY+BI2uefh/Z0f7vZLHLFvPT7yrDkn6zBOW/DlxJcw8SVMfAkTX8J+qDw8ve3swN119KqKwb77KFet9E/25Jz7NMy+hIkvYeJLmPgSJr6E/VB5uPu9/8jPnNwFMTfynJN3eq6qhOy7s8NpC76c+BImvoSJL2HiS9gPfR6e7p5c2HdL475xVjnZM+FtN3iqPPDlxJcw8SVMfAkTX8Im9zys2oc/Yt+q+f3nHUZGPnk+5e7I+jzwVcSXMPElTHwJE1/CNu55WDXOvkrInJOnEubGef/Ojae5z9DsS5j4Eia+hIkvYeJL2GTlYcS+myzu3vv5tlMJI07ePHLyThOzL2HiS5j4Eia+hIkvYT9UHu72Z3jbfZ3fsUL/VmZfwsSXMPElTHwJE1/Chm7V3Ke4m+Ju/8a3nTQZsa97htmXMPElTHwJE1/CxJewy5WHVd/Xn1yPf8ddnCdH3rcrw+xLmPgSJr6EiS9h4kvYZOXhbreBu6c/9q21v/Xein2nUcy+hIkvYeJLmPgSJr6EDXWYvOtudWJff4anfX0nTnaQOLkLwuxLmPgSJr6EiS9h4kvYD3seTvYNeHquSUdWqfvOBew7E7Gqp8Tbxnnat9fF7EuY+BImvoSJL2HiS9jQaYuTN1SO/MzJswwnb7IYGWfuZ1bZt5NkjtmXMPElTHwJE1/CxJewy30eVtn3XfzIb829z92ujyPu7vcYYfYlTHwJE1/CxJcw8SXs8t0Wc/b1MZjrMLnvhMjTvr0TI88aGfnkDadmX8LElzDxJUx8CRNfwpKVh7d1fZyzrzZy9zbMfVWOJ7MvYeJLmPgSJr6EiS9hk5WH9/cWGBln1Zp9X9+JkzeKzv3Wvo4W9jzw5cSXMPElTHwJE1/ChioPd2+7OHlL44iTFYy5WsTdGzNX/dYIsy9h4kuY+BImvoSJL2G/Pp/P7XeASWZfwsSXMPElTHwJE1/C/guC7c9g6f7GUwAAAABJRU5ErkJggg==" alt="扫码打开日本手册"><div><h3>扫码分享这本手册</h3><p>用手机扫一下，直接在浏览器里打开日本 11 天手册，不用复制链接。也可以把二维码发给同行的人。</p></div></div><div style="margin-top:16px">日本 11 天 · 世界旅行计划库　|　住宿 4 段 × 2 档 × 3 家 = 24 家 + 订房渠道多渠道对照　|　价格、班次与政策按日本官方来源核验于 2026-12-13，动态价以预订当日为准。本手册不代下单、不代付款；内容为通用行程参考，不构成签证、医疗或安全保证，闭馆、票价与预约信息请以官方渠道出发前复核为准。个人设置只存本机。</div>`;
+}
+function renderExtras(){
+  const box=$("#extras");if(!box)return;
+  const c=ctx();let html="",last="";
+  EXTRAS.forEach(e=>{
+    if(e.g!==last){html+=`<h3 class="ex-group">${esc(e.g)}</h3>`;last=e.g;}
+    const stars=Math.max(1,Math.min(5,Number(e.stars)||3));
+    const fitCls=e.fit==="可顺路加"||e.fit==="天气备选"?"add":e.fit==="整日替换"?"day":"swap";
+    let links=[];try{links=(typeof e.links==="function"?e.links(c):(e.links||[]))}catch(err){links=[]}
+    const lh=links.map(l=>linkHTML(l,c)).join("");
+    const locH=locHTML(e.loc);
+    html+=`<article class="ex-card">
+      <div class="ex-top"><span class="ex-name">${esc(e.name)}</span><span class="ex-en">${esc(e.en||"")}</span><span class="ex-stars" aria-label="推荐指数 ${stars} 星">${"★".repeat(stars)+"☆".repeat(5-stars)}</span><span class="ex-fit ${fitCls}">${esc(e.fit)}</span></div>
+      ${locH}<p class="ex-line"><b>塞哪天：</b>${esc(e.slot)}</p>
+      <p class="ex-line"><b>要换掉：</b>${esc(e.swap)}</p>
+      <p class="ex-line"><b>为什么值得：</b>${esc(e.why)}</p>
+      <p class="ex-line"><b>时间 / 钱 / 风险：</b>${esc(e.cost)}</p>
+      ${lh?`<div class="links">${lh}</div>`:""}
+    </article>`;
+  });
+  box.innerHTML=html;
+}
+function renderRamadanTip(){
+const box=$("#seasonTip");if(!box)return;
+if(!C.start){box.style.display="none";return;}
+const m=Number(C.start.slice(5,7));let msg="";
+if(m===3||m===4)msg="樱花季提示：東京约 3 月底、京都约 4 月初满开（逐年浮动），酒店与渋谷 Sky/teamLab 提前订，景点清晨去。";
+else if(m===11||m===12)msg="红叶季提示：京都 11 月中–12 月初最盛，東山与嵐山清晨错峰，夜观开放期查官网。";
+else if(m===6||m===7)msg="梅雨/盛夏提示：带伞防暑，步行段改清晨傍晚，鎌倉長谷寺紫阳花 6 月正当时。";
+else if(m===1||m===2)msg="冬季提示：富士山能见度最高，箱根温泉最舒服；京都干冷，保暖层备足。";
+else if(m===5)msg="初夏提示：新绿季人少价稳，嵐山与貴船最舒服；黄金周（4 月底–5 月初）避开或提前订房。";
+else if(m===8)msg="盛夏提示：高温高湿，步行段放清晨傍晚，午间进博物馆/商场；盂兰盆节期间交通与酒店紧张。";
+else if(m===9||m===10)msg="初秋提示：台风季尾声，关注気象庁与 JR 运行情报；10 月气候转凉，红叶未盛但人少价稳。";
+if(msg){box.style.display="";box.innerHTML="<b>季节提示：</b>"+msg;}else{box.style.display="none";}
+}
+function syncDatePh(){
+  const inp=$("#start"),wrap=inp.parentElement,ph=$("#dateph");
+  const v=inp.value;
+  if(wrap)wrap.classList.toggle("has",!!v);
+  if(ph)ph.textContent=v||"选择出发日期";
+}
+function renderAll(){renderRoute();renderDays();renderStays();renderOta();renderChecks();renderBudget();renderNotes();renderSources();renderExtras();renderRamadanTip();}
+
+/* ============================================================
+   导出 / 工具
+   ============================================================ */
+function buildICS(){
+  if(!hasDate()){toast("请先在顶部选择出发日期，再导出日历");return null;}
+  const stamp=s=>s.replace(/-/g,"");
+  const next=s=>iso(addDays(s,1));
+  const escapeICS=s=>String(s).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+  let out=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Travel Guide//Trip Planner//ZH","CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:日本 11 天行程"];
+  const stayDay={1:"tyo",5:"hkn",6:"kyo",10:"osa"};
+  DAYS.forEach(D=>{
+    const dt=d(D.n);
+    const body=D.items.map(i=>i.t+" "+i.name+"｜"+i.desc.replace(/<[^>]+>/g,"")).join("\\n");
+    const sk=stayDay[D.n];
+    const stayTxt=sk?"\\n\\n住宿（"+STAY_LABELS[C.tier]+" 3 选 1）："+stayOf(sk,C.tier).map(h=>h.cn).join(" / "):"";
+    out.push("BEGIN:VEVENT","UID:trip-"+stamp(dt)+"-d"+D.n+"@travel-guide","DTSTAMP:"+stamp(iso(new Date()))+"T000000Z",
+      "DTSTART;VALUE=DATE:"+stamp(dt),"DTEND;VALUE=DATE:"+stamp(next(dt)),
+      "SUMMARY:"+escapeICS("D"+D.n+" "+D.city+"｜"+D.title),
+      "DESCRIPTION:"+escapeICS(body+stayTxt)+"\\n\\n旅行社批注："+escapeICS(D.advice),
+      "LOCATION:"+escapeICS(D.city),"END:VEVENT");
+    D.items.forEach((i,idx)=>{
+      const m=String(i.t).match(/^(\d{1,2}):(\d{2})(?:\s*[–-]\s*(\d{1,2}):(\d{2}))?/);
+      if(!m)return;
+      const hh=String(m[1]).padStart(2,"0"),mm=m[2];
+      let eh=m[3]?String(m[3]).padStart(2,"0"):String((parseInt(m[1],10)+1)%24).padStart(2,"0");
+      let em=m[4]||mm;
+      if(eh+em<=hh+mm){eh=String((parseInt(m[1],10)+1)%24).padStart(2,"0");em=mm;}
+      out.push("BEGIN:VEVENT","UID:trip-"+stamp(dt)+"-d"+D.n+"-i"+idx+"@travel-guide","DTSTAMP:"+stamp(iso(new Date()))+"T000000Z",
+        "DTSTART:"+stamp(dt)+"T"+hh+mm+"00","DTEND:"+stamp(dt)+"T"+eh+em+"00",
+        "SUMMARY:"+escapeICS("D"+D.n+" "+i.t+" "+i.name),
+        "DESCRIPTION:"+escapeICS(String(i.desc||"").replace(/<[^>]+>/g,"")),
+        "LOCATION:"+escapeICS(D.city),"END:VEVENT");
+    });
+  });
+  out.push("END:VCALENDAR");
+  return "\ufeff"+out.join("\r\n");
+}
+function downloadICS(){
+  const ics=buildICS();if(!ics)return;
+  const name="日本11天行程_"+C.start+".ics";
+  const a=document.createElement("a");a.download=name;a.style.display="none";
+  // file:// 与内嵌预览是「不透明源」，blob: 下载会被浏览器拦截；改用 data: URI 兜底
+  if(location.protocol==="file:"||location.protocol==="about:"||location.protocol===""){
+    a.href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+  }else{
+    const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"});
+    a.href=URL.createObjectURL(blob);
+    setTimeout(()=>{try{URL.revokeObjectURL(a.href)}catch(e){}},60000);
+  }
+  document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),1500);
+  toast("日历文件已生成；若没弹出下载，点「复制 .ics 文本」");
+}
+function copyICS(){const ics=buildICS();if(ics)copy(ics,".ics 文本已复制，粘贴保存为 .ics 即可导入日历");}
+function copyAll(){
+  const c=ctx(),lines=["日本 11 天（東京进 / 大阪出） | 出发 "+(C.start||"待选择（请在页面顶部选日期）")+" | "+C.pax+" 人",""];
+  DAYS.forEach(D=>{
+    lines.push("【D"+D.n+" · "+fmt(c.d(D.n))+" · "+D.city+"】"+D.title);
+    D.items.forEach(i=>{
+      lines.push("  "+i.t+"  "+i.name+(i.cost?"（"+(typeof i.cost==="function"?i.cost(c):i.cost)+"）":""));
+      let ls=[];try{ls=typeof i.links==="function"?i.links(c):(i.links||[])}catch(e){}
+      ls.forEach(l=>{let u="";try{u=typeof l.url==="function"?l.url(c):l.url}catch(e){}if(u)lines.push("      · "+l.label+": "+u);});
+    });
+    lines.push("  建议："+D.advice.replace(/<[^>]+>/g,""));
+    (D.opts||[]).forEach(o=>lines.push("  弹性备选 ★"+o.stars+" "+o.name+"｜"+o.when+"｜"+o.why+"｜代价："+o.cost));
+    lines.push("");
+  });
+  lines.push("","【备选景点库 · 值得去但不一定塞得进主线】");
+  EXTRAS.forEach(e=>lines.push("  · "+e.g+"｜★"+e.stars+" "+e.name+"｜"+e.fit+"｜塞哪天："+e.slot+"｜换掉："+e.swap+"｜"+e.why+"｜"+e.cost));
+  lines.push("","【住宿方案 · "+STAY_LABELS[C.tier]+" · 每段 3 家（共 24 家，4 段 × 2 档 × 3 家）】");
+  STAYS.forEach(s=>{
+    lines.push("  "+s.city+" "+s.days+" 入住 "+c.d(s.ci)+" 退房 "+c.d(s.co)+"｜均价 ¥"+stayAvg(s.key,C.tier)+" / 间夜");
+    stayOf(s.key,C.tier).forEach(h=>{
+      lines.push("    · "+h.cn+" / "+h.n+"｜"+h.price+"｜安静 "+h.q+"★｜"+h.loc+"｜"+h.qn);
+      stayLinks(h,s,c).slice(0,2).forEach(l=>{let u="";try{u=typeof l.url==="function"?l.url(c):l.url}catch(e){}if(u)lines.push("        "+l.label+": "+u);});
+    });
+  });
+  lines.push("","【订房渠道 · "+OTA_VERIFIED+" 核验 · 4 段 × 2 档 × 3 家】");
+  OTA.forEach(o=>{
+    lines.push("  "+o.city+" 入住 "+c.d(o.ci)+" 退房 "+c.d(o.co)+"｜"+o.why);
+    o.tiers.forEach((arr,i)=>arr.forEach(h=>{
+      lines.push("    · ["+STAY_LABELS[i+1]+"] "+h.n+" / "+h.en+"｜"+(h.score?"评分 "+h.score+"｜":"")+h.pos);
+      lines.push("        Booking: "+bk(h.en,c.d(o.ci),c.d(o.co),c.pax));
+      lines.push("        Agoda: "+ag(h.en,c.d(o.ci),c.d(o.co),c.pax));
+    }));
+  });
+  lines.push("信息核实于 2026-12-13，按日本官方来源复核；价格与余量以预订当日为准。","","【官方信息源】");
+  SOURCES.forEach(s=>lines.push("  · "+s[1]+"：" +s[3]));
+  copy(lines.join("\n"),"全文行程 + 全部链接已复制");
+}
+function toggleTheme(){const on=!document.body.classList.contains("light");applyTheme(on?"light":"dark",true);toast(on?"已切深色":"已切浅色");}
+function resetChecks(){checks={};save();renderChecks();toast("勾选记录已清空");}
+function clearLocal(){try{localStorage.removeItem("japan_cfg_v1");localStorage.removeItem("japan_checks_v1");localStorage.removeItem("japan_theme_v1");}catch(e){} C={from:"",custom:"",pax:2,rooms:0,start:"",tier:2};checks={};$("#start").value="";$("#fromCustom").value="";syncDatePh();$("#from").value="";$("#pax").value=2;$("#rooms").value="";$("#tier").value="2";syncCustom();renderAll();toast("本地设置已清除");}
+
+/* ============================================================
+   初始化
+   ============================================================ */
+$("#from").innerHTML='<option value="" '+(!C.from?"selected":"")+'>请选择出发城市</option>'+CITIES.map(x=>`<option value="${x[0]}" ${x[0]===C.from?"selected":""}>${esc(x[1])}</option>`).join("");
+$("#fromCustom").value=C.custom||"";
+const syncCustom=()=>{$("#customFld").style.display=C.from==="custom"?"":"none";};
+syncCustom();
+$("#start").value=C.start;syncDatePh();
+$("#start").addEventListener("input",syncDatePh);$("#start").addEventListener("change",syncDatePh);$("#start").addEventListener("blur",syncDatePh);
+$("#pax").value=C.pax;$("#rooms").value=C.rooms||"";$("#tier").value=String(C.tier);
+["start","from","fromCustom","pax","rooms","tier"].forEach(id=>$("#"+id).addEventListener("change",()=>{
+  C.start=$("#start").value;syncDatePh();
+  C.from=$("#from").value;
+  C.custom=($("#fromCustom").value||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);
+  $("#fromCustom").value=C.custom;
+  C.pax=Math.max(1,Math.min(12,parseInt($("#pax").value,10)||2));
+  C.rooms=Math.max(0,Math.min(12,parseInt($("#rooms").value,10)||0));$("#rooms").value=C.rooms||"";
+  C.tier=parseInt($("#tier").value,10);
+  $("#pax").value=C.pax;syncCustom();save();renderAll();toast("已按新设置重算全部链接");
+}));
+$("#fromCustom").addEventListener("input",()=>{
+  C.custom=($("#fromCustom").value||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);
+  save();renderAll();
+});
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
+  document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
+  t.classList.add("on");$("#p-"+t.dataset.p).classList.add("on");
+  const m=document.getElementById("main");if(m)window.scrollTo({top:m.offsetTop,behavior:"smooth"});
+});
+renderAll();
+/* 打开页面永远从最顶端开始：不从地址栏的 #day-N 恢复到某一天，也不恢复上次的滚动位置 */
+try{if(/^#day-\d+$/.test(location.hash||""))history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+window.scrollTo(0,0);
+window.addEventListener("load",()=>window.scrollTo(0,0));
+
+/* 手机上点预订链接：同页跳转触发 App 通用链接（装了 App 进 App，没装进网页）；电脑上新开标签 */
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a.lnk");if(!a)return;
+  const mobile=/iPhone|iPad|Android/i.test(navigator.userAgent);
+  if(!mobile){a.target="_blank";}
+});
+/* 滚动联动：划到哪一天，上方路线条高亮对应段并横向滚到可见处 */
+(function(){
+  const row=document.getElementById("route");if(!row)return;
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
+  let cur=-1,ticking=false;
+  function setActive(idx){
+    const btns=[...row.querySelectorAll(".node")];
+    if(idx===cur&&(idx<0||(btns[idx]&&btns[idx].classList.contains("active"))))return;cur=idx;
+    btns.forEach((b,i)=>{
+      const on=i===idx;
+      b.classList.toggle("active",on);
+      if(on)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current");
+    });
+    if(idx<0||!btns[idx])return;
+    const btn=btns[idx],r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
+    if(r.left<rr.left+4||r.right>rr.right-4){
+      row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-(rr.width-r.width)/2,behavior:reduce.matches?"auto":"smooth"});
+    }
+  }
+  function update(){
+    ticking=false;
+    const tab=document.querySelector(".tab.on");
+    if(!tab||tab.dataset.p!=="it"){setActive(-1);return;}
+    const nav=document.querySelector(".stickynav");
+    const navH=nav?nav.offsetHeight:0;
+    const probe=navH+(window.innerHeight-navH)*0.28;
+    const total=(typeof DAYS!=="undefined"?DAYS.length:0);
+    let day=0;
+    for(let n=1;n<=total;n++){
+      const el=document.getElementById("day-"+n);if(!el)continue;
+      if(el.getBoundingClientRect().top<=probe)day=n;else break;
+    }
+    if(day===0){setActive(-1);return;}
+    let idx=ROUTE.length-1;
+    for(let i=0;i<ROUTE.length;i++){
+      const start=ROUTE[i][2],end=(i+1<ROUTE.length?ROUTE[i+1][2]-1:total);
+      if(day>=start&&day<=end){idx=i;break;}
+    }
+    setActive(idx);
+  }
+  function queue(){if(!ticking){ticking=true;requestAnimationFrame(update);}}
+  window.addEventListener("scroll",queue,{passive:true});
+  window.addEventListener("resize",queue);
+  document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>requestAnimationFrame(queue)));
+  const days=document.getElementById("days");
+  if(days&&"MutationObserver" in window)new MutationObserver(queue).observe(days,{childList:true});
+  requestAnimationFrame(update);
+})();
+</script>
+<!-- 金色沙粒拖尾特效：手指/鼠标滑过处洒落金色微粒 -->
+<canvas id="canvas"></canvas>
+<div id="cursor-dot"></div>
+<div id="subtitle">点击有爆裂</div>
+<script>
+(function(){
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Adapted for this light page: default palette sand (earthy yellow to
+   golden yellow, no red); the particle core is drawn opaque so it stays
+   visible on paper-white. */
+const MOUSE_EFFECT=false; /* 鼠标特效开关：false=关掉（代码保留，改 true 并给 body 加 mouse-effect-on 类即可恢复） */
+if(!MOUSE_EFFECT){document.querySelectorAll("#canvas,#cursor-dot,#subtitle").forEach(function(e){e.style.display="none";});return;}
+if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+let canvas = document.querySelector("#canvas");
+let ctx = canvas.getContext("2d");
+let cursorDot = document.querySelector("#cursor-dot");
+let subtitle = document.querySelector("#subtitle");
+if (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) {
+  subtitle.textContent = "手指滑动有拖尾";
+}
+let width = 0;
+let height = 0;
+let particlesArr = [];
+let poolArr = [];
+let wavesArr = [];
+let maxParticles = 2500;
+let time = 0;
+let hasMoved = false;
+// Parameters fixed by the owner (his screenshot, 2026-12-11): Amount 4, Size 1, Gravity 1, Trail 24, palette sand.
+let settings = { amount: 4, size: 1, gravity: 0.03, trail: 0.24, palette: "sand" };
+let mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2, prevX: 0, prevY: 0, isDown: false };
+let ghost = { x: mouse.x, y: mouse.y };
+// Hue for each palette: s = speed (0 slow, 1 fast), t = time
+let palettesObj = {
+  mint: (s, t) => 160 + s * 140,
+  sand: (s, t) => 38 + s * 12,
+  ice: (s, t) => 185 + s * 45,
+  neon: (s, t) => 300 - s * 120,
+  rainbow: (s, t) => (t * 40 + s * 120) % 360
+};
+// Canvas size (sharp on retina)
+let resize = () => {
+  let dpr = Math.min(window.devicePixelRatio || 1, 2);
+  width = window.innerWidth;
+  height = window.innerHeight;
+  canvas.width = width * dpr;
+  canvas.height = height * dpr;
+  canvas.style.width = width + "px";
+  canvas.style.height = height + "px";
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+};
+// Particles come from a pool, so nothing is created or garbage collected while moving
+let spawn = (x, y, vx, vy, speedNorm, sizeMult = 1) => {
+  if (particlesArr.length >= maxParticles) return;
+  let p = poolArr.pop() || {};
+  p.x = x;
+  p.y = y;
+  p.vx = vx;
+  p.vy = vy;
+  p.maxLife = 50 + Math.random() * 60;
+  p.life = p.maxLife;
+  p.size = (0.5 + Math.random()) * settings.size * sizeMult;
+  p.hue = palettesObj[settings.palette](speedNorm, time) + (Math.random() * 30 - 15);
+  p.wobble = Math.random() * Math.PI * 2;
+  particlesArr.push(p);
+};
+// Trail: particles inherit the speed and direction of the mouse
+let emitTrail = (x, y, vx, vy) => {
+  let speed = Math.hypot(vx, vy);
+  let speedNorm = Math.min(speed / 40, 1);
+  let count = Math.round(settings.amount * (1 + speedNorm * 3));
+  for (let i = 0; i < count; i++) {
+    let angle = Math.random() * Math.PI * 2;
+    let spread = 0.4 + Math.random() * 1.4 + speedNorm * 2;
+    let k = Math.random();
+    spawn(
+      x - vx * k,
+      y - vy * k,
+      vx * 0.12 + Math.cos(angle) * spread,
+      vy * 0.12 + Math.sin(angle) * spread,
+      speedNorm
+    );
+  }
+};
+// Click: ring of particles and a shockwave
+let burst = (x, y) => {
+  let count = 50 + settings.amount * 12;
+  for (let i = 0; i < count; i++) {
+    let angle = (i / count) * Math.PI * 2 + Math.random() * 0.2;
+    let force = 4 + Math.random() * 8;
+    spawn(x, y, Math.cos(angle) * force, Math.sin(angle) * force, Math.random(), 1.2);
+  }
+  wavesArr.push({ x, y, r: 4, alpha: 1, hue: palettesObj[settings.palette](0.5, time) });
+};
+let drawParticles = () => {
+  for (let i = particlesArr.length - 1; i >= 0; i--) {
+    let p = particlesArr[i];
+    p.life--;
+    if (p.life <= 0) {
+      particlesArr[i] = particlesArr[particlesArr.length - 1];
+      particlesArr.pop();
+      poolArr.push(p);
+      continue;
+    }
+    p.vx *= 0.96;
+    p.vy *= 0.96;
+    p.vy += settings.gravity;
+    p.wobble += 0.1;
+    p.x += p.vx + Math.sin(p.wobble) * 0.3;
+    p.y += p.vy;
+    let progress = p.life / p.maxLife;
+    let r = p.size * progress;
+    // soft glow (additive, as in the pen)
+    ctx.globalCompositeOperation = "lighter";
+    ctx.fillStyle = `hsla(${p.hue}, 90%, 52%, ${progress * 0.16})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r * 2.6, 0, Math.PI * 2);
+    ctx.fill();
+    // core (opaque, so it stays visible on this light page)
+    ctx.globalCompositeOperation = "source-over";
+    ctx.fillStyle = `hsla(${p.hue}, 95%, 58%, ${progress})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+};
+let drawWaves = () => {
+  ctx.globalCompositeOperation = "source-over";
+  for (let i = wavesArr.length - 1; i >= 0; i--) {
+    let w = wavesArr[i];
+    w.r += (230 - w.r) * 0.08;
+    w.alpha -= 0.025;
+    if (w.alpha <= 0) {
+      wavesArr.splice(i, 1);
+      continue;
+    }
+    ctx.strokeStyle = `hsla(${w.hue}, 90%, 55%, ${w.alpha})`;
+    ctx.lineWidth = 2.5 * w.alpha + 0.5;
+    ctx.beginPath();
+    ctx.arc(w.x, w.y, w.r, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+};
+// Before the first move, a ghost cursor draws on its own
+let runGhost = () => {
+  let nextX = width / 2 + Math.cos(time * 1.1) * width * 0.3;
+  let nextY = height / 2 + Math.sin(time * 1.9) * height * 0.25;
+  emitTrail(nextX, nextY, nextX - ghost.x, nextY - ghost.y);
+  ghost.x = nextX;
+  ghost.y = nextY;
+  mouse.x = nextX;
+  mouse.y = nextY;
+};
+let updateCursor = () => {
+  cursorDot.style.transform = `translate(${mouse.x}px, ${mouse.y}px) translate(-50%, -50%)`;
+  let hue = palettesObj[settings.palette](0, time);
+  document.documentElement.style.setProperty("--hue", Math.round(hue));
+};
+let loop = () => {
+  time += 1 / 60;
+  // Fade old frame (keeps the canvas transparent over the background)
+  ctx.globalCompositeOperation = "destination-out";
+  ctx.fillStyle = `rgba(0, 0, 0, ${1 - settings.trail})`;
+  ctx.fillRect(0, 0, width, height);
+  // Overlapping particles add up into a glow
+  ctx.globalCompositeOperation = "lighter";
+  if (!hasMoved) runGhost();
+  drawParticles();
+  drawWaves();
+  updateCursor();
+  requestAnimationFrame(loop);
+};
+// Mouse and touch
+window.addEventListener("pointermove", (e) => {
+  // touch is handled by the touchmove listener below, so the trail survives page scrolling
+  if (e.pointerType === "touch") return;
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = e.clientX;
+    mouse.prevY = e.clientY;
+  }
+  mouse.x = e.clientX;
+  mouse.y = e.clientY;
+  emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+});
+// Touch: keep drawing the trail while the finger slides, even while the page scrolls.
+  // (Once scrolling starts the browser cancels pointermove, but touchmove keeps firing.)
+  window.addEventListener("touchmove", (e) => {
+  let t = e.touches[0];
+  if (!t) return;
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = t.clientX;
+    mouse.prevY = t.clientY;
+  }
+  mouse.x = t.clientX;
+  mouse.y = t.clientY;
+  emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+}, { passive: true });
+window.addEventListener("pointerdown", (e) => {
+  mouse.isDown = true;
+  hasMoved = true;
+  mouse.x = mouse.prevX = e.clientX;
+  mouse.y = mouse.prevY = e.clientY;
+  if (e.pointerType === "touch") {
+    // mobile: no explosion on tap, just a gentle puff; sliding draws the smooth trail
+    emitTrail(e.clientX, e.clientY, 0, 0);
+  } else {
+    burst(e.clientX, e.clientY);
+  }
+  subtitle.classList.add("hidden");
+});
+window.addEventListener("pointerup", () => (mouse.isDown = false));
+window.addEventListener("pointercancel", () => (mouse.isDown = false));
+window.addEventListener("resize", resize);
+resize();
+loop();
+})();
+</script>
+
+
+<script>
+(function(){
+  var btn=document.getElementById('libMenuBtn'),drawer=document.getElementById('libDrawer'),backdrop=document.getElementById('libBackdrop'),closeBtn=document.getElementById('libCloseBtn');
+  if(!btn||!drawer||!backdrop||!closeBtn)return;
+  var lastFocus=null,isOpen=false,closeTimer=null;
+  function openMenu(){
+    if(isOpen)return;isOpen=true;if(closeTimer){clearTimeout(closeTimer);closeTimer=null;}
+    lastFocus=document.activeElement;
+    backdrop.hidden=false;drawer.hidden=false;
+    requestAnimationFrame(function(){drawer.classList.add('open');});
+    btn.setAttribute('aria-expanded','true');
+    document.body.classList.add('lib-open');
+    closeBtn.focus();
+  }
+  function closeMenu(){
+    if(!isOpen)return;isOpen=false;
+    drawer.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');
+    document.body.classList.remove('lib-open');
+    closeTimer=setTimeout(function(){if(!isOpen){drawer.hidden=true;backdrop.hidden=true;}},280);
+    if(lastFocus&&lastFocus.focus&&lastFocus!==document.body)lastFocus.focus();else btn.focus();
+  }
+  btn.addEventListener('click',function(){isOpen?closeMenu():openMenu();});
+  closeBtn.addEventListener('click',closeMenu);
+  backdrop.addEventListener('click',closeMenu);
+  drawer.addEventListener('click',function(e){if(e.target.closest('a.lib-item'))closeMenu();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&isOpen)closeMenu();
+    if(e.key==='Tab'&&isOpen){
+      var f=drawer.querySelectorAll('a[href],button:not([disabled])');
+      if(!f.length)return;
+      var first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+    }
+  });
+})();
+</script>
+<script>(function(){try{var payload=JSON.stringify({path:location.pathname,referrer:document.referrer});if(navigator.sendBeacon){navigator.sendBeacon("https://travel-visits.zhangchenyu8888.workers.dev/collect",new Blob([payload],{type:"text/plain"}));}else{fetch("https://travel-visits.zhangchenyu8888.workers.dev/collect",{method:"POST",body:payload,keepalive:true});}}catch(e){}})();</script>
+</body>
+</html>

@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法国 12 天行程手册 · 世界旅行计划库</title>
+<meta property="og:title" content="法国 12 天行程手册">
+<meta property="og:description" content="12 天法国主线：巴黎进、尼斯出，覆盖巴黎、凡尔赛、阿维尼翁、吕贝隆、艾克斯、埃兹、摩纳哥、芒通。通用模板，个人设置只存本机。">
+<meta name="description" content="12 天法国主线：巴黎进、尼斯出，覆盖巴黎、凡尔赛、阿维尼翁、吕贝隆、艾克斯、埃兹、摩纳哥、芒通。通用模板，个人设置只存本机。">
+<meta property="og:image" content="https://danielfpv.github.io/istanbul-egypt-travel-guide/Generated_Image_wrvj0wrvj0wrvj0w.jpeg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danielfpv.github.io/istanbul-egypt-travel-guide/france.html">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Redesigned visual layer (editorial, light-first). All data, links, prices, JS render logic and localStorage keys are unchanged from the GitHub original. -->
+<meta name="theme-color" id="themeColor" content="#faf7f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2720%27 fill=%27%232f6f6a%27/%3E%3Ctext x=%2750%27 y=%2768%27 font-size=%2752%27 text-anchor=%27middle%27 fill=%27%23fff7ea%27%3E法%3C/text%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   Travel Bull — Editorial redesign (light-first)
+   Visual layer ONLY. All class names / IDs / JS data are
+   unchanged from the original, so every render function,
+   control, link builder, ICS export and localStorage key
+   keeps working exactly as before.
+   Default theme is now light paper; the toggle switches to
+   a warm dark "night" theme (see body.light below — the
+   JS toggle and theme-color strings were inverted to match).
+   ============================================================ */
+:root{
+  --bg:#faf7f0; --bg2:#f3ede1; --card:#fffdf8; --card2:#f7f2e7;
+  --line:#e7ddcc; --line2:#d8cbb2;
+  --tx:#211d17; --tx2:#5c564a; --tx3:#8a8172; --muted:var(--tx3);
+  --gold:#9a6b2f; --gold2:#7c541f; --teal:#2f6f6a; --coral:#b4552d;
+  --blue:#3a5f8a; --purple:#6d5a9e; --orange:#a65d13; --green:#3d7a4e;
+  --shadow:0 1px 0 rgba(60,45,20,.04),0 18px 44px -22px rgba(60,45,20,.28);
+  --serif:"Songti SC","STSong","Noto Serif SC","Songti","Georgia","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;
+}
+body.light{
+  --bg:#17140f; --bg2:#1f1a13; --card:#221d16; --card2:#282118;
+  --line:#3a3226; --line2:#4d4331;
+  --tx:#f2ecdf; --tx2:#c4bba6; --tx3:#97897a;
+  --gold:#d9a86a; --gold2:#e8c48d; --teal:#7fc4bb; --coral:#e08a68;
+  --blue:#9dbfe8; --purple:#c2aee6; --orange:#e0a866; --green:#8ec9a0;
+  --shadow:0 1px 0 rgba(0,0,0,.2),0 18px 44px -22px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html,body{max-width:100%}
+html{color-scheme:light;scroll-behavior:smooth}
+body.light{color-scheme:dark}
+body{position:relative;margin:0;background:var(--bg);color:var(--tx);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px 96px}
+
+/* ---------- hero : editorial cover ---------- */
+.hero{background:var(--bg);border-bottom:1px solid var(--line);padding:56px 0 0;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--gold),var(--coral),var(--teal))}
+.hero:after{content:"URUMQI — KASHGAR";position:absolute;right:28px;top:64px;font-family:var(--serif);font-size:11px;letter-spacing:.42em;color:var(--tx3);opacity:.55;pointer-events:none}
+body.light .hero:after{opacity:.4}
+.hero .wrap{padding-bottom:0}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,64px);margin:0 0 26px;letter-spacing:.01em;line-height:1.12}
+h1 span{color:var(--gold);font-style:italic}
+/* ---------- sticky day-nav (route) : pill bar ---------- */
+.stickynav{position:sticky;top:0;z-index:60;background:var(--bg)}
+.route{display:flex;gap:8px;overflow-x:auto;padding:14px 0 12px;scrollbar-width:none;margin:0}
+.route::-webkit-scrollbar{display:none}
+.route .node{flex:0 0 auto;display:inline-flex;align-items:baseline;gap:7px;background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;white-space:nowrap;font-family:inherit;color:var(--tx);cursor:pointer;transition:border-color .15s}
+.route .node:hover{border-color:var(--gold)}
+.route .node.active{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+.route .node.active b{color:var(--bg)}
+.route .node b{display:inline;color:var(--gold);font-size:10px;letter-spacing:.14em;margin:0}
+.route .arw{display:none}
+
+/* ---------- controls ---------- */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:26px 28px;box-shadow:var(--shadow);margin-bottom:-1px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px}
+.fld{min-width:0}
+.fld label{display:block;font-size:10px;color:var(--tx3);letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px;font-weight:700}
+input,select{width:100%;min-width:0;max-width:100%;background:var(--bg);color:var(--tx);border:none;border-bottom:1px solid var(--line2);border-radius:0;padding:8px 2px;font-size:15px;font-family:inherit;outline:none}
+input[type=date]{color-scheme:light;-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;box-sizing:border-box;line-height:1.35;min-height:40px}
+.datewrap{position:relative;display:block}
+.datewrap input[type=date]{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.dateph{position:relative;display:block;padding:8px 2px;font-size:15px;line-height:1.35;min-height:40px;box-sizing:border-box;color:var(--tx3);border-bottom:1px solid var(--line2);white-space:nowrap;user-select:none;pointer-events:none}
+.datewrap.has .dateph{color:var(--tx)}
+.dateph::after{content:"▦";float:right;opacity:.55;font-size:14px}
+body.light input[type=date]{color-scheme:dark}
+input[type=date]::-webkit-datetime-edit{padding:0}
+input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.2em}
+input[type=date]::-webkit-calendar-picker-indicator{display:block;opacity:.72;margin-left:auto;cursor:pointer}
+option{background:var(--card);color:var(--tx)}
+input:focus,select:focus{border-bottom-color:var(--gold)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+button{font-family:inherit;cursor:pointer;font-size:13px;font-weight:600;border-radius:999px;padding:9px 18px;border:1px solid var(--line2);background:transparent;color:var(--tx);transition:border-color .15s,color .15s,background-color .15s}
+button:hover{border-color:var(--gold);color:var(--gold)}
+button.primary{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+button.primary:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.hint{font-size:12.5px;color:var(--tx3);margin-top:16px;line-height:1.85;border-left:2px solid var(--line2);padding-left:14px}
+
+/* ---------- tabs : magazine nav ---------- */
+.tabs{display:flex;gap:0;margin:0 0 16px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{background:none;border:none;border-bottom:2px solid transparent;border-radius:0;padding:12px 18px 11px;color:var(--tx3);white-space:nowrap;font-size:14px}
+.tab:hover{color:var(--tx);border-color:transparent}
+.tab.on{color:var(--tx);border-bottom-color:var(--gold);font-weight:700}
+.pane{display:none}
+.pane.on{display:block;animation:fade .25s ease-out}
+@keyframes fade{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- day card : timeline ---------- */
+.day{background:var(--card);border:1px solid var(--line);border-radius:4px;margin-bottom:28px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:132px}
+.dayhead{display:flex;gap:22px;align-items:flex-start;padding:28px 30px 24px;border-bottom:1px solid var(--line)}
+.dnum{flex:0 0 64px;height:64px;border-radius:50%;border:1px solid var(--gold);background:transparent;color:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:400;line-height:1.05;font-family:var(--serif)}
+.dnum small{font-size:9px;letter-spacing:.2em;opacity:.85;font-family:var(--sans)}
+.dnum strong{font-size:26px;font-weight:600}
+.dh-txt{flex:1;min-width:0}
+.dmeta{font-size:10px;color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.dtitle{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 6px;letter-spacing:.01em;line-height:1.3}
+.ddesc{font-size:13.5px;color:var(--tx2);margin:0;line-height:1.8}
+.wchip{flex:0 0 auto;font-size:11px;color:var(--tx3);border:1px solid var(--line2);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.changelog{margin-top:22px;border:1px solid var(--line2);border-radius:10px;padding:12px 16px}
+.changelog summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--gold)}
+.changelog .log-body{margin-top:12px;font-size:13px;line-height:1.9;color:var(--tx2)}
+.daybody{padding:8px 30px 24px}
+.item{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:none}
+.it-time{font-size:12px;font-weight:700;color:var(--gold);padding-top:4px;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.it-main{min-width:0}
+.it-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.it-name{font-family:var(--serif);font-size:17px;font-weight:600}
+.it-loc{display:inline-flex;align-items:center;gap:8px;max-width:100%;margin:2px 0 7px;padding:4px 10px;border:1px solid var(--line2);border-radius:999px;background:var(--card2);font-size:12.5px;line-height:1.4;color:var(--tx2);text-decoration:none}
+.it-loc:hover{border-color:var(--gold);color:var(--gold)}
+.it-loc span[lang="ja"]{font-weight:600;color:var(--tx)}
+.it-loc .loc-go{flex:0 0 auto;font-size:11px;color:var(--gold);white-space:nowrap}
+.loc-row{display:flex;align-items:center;gap:6px;max-width:100%;margin:2px 0 7px}
+.loc-row .it-loc{margin:0;flex:1 1 auto;min-width:0}
+.speak-btn{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);background:var(--card2);font-size:13px;line-height:1;cursor:pointer;padding:0}
+.speak-btn:hover{border-color:var(--gold)}
+.speak-btn.playing{border-color:var(--gold);background:rgba(154,107,47,.15)}
+.qr-share{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin-bottom:18px}
+.qr-share img{width:120px;height:120px;flex:0 0 auto}
+.qr-share h3{font-family:var(--serif);font-size:16px;margin:0 0 6px;color:var(--tx)}
+.qr-share p{font-size:12.5px;color:var(--tx2);margin:0;line-height:1.8}
+.badge{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap}
+.b-must{color:var(--coral);border-color:rgba(180,85,45,.45);background:transparent}
+.b-rec{color:var(--gold);border-color:rgba(154,107,47,.45);background:transparent}
+.b-opt{color:var(--tx3);border-color:var(--line2)}
+.b-book{color:var(--accent,#7a5af8);border-color:rgba(122,90,248,.5);background:transparent}
+.b-free{color:var(--green);border-color:rgba(61,122,78,.45);background:transparent}
+.it-desc{font-size:13.5px;color:var(--tx2);margin:0 0 10px;line-height:1.85}
+.it-cost{font-size:12.5px;color:var(--tx3);margin:0 0 12px}
+.it-cost b{color:var(--tx2);font-weight:600}
+.tip{font-size:12.5px;color:var(--tx2);background:var(--bg2);border-left:2px solid var(--teal);padding:10px 14px;border-radius:0 4px 4px 0;margin:0 0 12px;line-height:1.8}
+.tip.warn{border-left-color:var(--coral)}
+.tip.gold{border-left-color:var(--gold)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.lnk{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line2);background:transparent;transition:transform .15s,border-color .15s;white-space:nowrap}
+.lnk:hover{transform:translateY(-1px);border-color:var(--gold);color:var(--gold)}
+.lnk .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 6px}
+.lnk.flight .dot{background:var(--blue)} .lnk.hotel .dot{background:var(--purple)}
+.lnk.bus .dot{background:var(--orange)} .lnk.ticket .dot{background:var(--gold)}
+.lnk.tour .dot{background:var(--teal)} .lnk.visa .dot{background:var(--coral)}
+.lnk.info .dot{background:var(--tx3)}
+.cp{display:inline-flex;align-items:center;font-size:12px;padding:7px 12px;border-radius:999px;border:1px dashed var(--line2);background:transparent;color:var(--tx3)}
+.cp:hover{color:var(--gold);border-color:var(--gold)}
+.advice{margin:16px 30px 24px;padding:16px 18px;border-radius:4px;background:var(--bg2);border:1px solid var(--line);font-size:13.5px;color:var(--tx2);line-height:1.85}
+.advice b{color:var(--gold)}
+.advice .lab{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:6px}
+.altbox{margin:16px 30px 24px;padding:16px 18px;border-radius:4px;border:1px dashed var(--line2);background:transparent}
+.alt-head{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:12px;line-height:1.6}
+.alt-row{padding:12px 0;border-top:1px solid var(--line)}
+.alt-row:first-of-type{border-top:none}
+.alt-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:5px}
+.alt-name{font-family:var(--serif);font-size:15.5px;font-weight:600;color:var(--tx)}
+.alt-stars{font-size:12px;color:var(--gold);letter-spacing:.08em;white-space:nowrap}
+.alt-text{font-size:12.5px;color:var(--tx2);line-height:1.8;margin:0}
+.alt-text b{color:var(--tx2);font-weight:600}
+.alt-text+.alt-text{margin-top:3px}
+.alt-links{margin-top:8px}
+.ex-group{font-family:var(--serif);font-size:21px;font-weight:600;margin:30px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);color:var(--tx)}
+.ex-card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 20px;margin-bottom:14px}
+.ex-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.ex-name{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--tx)}
+.ex-en{font-size:11px;color:var(--tx3);letter-spacing:.03em}
+.ex-stars{font-size:12px;color:var(--gold);letter-spacing:.08em;white-space:nowrap}
+.ex-fit{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:3px 9px;color:var(--tx3);white-space:nowrap}
+.ex-fit.add{color:var(--green);border-color:rgba(61,122,78,.5)}
+.ex-fit.swap{color:var(--coral);border-color:rgba(180,85,45,.5)}
+.ex-fit.day{color:var(--purple);border-color:rgba(109,75,176,.5)}
+.ex-line{font-size:13px;color:var(--tx2);line-height:1.8;margin:6px 0 0}
+.ex-line b{color:var(--tx);font-weight:600}
+.ex-card .links{margin-top:10px}
+
+/* ---------- booking checklist ---------- */
+.sec-h{font-family:var(--serif);font-size:26px;font-weight:600;margin:0 0 6px;letter-spacing:.01em}
+.sec-p{font-size:13.5px;color:var(--tx2);margin:0 0 22px;line-height:1.85;max-width:780px}
+.prog{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-size:13px;color:var(--tx2)}
+.bar{flex:1;height:3px;border-radius:6px;background:var(--line);overflow:hidden;border:none}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:.3s}
+.prog b{color:var(--gold);font-size:15px}
+.chk{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px 18px;margin-bottom:10px;display:grid;grid-template-columns:22px 1fr;gap:14px;align-items:start}
+.chk input{width:17px;height:17px;accent-color:var(--gold);margin-top:3px;cursor:pointer;padding:0;border:none;background:none;appearance:auto}
+.chk.done{opacity:.5}
+.chk.done .ch-name{text-decoration:line-through}
+.ch-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px}
+.ch-name{font-size:14.5px;font-weight:700}
+.ch-when{font-size:11px;color:var(--tx3);border:1px solid var(--line2);padding:2px 8px;border-radius:999px}
+.ch-why{font-size:12.5px;color:var(--tx2);margin:0 0 10px;line-height:1.8}
+.ch-links{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+.p1{background:rgba(180,85,45,.12);color:var(--coral)}
+.p2{background:rgba(154,107,47,.12);color:var(--gold)}
+.p3{background:rgba(47,111,106,.12);color:var(--teal)}
+
+/* ---------- budget / notes ---------- */
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+#p-bg{overflow-x:auto}
+th,td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--card2);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--tx3);font-weight:700}
+td:not(:first-child){font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+tfoot td{background:var(--bg2);font-weight:800;color:var(--gold);font-size:15px}
+.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px 22px}
+.note h3{font-family:var(--serif);font-size:16px;margin:0 0 10px;color:var(--tx)}
+.note p,.note li{font-size:13px;color:var(--tx2);margin:0 0 8px;line-height:1.85}
+.note ul{padding-left:18px;margin:0}
+.note a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
+.src-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.src{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 20px}
+.src h4{font-size:13.5px;margin:0 0 8px;color:var(--tx);line-height:1.5}
+.src .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;color:var(--teal);border:1px solid var(--line2);border-radius:999px;padding:3px 8px;margin:0 6px 8px 0}
+.src p{font-size:12.5px;color:var(--tx2);margin:0 0 9px;line-height:1.8}
+.src a{color:var(--teal);font-size:12px;text-decoration:underline;text-underline-offset:2px;word-break:break-all}
+.cmp{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:6px 20px;margin-bottom:20px}
+.cmp .row{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cmp .row:last-child{border-bottom:none}
+.cmp .row>div{font-size:13px;color:var(--tx2);min-width:0;line-height:1.8}
+.cmp .row b{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:4px;color:var(--tx3)}
+.cmp .row .ok{color:var(--green)}
+@media(max-width:640px){.cmp .row{grid-template-columns:1fr;gap:6px}}
+.foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--tx3);line-height:1.9}
+/* ---------- emergency contacts card (footer) ---------- */
+.emg{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px 24px 10px;margin-bottom:18px;box-shadow:var(--shadow)}
+.emg-h{font-family:var(--serif);font-size:22px;font-weight:600;margin:0 0 6px;color:var(--tx)}
+.emg-h::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--coral);margin-right:10px;vertical-align:3px}
+.emg-row{display:flex;gap:16px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--line)}
+.emg-row:first-of-type{border-top:none}
+.emg-c{flex:0 0 92px;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--gold);padding-top:8px}
+.emg-nums{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.emg-nums a{display:inline-flex;align-items:baseline;gap:6px;font-size:13.5px;color:var(--tx);text-decoration:none;white-space:nowrap;border:1px solid var(--line2);border-radius:999px;padding:6px 13px;background:var(--bg);line-height:1.4}
+.emg-nums a:hover{border-color:var(--gold)}
+.emg-nums a span{color:var(--tx2);font-weight:500}
+.emg-nums a b{color:var(--gold);font-weight:800}
+.emg-nums a span,.emg-nums a b{pointer-events:none}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--tx);color:var(--bg);font-size:13px;font-weight:700;padding:11px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- stays / hotels ---------- */
+.tierpick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.tierpick span.tlab{font-size:12px;color:var(--tx3);margin-right:2px}
+.tierpick button{padding:8px 16px;font-size:12.5px}
+.tierpick button.cur{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.warnbox{background:var(--bg2);border:1px solid var(--line);border-left:2px solid var(--coral);border-radius:4px;padding:14px 17px;font-size:13px;color:var(--tx2);margin-bottom:22px;line-height:1.85}
+.warnbox b{color:var(--coral)}
+.stay-city{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px 24px 8px;margin-bottom:22px}
+.stay-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin-bottom:8px}
+.stay-head h3{font-family:var(--serif);font-size:20px;margin:0;color:var(--tx)}
+.stay-head .sm{font-size:11.5px;color:var(--gold);font-weight:700;letter-spacing:.08em}
+.stay-head .dt{font-size:12px;color:var(--tx3);margin-left:auto}
+.stay-why{font-size:13.5px;color:var(--tx2);margin:0 0 14px;line-height:1.85}
+.stay-why b{color:var(--gold)}
+.tierblock{border-top:1px solid var(--line);padding:16px 0 18px}
+.tierblock.sel{background:transparent;border-left:2px solid var(--gold);padding-left:16px;margin-left:-17px;padding-right:0}
+.tierhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px;font-size:12px;color:var(--tx3)}
+.tierhead b{color:var(--tx2);font-size:13px}
+.tierhead .cur{color:var(--gold);font-weight:700;font-size:11px;letter-spacing:.1em}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:14px}
+.hcard{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.tierblock.sel .hcard{border-color:var(--line2)}
+.hcard h4{font-family:var(--serif);font-size:16px;margin:0 0 3px;color:var(--tx);line-height:1.45}
+.hcard h4 small{display:block;font-size:11.5px;color:var(--tx3);font-weight:500;letter-spacing:.01em;margin-top:3px;font-family:var(--sans)}
+.hprice{font-family:var(--serif);font-size:16px;font-weight:600;color:var(--gold);margin:9px 0 12px}
+.hprice em{font-style:normal;font-size:11px;font-weight:500;color:var(--tx3);margin-left:6px;font-family:var(--sans)}
+.hrow{display:grid;grid-template-columns:36px 1fr;gap:8px;font-size:13px;color:var(--tx2);line-height:1.75;margin-bottom:8px}
+.hrow>span{color:var(--gold);font-weight:700;font-size:11.5px}
+.hrow.risk>span{color:var(--coral)}
+.qstar{color:var(--gold);letter-spacing:1px;font-size:12px}
+.hlinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.hlinks .lnk{font-size:12px;padding:6px 11px}
+.hlinks .cp{font-size:11px;padding:6px 10px}
+@media(max-width:640px){
+  .hgrid{grid-template-columns:1fr}
+  .stay-city{padding:18px 16px 6px}
+  .tierblock.sel{padding-left:12px;margin-left:-13px}
+  .stay-head .dt{margin-left:0;flex-basis:100%}
+  .ogrid{grid-template-columns:1fr}
+  .oprow{grid-template-columns:1fr;gap:3px}
+  .ophead{display:none}
+}
+
+/* 国内 OTA 可订清单 */
+.ogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.ocard{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.ocard h4{font-size:14px;margin:0 0 4px;color:var(--tx);line-height:1.5}
+.ocard h4 small{display:block;font-size:11.5px;color:var(--tx3);font-weight:500;margin-top:3px}
+.ometa{font-size:12px;color:var(--tx3);margin:7px 0 9px;line-height:1.7}
+.obadge{display:inline-block;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px;margin-right:5px}
+.ob-ok{background:rgba(47,111,106,.12);color:var(--teal)}
+.ob-warn{background:rgba(180,85,45,.12);color:var(--coral)}
+.owhy{font-size:12.5px;color:var(--tx2);line-height:1.8;margin:0 0 12px}
+.olinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:11px;border-top:1px solid var(--line)}
+.olinks .lnk,.olinks .cp{font-size:11.5px;padding:6px 10px}
+.otier{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:20px 0 10px;font-size:12px;color:var(--tx3)}
+.otier b{color:var(--tx2)}
+.ocity{border:1px solid var(--line);border-radius:4px;padding:18px 17px 8px;margin-bottom:20px;background:var(--card)}
+.oprow{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:10px;padding:12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--tx2);align-items:center}
+.oprow:last-child{border-bottom:none}
+.oprow b{color:var(--tx)}
+.ophead{font-size:10px;color:var(--tx3);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+
+@media(max-width:640px){
+  .wrap{padding:0 16px 64px}
+  .hero{padding:36px 0 0}
+  .hero:after{display:none}
+  .panel{padding:20px}
+  .controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .tools{gap:8px}
+  .tools button{padding:9px 13px;font-size:12px}
+  .stickynav{margin:0 -16px;padding:0 16px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;padding:12px 14px;font-size:13px;text-align:left}
+  .emg{padding:18px 16px 8px}
+  .emg-row{flex-direction:column;gap:8px}
+  .emg-c{flex:0 0 auto;padding-top:0}
+  .dayhead{padding:20px 18px 18px;gap:14px;flex-wrap:wrap}
+  .dnum{flex-basis:52px;height:52px}
+  .dnum strong{font-size:21px}
+  .wchip{flex:1 1 100%;margin-left:66px;white-space:normal;font-size:11px}
+  .daybody{padding:4px 18px 16px}
+  .advice{margin:14px 18px 18px}
+  .altbox{margin:14px 18px 18px;padding:14px}
+  .ex-card{padding:15px 16px}
+  .item{grid-template-columns:1fr;gap:4px}
+  .it-time{color:var(--gold);padding-top:0}
+  th,td{padding:10px 9px;font-size:12px}
+}
+@media(max-width:520px){
+  .controls>.fld:nth-child(1),.controls>.fld:nth-child(2),#customFld{grid-column:1/-1}
+  .fld input,.fld select{font-size:16px}
+  .controls{row-gap:14px}
+}
+/* ---------- a11y: focus-visible / skip-link / reduced-motion ---------- */
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:0 0 8px 0;font-weight:700;z-index:100;text-decoration:none}
+.skip-link:focus{left:0}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,.pane{animation:none!important;transition:none!important}
+}
+@media print{
+  body{background:#fff;color:#111}
+  :root,body.light{--bg:#fff;--card:#fff;--card2:#f6f6f6;--line:#ddd;--line2:#ccc;--tx:#111;--tx2:#333;--tx3:#666;--gold:#8a5511;--gold2:#8a5511;--teal:#0f7c76;--coral:#c04a34;--blue:#2c5fae;--purple:#6d4bb0;--orange:#a65d13;--green:#2f7a4c}
+  .hero{background:#fff !important}
+  .tools,.tabs,.cp,.toast,.topbar,.skip-link{display:none !important}
+  .pane{display:block !important;page-break-before:always}
+  .pane:first-of-type{page-break-before:auto}
+  .day,.chk,.note,.altbox,table{box-shadow:none;page-break-inside:avoid}
+  .wrap{max-width:100%}
+  a{text-decoration:none}
+}
+
+
+/* ---------- 世界旅行计划库 · 大洲菜单（右上角三条杠） ---------- */
+.lib-menu-btn{position:absolute;top:18px;right:18px;z-index:10020;width:46px;height:46px;padding:0;border:none;border-radius:0;background:transparent;box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer;transition:opacity .18s ease,visibility .18s ease}
+.lib-menu-btn span{display:block;width:18px;height:2px;background:var(--tx);border-radius:2px;transition:transform .2s,opacity .2s}
+.lib-menu-btn:hover span{background:var(--gold)}
+.lib-menu-btn[aria-expanded="true"]{opacity:0;visibility:hidden;pointer-events:none}
+.lib-menu-btn:focus-visible,.lib-close:focus-visible,a.lib-item:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.lib-backdrop{position:fixed;inset:0;z-index:10018;background:rgba(24,19,12,.45);backdrop-filter:blur(2px);cursor:pointer}
+.lib-drawer{position:fixed;top:0;right:0;z-index:10019;width:min(420px,94vw);height:100dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;cursor:auto;user-select:text;background:var(--bg);color:var(--tx);border-left:1px solid var(--line2);box-shadow:-24px 0 60px -24px rgba(60,45,20,.45);padding:26px 24px 40px;transform:translateX(105%);transition:transform .28s ease}
+.lib-drawer.open{transform:translateX(0)}
+.lib-drawer-head{position:sticky;top:-26px;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin:-26px -24px 18px;padding:26px 24px 18px;background:var(--bg);border-bottom:1px solid var(--line)}
+.lib-kicker{font-size:10px;letter-spacing:.28em;color:var(--tx3);font-weight:700}
+.lib-drawer-head h2{font-family:var(--serif);font-size:28px;line-height:1.25;margin:6px 0 6px;font-weight:600}
+.lib-drawer-head p{margin:0;font-size:13px;color:var(--tx2);line-height:1.7}
+.lib-close{flex:0 0 auto;width:40px;height:40px;padding:0;border:none;border-radius:0;font-size:24px;line-height:1;background:transparent;box-shadow:none;color:var(--tx);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lib-close:hover{color:var(--gold)}
+.lib-pinned{margin-bottom:8px}
+.lib-sec{margin-top:24px}
+.lib-sec-h{display:flex;align-items:baseline;gap:10px;font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.lib-sec-h small{font-family:var(--sans);font-size:10px;letter-spacing:.24em;color:var(--tx3);font-weight:700}
+.lib-list{display:flex;flex-direction:column}
+.lib-item{display:flex;align-items:center;gap:12px;padding:11px 10px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--tx);border-radius:6px}
+a.lib-item{cursor:pointer}
+a.lib-item:hover{background:var(--card)}
+a.lib-item:hover .lib-item-name{color:var(--gold)}
+.lib-item.is-soon{opacity:.58;cursor:default}
+.lib-item.is-sub{margin-left:18px;padding:9px 10px;border-left:2px solid var(--line2);border-radius:0 6px 6px 0}
+.lib-item.is-sub .lib-item-name{font-size:14px}
+.lib-item.is-pinned{border:1px solid var(--gold);background:var(--card);padding:14px 14px}
+.lib-num{font-size:11px;letter-spacing:.14em;color:var(--gold);font-weight:800}
+.lib-item-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.lib-item-name{font-weight:700;font-size:15px;line-height:1.45}
+.lib-item-sub{font-size:12.5px;color:var(--tx2);line-height:1.6}
+.lib-badge{flex:0 0 auto;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--tx3);background:var(--card2)}
+.lib-badge.live{color:var(--gold);border-color:var(--gold);background:var(--card)}
+.lib-foot{margin-top:28px;font-size:12.5px;color:var(--tx3);line-height:1.8;border-left:2px solid var(--line2);padding-left:12px}
+body.lib-open{overflow:hidden}
+@media (max-width:640px){.lib-menu-btn{top:12px;right:12px;width:44px;height:44px}.lib-drawer{width:100vw;border-left:none;padding:22px 18px 36px}.lib-drawer-head{top:-22px;margin:-22px -18px 18px;padding:22px 18px 16px}}
+@media (prefers-reduced-motion:reduce){.lib-drawer,.lib-menu-btn,.lib-menu-btn span{transition:none}}
+@media print{.lib-menu-btn,.lib-backdrop,.lib-drawer{display:none !important}}
+</style>
+<style id="glowfx-css">
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Palette is fixed to sand (earthy yellow to golden yellow, no red) so the
+   trail stays visible on this light paper background and matches the guide's
+   gold theme. The settings panel was removed at the owner's request;
+   parameters are hardcoded in the script below. */
+#canvas{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9998}
+#cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:10002;border-radius:50%;display:none}
+#cursor-dot{width:8px;height:8px;background:hsl(var(--hue,45),95%,52%);box-shadow:0 0 12px 2px hsla(var(--hue,45),95%,52%,.8)}
+@media (pointer:fine){
+  body.mouse-effect-on #cursor-dot{display:block}
+  body.mouse-effect-on,body.mouse-effect-on a,body.mouse-effect-on button{cursor:none}
+}
+#subtitle{position:fixed;left:12px;bottom:12px;z-index:10003;padding:6px 12px;border-radius:999px;background:rgba(20,16,10,.75);color:#e8e2d4;font-size:12px;pointer-events:none;transition:opacity .4s}
+#subtitle.hidden{opacity:0}
+@media (prefers-reduced-motion:reduce){
+  #canvas,#cursor-dot,#subtitle{display:none}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">跳转到正文</a>
+<!-- 世界旅行计划库 · 大洲菜单（排序规则：土耳其×埃及固定置顶第一，日本归亚洲，其余按大洲；此规则只写在代码里，界面不展示） -->
+<button type="button" id="libMenuBtn" class="lib-menu-btn" aria-label="打开世界旅行计划库菜单" aria-expanded="false" aria-controls="libDrawer"><span></span><span></span><span></span></button>
+<div id="libBackdrop" class="lib-backdrop" hidden></div>
+<aside id="libDrawer" class="lib-drawer" role="dialog" aria-modal="true" aria-labelledby="libDrawerTitle" hidden>
+  <div class="lib-drawer-head">
+    <div><div class="lib-kicker">WORLD TRAVEL LIBRARY</div><h2 id="libDrawerTitle">世界旅行计划库</h2></div>
+    <button type="button" id="libCloseBtn" class="lib-close" aria-label="关闭菜单">×</button>
+  </div>
+  <div class="lib-pinned">
+    <a class="lib-item is-live is-pinned" href="index.html"><span class="lib-num">01</span><span class="lib-item-main"><span class="lib-item-name">土耳其 × 埃及 13 天</span><span class="lib-item-sub">伊斯坦布尔 · 开罗 / 吉萨 · 卢克索 · 赫尔格达</span></span><span class="lib-badge live">已上线</span></a>
+  </div>
+  <section class="lib-sec" aria-label="亚洲"><h3 class="lib-sec-h"><span>亚洲</span><small>ASIA</small></h3><div class="lib-list"><a class="lib-item is-live" href="xinjiang.html"><span class="lib-item-main"><span class="lib-item-name">中国 · 新疆</span><span class="lib-item-sub">乌鲁木齐 · 伊犁 · 独库 · 喀什 · 帕米尔</span></span><span class="lib-badge live">已上线</span></a><a class="lib-item is-live" href="japan.html"><span class="lib-item-main"><span class="lib-item-name">日本</span><span class="lib-item-sub">東京 · 箱根 · 京都 · 大阪</span></span><span class="lib-badge live">已上线</span></a><a class="lib-item is-live" href="thailand.html"><span class="lib-item-main"><span class="lib-item-name">泰国</span><span class="lib-item-sub">曼谷 · 清迈 · 甲米</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">韩国</span><span class="lib-item-sub">首尔 · 釜山 · 济州</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">越南</span><span class="lib-item-sub">河内 · 岘港 · 胡志明</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">马来西亚</span><span class="lib-item-sub">吉隆坡 · 槟城 · 沙巴</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">新加坡</span><span class="lib-item-sub">滨海湾 · 圣淘沙 · 牛车水</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">印度尼西亚</span><span class="lib-item-sub">巴厘岛 · 日惹</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿联酋</span><span class="lib-item-sub">迪拜 · 阿布扎比</span></span><span class="lib-badge">待制作</span></span><a class="lib-item is-live" href="index.html"><span class="lib-item-main"><span class="lib-item-name">土耳其</span><span class="lib-item-sub">伊斯坦布尔老城 · 海峡两岸 · 与埃及合册</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">格鲁吉亚</span><span class="lib-item-sub">第比利斯 · 卡兹别克</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">俄罗斯</span><span class="lib-item-sub">贝加尔湖 · 阿尔泰 · 堪察加</span></span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">贝加尔湖</span><span class="lib-item-sub">伊尔库茨克 · 奥利洪岛</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿尔泰</span><span class="lib-item-sub">山地风光</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">堪察加</span><span class="lib-item-sub">火山 · 棕熊 · 间歇泉</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="欧洲"><h3 class="lib-sec-h"><span>欧洲</span><small>EUROPE</small></h3><div class="lib-list"><a class="lib-item is-live" href="france.html"><span class="lib-item-main"><span class="lib-item-name">法国</span><span class="lib-item-sub">巴黎 · 普罗旺斯 · 尼斯</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">意大利</span><span class="lib-item-sub">罗马 · 佛罗伦萨 · 威尼斯</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">西班牙</span><span class="lib-item-sub">巴塞罗那 · 马德里 · 塞维利亚</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">葡萄牙</span><span class="lib-item-sub">里斯本 · 波尔图</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">希腊</span><span class="lib-item-sub">雅典 · 圣托里尼 · 克里特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">瑞士</span><span class="lib-item-sub">卢塞恩 · 因特拉肯 · 采尔马特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">英国</span><span class="lib-item-sub">伦敦 · 爱丁堡 · 湖区</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">德国</span><span class="lib-item-sub">柏林 · 慕尼黑</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">荷兰</span><span class="lib-item-sub">阿姆斯特丹 · 风车村</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">冰岛</span><span class="lib-item-sub">雷克雅未克 · 黄金圈</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">挪威</span><span class="lib-item-sub">奥斯陆 · 卑尔根 · 罗弗敦</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">克罗地亚</span><span class="lib-item-sub">杜布罗夫尼克 · 斯普利特</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">俄罗斯</span><span class="lib-item-sub">莫斯科 · 圣彼得堡 · 摩尔曼斯克 · 高加索</span></span></span><a class="lib-item is-live is-sub" href="russia-classic.html"><span class="lib-item-main"><span class="lib-item-name">经典线</span><span class="lib-item-sub">莫斯科 · 圣彼得堡</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">摩尔曼斯克</span><span class="lib-item-sub">极光 · 捷里别尔卡</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon is-sub" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">高加索</span><span class="lib-item-sub">山地风光</span></span><span class="lib-badge">待制作</span></span><a class="lib-item is-live" href="belarus.html"><span class="lib-item-main"><span class="lib-item-name">白俄罗斯</span><span class="lib-item-sub">明斯克 · 涅斯维日 · 布列斯特</span></span><span class="lib-badge live">已上线</span></a></div></section><section class="lib-sec" aria-label="非洲"><h3 class="lib-sec-h"><span>非洲</span><small>AFRICA</small></h3><div class="lib-list"><a class="lib-item is-live" href="index.html"><span class="lib-item-main"><span class="lib-item-name">埃及</span><span class="lib-item-sub">开罗 · 卢克索 · 赫尔格达 · 与土耳其合册</span></span><span class="lib-badge live">已上线</span></a><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">摩洛哥</span><span class="lib-item-sub">马拉喀什 · 菲斯 · 舍夫沙万</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">肯尼亚</span><span class="lib-item-sub">内罗毕 · 马赛马拉</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">坦桑尼亚</span><span class="lib-item-sub">塞伦盖蒂 · 桑给巴尔</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">南非</span><span class="lib-item-sub">开普敦 · 约翰内斯堡</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">塞舌尔</span><span class="lib-item-sub">海岛</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="北美洲"><h3 class="lib-sec-h"><span>北美洲</span><small>NORTH AMERICA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">美国</span><span class="lib-item-sub">纽约 · 洛杉矶 · 黄石 · 大峡谷</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">加拿大</span><span class="lib-item-sub">温哥华 · 班夫 · 多伦多</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">墨西哥</span><span class="lib-item-sub">墨西哥城 · 坎昆</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="南美洲"><h3 class="lib-sec-h"><span>南美洲</span><small>SOUTH AMERICA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">秘鲁</span><span class="lib-item-sub">利马 · 库斯科 · 马丘比丘</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">智利</span><span class="lib-item-sub">圣地亚哥 · 阿塔卡马</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">阿根廷</span><span class="lib-item-sub">布宜诺斯艾利斯 · 乌斯怀亚</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">巴西</span><span class="lib-item-sub">里约 · 伊瓜苏</span></span><span class="lib-badge">待制作</span></span></div></section><section class="lib-sec" aria-label="大洋洲"><h3 class="lib-sec-h"><span>大洋洲</span><small>OCEANIA</small></h3><div class="lib-list"><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">澳大利亚</span><span class="lib-item-sub">悉尼 · 墨尔本 · 凯恩斯</span></span><span class="lib-badge">待制作</span></span><span class="lib-item is-soon" aria-disabled="true"><span class="lib-item-main"><span class="lib-item-name">新西兰</span><span class="lib-item-sub">奥克兰 · 皇后镇</span></span><span class="lib-badge">待制作</span></span></div></section>
+</aside>
+
+
+<div class="hero">
+  <div class="wrap">
+    <h1>法国 <span>12</span> 天 · 巴黎进尼斯出</h1>
+
+    <div class="panel">
+      <div class="controls">
+        <div class="fld"><label for="start">出发日期（D1）</label><div class="datewrap"><input type="date" id="start" value=""><span class="dateph" id="dateph">选择出发日期</span></div></div>
+        <div class="fld"><label for="from">出发城市（当前所在地）</label><select id="from"></select></div>
+        <div class="fld" id="customFld" style="display:none"><label for="fromCustom">自定义机场 · IATA 三字码</label><input type="text" id="fromCustom" maxlength="3" placeholder="如 DXB / LHR / SIN" autocomplete="off"></div>
+        <div class="fld"><label for="pax">同行人数</label><input type="number" id="pax" min="1" max="12" value="" placeholder="填写人数"></div>
+        <div class="fld"><label for="rooms">房间数</label><input type="number" id="rooms" min="1" max="12" value="" placeholder="填写间数"></div>
+        <div class="fld"><label for="tier">预算档位</label><select id="tier"><option value="" selected>请选择档位</option><option value="1">经济档</option><option value="2">舒适档</option></select></div>
+      </div>
+      <div class="tools">
+        <button class="primary" onclick="downloadICS()">加入日历（.ics）</button>
+        <button onclick="copyICS()">复制 .ics 文本</button>
+        <button onclick="copyAll()">复制全文行程</button>
+        <button onclick="toggleTheme()">切换浅色 / 深色</button>
+        <button onclick="window.print()">打印 / 存 PDF</button>
+        <button onclick="resetChecks()">清空勾选记录</button>
+        <button onclick="clearLocal()">清除本地设置</button>
+      </div>
+      <p class="hint" style="margin:12px 2px 0">通用模板说明：本页不含任何一次具体出行的航班号、出发日期与人数。上面的设置只保存在本机浏览器（localStorage），不会上传；共用电脑时别人能看到填写内容，清浏览器数据会丢失，换设备不会同步。点「清除本地设置」可一键删掉本页保存的全部内容。</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap" id="main">
+  <div class="stickynav">
+  <div class="route" id="route"></div>
+  <div class="tabs" role="tablist" aria-label="手册页签">
+    <button class="tab on" role="tab" aria-selected="true" data-p="it">每日行程</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="ex">备选景点</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="st">住宿方案</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="ot">订房渠道</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="bk">预订清单</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="bg">预算表</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="nt">出行须知</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="src">官方核验</button>
+  </div>
+  </div>
+
+  <section class="pane on" id="p-it"><div id="seasonTip" class="warnbox" style="display:none"></div><div id="days"></div></section>
+
+  <section class="pane" id="p-ex">
+    <h2 class="sec-h">备选景点 · 值得去，但不一定塞得进主线</h2>
+    <p class="sec-p">只列真有价值的加项，每张卡写清塞哪天、换掉什么、时间与钱的代价。香街购物这类打卡税项目也列明为什么不推荐，卢瓦尔/诺曼底写清替换代价。</p>
+    <div id="extras"></div>
+  </section>
+
+  <section class="pane" id="p-st">
+    <h2 class="sec-h">住宿方案 · 3 段 × 2 档 × 3 家</h2>
+    <p class="sec-p"><b>选房标准：</b>双床房可订、清洁口碑过关、安静优先、位置对应行程、优先含早和免费取消。巴黎住玛黑/拉丁区支巷，阿维尼翁住老城内，尼斯住老城与海边大道后排。</p>
+    <div class="tierpick" id="tierpick"></div>
+    
+    <div id="stays"></div>
+    <h2 class="sec-h" style="margin-top:26px">住宿信息核实口径</h2>
+    <p class="sec-p">酒店名称、区位、评分按公开预订页交叉核对，核实日期 2026-12-13；价格为参考区间，旺季更高。复核方法：点卡片按钮带日期人数查含税总价，确认 twin beds 双床、含早与取消截止。</p>
+    <div class="note-grid" id="staySrc"></div>
+  </section>
+
+  <section class="pane" id="p-ot">
+    <h2 class="sec-h">订房渠道 · Booking / Agoda / 携程 / 官网</h2>
+    <p class="sec-p">法国订房以 Booking、官网为主，Agoda/携程比价；下面 3 段 × 2 档 × 3 家同批酒店多渠道动态链接带日期人数。</p>
+    <div class="warnbox"><b>旺季南法酒店涨价快。</b>先订可免费取消再比价；双床认准 twin beds 两张单人床，下单备注安静高楼层。</div>
+    <div class="note-grid" id="otaGuide"></div>
+    <div id="otaList"></div>
+    <h2 class="sec-h" style="margin-top:26px">渠道对照 · 同一家店，不同平台结果不同</h2>
+    <p class="sec-p">同一家店在不同渠道的房型、早餐、取消政策经常不同。下单前把含税总价、房型（双床/大床）、早餐、取消截止四项逐一对齐。</p>
+    <div id="otaProof"></div>
+    <h2 class="sec-h" style="margin-top:26px">各城市订房入口</h2>
+    <p class="sec-p">按当前日期与人数直达各城市检索页。若没自动带出城市，把酒店中文名粘进搜索框即可（每张卡附复制条件）。</p>
+    <div id="otaCity"></div>
+  </section>
+
+  <section class="pane" id="p-bk">
+    <h2 class="sec-h">出发前要订的东西</h2>
+    <p class="sec-p">按最晚安全预订时间排序：签证、机票、TGV、卢浮宫/凡尔赛时段等硬截止在前，灵活项在后。</p>
+    <div class="prog"><span>完成进度</span><div class="bar"><i id="barfill"></i></div><b id="progtxt">0 / 0</b></div>
+    <div id="checklist"></div>
+  </section>
+
+  <section class="pane" id="p-bg">
+    <h2 class="sec-h">人均预算估算</h2>
+    <p class="sec-p">单位为人民币，按人数与房间分摊；2026-12-13 核验参考区间，欧元价×8.2粗算（出行前复核汇率）。酒店行随档位人数重算。<b>两档拉开的主因</b>是机票与酒店，门票火车相对固定。</p>
+    <div id="budget"></div>
+    <p class="hint" id="bgfoot"></p>
+    <h2 class="sec-h" style="margin-top:26px">当前档位的住宿明细</h2>
+    <p class="sec-p">按本档 3 家均价估算，3 段共 11 晚。换档内任意一家实际金额会变，这里给量级。</p>
+    <div id="stayBudget"></div>
+  </section>
+
+  <section class="pane" id="p-nt">
+    <h2 class="sec-h">出发前必读</h2>
+    <p class="sec-p">下面是闭馆日、通票算账、罢工、防扒、餐厅礼仪与退税等最容易踩坑的细节。</p>
+    <div class="note-grid" id="notes"></div>
+    <details class="changelog"><summary>更新日志 · 2026-12-13 首版（点开查看）</summary><div class="log-body"><b>首版：</b>12 天巴黎进、尼斯出；巴黎 5 晚、阿维尼翁 3 晚、尼斯 3 晚；卢瓦尔/诺曼底作整日替换不塞主线，砍香街购物打卡；闭馆日与通票算账按 2026 年官方价核验。</div></details>
+  </section>
+
+  <section class="pane" id="p-src">
+    <h2 class="sec-h">当地官网核验结果</h2>
+    <p class="sec-p">数据以法国官方、景区与承运方公开信息为准，核验于 2026-12-13。下面是常见转述与核实口径不一致、会影响行程的地方。</p>
+    <div class="cmp" id="compare"></div>
+    <h2 class="sec-h" style="margin-top:26px">官方信息源清单</h2>
+    <p class="sec-p">每一条都点开核对过，可直达原文。建议出行前一周按这里再刷一遍——政策、票价、班次都会变。</p>
+    <div class="src-grid" id="sources"></div>
+  </section>
+
+  <div class="foot" id="foot"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
+
+<script>
+/* ============================================================
+   工具函数
+   ============================================================ */
+const CITIES=[
+ ["pvg","上海 浦东 PVG"],["pek","北京 首都 PEK"],["can","广州 CAN"],["tfu","成都 天府 TFU"],["szx","深圳 SZX"],["hkg","中国香港 HKG"],["hgh","杭州 HGH"],["xiy","西安 XIY"],["ckg","重庆 CKG"],
+ ["dxb","迪拜 DXB"],["auh","阿布扎比 AUH"],["doh","多哈 DOH"],["ruh","利雅得 RUH"],["jed","吉达 JED"],["sin","新加坡 SIN"],["bkk","曼谷 BKK"],["kul","吉隆坡 KUL"],["nrt","东京 成田 NRT"],["icn","首尔 仁川 ICN"],
+ ["lhr","伦敦 LHR"],["cdg","巴黎 CDG"],["fra","法兰克福 FRA"],["ams","阿姆斯特丹 AMS"],["jfk","纽约 JFK"],["yyz","多伦多 YYZ"],["syd","悉尼 SYD"],
+ ["custom","其他机场（手填 IATA 代码）"]
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const q=s=>encodeURIComponent(s);
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const addDays=(s,n)=>{const d=new Date(s+"T12:00:00");d.setDate(d.getDate()+n);return d;};
+const fmt=(s,opt)=>s?new Intl.DateTimeFormat("zh-CN",opt||{month:"long",day:"numeric",weekday:"short"}).format(new Date(s+"T12:00:00")):"日期待选";
+const weekday=s=>s?new Date(s+"T12:00:00").getDay():-1; // 0=Sun；未选日期返回 -1
+/* 月均温（气候常年值，不是天气预报）：用于未选具体日期时按出发月份给量级 */
+const CLIMATE={"par": [[3, 7], [3, 9], [6, 13], [8, 17], [12, 21], [15, 25], [17, 27], [17, 27], [14, 23], [11, 18], [6, 12], [4, 8]], "avi": [[2, 11], [3, 13], [6, 17], [9, 20], [13, 25], [17, 30], [19, 32], [19, 32], [16, 27], [12, 21], [7, 15], [3, 11]], "nic": [[6, 13], [6, 14], [8, 16], [11, 18], [15, 22], [19, 26], [22, 29], [22, 29], [19, 26], [15, 21], [10, 17], [7, 14]]};
+const monthTemp=(city,isoDate)=>{const m=Number((isoDate||"").slice(5,7));const a=CLIMATE[city];if(!a||!m)return null;const v=a[m-1];return v[0]+"–"+v[1]+"°C";};
+/* 季节提示按出发月份显示 */
+function inRamadan(s){return false;}
+
+/* 出发日期留空：不预设、不写入任何示例日期，完全由使用者自己选择 */
+let C={from:"",custom:"",pax:"",rooms:"",start:"",tier:""};
+const paxOf=()=>Math.max(1,parseInt(C.pax,10)||2);
+const tierOf=()=>parseInt(C.tier,10)||2;
+const hasDate=()=>/^\d{4}-\d{2}-\d{2}$/.test(C.start);
+const d=n=>hasDate()?iso(addDays(C.start,n-1)):"";
+const fromCode=()=>C.from==="custom"?((C.custom||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3).toLowerCase()):(C.from||"");
+const fromLabel=()=>{const x=CITIES.find(v=>v[0]===C.from&&v[0]!=="custom");return x?x[1]:(fromCode()?fromCode().toUpperCase()+" · 自定义机场":"出发地待选")};
+const ctx=()=>({from:fromCode(),pax:paxOf(),rooms:roomsNeeded(),tier:tierOf(),start:C.start,d,q,
+  ci:n=>d(n), co:n=>d(n)});
+
+const ctrip=(f,t,dt)=>"https://flights.ctrip.com/online/list/oneway-"+f+"-"+t+"?depdate="+dt;
+const sky=(f,t,dt)=>"https://www.skyscanner.com/transport/flights/"+f+"/"+t+"/"+(dt?dt.slice(2).replace(/-/g,""):"")+"/";
+const bk=(name,ci,co,pax)=>"https://www.booking.com/searchresults.zh-cn.html?ss="+q(name)+"&checkin="+ci+"&checkout="+co+"&group_adults="+pax+"&no_rooms="+roomsNeeded();
+const ag=(name,ci,co,pax)=>"https://www.agoda.com/search?text="+q(name)+"&checkIn="+ci+"&checkOut="+co+"&adults="+pax;
+const gyg=s=>"https://www.getyourguide.com/s/?q="+q(s);
+const klook=s=>"https://www.klook.com/zh-CN/search/result/?query="+q(s);
+
+/* ===== 订房渠道链接（2026-12-13 核验） ===== */
+const OTA_CITY={par:[0,"paris","巴黎"],avi:[0,"avignon","阿维尼翁"],nic:[0,"nice","尼斯"]};
+const roomsOf=p=>roomsNeeded();
+const ctripCity=(key,ci,co,pax)=>{const v=OTA_CITY[key]||OTA_CITY.par;return "https://hotels.ctrip.com/hotels/list?flexType=1&fixedDate=0&cityName="+q(v[2])+"&destName="+q(v[2])+"&checkin="+ci+"&checkout="+co+"&crn="+roomsOf(pax)+"&curr=CNY&locale=zh-CN";};
+const ctripDetail=(id,ci,co,pax)=>"https://hotels.ctrip.com/hotels/detail/?hotelId="+id+"&checkIn="+ci+"&checkOut="+co+"&adult="+pax+"&crn="+roomsOf(pax);
+const ctripByName=(key,name,ci,co,pax)=>{const v=OTA_CITY[key]||OTA_CITY.par;return "https://hotels.ctrip.com/hotels/list?flexType=1&fixedDate=0&cityName="+q(v[2])+"&destName="+q(v[2])+"&searchWord="+q(name)+"&searchType=CT&checkin="+ci+"&checkout="+co+"&crn="+roomsOf(pax)+"&listFilters=29~1*29*1~"+pax+"*2&curr=CNY&locale=zh-CN&old=1&v2_mod=11&v2_version=E";};
+const lyCity=(ci,co,pax)=>"https://m.ly.com/hotel/hotellist?inDate="+ci+"&outDate="+co+"&adult="+pax;
+const qunarHome=()=>"https://hotel.qunar.com/";
+
+const L=(label,kind,url,copy)=>({label,kind,url,copy});
+const OFF=(label,url)=>L(label,"info",()=>url);
+const FLIN=n=>c=>[L("携程 · 所在地 → 巴黎 CDG","flight",cc=>ctrip(cc.from,"cdg",cc.d(n)),cc=>cc.from.toUpperCase()+" → CDG，"+cc.d(n)+"，单程"),L("Skyscanner 比价","flight",cc=>sky(cc.from,"cdg",cc.d(n))),OFF("法国航空官网","https://www.airfrance.com/")];
+const FOUT=n=>c=>[L("携程 · 尼斯 NCE → 所在地","flight",cc=>ctrip("nce",cc.from,cc.d(n)),cc=>"NCE → "+cc.from.toUpperCase()+"，"+cc.d(n)+"，单程"),L("Skyscanner 比价","flight",cc=>sky("nce",cc.from,cc.d(n))),OFF("法国航空官网","https://www.airfrance.com/")];
+const FLIGHT=(f,t,n,label)=>[
+  L(label||"携程 · "+f.toUpperCase()+" → "+t.toUpperCase(),"flight",c=>ctrip(f,t,c.d(n)),c=>f.toUpperCase()+" → "+t.toUpperCase()+"，"+c.d(n)+"，单程"),
+  L("Skyscanner 比价","flight",c=>sky(f,t,c.d(n))),
+  L("法国航空官网","info",()=>"https://www.airfrance.com/"),
+  L("SNCF Connect 官网","info",()=>"https://www.sncf-connect.com/")
+];
+const HOTEL=(name,ci,co)=>[
+  L("Booking 查这间","hotel",c=>bk(name,c.d(ci),c.d(co),c.pax),c=>name+"，入住 "+c.d(ci)+"，退房 "+c.d(co)+"，"+c.pax+" 人"),
+  L("Agoda 比价","hotel",c=>ag(name,c.d(ci),c.d(co),c.pax)),
+  L("携程酒店","hotel",()=>"https://hotels.ctrip.com/")
+];
+
+/* ============================================================
+   住宿方案：3 段 × 2 档 × 3 家 = 18 家
+   q = 安静度 1-5（区位 + 住客反馈综合，非实测分贝）
+   mid = 该档预算估算用的每间夜中位价（人民币）
+   ============================================================ */
+const STAYS=[{"key": "par", "city": "巴黎", "en": "Paris, France", "days": "D1–D5", "ci": 1, "co": 6, "nights": 5, "why": "住玛黑或拉丁区支巷：步行到塞纳河与地铁，夜里安静；避开火车站与红磨坊周边、香街高价区。巴黎老楼隔音普遍一般，备注高楼层朝庭院。", "tiers": [[{"n": "Hôtel Jeanne d’Arc Le Marais", "cn": "圣女贞德酒店·玛黑", "zone": "玛黑区", "loc": "Rue de Jarente 支巷，近孚日广场", "env": "公开页评分（非携程实测）8.6 · 老建筑小酒店，清洁口碑稳", "q": 4, "qn": "支巷安静，朝街房略有声", "exp": "玛黑核心，步行到塞纳河 10 分钟", "fit": "双床房型下单确认 twin beds；房间小是巴黎常态。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥850–1,200", "mid": 1000, "risk": "无空调房型夏天慎选，确认房型设施；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://hoteljeannedarc.com/"}, {"n": "Hôtel des Grandes Écoles", "cn": "大学校酒店", "zone": "拉丁区", "loc": "Rue du Cardinal Lemoine，花园庭院", "env": "公开页评分（非携程实测）8.7 · 花园洋房式，口碑老店", "q": 5, "qn": "庭院朝向非常安静", "exp": "近先贤祠与卢森堡公园", "fit": "双床可订；花园早餐是亮点。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥900–1,250", "mid": 1050, "risk": "热门日期早订；部分房无空调；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://hoteldesgrandesecoles.com/"}, {"n": "Hôtel Diana", "cn": "戴安娜酒店", "zone": "拉丁区/圣日耳曼", "loc": "Rue Saint-Jacques，近索邦", "env": "公开页评分（非携程实测）8.5 · 家族经营，干净实在", "q": 4, "qn": "街道不吵，高楼层更好", "exp": "步行到圣母院与奥赛都方便", "fit": "双床房型确认；性价比型。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥800–1,100", "mid": 950, "risk": "房间偏小，行李多选大一点房型；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://hotel-diana-paris.com/en/"}], [{"n": "Hôtel du Petit Moulin", "cn": "小磨坊酒店", "zone": "玛黑区", "loc": "Rue de Poitou，设计师改造老面包房", "env": "公开页评分（非携程实测）9.0 · 设计感强，服务好", "q": 4, "qn": "支巷安静", "exp": "玛黑逛吃步行全覆盖", "fit": "双床/双人确认房型；含早套餐比价。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥1,600–2,200", "mid": 1850, "risk": "旺季涨幅大，可退价先锁；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.hotelpetitmoulinparis.com/"}, {"n": "Hôtel Saint-Paul Rive Gauche", "cn": "圣保罗左岸酒店", "zone": "圣日耳曼", "loc": "Rue Monsieur le Prince", "env": "公开页评分（非携程实测）9.1 · 左岸精品，清洁与服务高分", "q": 5, "qn": "小巷安静，隔音较好", "exp": "卢森堡公园与圣日耳曼之间", "fit": "双床可订，备注安静高楼层。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥1,500–2,100", "mid": 1750, "risk": "早餐另付时算总价；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.hotelsaintpaulparis.com/"}, {"n": "Hôtel de Varenne", "cn": "瓦雷讷酒店", "zone": "荣军院区", "loc": "Rue de Bourgogne，近奥赛", "env": "公开页评分（非携程实测）9.0 · 花园庭院，优雅安静", "q": 5, "qn": "使馆区街道安静", "exp": "步行到奥赛、荣军院、塞纳河", "fit": "双床确认；庭院房优先。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥1,400–1,900", "mid": 1600, "risk": "周边夜生活少，适合早睡型；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.hoteldevarenne.com/"}]]}, {"key": "avi", "city": "阿维尼翁", "en": "Avignon, France", "days": "D6–D8", "ci": 6, "co": 9, "nights": 3, "why": "住老城城墙内：步行到教皇宫与餐厅，吕贝隆小团集合点多在老城；避开城外公路酒店，进出都要打车。", "tiers": [[{"n": "Hôtel de l’Horloge", "cn": "钟楼酒店", "zone": "老城中心", "loc": "Place de l’Horloge 广场边", "env": "公开页评分（非携程实测）8.4 · 位置无敌，老城心脏", "q": 3, "qn": "广场边略吵，备注朝内院", "exp": "下楼就是餐厅与教皇宫", "fit": "双床确认；朝广场房景好但吵。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥650–900", "mid": 750, "risk": "广场活动日噪声，浅眠选内院房；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.hotel-avignon-horloge.com/"}, {"n": "Hôtel du Palais des Papes", "cn": "教皇宫酒店", "zone": "老城", "loc": "Rue Gérard Philippe，教皇宫旁", "env": "公开页评分（非携程实测）8.6 · 干净现代，位置好", "q": 4, "qn": "小巷安静", "exp": "步行 3 分钟到教皇宫", "fit": "双床可订；含早比价。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥700–950", "mid": 800, "risk": "房间不大，普罗旺斯常态；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://hotel-avignon.com/en"}, {"n": "Novotel Avignon Centre", "cn": "诺富特阿维尼翁中心", "zone": "城墙边", "loc": "Boulevard Saint-Roch，近火车站", "env": "公开页评分（非携程实测）8.3 · 连锁标准化，泳池花园", "q": 4, "qn": "大路边但隔音尚可", "exp": "进老城步行 10 分钟，停车方便", "fit": "双床房型多，自驾友好。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥650–900", "mid": 750, "risk": "连锁感强，少了老城氛围；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://all.accor.com/hotel/7571/index.fr.shtml"}], [{"n": "La Mirande", "cn": "拉米朗德酒店", "zone": "教皇宫旁", "loc": "Place de l’Amirande，18 世纪宅邸", "env": "公开页评分（非携程实测）9.2 · 阿维尼翁标杆，庭院餐厅", "q": 5, "qn": "宅邸内院极安静", "exp": "与教皇宫一墙之隔", "fit": "双床确认；餐厅值得订一晚。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥1,800–2,600", "mid": 2100, "risk": "价格高，旺季一房难求；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.la-mirande.fr/"}, {"n": "Hôtel d’Europe", "cn": "欧洲酒店", "zone": "老城", "loc": "Place Crillon，历史宅邸", "env": "公开页评分（非携程实测）9.0 · 庭院泳池，优雅", "q": 5, "qn": "庭院朝向安静", "exp": "老城内步行全覆盖", "fit": "双床可订，备注庭院房。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥1,400–2,000", "mid": 1650, "risk": "部分房型偏古典，确认空调；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://heurope.com/fr/"}, {"n": "Hôtel Cloître Saint-Louis", "cn": "圣路易修道院酒店", "zone": "老城", "loc": "Rue du Portail Boquier，修道院改造", "env": "公开页评分（非携程实测）8.8 · 回廊庭院有特色", "q": 4, "qn": "回廊内安静", "exp": "近老城南门与餐厅", "fit": "双床确认；庭院房优先。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥1,100–1,600", "mid": 1300, "risk": "老建筑楼梯与隔音确认；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.hotel-cloitre-saintlouis-avignon.fr/"}]]}, {"key": "nic", "city": "尼斯", "en": "Nice, France", "days": "D9–D11", "ci": 9, "co": 12, "nights": 3, "why": "住老城/海边大道后排：步行到海滩、集市与电车；避开火车站正对面街区（夜里嘈杂）与海边大道正临街低楼层（车流声）。", "tiers": [[{"n": "Hôtel de France", "cn": "法兰西酒店·尼斯", "zone": "老城边", "loc": "Rue de France，近海边大道", "env": "公开页评分（非携程实测）8.4 · 家族酒店，位置实在", "q": 4, "qn": "支巷安静", "exp": "步行到海滩与老城各 5 分钟", "fit": "双床确认；性价比型。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥700–1,000", "mid": 820, "risk": "老楼设施简单，确认空调；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.hoteldefrancenice.com/"}, {"n": "Best Western Hôtel Roosevelt", "cn": "罗斯福酒店", "zone": "市中心", "loc": "Rue du Maréchal Joffre", "env": "公开页评分（非携程实测）8.5 · 连锁标准，干净稳", "q": 4, "qn": "街道不吵，高楼层好", "exp": "近电车站与购物街", "fit": "双床房型多。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥750–1,050", "mid": 880, "risk": "去海滩步行约 10 分钟；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.hotelroosevelt.fr/en/le-roosevelt"}, {"n": "Hôtel Aston La Scala", "cn": "阿斯顿拉卡拉酒店", "zone": "市中心/老城边", "loc": "Avenue Félix Faure，近集市", "env": "公开页评分（非携程实测）8.6 · 屋顶泳池看海", "q": 4, "qn": "临街房略吵，备注高楼层", "exp": "步行到老城集市 5 分钟", "fit": "双床确认；海景房溢价自选。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥850–1,200", "mid": 1000, "risk": "泳池季节性开放；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.hotel-aston.com/"}], [{"n": "Hôtel West End", "cn": "西端酒店", "zone": "英国人大道", "loc": "Promenade des Anglais 海景一线", "env": "公开页评分（非携程实测）8.8 · 历史海景酒店", "q": 3, "qn": "大道车流声，高楼层海景房好", "exp": "下楼就是海滩", "fit": "双床确认；海景与安静二选一。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥1,400–2,000", "mid": 1650, "risk": "临街低楼层吵，备注高楼层；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://hotel-westend.com/"}, {"n": "Hôtel La Pérouse", "cn": "拉佩鲁兹酒店", "zone": "城堡山下", "loc": "Quai Rauba Capeu，老城海边", "env": "公开页评分（非携程实测）9.0 · 悬崖边花园泳池，海景绝佳", "q": 5, "qn": "远离大道，安静", "exp": "老城与港口之间", "fit": "双床可订；花园房安静。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥1,600–2,400", "mid": 1900, "risk": "上坡路段，行李多打车到门口；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://hotel-la-perouse.com/en"}, {"n": "Anantara Plaza Nice Hotel", "cn": "安纳塔拉尼斯广场酒店", "zone": "市中心海边", "loc": "Avenue de Verdun，近海边大道", "env": "公开页评分（非携程实测）9.1 · 新装修豪华，屋顶餐厅", "q": 4, "qn": "隔音好", "exp": "步行到老城与海滩", "fit": "双床确认；含早套餐比价。双床：下单明确选 twin beds 两张单人床并邮件/备注确认，不接受大床加床冒充；早餐：含早与不含早两种价型都比含税总价，面包房/市场早餐便宜时可不含；取消：优先免费取消价，记清截止日期与当地时间，城市税/登记等到店费用另计。", "price": "¥1,800–2,700", "mid": 2150, "risk": "旺季价格跳涨，先锁可退价；旺季价格跳涨先锁可退价，房型设施（空调/电梯/隔音）下单页逐项确认。", "site": "https://www.anantara.com/en/plaza-nice"}]]}];
+const STAY_LABELS=["","经济档","舒适档"];
+const stayOf=(k,t)=>{const s=STAYS.find(x=>x.key===k);return s?s.tiers[t-1]:[]};
+const stayAvg=(k,t)=>Math.round(stayOf(k,t).reduce((a,h)=>a+h.mid,0)/stayOf(k,t).length);
+const stayRoomTotal=t=>STAYS.reduce((a,s)=>a+stayAvg(s.key,t)*s.nights,0);
+const roomsNeeded=()=>Math.max(1,parseInt(C.rooms,10)||Math.ceil(paxOf()/2));
+const hotelPerCap=t=>Math.round(stayRoomTotal(t)*roomsNeeded()/paxOf());
+const mapsUrl=(n,city)=>"https://www.google.com/maps/search/?api=1&query="+q(n+" "+city);
+const STAY_SOURCES=[["平台评价", "Booking/Agoda 公开页（2026-12-13）", "评分与房型来自公开页，价格参考区间，旺季更高", "https://www.booking.com/"], ["官方", "法国旅游局 France.fr", "目的地与住宿分类官方信息", "https://www.france.fr/"], ["官方", "巴黎旅游局 Paris Je T’aime", "巴黎住宿片区与活动日历", "https://parisjetaime.com/"], ["复核方法", "带日期人数查含税总价", "确认 twin beds 双床、含早、取消截止与城市税", "https://www.booking.com/"]];
+const stayQuick=(k,c)=>{
+  const s=STAYS.find(x=>x.key===k),arr=stayOf(k,tierOf());
+  const out=arr.map(h=>L("订 · "+h.cn,"hotel",cc=>bk(h.n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>h.n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人"));
+  out.push(L("地图看这一带","info",()=>mapsUrl(arr[0].n,s.en)));
+  out.push(L("Agoda 比价首推","hotel",cc=>ag(arr[0].n,cc.d(s.ci),cc.d(s.co),cc.pax)));
+  out.push(L("携程 · 本城房源","hotel",cc=>ctripCity(k,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>s.city+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人"));
+  out.push(L("携程 · 搜首推这间","hotel",cc=>ctripByName(k,arr[0].cn,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>arr[0].cn+" / "+arr[0].n));
+  return out;
+};
+
+/* ============================================================
+   行程数据
+   ============================================================ */
+/* France data — 2026-12-13 */
+const ROUTE=[["D1–D5", "巴黎", 1], ["D6–D8", "阿维尼翁", 6], ["D9–D11", "尼斯", 9], ["D12", "返程", 12]];
+const W=(city,label)=>c=>c.start?(label+" "+monthTemp(city,c.start)):"选日期后显示天气";
+const hotelDyn=(key)=>c=>"当前档位 · "+STAY_LABELS[tierOf()]+"："+stayOf(key,tierOf()).map(h=>h.cn+"（安静 "+h.q+"★）").join(" / ")+"。点「订」直达带入住日期与人数的查询页；想换档用顶部下拉框，两档能混搭。";
+const DAYS=[{n:1,city:"巴黎 Paris",tag:"抵达 · 塞纳河慢入",title:"抵达巴黎，住玛黑或拉丁区，第一天只沿塞纳河散步",desc:"长途落地不排硬景点：入境、进城、入住后沿河走到西岱岛看巴黎圣母院外观与圣礼拜堂一带，晚饭早休息倒时差。",w:W("par","巴黎"),advice:"闭馆日先算：D1 周一出发则 D2 周二卢浮宫闭馆，D2 与 D3 对调；D1 周六出发则 D3 周一奥赛闭馆，同样对调 D2/D3；D1 周五出发则 D4 周一凡尔赛闭馆，D4 与 D5 对调。选好日期后每天有星期核对提示。",items:[{"t": "抵达前", "name": "出发前核对：申根签证、保险、通讯与欧元", "badge": "必订", "badgeC": "b-book", "desc": "中国普通护照需申根短期签证：France-Visas 在线填表后到 TLScontact 签证中心录指纹（中国境内），成人签证费 €90，保险医疗保额至少 €30,000 覆盖申根区。护照签发 10 年内、离境后有效期 3 个月以上、至少 2 页空白。这一步看着琐碎，却决定后面顺不顺：把护照、保险单、酒店与返程订单存一份离线副本在手机和邮箱，现金分两处放。所有政策口径以出发前两周官网复核为准，不照抄旧攻略截图。", "cost": "签证 €90 + 服务费另计", "tip": "签证按主要停留国申请，本线全程法国就向法国递；材料清单以 France-Visas 生成为准，别信中介模板。", "loc": {"l": "France-Visas", "q": "France-Visas"}, "tipC": "warn","links":c=>[OFF("France-Visas 官网","https://france-visas.gouv.fr/"),L("GetYourGuide · 搜门票/体验","tour",c=>gyg("France-Visas"),c=>"France-Visas，日期 "+c.d(1)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"出发前核对：申根签证、保险、通讯与欧元，日期 "+c.d(1)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：签证 €90 + 服务费另计"},{"t": "抵达", "name": "飞抵巴黎 CDG，RER B 或出租车进城", "badge": "必订", "badgeC": "b-book", "desc": "戴高乐机场到市中心：RER B 约 50 分钟到 Châtelet-Les Halles / Saint-Michel，机场票 €14（2026 年价）；行李多或深夜抵达用官方出租车，右岸定额约 €56、左岸约 €65，上车前确认定额。提前在航司 App 值机选座、截图订单与行李牌；国际段预留边检与安检排队，贵重物品和证件随身不托运。若同行人数多，集合点先说清，避免在到达大厅走散。", "cost": "机场票 €14/人；出租车 €56–65/车", "tip": "只在官方出租车站排队，拒绝主动搭讪的黑车；RER B 上护照手机放贴身包，防扒。", "loc": {"l": "Aéroport Paris-Charles de Gaulle", "q": "Paris Charles de Gaulle Airport"}, "tipC": "warn","links":c=>[...FLIN(1)(c),L("Skyscanner · 比这段机票","flight",c=>sky(c.from||"pek",c.from||"pek",c.d(1)),c=>"Paris Charles de Gaulle Airport，日期 "+c.d(1)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"dyn":hotelDyn("par"),"copy":c=>"飞抵巴黎 CDG，RER B 或出租车进城，日期 "+c.d(1)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：机场票 €14/人；出租车 €56–65/车"},{"t": "15:00", "name": "入住、买 Navigo Easy 并充单次票", "badge": "推荐", "badgeC": "b-rec", "desc": "Navigo Easy 卡 €2，地铁/RER/火车单次 €2.55 全法兰西岛通用（机场除外），公交电车 €2.05，日票 Navigo Jour €12.30 不含机场。每天坐 5 次以上才考虑日票，步行多的日子单次更划算。入住时当场确认双床房型、早餐含否、取消截止和城市税，房号与楼层拍下来；安静优先就备注高楼层、朝内院、远离电梯井。行李先放好再出门，第一天别拖着箱子逛景点。", "cost": "卡 €2 + 单次 €2.55", "tip": "纸质票已取消；银行卡不能直接刷地铁闸机（2026 年），别在闸机口堵着试。", "loc": {"l": "Navigo Easy", "q": "Navigo Easy Paris"},"links":c=>[OFF("法兰西岛交通官网","https://www.iledefrance-mobilites.fr/"),L("Booking · 搜这段住宿","hotel",c=>bk("Navigo Easy Paris",c.d(1),c.d(2),c.pax,c.rooms),c=>"Navigo Easy Paris，日期 "+c.d(1)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"入住、买 Navigo Easy 并充单次票，日期 "+c.d(1)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：卡 €2 + 单次 €2.55"},{"t": "17:30", "name": "塞纳河畔 + 西岱岛：巴黎圣母院外观、莎士比亚书店", "badge": "免费", "badgeC": "b-free", "desc": "沿河走到 Île de la Cité 看 Notre-Dame 外观（2024 年底已重开，入内免费但建议官网预约时段），再到左岸 Shakespeare and Company 书店一带喝咖啡，第一天只感受城市尺度。别把塞纳河畔 + 西岱岛：巴黎圣母院外观当打卡点匆匆过：找个长椅坐十分钟，看本地人怎么用这片空间，这往往是整趟最记得住的画面。天气突变就近找咖啡馆避雨，不必硬撑原计划。", "cost": "免费；咖啡 €4–6", "tip": "圣母院周边是扒手高发区：背包背前面，签名请愿、系绳子、猜杯子全是骗局，直接走开。", "loc": {"l": "Cathédrale Notre-Dame de Paris", "q": "Notre-Dame de Paris"}, "tipC": "warn","links":c=>[OFF("巴黎圣母院官网","https://www.notredamedeparis.fr/"),L("Klook · 搜门票/体验","tour",c=>klook("Notre-Dame de Paris"),c=>"Notre-Dame de Paris，日期 "+c.d(1)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"塞纳河畔 + 西岱岛：巴黎圣母院外观、莎士比亚书店，日期 "+c.d(1)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：免费；咖啡 €4–6"}],opts:[{"name": "塞纳河游船（傍晚）", "stars": 4, "when": "抵达早、天气好", "why": "一小时看完两岸地标，倒时差日最省力。机会成本是挤掉当天一个慢逛时段，体力或天气不佳时优先砍它不砍主线；真去就提前确认开放与售票，别到门口才发现闭馆。", "cost": "€15–20/人", "risk": "冬天傍晚冷，选有顶棚船；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Bateaux Mouches", "q": "Bateaux Mouches Paris"}},{"name": "卢森堡公园散步", "stars": 4, "when": "住拉丁区时", "why": "本地人日常的巴黎，比打卡点更治愈。值不值看同行兴趣：喜欢这一类就换掉当天最无感的一项，不喜欢就果断跳过，把时间留给吃饭和休息，旅行不是集邮。", "cost": "免费", "risk": "公园日落关门；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Jardin du Luxembourg", "q": "Luxembourg Gardens Paris"}}]},{n:2,city:"巴黎 Paris",tag:"卢浮宫 · 玛黑",title:"卢浮宫半日精选 + 杜乐丽 + 玛黑傍晚",desc:"卢浮宫一天看不完：只走一条精选线（德农翼名画 + 黎塞留翼），下午花园与皇家宫殿，傍晚回玛黑吃晚饭。周二闭馆，遇周二与 D3 对调。",w:W("par","巴黎"),advice:"卢浮宫非欧洲经济区访客票 €32（2026-01-14 起），官网预约时段保入场；博物馆通票持有者也要另约免费时段。",items:[{"t": "09:00", "name": "Musée du Louvre 卢浮宫精选线", "badge": "需预约", "badgeC": "b-book", "desc": "预约 9:00 第一批入场：蒙娜丽莎、胜利女神、米洛的维纳斯、拿破仑加冕礼，再挑一条自己喜欢的翼深入，别试图全馆打卡。预留 3.5 小时，出来正好吃午饭。看卢浮宫精选线别贪全：先走主线镇馆之宝，再挑一条自己真感兴趣的翼/厅深入，累了就坐下看人。预约时段提前二十分钟到安检，大包寄存，拍照先看标识，闭馆日与夜场以官网当周公告为准。", "cost": "€32/人（非 EEA，2026 年价）", "tip": "周二闭馆；金字塔入口排队最长，Carrousel 地下入口通常快些；大包要寄存。", "loc": {"l": "Musée du Louvre", "q": "Louvre Museum Paris"},"links":c=>[OFF("卢浮宫官网订票","https://ticket.louvre.fr/"),L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Louvre Museum Paris"),c=>"Louvre Museum Paris，日期 "+c.d(2)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Musée du Louvre 卢浮宫精选线，日期 "+c.d(2)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：€32/人（非 EEA，2026 年价）"},{"t": "13:00", "name": "Jardin des Tuileries 杜乐丽花园 + 午餐", "badge": "免费", "badgeC": "b-free", "desc": "从卢浮宫步行穿过杜乐丽，绿椅子上晒太阳、看喷泉，附近面包房买三明治野餐，节奏立刻慢下来。这一站的乐趣在烟火气：慢慢逛、少量多尝，买伴手礼先比三家并问清保质期与携带限制。热门店提前订位，饭点错峰半小时体验差很多。同行者体力不一致时可分头行动再约集合点，不必全程绑在一起。", "cost": "午餐 €12–18/人", "tip": "花园椅子免费坐；喂鸽子会被罚款，别喂。", "loc": {"l": "Jardin des Tuileries", "q": "Tuileries Garden Paris"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Tuileries Garden Paris"),c=>"Tuileries Garden Paris，日期 "+c.d(2)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Jardin des Tuileries 杜乐丽花园 + 午餐，日期 "+c.d(2)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：午餐 €12–18/人"},{"t": "15:30", "name": "Palais Royal 皇家宫殿庭院 + 廊柱", "badge": "免费", "badgeC": "b-free", "desc": "黑白条纹柱子 Les Colonnes de Buren 与安静庭院，本地人午休地，离卢浮宫步行 5 分钟，人少出片。看皇家宫殿庭院 + 廊柱别贪全：先走主线镇馆之宝，再挑一条自己真感兴趣的翼/厅深入，累了就坐下看人。预约时段提前二十分钟到安检，大包寄存，拍照先看标识，闭馆日与夜场以官网当周公告为准。", "cost": "免费", "tip": "庭院傍晚关门，别拖到天黑。", "loc": {"l": "Palais Royal", "q": "Palais Royal Paris"},"links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Palais Royal Paris"),c=>"Palais Royal Paris，日期 "+c.d(2)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Palais Royal 皇家宫殿庭院 + 廊柱，日期 "+c.d(2)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：免费"},{"t": "17:30", "name": "Le Marais 玛黑区：孚日广场、犹太街区晚饭", "badge": "免费", "badgeC": "b-free", "desc": "Place des Vosges 巴黎最老广场，Rue des Rosiers 吃 falafel 或小酒馆晚餐，逛独立小店。玛黑周日也开门，是巴黎少数周日热闹的区。这一站的乐趣在烟火气：慢慢逛、少量多尝，买伴手礼先比三家并问清保质期与携带限制。热门店提前订位，饭点错峰半小时体验差很多。同行者体力不一致时可分头行动再约集合点，不必全程绑在一起。", "cost": "晚餐 €25–40/人", "tip": "热门小酒馆提前 2–3 天订位；法国餐厅晚市 19:00 后才开，别 18:00 去敲门。", "loc": {"l": "Place des Vosges", "q": "Place des Vosges Paris"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Place des Vosges Paris"),c=>"Place des Vosges Paris，日期 "+c.d(2)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Le Marais 玛黑区：孚日广场、犹太街区晚饭，日期 "+c.d(2)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：晚餐 €25–40/人"}],opts:[{"name": "Musée de l’Orangerie 橘园（睡莲）", "stars": 5, "when": "卢浮宫出来还有精力", "why": "莫奈睡莲整厅，45 分钟看完，通票包含。排它要算往返交通与排队时间，表面一小时、实际常占半天；与主线顺路才加，专程绕路通常不划算。", "cost": "€12.50/人", "risk": "周二闭馆；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Musée de l’Orangerie", "q": "Orangerie Museum Paris"}},{"name": "Sainte-Chapelle 圣礼拜堂", "stars": 5, "when": "晴天上午光线最好", "why": "整面彩色玻璃，巴黎最震撼的室内空间之一。机会成本是挤掉当天一个慢逛时段，体力或天气不佳时优先砍它不砍主线；真去就提前确认开放与售票，别到门口才发现闭馆。", "cost": "€22/人（非 EEA）", "risk": "安检严、预约时段；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Sainte-Chapelle", "q": "Sainte-Chapelle Paris"}}]},{n:3,city:"巴黎 Paris",tag:"奥赛 · 左岸",title:"奥赛博物馆 + 圣日耳曼 + 卢森堡公园",desc:"印象派主场奥赛（周一闭馆）上午看完，下午左岸咖啡馆与书店，傍晚先贤祠一带。周四奥赛开到 21:45，可把这天排周四夜场更从容。",w:W("par","巴黎"),advice:"奥赛网上票 €16、周四 18:00 后 €12；通票包含。卢浮宫 €32+圣礼拜堂 €22+奥赛 €16 已 €70，2 日通票 €85 只差 €15——再加凡尔赛就回本，算账见出行须知。",items:[{"t": "09:30", "name": "Musée d’Orsay 奥赛博物馆", "badge": "需预约", "badgeC": "b-book", "desc": "原火车站改的博物馆：莫奈、梵高、雷诺阿、德加集中在 5 楼印象派厅，先上 5 楼再往下逛，2.5 小时足够。看奥赛博物馆别贪全：先走主线镇馆之宝，再挑一条自己真感兴趣的翼/厅深入，累了就坐下看人。预约时段提前二十分钟到安检，大包寄存，拍照先看标识，闭馆日与夜场以官网当周公告为准。", "cost": "€16/人（网上）", "tip": "周一闭馆；大钟窗口是经典机位，早去人少。", "loc": {"l": "Musée d’Orsay", "q": "Musee d Orsay Paris"},"links":c=>[OFF("奥赛官网","https://www.musee-orsay.fr/"),L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Musee d Orsay Paris"),c=>"Musee d Orsay Paris，日期 "+c.d(3)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Musée d’Orsay 奥赛博物馆，日期 "+c.d(3)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：€16/人（网上）"},{"t": "13:00", "name": "Saint-Germain-des-Prés 圣日耳曼午餐与咖啡馆", "badge": "推荐", "badgeC": "b-rec", "desc": "花神咖啡馆、双叟一带坐一坐（咖啡偏贵，付的是位置），或钻小巷找 bistro 午市套餐 menu du midi 通常 €18–25 很划算。这一站的乐趣在烟火气：慢慢逛、少量多尝，买伴手礼先比三家并问清保质期与携带限制。热门店提前订位，饭点错峰半小时体验差很多。同行者体力不一致时可分头行动再约集合点，不必全程绑在一起。", "cost": "午餐 €18–30/人", "tip": "点单先说 Bonjour，结账说 L’addition, s’il vous plaît；小费非强制，满意可留零钱。", "loc": {"l": "Saint-Germain-des-Prés", "q": "Saint-Germain-des-Pres Paris"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Saint-Germain-des-Pres Paris"),c=>"Saint-Germain-des-Pres Paris，日期 "+c.d(3)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Saint-Germain-des-Prés 圣日耳曼午餐与咖啡馆，日期 "+c.d(3)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：午餐 €18–30/人"},{"t": "15:30", "name": "Jardin du Luxembourg 卢森堡公园 + 先贤祠外观", "badge": "免费", "badgeC": "b-free", "desc": "公园看本地人下棋、放帆船，步行到 Panthéon 先贤祠（通票含入内，穹顶可登）。这一段适合放慢：卢森堡公园 + 先贤祠外观的美在光线和生活气，清晨或傍晚来最好，避开正午暴晒与旅行团高峰。穿好走的鞋，带水，拍照别挡人流和自行车道，留一点无目的闲逛的时间。", "cost": "公园免费；先贤祠约 €13", "tip": "公园椅子随便坐，草坪分可躺与禁入看标识。", "loc": {"l": "Panthéon", "q": "Pantheon Paris"},"links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Pantheon Paris"),c=>"Pantheon Paris，日期 "+c.d(3)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Jardin du Luxembourg 卢森堡公园 + 先贤祠外观，日期 "+c.d(3)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：公园免费；先贤祠约 €13"},{"t": "19:30", "name": "埃菲尔铁塔夜景（夏乐宫平台看，不登塔或登塔二选一）", "badge": "弹性", "badgeC": "b-opt", "desc": "从 Trocadéro 平台看铁塔整点闪灯（每晚整点 5 分钟），想登塔须官网提前订票：电梯到顶 €36.70、二层 €23.50，旺季提前数周售罄。埃菲尔铁塔夜景（夏乐宫平台看，不登塔值得慢慢看：进门先拿平面图定路线，把体力留给最想看的部分，语音导览在信息量大的馆很值。出来后别立刻赶下一站，附近喝杯咖啡消化一下，记忆反而更牢。", "cost": "看景免费；登塔 €23.50–36.70", "tip": "塔下卖小铁塔、签名、系绳全是骗局；登塔票只在官网买，别买黄牛。", "loc": {"l": "Tour Eiffel", "q": "Eiffel Tower Paris"}, "tipC": "warn","links":c=>[OFF("埃菲尔铁塔官网订票","https://ticket.toureiffel.paris/"),L("Klook · 搜门票/体验","tour",c=>klook("Eiffel Tower Paris"),c=>"Eiffel Tower Paris，日期 "+c.d(3)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"埃菲尔铁塔夜景（夏乐宫平台看，不登塔或登塔二选一），日期 "+c.d(3)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：看景免费；登塔 €23.50–36.70"}],opts:[{"name": "Musée Rodin 罗丹美术馆花园", "stars": 4, "when": "奥赛后顺路", "why": "思想者原作在花园里，人少安静。值不值看同行兴趣：喜欢这一类就换掉当天最无感的一项，不喜欢就果断跳过，把时间留给吃饭和休息，旅行不是集邮。", "cost": "约 €14/人", "risk": "周一闭馆；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Musée Rodin", "q": "Rodin Museum Paris"}},{"name": "Rue Mouffetard 慕浮塔尔街市集", "stars": 4, "when": "想吃本地小吃", "why": "拉丁区最有生活气的食品街。排它要算往返交通与排队时间，表面一小时、实际常占半天；与主线顺路才加，专程绕路通常不划算。", "cost": "小吃 €8–15", "risk": "周一上午多关门；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Rue Mouffetard", "q": "Rue Mouffetard Paris"}}]},{n:4,city:"凡尔赛 Versailles",tag:"整日 · 宫殿与花园",title:"凡尔赛宫整日：宫殿预约时段 + 花园慢逛",desc:"RER C 到 Versailles Château Rive Gauche 约 40 分钟（单次票 €2.55 覆盖）。宫殿周一闭馆，花园周一开放；宫殿票须预约时段，通票持有者约免费 Passport。",w:W("par","巴黎"),advice:"Passport 票 2026-12-19 起：旺季（4–10 月）€37、淡季 €27（非 EEA）；花园旺季收费、淡季免费。早班去、避开周末与喷泉秀人潮。",items:[{"t": "08:30", "name": "RER C 前往凡尔赛", "badge": "必去", "badgeC": "b-must", "desc": "从 Saint-Michel / Invalides 乘 RER C 往 Versailles Château Rive Gauche 方向，终点站下车步行 10 分钟到宫殿。交通段把缓冲留足：提前查当日班次与罢工/施工公告，电子票截图备份，换乘预留二十分钟以上。座位选靠窗看风景，行李放视线内，到站前十分钟收好随身物品。", "cost": "€2.55/人单程", "tip": "认准终点站名，别上往 Saint-Quentin 方向的车；查罢工与施工公告。", "loc": {"l": "Versailles Château Rive Gauche", "q": "Versailles Chateau Rive Gauche station"},"links":c=>[OFF("法兰西岛交通官网","https://www.iledefrance-mobilites.fr/"),L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Versailles Chateau Rive Gauche station"),c=>"Versailles Chateau Rive Gauche station，日期 "+c.d(4)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"RER C 前往凡尔赛，日期 "+c.d(4)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：€2.55/人单程"},{"t": "09:30", "name": "Château de Versailles 凡尔赛宫殿", "badge": "需预约", "badgeC": "b-book", "desc": "预约时段入场：镜厅、国王寝宫、战争画廊走主线约 2 小时，语音导览值得租。凡尔赛宫殿值得慢慢看：进门先拿平面图定路线，把体力留给最想看的部分，语音导览在信息量大的馆很值。出来后别立刻赶下一站，附近喝杯咖啡消化一下，记忆反而更牢。", "cost": "Passport €27–37/人（分季节）", "tip": "周一闭馆；迟到超 30 分钟时段作废，提前 20 分钟到安检。", "loc": {"l": "Château de Versailles", "q": "Palace of Versailles"},"links":c=>[OFF("凡尔赛宫官网订票","https://www.chateauversailles.fr/"),L("Klook · 搜门票/体验","tour",c=>klook("Palace of Versailles"),c=>"Palace of Versailles，日期 "+c.d(4)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Château de Versailles 凡尔赛宫殿，日期 "+c.d(4)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：Passport €27–37/人（分季节）"},{"t": "13:00", "name": "花园与大运河野餐", "badge": "免费", "badgeC": "b-free", "desc": "花园大到走不完：主轴走到大运河，租船或草坪野餐，体力留给下午特里亚农。园内小火车可代步。这一段适合放慢：花园与大运河野餐的美在光线和生活气，清晨或傍晚来最好，避开正午暴晒与旅行团高峰。穿好走的鞋，带水，拍照别挡人流和自行车道，留一点无目的闲逛的时间。", "cost": "花园旺季含在 Passport；租船另计", "tip": "花园无遮阴，夏天带水带帽；喷泉秀日人多票价不同。", "loc": {"l": "Jardins de Versailles", "q": "Gardens of Versailles"},"links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Gardens of Versailles"),c=>"Gardens of Versailles，日期 "+c.d(4)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"花园与大运河野餐，日期 "+c.d(4)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：花园旺季含在 Passport；租船另计"},{"t": "15:30", "name": "Petit Trianon 小特里亚农与王后村庄", "badge": "弹性", "badgeC": "b-opt", "desc": "玛丽·安托瓦内特的田园小世界，比宫殿清静得多，是凡尔赛最有生活感的部分。别把小特里亚农与王后村庄当打卡点匆匆过：找个长椅坐十分钟，看本地人怎么用这片空间，这往往是整趟最记得住的画面。天气突变就近找咖啡馆避雨，不必硬撑原计划。", "cost": "含在 Passport", "tip": "从宫殿步行约 25 分钟，关门前 1 小时停止入内。", "loc": {"l": "Petit Trianon", "q": "Petit Trianon Versailles"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Petit Trianon Versailles"),c=>"Petit Trianon Versailles，日期 "+c.d(4)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Petit Trianon 小特里亚农与王后村庄，日期 "+c.d(4)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：含在 Passport"}],opts:[{"name": "凡尔赛镇集市与老街", "stars": 3, "when": "回程前有 1 小时", "why": "本地市集买奶酪面包带回巴黎。机会成本是挤掉当天一个慢逛时段，体力或天气不佳时优先砍它不砍主线；真去就提前确认开放与售票，别到门口才发现闭馆。", "cost": "€10–20", "risk": "集市上午最热闹；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Marché Notre-Dame Versailles", "q": "Marche Notre-Dame Versailles"}},{"name": "回巴黎后塞纳河夜游", "stars": 3, "when": "体力还行", "why": "夜船看两岸灯光，补 D1 没坐的船。值不值看同行兴趣：喜欢这一类就换掉当天最无感的一项，不喜欢就果断跳过，把时间留给吃饭和休息，旅行不是集邮。", "cost": "€15–20/人", "risk": "末班约 22:00 查时刻；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Bateaux Parisiens", "q": "Bateaux Parisiens Paris"}}]},{n:5,city:"巴黎 Paris",tag:"蒙马特 · 运河",title:"蒙马特清晨 + 圣马丁运河 + 玛黑收尾",desc:"巴黎最后一天不赶博物馆：清晨的蒙马特没有旅行团，下午运河边看本地人野餐，傍晚回玛黑吃一顿好的，明天南下普罗旺斯。",w:W("par","巴黎"),advice:"蓬皮杜中心 2025 年起闭馆大修（预计至 2030 年），别按旧攻略排它；想看现代艺术改去东京宫或路易威登基金会。",items:[{"t": "08:30", "name": "Montmartre 蒙马特：圣心大教堂与小丘广场", "badge": "免费", "badgeC": "b-free", "desc": "清晨上山：Sacré-Cœur 台阶看巴黎全景，Place du Tertre 画家广场刚开摊，Rue de l’Abreuvoir 拍小巷。看蒙马特：圣心大教堂与小丘广场别贪全：先走主线镇馆之宝，再挑一条自己真感兴趣的翼/厅深入，累了就坐下看人。预约时段提前二十分钟到安检，大包寄存，拍照先看标识，闭馆日与夜场以官网当周公告为准。", "cost": "教堂免费；缆车 €2.55", "tip": "台阶系绳骗局、猜杯子都在这；缆车票与地铁票通用。", "loc": {"l": "Basilique du Sacré-Cœur", "q": "Sacre-Coeur Paris"}, "tipC": "warn","links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Sacre-Coeur Paris"),c=>"Sacre-Coeur Paris，日期 "+c.d(5)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Montmartre 蒙马特：圣心大教堂与小丘广场，日期 "+c.d(5)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：教堂免费；缆车 €2.55"},{"t": "11:30", "name": "蒙马特下山：红磨坊外观 +  Abbesses 小店", "badge": "免费", "badgeC": "b-free", "desc": "步行下山路过 Moulin Rouge 只看外观（演出票贵且褒贬不一，非必看），Abbesses 一带面包房与小店更值得停。别把蒙马特下山：红磨坊外观 +  Abb当打卡点匆匆过：找个长椅坐十分钟，看本地人怎么用这片空间，这往往是整趟最记得住的画面。天气突变就近找咖啡馆避雨，不必硬撑原计划。", "cost": "咖啡面包 €6–10", "tip": "红磨坊周边夜里治安一般，白天路过即可。", "loc": {"l": "Moulin Rouge", "q": "Moulin Rouge Paris"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Moulin Rouge Paris"),c=>"Moulin Rouge Paris，日期 "+c.d(5)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"蒙马特下山：红磨坊外观 +  Abbesses 小店，日期 "+c.d(5)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：咖啡面包 €6–10"},{"t": "14:30", "name": "Canal Saint-Martin 圣马丁运河", "badge": "免费", "badgeC": "b-free", "desc": "铁桥、船闸、河边野餐的年轻巴黎，买杯咖啡坐在岸边，逛独立设计小店。这一段适合放慢：圣马丁运河的美在光线和生活气，清晨或傍晚来最好，避开正午暴晒与旅行团高峰。穿好走的鞋，带水，拍照别挡人流和自行车道，留一点无目的闲逛的时间。", "cost": "免费；咖啡 €4–6", "tip": "运河边自行车道别站着拍照。", "loc": {"l": "Canal Saint-Martin", "q": "Canal Saint-Martin Paris"},"links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Canal Saint-Martin Paris"),c=>"Canal Saint-Martin Paris，日期 "+c.d(5)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Canal Saint-Martin 圣马丁运河，日期 "+c.d(5)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：免费；咖啡 €4–6"},{"t": "19:00", "name": "玛黑晚餐 + 打包行李，明日 TGV 南下", "badge": "必订", "badgeC": "b-book", "desc": "订一家想吃的 bistro 好好吃一顿，确认明日 Gare de Lyon 车次与站台信息，行李提前收好。把第二天要用的票、充电器和外套放在随身包，贵重物品进保险箱。退房/换城前一晚核对次日车次与集合点，能省掉清晨手忙脚乱。同行者体力不一致时可分头行动再约集合点，不必全程绑在一起。", "cost": "晚餐 €30–50/人", "tip": "TGV 提前 20 分钟到站，站台通常发车前 20 分钟公布。", "loc": {"l": "Gare de Lyon", "q": "Gare de Lyon Paris"},"links":c=>[OFF("SNCF Connect 官网","https://www.sncf-connect.com/"),L("SNCF Connect · 查这段车次","tour",c=>"https://www.sncf-connect.com/",c=>"Gare de Lyon Paris，日期 "+c.d(5)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"玛黑晚餐 + 打包行李，明日 TGV 南下，日期 "+c.d(5)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：晚餐 €30–50/人"}],opts:[{"name": "Arc de Triomphe 凯旋门登顶", "stars": 4, "when": "想补地标", "why": "香街轴线全景，通票包含，傍晚光线好。排它要算往返交通与排队时间，表面一小时、实际常占半天；与主线顺路才加，专程绕路通常不划算。", "cost": "约 €22/人", "risk": "走地下通道过街；电梯维修时爬 284 级台阶；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Arc de Triomphe", "q": "Arc de Triomphe Paris"}},{"name": "Père Lachaise 拉雪兹神父公墓", "stars": 4, "when": "喜欢人文散步", "why": "肖邦、王尔德、莫里哀长眠地，像公园。机会成本是挤掉当天一个慢逛时段，体力或天气不佳时优先砍它不砍主线；真去就提前确认开放与售票，别到门口才发现闭馆。", "cost": "免费", "risk": "面积大，入口拿地图；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Cimetière du Père-Lachaise", "q": "Pere Lachaise Cemetery Paris"}}]},{n:6,city:"阿维尼翁 Avignon",tag:"TGV 南下 · 教皇之城",title:"TGV 巴黎 → 阿维尼翁，教皇宫与断桥",desc:"Gare de Lyon 直达 Avignon TGV 约 2 小时 40 分，车站到老城有接驳巴士/TER 约 15 分钟。下午老城慢逛，普罗旺斯的节奏从今晚开始。",w:W("avi","阿维尼翁"),advice:"TGV 对号入座、票价随售票进度涨，旺季周五/周日车次提前 4–8 周订；OUIGO 便宜但行李与选座另收费、车站可能不同。",items:[{"t": "09:00", "name": "TGV Paris Gare de Lyon → Avignon TGV", "badge": "必订", "badgeC": "b-book", "desc": "提前订票选靠窗，车上看风景从北法田野变地中海灌木。抵达后接驳进老城入住。交通段把缓冲留足：提前查当日班次与罢工/施工公告，电子票截图备份，换乘预留二十分钟以上。座位选靠窗看风景，行李放视线内，到站前十分钟收好随身物品。", "cost": "提前订 €35–70/人，临近 €90+", "tip": "罢工提前数日公布，出发前一天查 SNCF Connect 车次状态；电子票截图备份。", "loc": {"l": "Avignon TGV", "q": "Avignon TGV station"}, "tipC": "warn","links":c=>[OFF("SNCF Connect 订票","https://www.sncf-connect.com/"),L("SNCF Connect · 查这段车次","tour",c=>"https://www.sncf-connect.com/",c=>"Avignon TGV station，日期 "+c.d(6)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"dyn":hotelDyn("avi"),"copy":c=>"TGV Paris Gare de Lyon → Avignon TGV，日期 "+c.d(6)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：提前订 €35–70/人，临近 €90+"},{"t": "13:30", "name": "Palais des Papes 教皇宫", "badge": "必去", "badgeC": "b-must", "desc": "14 世纪教廷所在地，欧洲最大哥特宫殿，语音/平板导览还原当年的金碧辉煌，预留 1.5 小时。教皇宫值得慢慢看：进门先拿平面图定路线，把体力留给最想看的部分，语音导览在信息量大的馆很值。出来后别立刻赶下一站，附近喝杯咖啡消化一下，记忆反而更牢。", "cost": "约 €12–14/人", "tip": "宫殿内楼梯多；联票含断桥更划算。", "loc": {"l": "Palais des Papes", "q": "Palais des Papes Avignon"},"links":c=>[OFF("教皇宫官网","https://www.palais-des-papes.com/"),L("Klook · 搜门票/体验","tour",c=>klook("Palais des Papes Avignon"),c=>"Palais des Papes Avignon，日期 "+c.d(6)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Palais des Papes 教皇宫，日期 "+c.d(6)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：约 €12–14/人"},{"t": "16:00", "name": "Pont Saint-Bénézet 圣贝内泽桥（断桥）+ 罗讷河畔", "badge": "免费", "badgeC": "b-free", "desc": "只剩四拱的断桥是阿维尼翁名片，桥上看老城与河对岸 Villeneuve，傍晚光线最好。这一段适合放慢：圣贝内泽桥（断桥）+ 罗讷河畔的美在光线和生活气，清晨或傍晚来最好，避开正午暴晒与旅行团高峰。穿好走的鞋，带水，拍照别挡人流和自行车道，留一点无目的闲逛的时间。", "cost": "联票含；单买约 €5", "tip": "桥面风大，帽子拿好。", "loc": {"l": "Pont Saint-Bénézet", "q": "Pont Saint-Benezet Avignon"},"links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Pont Saint-Benezet Avignon"),c=>"Pont Saint-Benezet Avignon，日期 "+c.d(6)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Pont Saint-Bénézet 圣贝内泽桥（断桥）+ 罗讷河畔，日期 "+c.d(6)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：联票含；单买约 €5"},{"t": "19:00", "name": "Place de l’Horloge 钟楼广场晚餐", "badge": "免费", "badgeC": "b-free", "desc": "老城主广场吃普罗旺斯菜：ratatouille、羊排、当地桃红酒，饭后老城巷子散步。这一站的乐趣在烟火气：慢慢逛、少量多尝，买伴手礼先比三家并问清保质期与携带限制。热门店提前订位，饭点错峰半小时体验差很多。同行者体力不一致时可分头行动再约集合点，不必全程绑在一起。", "cost": "晚餐 €28–45/人", "tip": "广场正对面餐厅溢价，钻一条小巷价格立刻正常。", "loc": {"l": "Place de l’Horloge Avignon", "q": "Place de l Horloge Avignon"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Place de l Horloge Avignon"),c=>"Place de l Horloge Avignon，日期 "+c.d(6)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Place de l’Horloge 钟楼广场晚餐，日期 "+c.d(6)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：晚餐 €28–45/人"}],opts:[{"name": "Rocher des Doms 山丘花园", "stars": 4, "when": "教皇宫旁顺路", "why": "俯瞰罗讷河与断桥全景。值不值看同行兴趣：喜欢这一类就换掉当天最无感的一项，不喜欢就果断跳过，把时间留给吃饭和休息，旅行不是集邮。", "cost": "免费", "risk": "日落前去；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Rocher des Doms", "q": "Rocher des Doms Avignon"}},{"name": "Les Halles d’Avignon 食品市场", "stars": 4, "when": "上午抵达时", "why": "本地食材市场，买奶酪火腿野餐。排它要算往返交通与排队时间，表面一小时、实际常占半天；与主线顺路才加，专程绕路通常不划算。", "cost": "€10–20", "risk": "下午关门；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Les Halles d’Avignon", "q": "Les Halles Avignon"}}]},{n:7,city:"吕贝隆 Luberon",tag:"山村一日 · 无车方案",title:"吕贝隆山村一日：石头城、红土村、泉水镇",desc:"普罗旺斯精华在山村不在城市：Gordes 石头城、Roussillon 红土村、Fontaine-de-Vaucluse 泉水镇。无车参加阿维尼翁出发的小团一日游（8 人左右），自驾则环线更自由。",w:W("avi","阿维尼翁"),advice:"山村之间公交极稀疏，无车别硬凑公交；小团含接送与司机讲解，是性价比最高的无车方案，旺季提前订。",items:[{"t": "08:30", "name": "出发去吕贝隆（小团/自驾）", "badge": "必去", "badgeC": "b-must", "desc": "小团通常在老城集合点接人；自驾走 D900 公路，山路弯多，预留时间别赶。交通段把缓冲留足：提前查当日班次与罢工/施工公告，电子票截图备份，换乘预留二十分钟以上。座位选靠窗看风景，行李放视线内，到站前十分钟收好随身物品。", "cost": "小团 €85–120/人；自驾油费停车分摊", "tip": "确认小团语言与集合点；自驾查 ZFE 与停车场位置，村内多为步行区。", "loc": {"l": "Luberon", "q": "Luberon Provence"},"links":c=>[L("GetYourGuide 搜吕贝隆一日游","tour",cc=>gyg("Luberon villages day tour from Avignon")),L("Klook 搜普罗旺斯一日游","tour",cc=>klook("普罗旺斯 吕贝隆 一日游")),L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Luberon Provence"),c=>"Luberon Provence，日期 "+c.d(7)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"出发去吕贝隆（小团/自驾），日期 "+c.d(7)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：小团 €85–120/人；自驾油费停车分摊"},{"t": "10:00", "name": "Gordes 石头城", "badge": "免费", "badgeC": "b-free", "desc": "山顶石屋层层叠叠，普罗旺斯明信片本片：观景台拍全景，进村逛石巷与城堡，周二有集市。玩石头城的关键是节奏：到点先确认开放与售票情况，再决定停留时长。值得看的看细、无感的果断跳过，把时间和预算花在刀刃上，这也是这条线不堆打卡的原因。", "cost": "免费；停车约 €5", "tip": "观景台在村外公路边，拍照注意车辆。", "loc": {"l": "Gordes", "q": "Gordes Provence"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Gordes Provence"),c=>"Gordes Provence，日期 "+c.d(7)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Gordes 石头城，日期 "+c.d(7)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：免费；停车约 €5"},{"t": "13:00", "name": "Roussillon 红土村 + 红土步道", "badge": "推荐", "badgeC": "b-rec", "desc": "整村赭红色的房子，Sentier des Ocres 红土步道走一圈像在火星，午餐吃村里小馆。这一段适合放慢：红土村 + 红土步道的美在光线和生活气，清晨或傍晚来最好，避开正午暴晒与旅行团高峰。穿好走的鞋，带水，拍照别挡人流和自行车道，留一点无目的闲逛的时间。", "cost": "步道约 €3.50；午餐 €20–30", "tip": "红土沾鞋沾裤脚，穿深色鞋；步道雨天关闭。", "loc": {"l": "Roussillon", "q": "Roussillon Provence"},"links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Roussillon Provence"),c=>"Roussillon Provence，日期 "+c.d(7)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Roussillon 红土村 + 红土步道，日期 "+c.d(7)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：步道约 €3.50；午餐 €20–30"},{"t": "16:30", "name": "Fontaine-de-Vaucluse 泉水镇", "badge": "弹性", "badgeC": "b-opt", "desc": "碧绿泉眼与水车老街，河边咖啡收尾，傍晚回阿维尼翁。薰衣草季（6 月中–7 月中）小团会加薰衣草田停靠。别把泉水镇当打卡点匆匆过：找个长椅坐十分钟，看本地人怎么用这片空间，这往往是整趟最记得住的画面。天气突变就近找咖啡馆避雨，不必硬撑原计划。", "cost": "咖啡 €4–6", "tip": "薰衣草花期短，别为它改全程日期；8 月多已收割。", "loc": {"l": "Fontaine-de-Vaucluse", "q": "Fontaine-de-Vaucluse"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Fontaine-de-Vaucluse"),c=>"Fontaine-de-Vaucluse，日期 "+c.d(7)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Fontaine-de-Vaucluse 泉水镇，日期 "+c.d(7)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：咖啡 €4–6"}],opts:[{"name": "Sénanque 修道院（薰衣草季）", "stars": 5, "when": "6 月中–7 月中", "why": "薰衣草田环抱的修道院，经典机位。机会成本是挤掉当天一个慢逛时段，体力或天气不佳时优先砍它不砍主线；真去就提前确认开放与售票，别到门口才发现闭馆。", "cost": "外观免费", "risk": "花期外只是普通修道院；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Abbaye de Sénanque", "q": "Senanque Abbey"}},{"name": "Lourmarin 卢尔马兰村", "stars": 4, "when": "自驾且时间够", "why": "加缪长眠的山村，咖啡馆广场很舒服。值不值看同行兴趣：喜欢这一类就换掉当天最无感的一项，不喜欢就果断跳过，把时间留给吃饭和休息，旅行不是集邮。", "cost": "免费", "risk": "与 Gordes 不同方向，团线少含；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Lourmarin", "q": "Lourmarin Provence"}}]},{n:8,city:"艾克斯 Aix-en-Provence",tag:"塞尚之城 · 集市",title:"艾克斯一日：集市、塞尚画室、梧桐大道",desc:"阿维尼翁到艾克斯没有直达 TER：经马赛换乘全程约 2.5 小时（最快约 2 小时出头），不是地图上看的 1 小时。早出发赶集市尾巴（周二/四/六最大），下午塞尚画室，傍晚返程。也可以整天留在阿维尼翁放空，二选一不亏。",w:W("avi","阿维尼翁"),advice:"艾克斯集市日上午最热闹，排在集市日并乘早班车；往返各约 2.5 小时，查好返程末班，非集市日可与 D7 对调或改阿尔勒（火车约 20 分钟）。",items:[{"t": "08:00", "name": "阿维尼翁 → 艾克斯（TER 经马赛换乘）", "badge": "必去", "badgeC": "b-must", "desc": "TER 到 Aix-en-Provence Centre 经 Marseille Saint-Charles 换乘，全程约 2.5 小时（SNCF 平均约 2 小时 35 分、最快约 2 小时 06 分）；Avignon TGV→Aix-en-Provence TGV 高铁虽约 20 分钟，但两端都是城外站，加接驳并不省时。", "cost": "以 SNCF Connect 当日价为准", "tip": "班次不密，提前查好往返时刻与换乘站台，别错过末班；集市中午收摊，乘早班。", "loc": {"l": "Aix-en-Provence", "q": "Aix-en-Provence"},"links":c=>[OFF("SNCF Connect 查班次","https://www.sncf-connect.com/"),L("SNCF Connect · 查这段车次","tour",c=>"https://www.sncf-connect.com/",c=>"Aix-en-Provence，日期 "+c.d(8)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"阿维尼翁 → 艾克斯（TER 经马赛换乘），日期 "+c.d(8)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：以 SNCF Connect 当日价为准"},{"t": "11:00", "name": "Cours Mirabeau 米拉波大道 + 集市", "badge": "免费", "badgeC": "b-free", "desc": "梧桐大道两边咖啡馆，集市摊位从花、奶酪到陶器，买 calissons 杏仁糖做伴手礼。这一站的乐趣在烟火气：慢慢逛、少量多尝，买伴手礼先比三家并问清保质期与携带限制。热门店提前订位，饭点错峰半小时体验差很多。同行者体力不一致时可分头行动再约集合点，不必全程绑在一起。", "cost": "小吃伴手礼 €10–25", "tip": "集市中午收摊，上午到。", "loc": {"l": "Cours Mirabeau", "q": "Cours Mirabeau Aix-en-Provence"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Cours Mirabeau Aix-en-Provence"),c=>"Cours Mirabeau Aix-en-Provence，日期 "+c.d(8)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Cours Mirabeau 米拉波大道 + 集市，日期 "+c.d(8)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：小吃伴手礼 €10–25"},{"t": "14:30", "name": "Atelier Cézanne 塞尚画室", "badge": "推荐", "badgeC": "b-rec", "desc": "塞尚晚年画室原样保留，窗外就是他画了一辈子的圣维克多山方向，艺术爱好者必去，普通游客 40 分钟足够。这一站排在这里是顺路且不赶：预留弹性，前面延误就压缩停留而不是取消。出发前把地点当地字名存进地图，现场看标识和人流决定先看哪部分，体力留给当天的主菜。", "cost": "约 €6.50/人", "tip": "画室小、限流，旺季预约。", "loc": {"l": "Atelier Cézanne", "q": "Atelier Cezanne Aix-en-Provence"},"links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Atelier Cezanne Aix-en-Provence"),c=>"Atelier Cezanne Aix-en-Provence，日期 "+c.d(8)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Atelier Cézanne 塞尚画室，日期 "+c.d(8)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：约 €6.50/人"},{"t": "18:00", "name": "回阿维尼翁（TER 约 2.5 小时），罗讷河对岸看老城日落", "badge": "免费", "badgeC": "b-free", "desc": "过桥到 Villeneuve-lès-Avignon 河岸看老城剪影，晚饭后收拾行李，明天去蔚蓝海岸。这段路本身也是风景，别全程低头刷手机；上车先确认终点站方向与下车站名（当地字），避免坐反或坐过。末班车时间出发前再核一次，错过就改打车别硬等。", "cost": "晚餐 €28–45/人", "tip": "河岸风大带外套。", "loc": {"l": "Villeneuve-lès-Avignon", "q": "Villeneuve-les-Avignon"},"links":c=>[L("SNCF Connect · 查这段车次","tour",c=>"https://www.sncf-connect.com/",c=>"Villeneuve-les-Avignon，日期 "+c.d(8)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"回阿维尼翁（TER 约 2.5 小时），罗讷河对岸看老城日落，日期 "+c.d(8)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：晚餐 €28–45/人"}],opts:[{"name": "Arles 阿尔勒（梵高）整日替换", "stars": 5, "when": "梵高迷", "why": "星空咖啡馆、罗马竞技场，火车 20 分钟。排它要算往返交通与排队时间，表面一小时、实际常占半天；与主线顺路才加，专程绕路通常不划算。", "cost": "火车约 €8；竞技场约 €9", "risk": "与艾克斯二选一，别一天跑两城；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Arles", "q": "Arles France"}},{"name": "阿维尼翁放空日", "stars": 3, "when": "累了", "why": "睡到自然醒、市场买菜、河边发呆。机会成本是挤掉当天一个慢逛时段，体力或天气不佳时优先砍它不砍主线；真去就提前确认开放与售票，别到门口才发现闭馆。", "cost": "€0–20", "risk": "普罗旺斯的正确打开方式之一；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Avignon", "q": "Avignon France"}}]},{n:9,city:"尼斯 Nice",tag:"火车去海边 · 老城",title:"阿维尼翁 → 尼斯，蔚蓝海岸老城与英国人大道",desc:"火车约 3.5 小时（多在 Marseille 换乘）到 Nice-Ville，入住后老城、海边大道、城堡山日落，海的节奏开始。",w:W("nic","尼斯"),advice:"尼斯住老城/海边大道后排：去海滩与电车都方便，避开火车站正对面街区夜里嘈杂。",items:[{"t": "09:30", "name": "火车 Avignon → Nice-Ville", "badge": "必订", "badgeC": "b-book", "desc": "沿地中海海岸线走的后半程风景极好，选靠海一侧座位（行进方向右侧）。交通段把缓冲留足：提前查当日班次与罢工/施工公告，电子票截图备份，换乘预留二十分钟以上。座位选靠窗看风景，行李放视线内，到站前十分钟收好随身物品。", "cost": "提前订 €30–55/人", "tip": "换乘预留 20 分钟以上；罢工查 SNCF 公告。", "loc": {"l": "Nice-Ville", "q": "Nice Ville station"},"links":c=>[OFF("SNCF Connect 订票","https://www.sncf-connect.com/"),L("SNCF Connect · 查这段车次","tour",c=>"https://www.sncf-connect.com/",c=>"Nice Ville station，日期 "+c.d(9)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"dyn":hotelDyn("nic"),"copy":c=>"火车 Avignon → Nice-Ville，日期 "+c.d(9)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：提前订 €30–55/人"},{"t": "14:00", "name": "Vieux Nice 尼斯老城 + Cours Saleya 集市", "badge": "免费", "badgeC": "b-free", "desc": "彩色房子窄巷、花市与 socca 鹰嘴豆饼（老城名小吃），下午茶吃一份 pissaladière 洋葱派。这一站的乐趣在烟火气：慢慢逛、少量多尝，买伴手礼先比三家并问清保质期与携带限制。热门店提前订位，饭点错峰半小时体验差很多。同行者体力不一致时可分头行动再约集合点，不必全程绑在一起。", "cost": "小吃 €5–12", "tip": "集市上午最全、周一古董市；老城巷子防扒。", "loc": {"l": "Cours Saleya", "q": "Cours Saleya Nice"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Cours Saleya Nice"),c=>"Cours Saleya Nice，日期 "+c.d(9)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Vieux Nice 尼斯老城 + Cours Saleya 集市，日期 "+c.d(9)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：小吃 €5–12"},{"t": "16:30", "name": "Promenade des Anglais 英国人大道海边散步", "badge": "免费", "badgeC": "b-free", "desc": "天使湾弧形海岸线，蓝椅子坐一会儿；尼斯海滩是鹅卵石，游泳穿涉水鞋。这一段适合放慢：英国人大道海边散步的美在光线和生活气，清晨或傍晚来最好，避开正午暴晒与旅行团高峰。穿好走的鞋，带水，拍照别挡人流和自行车道，留一点无目的闲逛的时间。", "cost": "免费", "tip": "鹅卵石烫脚扎脚，涉水鞋必备；贵重物品别单独留在沙滩。", "loc": {"l": "Promenade des Anglais", "q": "Promenade des Anglais Nice"},"links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Promenade des Anglais Nice"),c=>"Promenade des Anglais Nice，日期 "+c.d(9)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Promenade des Anglais 英国人大道海边散步，日期 "+c.d(9)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：免费"},{"t": "18:30", "name": "Colline du Château 城堡山日落", "badge": "免费", "badgeC": "b-free", "desc": "电梯/步行上山看老城红屋顶与天使湾全景，日落时分最美，下来老城晚饭。城堡山日落值得慢慢看：进门先拿平面图定路线，把体力留给最想看的部分，语音导览在信息量大的馆很值。出来后别立刻赶下一站，附近喝杯咖啡消化一下，记忆反而更牢。", "cost": "免费；电梯免费", "tip": "电梯有开放时间，晚了只能走楼梯。", "loc": {"l": "Colline du Château", "q": "Castle Hill Nice"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Castle Hill Nice"),c=>"Castle Hill Nice，日期 "+c.d(9)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Colline du Château 城堡山日落，日期 "+c.d(9)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：免费；电梯免费"}],opts:[{"name": "Musée Matisse 马蒂斯博物馆", "stars": 4, "when": "艺术爱好者", "why": "尼斯是马蒂斯晚年居所，作品与花园都好。值不值看同行兴趣：喜欢这一类就换掉当天最无感的一项，不喜欢就果断跳过，把时间留给吃饭和休息，旅行不是集邮。", "cost": "约 €10/人", "risk": "周二闭馆，在 Cimiez 山上；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Musée Matisse", "q": "Matisse Museum Nice"}},{"name": "尼斯港与灯塔散步", "stars": 3, "when": "傍晚有空", "why": "彩色小船与本地人垂钓。排它要算往返交通与排队时间，表面一小时、实际常占半天；与主线顺路才加，专程绕路通常不划算。", "cost": "免费", "risk": "风大；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Port Lympia", "q": "Port of Nice"}}]},{n:10,city:"埃兹 Èze · 摩纳哥 Monaco",tag:"悬崖村与公国",title:"埃兹悬崖村 + 摩纳哥一日（公交/火车环线）",desc:"尼斯乘 82/112 路巴士上 Èze 村（山顶植物园看海），再巴士/火车去 Monaco 看亲王宫与 F1 赛道，傍晚火车回尼斯。摩纳哥物价高，午饭在埃兹或回尼斯吃。",w:W("nic","尼斯"),advice:"埃兹巴士班次不密，先查时刻表再出发；摩纳哥不在欧盟但用欧元、申根签证可入，手机漫游可能切到摩纳哥运营商，注意资费。",items:[{"t": "09:00", "name": "巴士尼斯 → Èze Village 埃兹村", "badge": "必去", "badgeC": "b-must", "desc": "82 路（Vauban 出发）约 30 分钟上山，村口下车步行进悬崖石村。交通段把缓冲留足：提前查当日班次与罢工/施工公告，电子票截图备份，换乘预留二十分钟以上。座位选靠窗看风景，行李放视线内，到站前十分钟收好随身物品。", "cost": "以 Lignes d’Azur 当日票价为准", "tip": "认准 Èze Village 不是 Èze-sur-Mer 海边站；查 Lignes d’Azur 时刻。", "loc": {"l": "Èze", "q": "Eze Village France"},"links":c=>[OFF("蔚蓝海岸交通官网","https://www.lignesdazur.com/"),L("SNCF Connect · 查这段车次","tour",c=>"https://www.sncf-connect.com/",c=>"Eze Village France，日期 "+c.d(10)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"巴士尼斯 → Èze Village 埃兹村，日期 "+c.d(10)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：以 Lignes d’Azur 当日票价为准"},{"t": "10:00", "name": "Jardin Exotique 埃兹山顶植物园", "badge": "必去", "badgeC": "b-must", "desc": "仙人掌花园在悬崖之巅，360 度看蔚蓝海岸，是这条线最值回票价的观景台。别把埃兹山顶植物园当打卡点匆匆过：找个长椅坐十分钟，看本地人怎么用这片空间，这往往是整趟最记得住的画面。天气突变就近找咖啡馆避雨，不必硬撑原计划。", "cost": "约 €8/人", "tip": "石阶陡，穿好走的鞋；正午晒，上午去。", "loc": {"l": "Jardin Exotique d’Èze", "q": "Exotic Garden Eze"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Exotic Garden Eze"),c=>"Exotic Garden Eze，日期 "+c.d(10)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"Jardin Exotique 埃兹山顶植物园，日期 "+c.d(10)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：约 €8/人"},{"t": "13:30", "name": "前往摩纳哥：亲王宫与老城", "badge": "免费", "badgeC": "b-free", "desc": "巴士 112 或火车到 Monaco-Monte-Carlo，步行上 Le Rocher 看 Palais Princier 亲王宫（夏季开放入内）、大教堂与海景。交通段把缓冲留足：提前查当日班次与罢工/施工公告，电子票截图备份，换乘预留二十分钟以上。座位选靠窗看风景，行李放视线内，到站前十分钟收好随身物品。", "cost": "火车约 €6；亲王宫约 €10（季节性）", "tip": "卫兵换岗 11:55，想看要早到；摩纳哥消费高，水和午饭提前解决。", "loc": {"l": "Palais Princier de Monaco", "q": "Prince Palace Monaco"},"links":c=>[OFF("摩纳哥旅游局","https://www.visitmonaco.com/"),L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Prince Palace Monaco"),c=>"Prince Palace Monaco，日期 "+c.d(10)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"前往摩纳哥：亲王宫与老城，日期 "+c.d(10)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：火车约 €6；亲王宫约 €10（季节性）"},{"t": "16:30", "name": "蒙特卡洛赌场外观 + F1 赛道弯道，火车回尼斯", "badge": "免费", "badgeC": "b-free", "desc": "Casino de Monte-Carlo 只看外观与广场（入内着装与门票另计，非必），走一段 F1 发夹弯，火车 25 分钟回尼斯晚饭。这段路本身也是风景，别全程低头刷手机；上车先确认终点站方向与下车站名（当地字），避免坐反或坐过。末班车时间出发前再核一次，错过就改打车别硬等。", "cost": "火车约 €6/人", "tip": "赌场广场豪车多，拍照别挡车道。", "loc": {"l": "Casino de Monte-Carlo", "q": "Monte Carlo Casino"},"links":c=>[L("SNCF Connect · 查这段车次","tour",c=>"https://www.sncf-connect.com/",c=>"Monte Carlo Casino，日期 "+c.d(10)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"蒙特卡洛赌场外观 + F1 赛道弯道，火车回尼斯，日期 "+c.d(10)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：火车约 €6/人"}],opts:[{"name": "Villefranche-sur-Mer 滨海自由城", "stars": 5, "when": "想下水游泳", "why": "尼斯旁最美海湾小镇，沙滩比尼斯舒服。机会成本是挤掉当天一个慢逛时段，体力或天气不佳时优先砍它不砍主线；真去就提前确认开放与售票，别到门口才发现闭馆。", "cost": "火车约 €3", "risk": "可替换摩纳哥半天；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Villefranche-sur-Mer", "q": "Villefranche-sur-Mer"}},{"name": "Saint-Jean-Cap-Ferrat 费拉角步道", "stars": 4, "when": "喜欢徒步", "why": "半岛环海步道与罗斯柴尔德花园别墅。值不值看同行兴趣：喜欢这一类就换掉当天最无感的一项，不喜欢就果断跳过，把时间留给吃饭和休息，旅行不是集邮。", "cost": "别墅约 €17", "risk": "步道无遮阴带水；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Saint-Jean-Cap-Ferrat", "q": "Saint-Jean-Cap-Ferrat"}}]},{n:11,city:"芒通 Menton",tag:"柠檬小镇 · 慢收尾",title:"芒通一日或尼斯海边放空，行程慢收尾",desc:"火车 35 分钟到意法边境的 Menton 芒通：柠檬黄老城、海边长廊、植物园，下午回尼斯买伴手礼、退税单据整理，明天离境。体力想留给海边就整天尼斯。",w:W("nic","尼斯"),advice:"最后一天不排硬景点：退税、打包、确认离境交通比多打卡一个小镇重要。",items:[{"t": "09:30", "name": "火车尼斯 → Menton 芒通", "badge": "必订", "badgeC": "b-book", "desc": "沿海铁路一路海景，芒通站步行 10 分钟到老城。交通段把缓冲留足：提前查当日班次与罢工/施工公告，电子票截图备份，换乘预留二十分钟以上。座位选靠窗看风景，行李放视线内，到站前十分钟收好随身物品。", "cost": "约 €9/人", "tip": "查 SNCF 班次，芒通是法国境内最后一站，别坐过到意大利。", "loc": {"l": "Menton", "q": "Menton France"},"links":c=>[OFF("SNCF Connect 查班次","https://www.sncf-connect.com/"),L("SNCF Connect · 查这段车次","tour",c=>"https://www.sncf-connect.com/",c=>"Menton France，日期 "+c.d(11)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"火车尼斯 → Menton 芒通，日期 "+c.d(11)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：约 €9/人"},{"t": "10:30", "name": "芒通老城与海边长廊", "badge": "免费", "badgeC": "b-free", "desc": "柠檬黄房子层层叠到海边，Basilique Saint-Michel 台阶看全景，海边吃柠檬塔与 socca。别把芒通老城与海边长廊当打卡点匆匆过：找个长椅坐十分钟，看本地人怎么用这片空间，这往往是整趟最记得住的画面。天气突变就近找咖啡馆避雨，不必硬撑原计划。", "cost": "小吃 €8–15", "tip": "2 月柠檬节人山人海，平时清静。", "loc": {"l": "Basilique Saint-Michel de Menton", "q": "Menton old town"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Menton old town"),c=>"Menton old town，日期 "+c.d(11)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"芒通老城与海边长廊，日期 "+c.d(11)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：小吃 €8–15"},{"t": "15:00", "name": "回尼斯：伴手礼与退税整理", "badge": "推荐", "badgeC": "b-rec", "desc": "老城买橄榄油、薰衣草、马卡龙；整理退税单：同一商店消费超 €100 可退税（约退 12%），离境时在机场 PABLO 机器扫码验证，商品别托运前封死。这一步看着琐碎，却决定后面顺不顺：把护照、保险单、酒店与返程订单存一份离线副本在手机和邮箱，现金分两处放。所有政策口径以出发前两周官网复核为准，不照抄旧攻略截图。", "cost": "退税约 12%", "tip": "退税单购物时就要开好，护照随身带；离境机场预留 30 分钟办退税。", "loc": {"l": "Nice", "q": "Nice France"}, "tipC": "warn","links":c=>[OFF("法国海关退税说明","https://www.douane.gouv.fr/"),L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Nice France"),c=>"Nice France，日期 "+c.d(11)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"回尼斯：伴手礼与退税整理，日期 "+c.d(11)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：退税约 12%"},{"t": "19:00", "name": "尼斯最后一晚晚餐", "badge": "推荐", "badgeC": "b-rec", "desc": "老城或港区吃海鲜与尼斯沙拉 salade niçoise，确认明日去机场的电车/出租车。这一站的乐趣在烟火气：慢慢逛、少量多尝，买伴手礼先比三家并问清保质期与携带限制。热门店提前订位，饭点错峰半小时体验差很多。同行者体力不一致时可分头行动再约集合点，不必全程绑在一起。", "cost": "晚餐 €35–55/人", "tip": "尼斯机场电车 2 号线直达，约 30 分钟。", "loc": {"l": "Port Lympia", "q": "Port of Nice"},"links":c=>[L("Klook · 搜门票/体验","tour",c=>klook("Port of Nice"),c=>"Port of Nice，日期 "+c.d(11)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"尼斯最后一晚晚餐，日期 "+c.d(11)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：晚餐 €35–55/人"}],opts:[{"name": "尼斯海边整日放空", "stars": 4, "when": "不想跑了", "why": "天使湾游泳、蓝椅子发呆。排它要算往返交通与排队时间，表面一小时、实际常占半天；与主线顺路才加，专程绕路通常不划算。", "cost": "免费", "risk": "鹅卵石海滩穿涉水鞋；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Baie des Anges", "q": "Baie des Anges Nice"}},{"name": "Antibes 昂蒂布（毕加索）", "stars": 4, "when": "艺术+老城", "why": "毕加索博物馆在海边城堡里，火车 20 分钟。机会成本是挤掉当天一个慢逛时段，体力或天气不佳时优先砍它不砍主线；真去就提前确认开放与售票，别到门口才发现闭馆。", "cost": "约 €8/人", "risk": "周一闭馆；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Antibes", "q": "Antibes France"}}]},{n:12,city:"尼斯 Nice",tag:"离境",title:"尼斯离境：机场退税与返程",desc:"Nice Côte d’Azur 机场电车 2 号线直达（约 30 分钟），国际航班提前 2.5–3 小时到：先 PABLO 退税扫码、再托运安检。开口票从尼斯出，不回巴黎省一整天。",w:W("nic","尼斯"),advice:"若返程航班从巴黎出，提前一天 TGV 回巴黎或订尼斯→巴黎联程，别当天分开买票硬接。",items:[{"t": "出发前", "name": "退房、查航班状态与罢工公告", "badge": "必去", "badgeC": "b-must", "desc": "查航司 App 与 SNCF/机场公告，法国罢工多提前公布，留 Plan B。入住时当场确认双床房型、早餐含否、取消截止和城市税，房号与楼层拍下来；安静优先就备注高楼层、朝内院、远离电梯井。行李先放好再出门，第一天别拖着箱子逛景点。", "cost": "—", "tip": "护照、退税单、贵重物品随身，不托运。", "loc": {"l": "Nice", "q": "Nice France"},"links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("Nice France"),c=>"Nice France，日期 "+c.d(12)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"退房、查航班状态与罢工公告，日期 "+c.d(12)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：—"},{"t": "提前3h", "name": "电车 2 号线去尼斯机场", "badge": "必订", "badgeC": "b-book", "desc": "Jean Médecin 或老城站上车直达 Aéroport Terminal 1/2，看清航站楼下车。Lignes d’Azur 官方票价：单次 Solo €1.70（74 分钟内可换乘），首次购可充值卡另付 €2；机场往返 Aéro 票 €10。提前在航司 App 值机选座、截图订单与行李牌；国际段预留边检与安检排队，贵重物品和证件随身不托运。若同行人数多，集合点先说清，避免在到达大厅走散。", "cost": "单次 €1.70/人（+卡 €2）或 Aéro 往返 €10", "tip": "电车票在站台机器/App 买，上车打票；€2.50 是 Ticket Azur 区域票，不是机场电车单次价，别买错。", "loc": {"l": "Aéroport Nice Côte d’Azur", "q": "Nice Cote d Azur Airport"},"links":c=>[OFF("尼斯机场官网","https://www.nice.aeroport.fr/"),L("SNCF Connect · 查这段车次","tour",c=>"https://www.sncf-connect.com/",c=>"Nice Cote d Azur Airport，日期 "+c.d(12)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"dyn":hotelDyn("nic"),"copy":c=>"电车 2 号线去尼斯机场，日期 "+c.d(12)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：单次 €1.70/人（+卡 €2）或 Aéro 往返 €10"},{"t": "值机前", "name": "PABLO 退税扫码验证", "badge": "推荐", "badgeC": "b-rec", "desc": "在海关 PABLO 机器扫描退税单条码，显示 OK 即验证完成；被抽查要出示商品，所以退税商品放随身或托运前先办。这一步看着琐碎，却决定后面顺不顺：把护照、保险单、酒店与返程订单存一份离线副本在手机和邮箱，现金分两处放。所有政策口径以出发前两周官网复核为准，不照抄旧攻略截图。", "cost": "退回约 12%", "tip": "机器扫不过找海关柜台，别直接去托运。", "loc": {"l": "PABLO", "q": "PABLO tax refund Nice Airport"}, "tipC": "warn","links":c=>[L("GetYourGuide · 搜门票/体验","tour",c=>gyg("PABLO tax refund Nice Airport"),c=>"PABLO tax refund Nice Airport，日期 "+c.d(12)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"PABLO 退税扫码验证，日期 "+c.d(12)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：退回约 12%"},{"t": "返程", "name": "飞离尼斯，行程结束", "badge": "必订", "badgeC": "b-book", "desc": "开口票尼斯出境；若经巴黎转机确认行李直挂与转机时间。提前在航司 App 值机选座、截图订单与行李牌；国际段预留边检与安检排队，贵重物品和证件随身不托运。若同行人数多，集合点先说清，避免在到达大厅走散。", "cost": "含在机票", "tip": "转机申根内/外航站楼不同，预留 2 小时以上。", "loc": {"l": "Nice Côte d’Azur", "q": "Nice Airport"},"links":c=>[...FOUT(12)(c),L("Skyscanner · 比这段机票","flight",c=>sky(c.from||"pek",c.from||"pek",c.d(12)),c=>"Nice Airport，日期 "+c.d(12)+"，"+c.pax+" 人 / "+c.rooms+" 间")],"copy":c=>"飞离尼斯，行程结束，日期 "+c.d(12)+"，"+c.pax+" 人 / "+c.rooms+" 间，费用参考：含在机票"}],opts:[{"name": "多留一天去戛纳 Cannes", "stars": 4, "when": "航班晚或加一天", "why": "影节宫与海滨大道，火车 40 分钟。值不值看同行兴趣：喜欢这一类就换掉当天最无感的一项，不喜欢就果断跳过，把时间留给吃饭和休息，旅行不是集邮。", "cost": "火车约 €9", "risk": "影节期间房价暴涨避开；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Cannes", "q": "Cannes France"}},{"name": "尼斯清晨海边最后一游", "stars": 3, "when": "晚班机", "why": "退房前下水，酒店寄存行李。排它要算往返交通与排队时间，表面一小时、实际常占半天；与主线顺路才加，专程绕路通常不划算。", "cost": "免费", "risk": "湿泳衣打包防漏；出发前一周再核官网公告，遇闭馆/停运直接放弃不硬凑。", "loc": {"l": "Promenade des Anglais", "q": "Promenade des Anglais Nice"}}]}];
+
+/* ============================================================
+\s*预订清单
+   ============================================================ */
+const CHECKS=[{id:"visa",p:1,name:"申根签证（France-Visas + 签证中心）",when:"提前 6 周以上",why:"成人 €90，保险保额 ≥€30,000；旺季预约紧，先约号再订不可退机票",links:c=>[OFF("France-Visas 官网","https://france-visas.gouv.fr/")]},{id:"flight",p:1,name:"开口机票（所在地→巴黎 CDG / 尼斯→所在地）",when:"提前 6–10 周",why:"巴黎进尼斯出不回头；确认机场 CDG/ORY 与行李额",links:FLIN(1)},{id:"insurance",p:1,name:"旅行保险（含医疗与行程中断）",when:"签证前",why:"申根签证硬要求 €30,000 医疗；罢工/延误保障看条款",links:c=>[]},{id:"tgv1",p:1,name:"TGV 巴黎→阿维尼翁",when:"提前 4–8 周",why:"对号入座，票价随售票涨；周五周日最紧",links:c=>[OFF("SNCF Connect","https://www.sncf-connect.com/")]},{id:"louvre",p:1,name:"卢浮宫预约时段",when:"日期定后立刻",why:"非 EEA €32，周二闭馆；通票也要约免费时段",links:c=>[OFF("卢浮宫订票","https://ticket.louvre.fr/")]},{id:"versailles",p:1,name:"凡尔赛宫预约时段",when:"日期定后立刻",why:"周一闭馆；Passport 旺季 €37/淡季 €27",links:c=>[OFF("凡尔赛官网","https://www.chateauversailles.fr/")]},{id:"eiffel",p:1,name:"埃菲尔铁塔登塔票（想登才订）",when:"提前数周",why:"官网提前 90 天开售，登顶票旺季售罄快",links:c=>[OFF("铁塔官网订票","https://ticket.toureiffel.paris/")]},{id:"hotels",p:1,name:"三段酒店（巴黎/阿维尼翁/尼斯）",when:"提前 4–8 周",why:"先锁可免费取消，确认 twin beds 双床与城市税",links:c=>stayQuick("par",c)},{id:"museumpass",p:2,name:"巴黎博物馆通票算账后决定",when:"出发前 2 周",why:"2 日 €85/4 日 €105/6 日 €125；卢浮宫+凡尔赛+圣礼拜堂已超 2 日价",links:c=>[OFF("博物馆通票官网","https://www.parismuseumpass.fr/")]},{id:"orsay",p:2,name:"奥赛博物馆时段",when:"提前 1–2 周",why:"网上 €16，周一闭馆，周四夜场 €12",links:c=>[OFF("奥赛官网","https://www.musee-orsay.fr/")]},{id:"saintechapelle",p:2,name:"圣礼拜堂时段",when:"提前 1–2 周",why:"非 EEA €22，晴天上午光线最好",links:c=>[OFF("圣礼拜堂官网","https://www.sainte-chapelle.fr/")]},{id:"luberon",p:2,name:"吕贝隆小团一日游",when:"提前 2–4 周",why:"无车唯一靠谱方案，8 人小团旺季满员快",links:c=>[L("GetYourGuide 搜吕贝隆","tour",cc=>gyg("Luberon villages day tour from Avignon"))]},{id:"tgv2",p:2,name:"火车阿维尼翁→尼斯",when:"提前 4–8 周",why:"多在马赛换乘，预留 20 分钟以上",links:c=>[OFF("SNCF Connect","https://www.sncf-connect.com/")]},{id:"restaurants",p:2,name:"想吃的餐厅订位（巴黎/尼斯）",when:"提前 3–7 天",why:"法国热门 bistro 晚市订满快；订位迟到超 15 分钟可能取消",links:c=>[]},{id:"navigo",p:2,name:"Navigo Easy 交通卡方案",when:"抵达当天",why:"卡 €2，单次 €2.55，机场票 €14；日票 €12.30 不含机场",links:c=>[OFF("法兰西岛交通","https://www.iledefrance-mobilites.fr/")]},{id:"esim",p:2,name:"通讯 eSIM/漫游",when:"出发前",why:"摩纳哥漫游资费单独查，别自动切网被收费",links:c=>[]},{id:"money",p:2,name:"欧元现金与支付卡",when:"出发前",why:"小额现金 €100–200 备用；多数可刷卡，确认境外支付与 PIN",links:c=>[]},{id:"strike",p:2,name:"罢工与闭馆日复核",when:"出发前 1 周",why:"查 SNCF、博物馆官网公告；闭馆日决定 D2–D5 顺序",links:c=>[OFF("SNCF Connect 公告","https://www.sncf-connect.com/")]},{id:"eze",p:3,name:"埃兹巴士时刻确认",when:"前一天",why:"82/112 路班次不密，先查表再出门",links:c=>[OFF("Lignes d’Azur","https://www.lignesdazur.com/")]},{id:"aix",p:3,name:"艾克斯往返班次确认",when:"前一天",why:"TER 经马赛约 2.5 小时，往返末班别错过",links:c=>[OFF("SNCF Connect","https://www.sncf-connect.com/")]},{id:"taxrefund",p:3,name:"退税单据整理（超 €100/店）",when:"购物时+离境前",why:"购物时开单，离境 PABLO 扫码，约退 12%",links:c=>[OFF("法国海关","https://www.douane.gouv.fr/")]},{id:"packing",p:3,name:"打包：涉水鞋、防扒贴身包、转换插头",when:"出发前",why:"尼斯鹅卵石海滩；欧标两圆脚插头；贴身包放护照",links:c=>[]},{id:"copies",p:3,name:"证件复印件与电子备份",when:"出发前",why:"护照签证页拍照存云端，纸质复印件与原件分开放",links:c=>[]},{id:"weather",p:3,name:"天气与穿衣复核",when:"出发前 3 天",why:"巴黎与南法温差可达 10°C，分层穿搭",links:c=>[OFF("法国气象局","https://meteofrance.com/")]},{id:"airport",p:3,name:"离境交通确认（尼斯机场电车）",when:"前一天",why:"2 号线直达约 30 分钟，国际航班提前 3 小时到",links:c=>[]},{id:"apps",p:3,name:"App：SNCF Connect / Bonjour RATP / 地图离线",when:"出发前",why:"查车次、罢工、地铁；离线地图防没网",links:c=>[]}];
+
+/* ============================================================
+\s*预算
+   ============================================================ */
+const BUDGET=[["开口机票（所在地→巴黎 / 尼斯→所在地）", 3800, 5200, "旺季上浮，提前6–10周"], ["城际火车（TGV+TER 3 段）", 750, 1050, "提前订便宜，临近翻倍"], ["酒店 11 晚（人均分摊）", 0, 0, "随档位人数重算，含城市税估算", "hotel"], ["餐饮 12 天", 2600, 3800, "午市套餐划算，晚餐正餐"], ["门票（博物馆/宫殿/植物园）", 950, 1250, "通票算账后可能更省"], ["市内交通（巴黎+尼斯+机场）", 420, 560, "单次票为主，日票按需"], ["吕贝隆小团/自驾分摊", 650, 850, "小团含接送讲解"], ["签证+保险", 950, 1150, "签证 €90+服务费+保险"], ["通讯 eSIM", 120, 180, "摩纳哥漫游另查"], ["小费/咖啡/零食机动", 600, 900, "法国小费非强制"], ["购物退税预留（不含奢侈品）", 800, 1500, "退税约12%，先付后退"]];
+const NOTES=[{"h": "适用季节", "html": "<p>最佳 <b>4–6 月、9–10 月</b>：巴黎温和、普罗旺斯花开/葡萄季、尼斯可下水。7–8 月巴黎闷热且本地人度假、尼斯人山人海房价最高；薰衣草 6 月中–7 月中。11–3 月巴黎阴冷多雨、尼斯温和（13–15°C），博物馆不用排队，适合城市线。</p><p>季节还决定排法：薰衣草只在 6 月中–7 月中，错过就别为它改全程；7 月阿维尼翁戏剧节房价与人流双高，订房订车都要提前。冬季巴黎日照短，把博物馆排上午、夜景排傍晚，尼斯段相对温和可多留户外。出发月份选定后，页面顶部会给出当季提示，按提示微调衣物与室内外比例。</p>"}, {"h": "签证与入境", "html": "<p>中国普通护照需<b>申根短期签证</b>：France-Visas 填表→TLScontact 中心录指纹（中国境内），成人 €90，保险医疗 ≥€30,000。护照签发 10 年内、离境后有效 3 个月+、2 页空白。入境可能查返程票、酒店订单、资金证明，打印或手机存好。</p><p>递签时间别卡线：旺季预约与审理都慢，建议出发前 6 周以上递交，不可退机票等出签再买。材料按 France-Visas 清单逐项备，行程单与酒店订单日期要自洽；入境时返程票、住宿、保险与资金证明放随身包，被问能直接出示。护照复印件与电子版分开存，遗失时补办更快。</p>"}, {"h": "闭馆日排法", "html": "<p><b>周一</b>奥赛、凡尔赛宫殿闭馆；<b>周二</b>卢浮宫、橘园闭馆；1/1、5/1、12/25 多数景点关。先把闭馆日钉死再填景点，D2–D5 可互换。蓬皮杜中心大修闭馆至约 2030 年，旧攻略别信。</p><p>按出发星期算：D1 周一出发则 D2 周二卢浮宫闭馆，D2 与 D3 对调（奥赛周二开）；D1 周六出发则 D3 周一奥赛闭馆，同样 D2 与 D3 对调；D1 周五出发则 D4 周一凡尔赛宫殿闭馆，D4 与 D5 蒙马特对调。选好出发日期后，页面每天会动态提示是否撞闭馆。周末凡尔赛与卢浮宫人最多，能避开周末排这两处最好。</p>"}, {"h": "博物馆通票算账", "html": "<p>Paris Museum Pass：2 日 €85、4 日 €105、6 日 €125（连续小时、每馆一次）。非 EEA 价：旺季卢浮宫 €32+凡尔赛 €37+圣礼拜堂 €22=<b>€91 已超 2 日通票</b>；淡季凡尔赛 €27 时三馆 €81 还差 €4，须再加奥赛 €16 才回本且 48 小时很赶——<b>4 日通票 €105 最稳</b>。只看 2 个馆就单买。</p><p>算账方法：把确定要去的馆单买价加总，再和通票价比，差额小于一杯咖啡就买通票省排队买票时间。通票不含埃菲尔铁塔登塔与塞纳河游船，别误算。卢浮宫、凡尔赛等热门馆通票也要预约时段，买通票不等于免预约，时段先约好再安排其他行程。</p>"}, {"h": "TGV 与罢工", "html": "<p>TGV 对号入座、越早越便宜，SNCF Connect 官方订。OUIGO 便宜但行李选座另收费、车站可能在郊区。法国罢工提前数日公布，出发前一天查车次状态，重要衔接别卡最后一班。</p><p>罢工通常提前数日公布，出发前一天和当天早上各查一次 SNCF Connect；受影响车次可免费改签/退票，别自己另买高价票硬走。TGV 座位对号，行李放车厢端部行李架并留意停靠站。南法段 TER 班次较疏，错过一班可能等一小时，衔接处留足缓冲。</p>"}, {"h": "防扒与骗局", "html": "<p>巴黎地铁、圣母院、蒙马特、铁塔下是扒手与骗局高发：签名请愿、系幸运绳、猜杯子、假警察查证件（真警察不查钱包）一律走开。护照贴身包，背包背前面，手机别放裤子后袋。</p><p>高发点：地铁换乘站、卢浮宫/铁塔周边、蒙马特台阶、尼斯老城与电车。背包背前面、手机不放外兜、付款时遮挡密码；签名请愿、系红绳、猜杯子、假警察查证件一律走开不搭话。证件与大额现金分开放，酒店保险箱用起来。</p>"}, {"h": "餐厅礼仪", "html": "<p>进门先 <b>Bonjour</b>，点单、结账说 <i>L’addition, s’il vous plaît</i>。午市套餐 menu du midi 最划算；晚市 19:00 后开，热门店订位。小费非强制（账单已含服务），满意留 €1–5 零钱。水要免费的说 <i>une carafe d’eau</i>。</p><p>进门先 Bonjour、离店 Merci，法国人很看重这句招呼。午市套餐 menu du midi 是性价比之王，晚市 19:00 后开餐；水要 carafe d’eau 是免费自来水，点矿泉水另收费。账单含服务费，小费非强制，满意留零钱即可；热门小酒馆提前 2–3 天订位。</p>"}, {"h": "钱与退税", "html": "<p>欧元 €1≈¥8.2 粗算（2026-12-13，出行前复核）。刷卡普遍，备 €100–200 现金。非欧盟居民同一商店消费<b>超 €100</b> 可退税约 12%：购物时开单带护照，离境机场 PABLO 扫码，商品可能被抽查别先托运。</p><p>刷卡普遍，备少量欧元现金付小店与市场；选欧元结算别选人民币动态换汇，汇率更差。退税同一商店满 €100 开单，离境机场 PABLO 扫码，商品随身或托运前先办，被抽查要出示。退税到账要数周，保留单据照片。</p>"}, {"h": "巴黎交通", "html": "<p>Navigo Easy 卡 €2：地铁/RER/火车单次 €2.55 全区通用（机场除外），公交 €2.05，日票 €12.30 不含机场，机场票 €14。纸质票已取消、银行卡不能刷闸机（2026 年）。凡尔赛 RER C 单次票可达。2027 年起单次涨至 €2.60、机场票 €14.90。</p><p>Navigo Easy 单次票全法兰西岛通用（机场线除外），去凡尔赛也覆盖；每天坐 5 次以上再考虑日票。地铁换乘走路常比坐车久，短距离步行看街景更划算。末班车约 0:30（周五六延后），夜归先查时刻，别在站台干等。</p>"}, {"h": "南法交通", "html": "<p>普罗旺斯山村无车靠小团，别硬凑公交。尼斯电车+巴士覆盖埃兹/摩纳哥/芒通，Lignes d’Azur 查时刻。摩纳哥用欧元、申根签可入，但手机漫游资费单独算。</p><p>阿维尼翁到艾克斯没有直达 TER，要经马赛换乘、全程约 2 小时以上，别按地图直线距离估时间；去艾克斯那天早出发、查好返程末班。尼斯电车与巴士用 Lignes d’Azur 票，机场段票价与市区不同，见 D12 说明。山村公交稀疏，吕贝隆无车就跟小团。</p>"}, {"h": "穿衣与海滩", "html": "<p>巴黎与南法同程温差可达 10°C，分层穿。尼斯是<b>鹅卵石海滩</b>，涉水鞋必备；教堂博物馆着装无硬要求但别穿泳装进城。夏天南法紫外线强，防晒帽墨镜。</p><p>巴黎博物馆与教堂着装整洁即可，短裤拖鞋进高档餐厅可能被拒。尼斯是鹅卵石海滩，涉水鞋和大毛巾必备，贵重物品别单独留沙滩。南法昼夜温差大，夏季也带薄外套；防晒与水在普罗旺斯山村是刚需。</p>"}, {"h": "紧急与求助", "html": "<p>欧盟紧急 <b>112</b>；急救 15、报警 17、消防 18。护照丢失先报警拿证明再联系中国驻法使领馆。行李延误、罢工改签保留所有票据拍照。</p><p>护照遗失先报警拿证明，再联系中国驻法使领馆补办旅行证；银行卡遗失立刻 App 冻结。药品带常用量并保留处方，法国药房绿十字标识、药剂师可给基础建议。把酒店地址当地字版存手机，打车直接给司机看。</p>"}, {"h": "天数为什么是 12 天（和 7–9 天短版）", "html": "<p>12 天 11 晚的分配是巴黎 5 晚、阿维尼翁 3 晚、尼斯 3 晚：巴黎要容纳卢浮宫、奥赛、凡尔赛三个整/半日加蒙马特与运河慢日，少于 4 晚必然砍馆或赶场；普罗旺斯以阿维尼翁为基地辐射吕贝隆与艾克斯，2 晚只能二选一；蔚蓝海岸尼斯+埃兹/摩纳哥+芒通要 3 晚才不赶。主流法国首访 10–14 天，12 天是假期长度与体验的平衡。</p><p><b>9 天 8 晚：</b>巴黎 4 晚+阿维尼翁 2 晚（吕贝隆或艾克斯二选一）+尼斯 2 晚（砍芒通）。<b>7 天 6 晚：</b>巴黎 4 晚+尼斯 2 晚，整段砍普罗旺斯，TGV/飞机直达海岸；或巴黎 4 晚+阿维尼翁 2 晚只玩法国内陆。短版机会成本是普罗旺斯山村或海岸慢日，第一次去优先保巴黎三馆。</p>"}, {"h": "免责声明", "html": "<p>本手册为通用模板，票价、开放时间、班次与政策核实于 2026-12-13，出行前请以景区、承运方与政府官网当周公告为准；价格为参考区间，不构成报价承诺。酒店评分来自公开预订页交叉核对，非携程实测评分；房型、早餐与取消政策以预订当日页面与酒店确认为准。设置只保存在本机浏览器。</p>"}];
+const COMPARE=[["卢浮宫票价", "卢浮宫 €17 随便进", "非 EEA €32（2026-01-14 起），官网预约时段保入场，周二闭馆"], ["凡尔赛票价", "凡尔赛 €20 含花园", "Passport 旺季 €37/淡季 €27（2026-12-19 起，非 EEA），周一宫殿闭馆"], ["圣礼拜堂", "圣礼拜堂 €11", "非 EEA €22（2026-01-12 起），EEA €16"], ["奥赛", "奥赛现场买就行", "网上 €16、周四夜场 €12，周一闭馆"], ["博物馆通票", "通票不划算别买", "旺季三馆单买 €91 超 2 日通票 €85；淡季三馆 €81 须加奥赛才回本，4 日 €105 最稳"], ["蓬皮杜", "蓬皮杜看现代艺术", "2025 年起闭馆大修至约 2030 年，别排"], ["地铁票", "买纸质 t+ 十次票", "纸质票已取消，Navigo Easy 单次 €2.55，银行卡不能刷闸机"], ["机场交通", "RER 到戴高乐用普通票", "机场票 €14 专用，普通票出不了机场闸机"], ["TGV", "到站再买 TGV", "对号入座越晚越贵，旺季提前 4–8 周"], ["薰衣草", "夏天去普罗旺斯都有薰衣草", "花期 6 月中–7 月中，8 月多已收割"], ["尼斯海滩", "尼斯沙滩细软", "鹅卵石海滩，涉水鞋必备"], ["退税", "退税退 20%", "同一商店超 €100，实际约退 12%，PABLO 扫码验证"], ["小费", "法国必须给 15% 小费", "账单已含服务，小费自愿零钱"], ["摩纳哥", "去摩纳哥要办签证", "申根签可入、用欧元；注意手机漫游资费"]];
+const SOURCES=[["官方", "France-Visas", "申根签证官方申请入口", "https://france-visas.gouv.fr/"], ["官方", "法国外交部", "签证与入境政策", "https://www.diplomatie.gouv.fr/"], ["官方", "卢浮宫订票", "时段预约与票价", "https://ticket.louvre.fr/"], ["官方", "奥赛博物馆", "票价与闭馆日", "https://www.musee-orsay.fr/"], ["官方", "凡尔赛宫", "Passport 票价与时段", "https://www.chateauversailles.fr/"], ["官方", "埃菲尔铁塔订票", "登塔票官方渠道", "https://ticket.toureiffel.paris/"], ["官方", "圣礼拜堂", "票价与开放时间", "https://www.sainte-chapelle.fr/"], ["官方", "巴黎博物馆通票", "通票价格与包含清单", "https://www.parismuseumpass.fr/"], ["官方", "巴黎圣母院", "重开后参观预约", "https://www.notredamedeparis.fr/"], ["官方", "凯旋门", "登顶票价与开放", "https://www.paris-arc-de-triomphe.fr/"], ["官方", "橘园美术馆", "睡莲厅票价", "https://www.musee-orangerie.fr/"], ["官方", "蓬皮杜中心", "闭馆大修公告", "https://www.centrepompidou.fr/"], ["官方", "SNCF Connect", "TGV/TER 订票与罢工公告", "https://www.sncf-connect.com/"], ["官方", "法兰西岛交通", "Navigo 与票价", "https://www.iledefrance-mobilites.fr/"], ["官方", "RATP", "巴黎地铁运营", "https://www.ratp.fr/"], ["官方", "巴黎机场", "戴高乐/奥利机场信息", "https://www.parisaeroport.fr/"], ["官方", "尼斯机场", "航班与交通", "https://www.nice.aeroport.fr/"], ["官方", "教皇宫阿维尼翁", "票价与开放", "https://www.palais-des-papes.com/"], ["官方", "阿维尼翁旅游局", "老城与周边", "https://www.avignon-tourisme.com/"], ["官方", "艾克斯旅游局", "集市与塞尚", "https://www.aixenprovencetourism.com/"], ["官方", "尼斯旅游局", "老城海滩活动", "https://www.explorenicecotedazur.com/"], ["官方", "摩纳哥旅游局", "亲王宫与活动", "https://www.visitmonaco.com/"], ["官方", "埃兹旅游", "山顶植物园", "https://www.eze-tourisme.com/"], ["官方", "芒通旅游局", "柠檬节与老城", "https://www.menton-riviera-merveilles.fr/"], ["官方", "蔚蓝海岸交通", "尼斯巴士电车时刻", "https://www.lignesdazur.com/"], ["官方", "法国海关", "退税 PABLO 说明", "https://www.douane.gouv.fr/"], ["官方", "法国气象局", "天气预报", "https://meteofrance.com/"], ["官方", "法国旅游局", "France.fr 目的地", "https://www.france.fr/"], ["领事", "中国驻法国大使馆", "领事保护与证件", "http://fr.china-embassy.gov.cn/"], ["领事", "中国驻马赛总领馆", "南法领事保护", "http://marseille.china-consulate.gov.cn/"]];
+const EXTRAS=[{"g": "巴黎", "name": "橘园美术馆睡莲厅", "en": "Musée de l’Orangerie", "loc": {"l": "Musée de l’Orangerie", "q": "Orangerie Museum Paris"}, "stars": 5, "fit": "可顺路加", "slot": "D2 卢浮宫后", "swap": "放弃杜乐丽野餐（或压缩当天慢逛时段，二选一别叠加）", "why": "莫奈晚年睡莲整厅，45 分钟。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "€12.50，周二闭馆；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "巴黎", "name": "圣礼拜堂", "en": "Sainte-Chapelle", "loc": {"l": "Sainte-Chapelle", "q": "Sainte-Chapelle Paris"}, "stars": 5, "fit": "可顺路加", "slot": "D1 下午或 D3", "swap": "放弃运河半天（或压缩当天慢逛时段，二选一别叠加）", "why": "彩色玻璃天花板级。值不值取决于兴趣匹配，喜欢这一类就果断换，不喜欢就跳过不后悔；把时间留给主线慢逛与吃饭，体验密度反而更高。", "cost": "€22 非 EEA，预约时段；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "巴黎", "name": "凯旋门登顶", "en": "Arc de Triomphe", "loc": {"l": "Arc de Triomphe", "q": "Arc de Triomphe Paris"}, "stars": 4, "fit": "可顺路加", "slot": "D5 傍晚", "swap": "放弃玛黑晚餐早场（或压缩当天慢逛时段，二选一别叠加）", "why": "香街轴线全景。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "约 €22，通票含；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "巴黎", "name": "罗丹美术馆", "en": "Musée Rodin", "loc": {"l": "Musée Rodin", "q": "Rodin Museum Paris"}, "stars": 4, "fit": "可顺路加", "slot": "D3 奥赛后", "swap": "放弃先贤祠入内（或压缩当天慢逛时段，二选一别叠加）", "why": "思想者花园，人少。值不值取决于兴趣匹配，喜欢这一类就果断换，不喜欢就跳过不后悔；把时间留给主线慢逛与吃饭，体验密度反而更高。", "cost": "约 €14，周一闭馆；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "巴黎", "name": "吉维尼莫奈花园", "en": "Giverny", "loc": {"l": "Fondation Monet Giverny", "q": "Monet Garden Giverny"}, "stars": 5, "fit": "整日替换", "slot": "替换 D5 蒙马特", "swap": "放弃运河与玛黑（或压缩当天慢逛时段，二选一别叠加）", "why": "睡莲池原景，4–10 月开放。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "火车+巴士+门票约 €45；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "巴黎", "name": "卢瓦尔河谷城堡一日", "en": "Châteaux de la Loire", "loc": {"l": "Château de Chambord", "q": "Chambord Castle"}, "stars": 5, "fit": "整日替换", "slot": "替换 D4 凡尔赛或加一天", "swap": "放弃凡尔赛或蒙马特（或压缩当天慢逛时段，二选一别叠加）", "why": "香波堡+舍农索，文艺复兴城堡群。值不值取决于兴趣匹配，喜欢这一类就果断换，不喜欢就跳过不后悔；把时间留给主线慢逛与吃饭，体验密度反而更高。", "cost": "一日团约 €120–160；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "巴黎", "name": "诺曼底圣米歇尔山", "en": "Mont-Saint-Michel", "loc": {"l": "Mont-Saint-Michel", "q": "Mont Saint Michel"}, "stars": 5, "fit": "整日替换", "slot": "加一天或替换 D5", "swap": "放弃巴黎一天（或压缩当天慢逛时段，二选一别叠加）", "why": "海上修道院，潮汐奇观。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "一日团约 €130–180，车程长；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "巴黎", "name": "枫丹白露宫", "en": "Château de Fontainebleau", "loc": {"l": "Château de Fontainebleau", "q": "Fontainebleau Palace"}, "stars": 4, "fit": "整日替换", "slot": "替换凡尔赛", "swap": "放弃凡尔赛花园（或压缩当天慢逛时段，二选一别叠加）", "why": "拿破仑的宫殿，人少得多。值不值取决于兴趣匹配，喜欢这一类就果断换，不喜欢就跳过不后悔；把时间留给主线慢逛与吃饭，体验密度反而更高。", "cost": "火车+门票约 €30，周二闭馆；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "巴黎", "name": "香街购物打卡", "en": "Champs-Élysées", "loc": {"l": "Avenue des Champs-Élysées", "q": "Champs-Elysees Paris"}, "stars": 2, "fit": "不推荐", "slot": "—", "swap": "—（或压缩当天慢逛时段，二选一别叠加）", "why": "全球连锁店大道，巴黎人不在这逛；购物去玛黑/圣日耳曼。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "时间税高；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "普罗旺斯", "name": "阿尔勒梵高线", "en": "Arles", "loc": {"l": "Arles", "q": "Arles France"}, "stars": 5, "fit": "整日替换", "slot": "替换 D8 艾克斯", "swap": "放弃塞尚画室（或压缩当天慢逛时段，二选一别叠加）", "why": "星空咖啡馆+罗马竞技场。值不值取决于兴趣匹配，喜欢这一类就果断换，不喜欢就跳过不后悔；把时间留给主线慢逛与吃饭，体验密度反而更高。", "cost": "火车约 €8+门票；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "普罗旺斯", "name": "塞南克修道院薰衣草", "en": "Abbaye de Sénanque", "loc": {"l": "Abbaye de Sénanque", "q": "Senanque Abbey"}, "stars": 5, "fit": "可顺路加", "slot": "D7 薰衣草季", "swap": "小团路线调整（或压缩当天慢逛时段，二选一别叠加）", "why": "薰衣草环抱修道院。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "花期 6 月中–7 月中；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "普罗旺斯", "name": "加尔桥", "en": "Pont du Gard", "loc": {"l": "Pont du Gard", "q": "Pont du Gard"}, "stars": 4, "fit": "可顺路加", "slot": "D6 或 D8 半天", "swap": "放弃艾克斯半天（或压缩当天慢逛时段，二选一别叠加）", "why": "古罗马水道桥，可下水。值不值取决于兴趣匹配，喜欢这一类就果断换，不喜欢就跳过不后悔；把时间留给主线慢逛与吃饭，体验密度反而更高。", "cost": "约 €9，巴士/自驾；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "普罗旺斯", "name": "石头城集市日", "en": "Gordes marché", "loc": {"l": "Gordes", "q": "Gordes Provence"}, "stars": 4, "fit": "可顺路加", "slot": "D7 排周二", "swap": "—（或压缩当天慢逛时段，二选一别叠加）", "why": "山村集市最有生活气。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "免费逛；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "普罗旺斯", "name": "凡尔登峡谷", "en": "Gorges du Verdon", "loc": {"l": "Gorges du Verdon", "q": "Verdon Gorge"}, "stars": 4, "fit": "整日替换", "slot": "加一天自驾", "swap": "放弃芒通（或压缩当天慢逛时段，二选一别叠加）", "why": "欧洲大峡谷，划船看碧水。值不值取决于兴趣匹配，喜欢这一类就果断换，不喜欢就跳过不后悔；把时间留给主线慢逛与吃饭，体验密度反而更高。", "cost": "自驾/一日团约 €110；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "蔚蓝海岸", "name": "滨海自由城", "en": "Villefranche-sur-Mer", "loc": {"l": "Villefranche-sur-Mer", "q": "Villefranche-sur-Mer"}, "stars": 5, "fit": "可顺路加", "slot": "D10 或 D11", "swap": "替换摩纳哥半天（或压缩当天慢逛时段，二选一别叠加）", "why": "最美海湾小镇，沙滩舒服。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "火车约 €3；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "蔚蓝海岸", "name": "费拉角罗斯柴尔德别墅", "en": "Villa Ephrussi de Rothschild", "loc": {"l": "Villa Ephrussi de Rothschild", "q": "Villa Ephrussi Rothschild"}, "stars": 4, "fit": "可顺路加", "slot": "D10 顺路", "swap": "放弃赌场广场（或压缩当天慢逛时段，二选一别叠加）", "why": "花园别墅看双海湾。值不值取决于兴趣匹配，喜欢这一类就果断换，不喜欢就跳过不后悔；把时间留给主线慢逛与吃饭，体验密度反而更高。", "cost": "约 €17；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "蔚蓝海岸", "name": "昂蒂布毕加索博物馆", "en": "Musée Picasso Antibes", "loc": {"l": "Musée Picasso Antibes", "q": "Picasso Museum Antibes"}, "stars": 4, "fit": "可顺路加", "slot": "D11", "swap": "替换芒通（或压缩当天慢逛时段，二选一别叠加）", "why": "海边城堡里的毕加索。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "火车约 €8+门票 €8；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "蔚蓝海岸", "name": "戛纳影节宫", "en": "Cannes", "loc": {"l": "Palais des Festivals Cannes", "q": "Cannes Film Festival Palace"}, "stars": 3, "fit": "可顺路加", "slot": "D12 晚班机", "swap": "—（或压缩当天慢逛时段，二选一别叠加）", "why": "红毯台阶打卡，海滨大道散步。值不值取决于兴趣匹配，喜欢这一类就果断换，不喜欢就跳过不后悔；把时间留给主线慢逛与吃饭，体验密度反而更高。", "cost": "火车约 €9；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}, {"g": "蔚蓝海岸", "name": "圣保罗德旺斯艺术村", "en": "Saint-Paul-de-Vence", "loc": {"l": "Saint-Paul-de-Vence", "q": "Saint-Paul-de-Vence"}, "stars": 5, "fit": "整日替换", "slot": "替换 D11 芒通", "swap": "放弃柠檬小镇（或压缩当天慢逛时段，二选一别叠加）", "why": "山顶艺术村，画廊与石巷。机会成本写在卡上：换掉主线一项才排得进，专程绕路通常不值；顺路、天气好、体力足时才是加项的正确时机。", "cost": "巴士约 1 小时；另算往返交通与排队时间，开放/闭馆以官网当周公告为准。"}];
+
+/* ============================================================
+\s*渲染
+   ============================================================ */
+let checks={};
+try{checks=JSON.parse(localStorage.getItem("france_checks_v1")||"{}")}catch(e){checks={}}
+try{const s=JSON.parse(localStorage.getItem("france_cfg_v1")||"null");if(s)C=Object.assign(C,s)}catch(e){}
+/* 主题：用户手动选择优先，否则跟随系统 prefers-color-scheme，并同步地址栏 theme-color */
+function applyTheme(t,persist){
+  const light=t==="light";
+  document.body.classList.toggle("light",light);
+  const m=document.getElementById("themeColor");
+  if(m)m.setAttribute("content",light?"#17140f":"#faf7f0");
+  if(persist){try{localStorage.setItem("france_theme_v1",light?"light":"dark")}catch(e){}}
+}
+try{let t=localStorage.getItem("france_theme_v1");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"dark":"light";applyTheme(t,false)}catch(e){}
+/* 不再预设、不自动顺延任何日期：打开页面时日期框为空，完全由使用者自己选择 */
+function save(){
+  localStorage.setItem("france_cfg_v1",JSON.stringify(C));
+  localStorage.setItem("france_checks_v1",JSON.stringify(checks));
+}
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1600);}
+function copy(text,msg){
+  const done=()=>toast(msg||"已复制到剪贴板");
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done).catch(()=>fallback(text,done));}
+  else fallback(text,done);
+}
+function fallback(text,cb){const ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");cb()}catch(e){toast("复制失败，请长按选择")}document.body.removeChild(ta);}
+function linkHTML(l,c){
+  let url="";try{url=typeof l.url==="function"?l.url(c):l.url}catch(e){url=""}
+  if(!url)return "";
+  if(/oneway--|\/flights\/\//.test(url))return "";
+  const cp=l.copy?`<button class="cp" data-copy="${esc(typeof l.copy==="function"?l.copy(c):l.copy)}">复制条件</button>`:"";
+  return `<a class="lnk ${l.kind||"info"}" href="${esc(url)}" rel="noopener noreferrer"><span class="dot"></span>${esc(l.label)}</a>${cp}`;
+}
+function bindCopies(root){
+  root.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>copy(b.getAttribute("data-copy")));
+}
+const stayLinks=(h,s,c)=>[
+  L("Booking 查这间","hotel",cc=>bk(h.n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>h.n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人"),
+  L("Agoda 比价","hotel",cc=>ag(h.n,cc.d(s.ci),cc.d(s.co),cc.pax)),
+  L("携程 · 搜这间","hotel",cc=>ctripByName(s.key,h.cn,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>h.cn+" / "+h.n),
+  L("携程 · 本城房源","hotel",cc=>ctripCity(s.key,cc.d(s.ci),cc.d(s.co),cc.pax)),
+  L("同程比价","hotel",cc=>lyCity(cc.d(s.ci),cc.d(s.co),cc.pax),cc=>h.cn+" / "+h.n),
+  L("去哪儿比价","hotel",()=>qunarHome(),cc=>h.cn+" / "+h.n),
+  L("地图看位置","info",()=>mapsUrl(h.n,s.en)),
+  ...(h.site?[L("酒店官网","info",()=>h.site)]:[])
+];
+function setTier(t){
+  C.tier=Math.min(2,parseInt(t,10)||2);
+  const el=$("#tier");if(el)el.value=String(C.tier);
+  save();renderAll();toast("已切到"+STAY_LABELS[tierOf()]+"，酒店 / 清单 / 预算已重算");
+}
+/* ============================================================
+   国内 OTA 可订清单（2026-12-04 携程桌面端 + 移动端实测）
+   v:"list"   = 携程移动端列表页显示可订
+   v:"detail" = 携程酒店详情页逐个打开验证过（未出现在城市列表快照）
+   每家 id 都用 hotels.ctrip.com/hotels/detail/?hotelId=<id> 反查过酒店名
+   ============================================================ */
+const OTA_VERIFIED="2026-12-13";
+const OTA=STAYS.map(s=>({key:s.key,city:s.city,ci:s.ci,co:s.co,why:s.why,tiers:s.tiers.map(arr=>arr.map(h=>({n:h.cn,en:h.n,site:h.site||"",score:(h.env.match(/评分（非携程实测）\s*([\d.]+)/)||h.env.match(/评分\s*([\d.]+)/)||[])[1]||"",pos:h.zone,why:h.exp+"。"+h.risk})))}));
+const OTA_GUIDE=[{"h": "巴黎订房看片区", "html": "<p>玛黑/拉丁区/圣日耳曼步行与地铁最优；火车站、红磨坊、香街周边要么吵要么贵。老楼房间小、隔音一般，备注高楼层朝庭院。</p>"}, {"h": "双床认准 twin", "html": "<p>法国 double 是大床，<b>twin beds 才是两张单人床</b>；下单备注并邮件确认，含城市税（taxe de séjour）每晚另收。</p>"}, {"h": "南法旺季", "html": "<p>7–8 月尼斯、阿维尼翁（戏剧节）房价跳涨，先锁可免费取消再比价；戏剧节期间阿维尼翁一房难求。</p>"}, {"h": "渠道差异", "html": "<p>Booking 房源全、Agoda 偶有低价、携程中文客服方便、官网常含早或送取消灵活性——四项对齐：含税总价、双床、早餐、取消截止。</p>"}];
+const OTA_PROOF=[["巴黎玛黑小酒店", "巴黎", "Booking 显示双床", "官网同房型可能只剩大床，下单前邮件确认 twin"], ["尼斯海景房", "尼斯", "平台图是海景", "低楼层临大道车流吵，备注高楼层"], ["阿维尼翁老城", "阿维尼翁", "携程价最低", "可能不含城市税与早餐，算总价再比"], ["含早套餐", "三城", "含早更划算", "法国酒店早餐 €15–25，面包房 €6 解决，按需选"], ["免费取消", "三城", "写着免费取消", "看截止是入住前几天、当地时间几点"], ["城市税", "三城", "总价已含一切", "taxe de séjour 常到店另付，预留每晚 €2–5/人"], ["旺季锁价", "南法", "等降价再订", "南法旺季只涨不跌，可退价先锁"]];
+function renderOta(){
+  const c=ctx();
+  $("#otaGuide").innerHTML=OTA_GUIDE.map(g=>`<div class="note"><h3>${esc(g.h)}</h3>${g.html}</div>`).join("");
+  $("#otaList").innerHTML=OTA.map(o=>{
+    const ci=c.d(o.ci),co=c.d(o.co);
+    const blocks=o.tiers.map((arr,i)=>{
+      const cards=arr.map(h=>{
+        const lh=[
+          L("携程 · 搜这间","hotel",cc=>ctripByName(o.key,h.n,cc.d(o.ci),cc.d(o.co),cc.pax),cc=>h.n+" / "+h.en+"，入住 "+cc.d(o.ci)+"，退房 "+cc.d(o.co)+"，"+cc.pax+" 人"),
+          L("Booking 比这间","hotel",cc=>bk(h.en,cc.d(o.ci),cc.d(o.co),cc.pax),cc=>h.en+" / "+h.n),
+          L("同程 / 去哪儿","hotel",cc=>lyCity(cc.d(o.ci),cc.d(o.co),cc.pax),cc=>h.n+" / "+h.en),
+          ...(h.site?[L("酒店官网","info",()=>h.site)]:[])
+        ].map(l=>linkHTML(l,c)).join("");
+        return `<div class="ocard">
+          <h4>${esc(h.n)}<small>${esc(h.en)}</small></h4>
+          <div class="ometa"><span class="obadge ${h.v==="list"?"ob-ok":"ob-warn"}">${"多渠道可查 · 非携程实测"}</span>${h.score?"公开页评分（非携程实测）"+esc(h.score)+" · ":""}${esc(h.pos)}</div>
+          <p class="owhy">${esc(h.why)}</p>
+          <div class="olinks">${lh}</div>
+        </div>`;
+      }).join("");
+      return `<div class="otier"><span class="pill p${i+1}">${STAY_LABELS[i+1]}</span><b>3 家可选</b><span>入住 ${esc(ci)} → 退房 ${esc(co)}</span></div><div class="ogrid">${cards}</div>`;
+    }).join("");
+    return `<div class="stay-city"><div class="stay-head"><h3>${esc(o.city)}</h3><span class="sm">6 家备选</span><span class="dt">入住 ${esc(ci)} → 退房 ${esc(co)}</span></div><p class="stay-why">${esc(o.why)}</p>${blocks}</div>`;
+  }).join("");
+  bindCopies($("#otaList"));
+  $("#otaProof").innerHTML='<div class="ocity"><div class="oprow ophead"><span>酒店</span><span>原清单档位</span><span>渠道核对（'+OTA_VERIFIED+'，非携程实测）</span><span>建议动作</span></div>'+
+    OTA_PROOF.map(r=>`<div class="oprow"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><span>${esc(r[2])}</span><span>${esc(r[3])}</span></div>`).join("")+'</div>';
+  $("#otaCity").innerHTML=STAYS.map(s=>{
+    const ls=[
+      L("携程 · "+s.city+"全部房源","hotel",cc=>ctripCity(s.key,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>s.city+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人"),
+      L("同程 · 本城","hotel",cc=>lyCity(cc.d(s.ci),cc.d(s.co),cc.pax),cc=>s.city+" 酒店"),
+      L("去哪儿 · 酒店频道","hotel",()=>qunarHome(),cc=>s.city+" 酒店")
+    ].map(l=>linkHTML(l,c)).join("");
+    return `<div class="ocity"><h3 style="font-size:14px;margin:0 0 6px;color:var(--tx)">${esc(s.city)} <span style="font-size:11.5px;color:var(--tx3);font-weight:500">${esc(s.days)} · 入住 ${esc(c.d(s.ci)||"待选")} → 退房 ${esc(c.d(s.co)||"待选")} · ${c.pax} 人 / ${roomsOf(c.pax)} 间</span></h3><div class="olinks" style="border-top:none;padding-top:2px">${ls}</div></div>`;
+  }).join("");
+  bindCopies($("#otaCity"));
+}
+function renderStays(){
+  const t=tierOf(),c=ctx();
+  $("#tierpick").innerHTML='<span class="tlab">当前档位</span>'+[1,2].map(i=>`<button class="${i===t?"cur":""}" onclick="setTier(${i})">${STAY_LABELS[i]} · 3 家</button>`).join("")+'<span class="tlab">切换后本页高亮、每日行程、清单与预算一起重算；两档卡片始终全部可见，可以混搭</span>';
+  $("#stays").innerHTML=STAYS.map(s=>{
+    const blocks=s.tiers.map((arr,i)=>{
+      const tier=i+1;
+      const cards=arr.map(h=>{
+        const lh=stayLinks(h,s,c).map(l=>linkHTML(l,c)).join("");
+        return `<div class="hcard">
+          <h4>${esc(h.cn)}<small>${esc(h.n)}</small></h4>
+          <div class="hprice">${esc(h.price)} <em>/ 间夜 · 2026-12-13 参考</em></div>
+          <div class="hrow"><span>位置</span><div>${esc(h.loc)}</div></div>
+          <div class="hrow"><span>环境</span><div>${esc(h.env)}</div></div>
+          <div class="hrow"><span>安静</span><div><span class="qstar">${"★".repeat(h.q)}${"☆".repeat(5-h.q)}</span> ${esc(h.qn)}</div></div>
+          <div class="hrow"><span>体验</span><div>${esc(h.exp)}</div></div>
+          <div class="hrow"><span>适合</span><div>${esc(h.fit)}</div></div>
+          <div class="hrow risk"><span>注意</span><div>${esc(h.risk)}</div></div>
+          <div class="hlinks">${lh}</div>
+        </div>`;
+      }).join("");
+      return `<div class="tierblock ${tier===t?"sel":""}">
+        <div class="tierhead"><span class="pill p${tier}">${STAY_LABELS[tier]}</span><b>3 家可选</b><span>均价 ¥${stayAvg(s.key,tier).toLocaleString()} / 间夜</span>${tier===t?'<span class="cur">● 当前档位</span>':""}</div>
+        <div class="hgrid">${cards}</div></div>`;
+    }).join("");
+    return `<div class="stay-city">
+      <div class="stay-head"><h3>${esc(s.city)}</h3><span class="sm">${esc(s.days)} · ${s.nights} 晚 · 6 家备选</span><span class="dt">入住 ${esc(c.d(s.ci)||"待选")} → 退房 ${esc(c.d(s.co)||"待选")}</span></div>
+      <p class="stay-why">${s.why}</p>${blocks}</div>`;
+  }).join("");
+  bindCopies($("#stays"));
+  $("#staySrc").innerHTML=STAY_SOURCES.map(x=>`<div class="note"><h3>${esc(x[1])}</h3><p><b style="color:var(--teal);font-size:11px">${esc(x[0])}</b>　${esc(x[2])}</p><p><a href="${esc(x[3])}" target="_blank" rel="noopener noreferrer">${esc(x[3])}</a></p></div>`).join("");
+}
+function renderRoute(){
+  $("#route").innerHTML=ROUTE.map((r,i)=>`<button type="button" class="node" onclick="gotoDay(${r[2]})" aria-label="跳到 ${esc(r[0])} ${esc(r[1])} 行程" title="点我直达 ${esc(r[0])} 行程"><b>${esc(r[0])}</b>${esc(r[1])}</button>`+(i<ROUTE.length-1?'<span class="arw">→</span>':"")).join("");
+}
+function gotoDay(n){
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const sn=document.querySelector(".stickynav");
+  const hh=sn?sn.offsetHeight:0;
+  const scrollToEl=(el)=>{window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-hh,behavior:reduce?"auto":"smooth"});};
+  const scrollPill=()=>{
+    const row=document.getElementById("route");
+    const btn=row?[...row.querySelectorAll(".node")].find(b=>b.getAttribute("onclick")==="gotoDay("+n+")"):null;
+    if(row&&btn){
+      const r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
+      if(r.left<rr.left||r.right>rr.right)row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-8,behavior:reduce?"auto":"smooth"});
+    }
+  };
+  const cur=document.querySelector(".tab.on");
+  const curP=cur?cur.dataset.p:"it";
+  const seg=(typeof ROUTE!=="undefined"?ROUTE:[]).find(r=>r[2]===n);
+  const label=seg?seg[0]:"";
+  const city=seg?seg[1]:"";
+  let stay=(typeof STAYS!=="undefined"?STAYS:[]).find(s=>s.days===label);
+  let effCity=city;
+  if(!stay&&seg){
+    const idx=ROUTE.indexOf(seg);
+    for(let i=idx-1;i>=0;i--){
+      const s=(typeof STAYS!=="undefined"?STAYS:[]).find(x=>x.days===ROUTE[i][0]);
+      if(s){stay=s;effCity=ROUTE[i][1];break;}
+    }
+  }
+  const stayCity=stay?stay.city:effCity;
+  const findH3=(sel)=>{const h=[...document.querySelectorAll(sel)].find(x=>x.textContent.trim()===stayCity);return h||null;};
+  let target=null;
+  if(curP==="it"){
+    target=document.getElementById("day-"+n);
+  }else if(curP==="ex"&&effCity){
+    target=[...document.querySelectorAll("#extras .ex-group")].find(x=>x.textContent.trim()===effCity)||null;
+  }else if(curP==="st"&&stay){
+    target=findH3("#stays .stay-head h3");
+  }else if(curP==="ot"&&stay){
+    target=findH3("#otaList .stay-head h3");
+  }else if(curP==="bg"&&stay){
+    const rows=[...document.querySelectorAll("#stayBudget tbody tr")];
+    target=rows.find(r=>{const td=r.querySelector("td");return td&&td.childNodes[0]&&td.childNodes[0].textContent.trim()===stayCity;})||null;
+  }
+  if(!target){
+    const pane=document.querySelector(".pane.on");
+    target=pane||document.getElementById("main");
+  }
+  if(target){scrollToEl(target);scrollPill();}
+
+}
+function locHTML(loc){
+  if(!loc)return "";
+  const rtl=/[\u0600-\u06FF]/.test(loc.l);
+  return `<span class="loc-row"><button type="button" class="speak-btn" data-speak="${esc(loc.l)}" data-lang="fr-FR" title="点一下，听当地语言念这个地名" aria-label="听当地语言发音">\u{1F50A}</button><a class="it-loc" href="${mapsUrl(loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="zh-CN"${rtl?' dir="rtl"':''}>${esc(loc.l)}</span><span class="loc-go">\u{1F4CD} 地图</span></a></span>`;
+}
+function speakText(btn){
+  if(!("speechSynthesis" in window)){toast("这台设备不支持语音朗读");return;}
+  const txt=btn.dataset.speak,lang=btn.dataset.lang||"ar-EG";
+  if(window.speechSynthesis.speaking){
+    window.speechSynthesis.cancel();
+    document.querySelectorAll(".speak-btn.playing").forEach(b=>b.classList.remove("playing"));
+    if(speakText._last===txt){speakText._last="";return;}
+  }
+  const u=new SpeechSynthesisUtterance(txt);u.lang=lang;u.rate=.85;
+  const v=window.speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().indexOf(lang.slice(0,2))===0);
+  if(v)u.voice=v;
+  speakText._last=txt;btn.classList.add("playing");
+  u.onend=u.onerror=()=>{btn.classList.remove("playing");speakText._last="";};
+  window.speechSynthesis.speak(u);
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".speak-btn");if(!b)return;e.preventDefault();e.stopPropagation();speakText(b);});
+function closureHint(D){
+  if(!hasDate())return "";
+  const rules={"2": [[2, "今天是周二，卢浮宫闭馆：把 D2 与 D3 对调（奥赛周二开放），凡尔赛 D4 不受影响。"]], "3": [[1, "今天是周一，奥赛闭馆：把 D2 与 D3 对调（卢浮宫周一开放）。"], [4, "今天是周四，奥赛开到 21:45 且 18:00 后票价更低，可把奥赛挪到傍晚夜场。"]], "4": [[1, "今天是周一，凡尔赛宫殿闭馆（花园开）：把 D4 与 D5 蒙马特整日对调，凡尔赛改周二去。"]], "8": [[2, "今天周二艾克斯集市日，上午集市最热闹，早出发。"], [4, "今天周四艾克斯集市日，上午集市最热闹，早出发。"], [6, "今天周六艾克斯集市日，上午集市最热闹，早出发。"]]};
+  const wd=weekday(d(D.n));const names=["周日","周一","周二","周三","周四","周五","周六"];
+  const hit=(rules[D.n]||[]).filter(r=>r[0]===wd);
+  if(!hit.length)return "";
+  return `<div class="tip warn"><b>星期核对（${names[wd]}）：</b>${esc(hit.map(r=>r[1]).join(" "))}</div>`;
+}
+function renderDays(){
+  const c=ctx();
+  $("#days").innerHTML=DAYS.map(D=>{
+    const items=D.items.map(it=>{
+      const badge=it.badge?`<span class="badge ${it.badgeC||"b-opt"}">${esc(it.badge)}</span>`:"";
+      const cost=typeof it.cost==="function"?it.cost(c):it.cost;
+      const costH=cost?`<p class="it-cost"><b>费用</b> · ${esc(cost)}</p>`:"";
+      let tips="";
+      if(it.tip)tips+=`<div class="tip ${it.tipC||""}">${esc(it.tip)}</div>`;
+      if(it.dyn){const dyn=it.dyn(c);if(dyn)tips+=`<div class="tip warn">${esc(dyn)}</div>`;}
+      let links=[];
+      try{links=(typeof it.links==="function"?it.links(c):(it.links||[]))}catch(e){links=[]}
+      const lh=links.map(l=>linkHTML(l,c)).join("");
+      const cpH=it.copy?`<button class="cp" data-copy="${esc(it.copy(c))}">复制搜索条件</button>`:"";
+      const locH=locHTML(it.loc);
+      return `<div class="item"><div class="it-time">${esc(it.t)}</div><div class="it-main">
+        <div class="it-top"><span class="it-name">${esc(it.name)}</span>${badge}</div>
+        ${locH}<p class="it-desc">${esc(it.desc)}</p>${costH}${tips}
+        ${(lh||cpH)?`<div class="links">${lh}${cpH}</div>`:""}</div></div>`;
+    }).join("");
+    const alts=(D.opts||[]).map(o=>{
+      const stars=Math.max(1,Math.min(5,Number(o.stars)||3));
+      const starH="★".repeat(stars)+"☆".repeat(5-stars);
+      let links=[];try{links=(typeof o.links==="function"?o.links(c):(o.links||[]))}catch(e){links=[]}
+      const lh=links.map(l=>linkHTML(l,c)).join("");
+      let txt="";
+      if(o.when)txt+=`<p class="alt-text"><b>什么时候换：</b>${esc(o.when)}</p>`;
+      if(o.why)txt+=`<p class="alt-text"><b>换什么 / 为什么：</b>${esc(o.why)}</p>`;
+      if(o.cost)txt+=`<p class="alt-text"><b>代价：</b>${esc(o.cost)}</p>`;
+      if(o.risk)txt+=`<p class="alt-text"><b>注意：</b>${esc(o.risk)}</p>`;
+      const locH=locHTML(o.loc);
+      return `<div class="alt-row"><div class="alt-top"><span class="alt-name">${esc(o.name)}</span><span class="alt-stars" aria-label="推荐指数 ${stars} 星">${starH}</span></div>${locH}${txt}${lh?`<div class="links alt-links">${lh}</div>`:""}</div>`;
+    }).join("");
+    const altH=alts?`<div class="altbox"><div class="alt-head">弹性备选 · ★ 越多越推荐（按第一次去 / 同等预算体力排序，不是商家评分）</div>${alts}</div>`:"";
+    return `<article class="day" id="day-${D.n}">
+      <div class="dayhead">
+        <div class="dnum"><small>DAY</small><strong>${D.n}</strong></div>
+        <div class="dh-txt"><div class="dmeta">${esc(fmt(c.d(D.n)))} · ${esc(D.city)} · ${esc(D.tag)}</div>
+          <h2 class="dtitle">${esc(D.title)}</h2><p class="ddesc">${esc(D.desc)}</p></div>
+        <span class="wchip">${esc(typeof D.w==="function"?D.w(c):D.w)}</span>
+      </div>
+      <div class="daybody">${items}</div>
+      <div class="advice"><span class="lab">旅行社批注</span><b>我的建议 · </b>${esc(D.advice)}${closureHint(D)}</div>
+      ${altH}
+    </article>`;
+  }).join("");
+  bindCopies($("#days"));
+}
+function renderChecks(){
+  const c=ctx();
+  $("#checklist").innerHTML=CHECKS.map(k=>{
+    const done=!!checks[k.id];
+    const lh=(typeof k.links==="function"?k.links(c):k.links).map(l=>linkHTML(l,c)).join("");
+    return `<div class="chk ${done?"done":""}">
+      <input type="checkbox" data-id="${k.id}" ${done?"checked":""} aria-label="${esc(k.name)}">
+      <div><div class="ch-top"><span class="pill p${k.p}">${k.p===1?"最优先":k.p===2?"提前订":"灵活订"}</span>
+        <span class="ch-name">${esc(k.name)}</span><span class="ch-when">${esc(k.when)}</span></div>
+        <p class="ch-why">${esc(k.why)}</p><div class="ch-links">${lh}</div></div></div>`;
+  }).join("");
+  bindCopies($("#checklist"));
+  $("#checklist").querySelectorAll("input[type=checkbox]").forEach(i=>i.onchange=()=>{checks[i.dataset.id]=i.checked;save();renderChecks();});
+  const n=CHECKS.filter(k=>checks[k.id]).length;
+  $("#barfill").style.width=(n/CHECKS.length*100)+"%";
+  $("#progtxt").textContent=n+" / "+CHECKS.length;
+}
+function renderBudget(){
+  const t=tierOf();
+  const val=(r,i)=>r[4]==="hotel"?hotelPerCap(i):r[i];
+  const sum=i=>BUDGET.reduce((s,r)=>s+val(r,i),0);
+  const rows=BUDGET.map(r=>`<tr><td>${esc(r[0])}<br><span style="font-size:11px;color:var(--tx3)">${esc(r[3])}</span></td><td>¥${val(r,1).toLocaleString()}</td><td>¥${val(r,2).toLocaleString()}</td></tr>`).join("");
+  $("#budget").innerHTML=`<table><thead><tr><th>项目（人均）</th><th>经济档</th><th>舒适档</th></tr></thead><tbody>${rows}</tbody>
+    <tfoot><tr><td>人均合计</td><td>¥${sum(1).toLocaleString()}</td><td>¥${sum(2).toLocaleString()}</td></tr></tfoot></table>`;
+  const label=STAY_LABELS[t],tot=sum(t);
+  $("#bgfoot").innerHTML=`当前显示：<b>${label}</b>，人均约 <b>¥${tot.toLocaleString()}</b>，${paxOf()} 人全队约 <b>¥${(tot*paxOf()).toLocaleString()}</b>（未含购物）。<b>酒店行需按实际房价重算</b>：这里只按「${label} ${STAYS.length} 段各 3 家中位价 × ${STAYS.reduce((a,s)=>a+s.nights,0)} 晚 × ${roomsNeeded()} 间房 ÷ ${paxOf()} 人」= 人均 <b>¥${hotelPerCap(t).toLocaleString()}</b> 估算，换成档内任意一家都会变。旺季机票酒店可上浮 30–60%，以预订当日含税价为准。`;
+  const detail=STAYS.map(s=>{
+    const avg=stayAvg(s.key,t),first=stayOf(s.key,t)[0];
+    return `<tr><td>${esc(s.city)}<br><span style="font-size:11px;color:var(--tx3)">${esc(s.days)} · ${s.nights} 晚</span></td><td>¥${avg.toLocaleString()}</td><td>¥${(avg*s.nights*roomsNeeded()).toLocaleString()}</td><td>${esc(first.cn)} 等 3 家</td></tr>`;
+  }).join("");
+  $("#stayBudget").innerHTML=`<table><thead><tr><th>城市 / 晚数</th><th>本档均价（间夜）</th><th>该段房费合计</th><th>本档首推</th></tr></thead><tbody>${detail}</tbody>
+    <tfoot><tr><td>${STAYS.reduce((a,s)=>a+s.nights,0)} 晚房费合计</td><td>—</td><td>¥${(stayRoomTotal(t)*roomsNeeded()).toLocaleString()}</td><td>人均 ¥${hotelPerCap(t).toLocaleString()}</td></tr></tfoot></table>`;
+}
+function renderSources(){
+  $("#compare").innerHTML=COMPARE.map(r=>`<div class="row"><div><b>常见转述</b>${esc(r[1])}</div><div><b class="ok">官网核实 · 2026-12-13</b>${esc(r[2])}</div></div>`).join("");
+  $("#sources").innerHTML=SOURCES.map(s=>`<div class="src"><span class="tag">${esc(s[0])}</span><h4>${esc(s[1])}</h4><p>${esc(s[2])}</p><a href="${esc(s[3])}" target="_blank" rel="noopener noreferrer">${esc(s[3])}</a></div>`).join("");
+}
+function renderNotes(){
+  $("#notes").innerHTML=NOTES.map(n=>`<div class="note"><h3>${esc(n.h)}</h3>${n.html}</div>`).join("");
+  $("#foot").innerHTML=`<div class="emg"><div class="emg-h">紧急电话</div><div class="emg-row"><span class="emg-c">法国</span><span class="emg-nums"><a href="tel:112"><span>欧盟紧急</span><b>112</b></a><a href="tel:15"><span>急救</span><b>15</b></a><a href="tel:17"><span>报警</span><b>17</b></a><a href="tel:18"><span>消防</span><b>18</b></a></span></div><div class="emg-row"><span class="emg-c">中国使领馆</span><span class="emg-nums"><a href="tel:+33153758840"><span>驻法使馆领保</span><b>+33-1-53-75-88-40</b></a><a href="tel:+33491320019"><span>驻马赛总领馆领保</span><b>+33-4-91-32-00-19</b></a><a href="tel:+861012308"><span>全球领保</span><b>+86-10-12308</b></a></span></div></div><div class="qr-share"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAcIAAAHCAQAAAABUY/ToAAADmElEQVR4nO2cXYrjOBCAv1oL8ijDHGCOIt9s2SPtDayj9AEG7MeATM2DSrKdbljo7ZCkp+pB3bH9IRmKUv3JonxO8l+fBMFJJ5100kknnXTy+UgxCcjEJrCKDXlsd6e1PTU9eLVOPhcZ6p80A6w/0Dz+AmIJAkMRCAUYCqxDAUAet1onn5lcu31ZAyLjoDrHqwCbkLQgEyAi4evmdPJ7kOHmt+z/prdAjfyzgLJ+1ZxOfncyqurMJhBVyeMmMkWzQ/ea08lXJpsdigpmabagadmQ9O8IcFFhvSiscExIvtZ7Onl3MouIyAikt4vKtF4UGJS0AGkBmdhqWPb41Tr5VGS1Qwf7kkeEPA5oHs07UjNB57LIa72nk/cjUVVVkqrZHLM+g6q2od6tEu1hnV/rPZ28H2k6BKBzNEVqmlOAWNAZaOpTKuE65GSXpkPN9zGlGezaLqZSqq5DTp6l6UShDaZSOjOozrFgm1csqC64HXLyQzKPUKOxLCKkZROZ4lVkWgOwD4BMj16tk09FVr2Q9HZRIV6FpFvQ/LMEalaILSjrJiQFIZagj1utk89OZgk2AJYVEgnUxBG1oH/RD8jPz+nk65PNAYo93ormGe1eUIvGCha1uT/k5FFafsiiMVMQWmyfDnexKN/zQ04epW1c64gkBVh/FIgLmgUb+l1Jurk/5OSN6EGWniTCbE6N92egxfbdVL3Wezp5P/KoQ3Nt+zB9gT6klkJyf8jJD+QmqWilsp67tsT07g+5HXLyVnYTtNfGLBpbLE/dPOk9QnMdcvIgzRXCNqq+jdWtrZqgvfDqdsjJd3JbL6vl1lig12FblazZJtchJ0/Scoyt7WNmj8E4FVnZYzXXIScPYjnGhdbd0b1r9l2NZoe898PJ97L7Q3WwFHXvKeohmVYX23XIyVs56FDvFbKQrPUPNeWi+kNe63DyJNb7QSyhtQmNkH9eBeIvUdaApFmPhxf/75xOfi/yVOvQ1lmtC2BxfDnub6k/6HbIyRO5f/cDGJQ8miLVa7WGVvsYNz9f5uSNWFxWnaJW5kg9Z9Qz1vsBIbdDTn5Itu9+iIxmaerPv5d2uCO3I64yfdGcTn5PUuf1YnvZvAb0HxHRmU1a8lG9F9bJ/yLjtZ7rII/7tV76eAutcvYcq3Xy8eR7f2jZ4zI4FEF6Ptv9ISfPskf0cCq3HlrSakV2acrlOUYnjyL+jXMnnXTSSSeddPIPJ38D6D5TQ78/NbkAAAAASUVORK5CYII=" alt="法国手册二维码" width="120" height="120"><div class="qr-txt"><b>扫码打开法国手册</b><span>巴黎进尼斯出 · 12 天 · 11 晚 · 3 段住宿 18 家 · 官方源 ${SOURCES.length} 条</span><span>信息核实于 2026-12-13，价格与开放以出行前官网为准。</span></div></div><p class="disc">免责声明：通用模板，票价/开放/班次核实于 2026-12-13，以出行前官网为准；酒店评分来自公开页交叉核对，非携程实测；价格为参考区间，不构成报价承诺。</p>`;
+}
+function renderExtras(){
+  const box=$("#extras");if(!box)return;
+  const c=ctx();let html="",last="";
+  EXTRAS.forEach(e=>{
+    if(e.g!==last){html+=`<h3 class="ex-group">${esc(e.g)}</h3>`;last=e.g;}
+    const stars=Math.max(1,Math.min(5,Number(e.stars)||3));
+    const fitCls=e.fit==="可顺路加"||e.fit==="天气备选"?"add":e.fit==="整日替换"?"day":"swap";
+    let links=[];try{links=(typeof e.links==="function"?e.links(c):(e.links||[]))}catch(err){links=[]}
+    const lh=links.map(l=>linkHTML(l,c)).join("");
+    const locH=locHTML(e.loc);
+    html+=`<article class="ex-card">
+      <div class="ex-top"><span class="ex-name">${esc(e.name)}</span><span class="ex-en">${esc(e.en||"")}</span><span class="ex-stars" aria-label="推荐指数 ${stars} 星">${"★".repeat(stars)+"☆".repeat(5-stars)}</span><span class="ex-fit ${fitCls}">${esc(e.fit)}</span></div>
+      ${locH}<p class="ex-line"><b>塞哪天：</b>${esc(e.slot)}</p>
+      <p class="ex-line"><b>要换掉：</b>${esc(e.swap)}</p>
+      <p class="ex-line"><b>为什么值得：</b>${esc(e.why)}</p>
+      <p class="ex-line"><b>时间 / 钱 / 风险：</b>${esc(e.cost)}</p>
+      ${lh?`<div class="links">${lh}</div>`:""}
+    </article>`;
+  });
+  box.innerHTML=html;
+}
+function renderRamadanTip(){
+const box=$("#seasonTip");if(!box)return;
+if(!C.start){box.style.display="none";return;}
+const m=Number(C.start.slice(5,7));let msg="";
+if(m===11||m===12||m===1||m===2)msg="冬季提示：巴黎阴冷多雨、博物馆人少，尼斯温和；圣诞市集与新年房价高，闭馆日照排。";
+else if(m===3||m===4)msg="春季提示：巴黎花开、普罗旺斯转暖，4 月起凡尔赛旺季价；复活节假期火车酒店提前订。";
+else if(m===5||m===6||m===7||m===8)msg="夏季提示：薰衣草 6 月中–7 月中；7–8 月巴黎闷热、南法房价最高，阿维尼翁戏剧节一房难求，TGV 与酒店提前锁。";
+else if(m===9||m===10)msg="秋季提示：葡萄收获季、尼斯海水仍暖、游客回落，全年最舒服的窗口之一。";
+if(msg){box.style.display="";box.innerHTML="<b>季节提示：</b>"+msg;}else{box.style.display="none";}
+}
+function syncDatePh(){
+  const inp=$("#start"),wrap=inp.parentElement,ph=$("#dateph");
+  const v=inp.value;
+  if(wrap)wrap.classList.toggle("has",!!v);
+  if(ph)ph.textContent=v||"选择出发日期";
+}
+function renderAll(){renderRoute();renderDays();renderStays();renderOta();renderChecks();renderBudget();renderNotes();renderSources();renderExtras();renderRamadanTip();}
+
+/* ============================================================
+   导出 / 工具
+   ============================================================ */
+function buildICS(){
+  if(!hasDate()){toast("请先在顶部选择出发日期，再导出日历");return null;}
+  const stamp=s=>s.replace(/-/g,"");
+  const next=s=>iso(addDays(s,1));
+  const escICS=s=>String(s).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+  const fold=s=>{let o="";while(s.length>60){o+=s.slice(0,60)+"\r\n ";s=s.slice(60);}return o+s;};
+  let out=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Travel Guide//ZH","CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:法国 12 天行程"];
+  const dtstamp=stamp(iso(new Date()))+"T000000Z";
+  DAYS.forEach(D=>{
+    const dt=d(D.n);
+    const stay=STAYS.find(s=>D.n>=s.ci&&D.n<s.co);
+    const stayTxt=stay?"\n\n住宿（"+stay.city+" · "+STAY_LABELS[tierOf()]+" 3 选 1）："+stayOf(stay.key,tierOf()).map(h=>h.cn+" / "+h.n).join("；"):"";
+    const body=D.items.map(i=>i.t+" "+i.name+"｜"+String(i.desc).replace(/<[^>]+>/g,"")).join("\n");
+    out.push("BEGIN:VEVENT","UID:france-"+stamp(dt)+"-d"+D.n+"@travel-guide","DTSTAMP:"+dtstamp,
+      "DTSTART;VALUE=DATE:"+stamp(dt),"DTEND;VALUE=DATE:"+stamp(next(dt)),
+      "SUMMARY:"+escICS("D"+D.n+" "+D.city+"｜"+D.title),
+      "DESCRIPTION:"+escICS(body+stayTxt)+"\n\n建议："+escICS(D.advice),
+      "LOCATION:"+escICS(D.city),"END:VEVENT");
+    D.items.forEach((it,k)=>{
+      const m=/^(\d{1,2}):(\d{2})$/.exec(it.t||"");if(!m)return;
+      const hh=Number(m[1]),mm=Number(m[2]);
+      const endMin=hh*60+mm+90;const eh=Math.floor(endMin/60)%24,em=endMin%60;
+      const endDate=endMin>=1440?next(dt):dt;
+      out.push("BEGIN:VEVENT","UID:france-"+stamp(dt)+"-d"+D.n+"-i"+(k+1)+"@travel-guide","DTSTAMP:"+dtstamp,
+        "DTSTART:"+stamp(dt)+"T"+pad(hh)+pad(mm)+"00",
+        "DTEND:"+stamp(endDate)+"T"+pad(eh)+pad(em)+"00",
+        "SUMMARY:"+escICS("D"+D.n+" "+it.name),
+        "DESCRIPTION:"+escICS(String(it.desc).replace(/<[^>]+>/g,"")+(it.cost?"\n费用："+it.cost:"")+(it.tip?"\n注意："+it.tip:"")),
+        "LOCATION:"+escICS((it.loc&&it.loc.l)||D.city),"END:VEVENT");
+    });
+  });
+  out.push("END:VCALENDAR");
+  return "\ufeff"+out.map(fold).join("\r\n");
+}
+function downloadICS(){
+  const ics=buildICS();if(!ics)return;
+  const name="法国12天行程_"+C.start+".ics";
+  const a=document.createElement("a");a.download=name;a.style.display="none";
+  // file:// 与内嵌预览是「不透明源」，blob: 下载会被浏览器拦截；改用 data: URI 兜底
+  if(location.protocol==="file:"||location.protocol==="about:"||location.protocol===""){
+    a.href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);
+  }else{
+    const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"});
+    a.href=URL.createObjectURL(blob);
+    setTimeout(()=>{try{URL.revokeObjectURL(a.href)}catch(e){}},60000);
+  }
+  document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),1500);
+  toast("日历文件已生成；若没弹出下载，点「复制 .ics 文本」");
+}
+function copyICS(){const ics=buildICS();if(ics)copy(ics,".ics 文本已复制，粘贴保存为 .ics 即可导入日历");}
+function copyAll(){
+  const c=ctx(),lines=["法国 12 天（巴黎进 / 尼斯出） | 出发 "+(C.start||"待选择（请在页面顶部选日期）")+" | "+paxOf()+" 人 / "+roomsNeeded()+" 间",""];
+  DAYS.forEach(D=>{
+    lines.push("【D"+D.n+" · "+fmt(c.d(D.n))+" · "+D.city+"】"+D.title);
+    D.items.forEach(i=>{
+      lines.push("  "+i.t+"  "+i.name+(i.cost?"（"+(typeof i.cost==="function"?i.cost(c):i.cost)+"）":""));
+      let ls=[];try{ls=typeof i.links==="function"?i.links(c):(i.links||[])}catch(e){}
+      ls.forEach(l=>{let u="";try{u=typeof l.url==="function"?l.url(c):l.url}catch(e){}if(u)lines.push("      · "+l.label+": "+u);});
+    });
+    lines.push("  建议："+D.advice.replace(/<[^>]+>/g,""));
+    (D.opts||[]).forEach(o=>lines.push("  弹性备选 ★"+o.stars+" "+o.name+"｜"+o.when+"｜"+o.why+"｜代价："+o.cost));
+    lines.push("");
+  });
+  lines.push("","【备选景点库 · 值得去但不一定塞得进主线】");
+  EXTRAS.forEach(e=>lines.push("  · "+e.g+"｜★"+e.stars+" "+e.name+"｜"+e.fit+"｜塞哪天："+e.slot+"｜换掉："+e.swap+"｜"+e.why+"｜"+e.cost));
+  lines.push("","【住宿方案 · "+STAY_LABELS[tierOf()]+" · 每段 3 家（共 18 家，3 段 × 2 档 × 3 家）】");
+  STAYS.forEach(s=>{
+    lines.push("  "+s.city+" "+s.days+" 入住 "+c.d(s.ci)+" 退房 "+c.d(s.co)+"｜均价 ¥"+stayAvg(s.key,tierOf())+" / 间夜");
+    stayOf(s.key,tierOf()).forEach(h=>{
+      lines.push("    · "+h.cn+" / "+h.n+"｜"+h.price+"｜安静 "+h.q+"★｜"+h.loc+"｜"+h.qn);
+      stayLinks(h,s,c).slice(0,2).forEach(l=>{let u="";try{u=typeof l.url==="function"?l.url(c):l.url}catch(e){}if(u)lines.push("        "+l.label+": "+u);});
+    });
+  });
+  lines.push("","【订房渠道 · "+OTA_VERIFIED+" 核验 · 3 段 × 2 档 × 3 家】");
+  OTA.forEach(o=>{
+    lines.push("  "+o.city+" 入住 "+c.d(o.ci)+" 退房 "+c.d(o.co)+"｜"+o.why);
+    o.tiers.forEach((arr,i)=>arr.forEach(h=>{
+      lines.push("    · ["+STAY_LABELS[i+1]+"] "+h.n+" / "+h.en+"｜"+(h.score?"公开页评分（非携程实测）"+h.score+"｜":"")+h.pos);
+      lines.push("        Booking: "+bk(h.en,c.d(o.ci),c.d(o.co),c.pax));
+      lines.push("        Agoda: "+ag(h.en,c.d(o.ci),c.d(o.co),c.pax));
+    }));
+  });
+  lines.push("信息核实于 2026-12-13，按法国官方与景区公开信息复核；价格与余量以预订当日为准。","","【官方信息源】");
+  SOURCES.forEach(s=>lines.push("  · "+s[1]+"：" +s[3]));
+  lines.push("","免责声明：通用模板，票价/开放/班次核实于 2026-12-13，以出行前官网为准；酒店评分来自公开页交叉核对，非携程实测；价格为参考区间，不构成报价承诺。");
+  copy(lines.join("\n"),"全文行程 + 全部链接已复制");
+}
+function toggleTheme(){const on=!document.body.classList.contains("light");applyTheme(on?"light":"dark",true);toast(on?"已切深色":"已切浅色");}
+function resetChecks(){checks={};save();renderChecks();toast("勾选记录已清空");}
+function clearLocal(){try{localStorage.removeItem("france_cfg_v1");localStorage.removeItem("france_checks_v1");localStorage.removeItem("france_theme_v1");}catch(e){} C={from:"",custom:"",pax:"",rooms:"",start:"",tier:""};checks={};$("#start").value="";$("#fromCustom").value="";syncDatePh();$("#from").value=C.from;$("#pax").value="";$("#rooms").value="";$("#tier").value="";syncCustom();renderAll();toast("本地设置已清除");}
+
+/* ============================================================
+   初始化
+   ============================================================ */
+$("#from").innerHTML='<option value="">请选择出发城市</option>'+CITIES.map(x=>`<option value="${x[0]}" ${x[0]===C.from?"selected":""}>${esc(x[1])}</option>`).join("");
+$("#fromCustom").value=C.custom||"";
+const syncCustom=()=>{$("#customFld").style.display=C.from==="custom"?"":"none";};
+syncCustom();
+$("#start").value=C.start;syncDatePh();
+$("#start").addEventListener("input",syncDatePh);$("#start").addEventListener("change",syncDatePh);$("#start").addEventListener("blur",syncDatePh);
+$("#pax").value=C.pax||"";$("#rooms").value=C.rooms||"";$("#tier").value=C.tier?String(C.tier):"";
+["start","from","fromCustom","pax","rooms","tier"].forEach(id=>$("#"+id).addEventListener("change",()=>{
+  C.start=$("#start").value;syncDatePh();
+  C.from=$("#from").value;
+  C.custom=($("#fromCustom").value||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);
+  $("#fromCustom").value=C.custom;
+  C.pax=$("#pax").value?Math.max(1,Math.min(12,parseInt($("#pax").value,10)||2)):"";
+  C.rooms=$("#rooms").value?Math.max(1,Math.min(12,parseInt($("#rooms").value,10)||1)):"";
+  C.tier=$("#tier").value?parseInt($("#tier").value,10):"";
+  $("#pax").value=C.pax;$("#rooms").value=C.rooms;syncCustom();save();renderAll();toast("已按新设置重算全部链接");
+}));
+$("#fromCustom").addEventListener("input",()=>{
+  C.custom=($("#fromCustom").value||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);
+  save();renderAll();
+});
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));
+  document.querySelectorAll(".pane").forEach(x=>x.classList.remove("on"));
+  t.classList.add("on");$("#p-"+t.dataset.p).classList.add("on");
+  const m=document.getElementById("main");if(m)window.scrollTo({top:m.offsetTop,behavior:"smooth"});
+});
+renderAll();
+/* 打开页面永远从最顶端开始：不从地址栏的 #day-N 恢复到某一天，也不恢复上次的滚动位置 */
+try{if(/^#day-\d+$/.test(location.hash||""))history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+window.scrollTo(0,0);
+window.addEventListener("load",()=>window.scrollTo(0,0));
+
+/* 手机上点预订链接：同页跳转触发 App 通用链接（装了 App 进 App，没装进网页）；电脑上新开标签 */
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a.lnk");if(!a)return;
+  const mobile=/iPhone|iPad|Android/i.test(navigator.userAgent);
+  if(!mobile){a.target="_blank";}
+});
+/* 滚动联动：划到哪一天，上方路线条高亮对应段并横向滚到可见处 */
+(function(){
+  const row=document.getElementById("route");if(!row)return;
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
+  let cur=-1,ticking=false;
+  function setActive(idx){
+    const btns=[...row.querySelectorAll(".node")];
+    if(idx===cur&&(idx<0||(btns[idx]&&btns[idx].classList.contains("active"))))return;cur=idx;
+    btns.forEach((b,i)=>{
+      const on=i===idx;
+      b.classList.toggle("active",on);
+      if(on)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current");
+    });
+    if(idx<0||!btns[idx])return;
+    const btn=btns[idx],r=btn.getBoundingClientRect(),rr=row.getBoundingClientRect();
+    if(r.left<rr.left+4||r.right>rr.right-4){
+      row.scrollTo({left:row.scrollLeft+(r.left-rr.left)-(rr.width-r.width)/2,behavior:reduce.matches?"auto":"smooth"});
+    }
+  }
+  function update(){
+    ticking=false;
+    const tab=document.querySelector(".tab.on");
+    if(!tab||tab.dataset.p!=="it"){setActive(-1);return;}
+    const nav=document.querySelector(".stickynav");
+    const navH=nav?nav.offsetHeight:0;
+    const probe=navH+(window.innerHeight-navH)*0.28;
+    const total=(typeof DAYS!=="undefined"?DAYS.length:0);
+    let day=0;
+    for(let n=1;n<=total;n++){
+      const el=document.getElementById("day-"+n);if(!el)continue;
+      if(el.getBoundingClientRect().top<=probe)day=n;else break;
+    }
+    if(day===0){setActive(-1);return;}
+    let idx=ROUTE.length-1;
+    for(let i=0;i<ROUTE.length;i++){
+      const start=ROUTE[i][2],end=(i+1<ROUTE.length?ROUTE[i+1][2]-1:total);
+      if(day>=start&&day<=end){idx=i;break;}
+    }
+    setActive(idx);
+  }
+  function queue(){if(!ticking){ticking=true;requestAnimationFrame(update);}}
+  window.addEventListener("scroll",queue,{passive:true});
+  window.addEventListener("resize",queue);
+  document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>requestAnimationFrame(queue)));
+  const days=document.getElementById("days");
+  if(days&&"MutationObserver" in window)new MutationObserver(queue).observe(days,{childList:true});
+  requestAnimationFrame(update);
+})();
+</script>
+<!-- 金色沙粒拖尾特效：手指/鼠标滑过处洒落金色微粒 -->
+<canvas id="canvas"></canvas>
+<div id="cursor-dot"></div>
+<div id="subtitle">点击有爆裂</div>
+<script>
+(function(){
+/* Mousemove Particles — Canvas Glow Trail & Custom Cursor.
+   After the CodePen by Zarko Rvovic (nocni_sovac), pen MWwBqJV.
+   Adapted for this light page: default palette sand (earthy yellow to
+   golden yellow, no red); the particle core is drawn opaque so it stays
+   visible on paper-white. */
+const MOUSE_EFFECT=false; /* 鼠标特效开关：false=关掉（代码保留，改 true 并给 body 加 mouse-effect-on 类即可恢复） */
+if(!MOUSE_EFFECT){document.querySelectorAll("#canvas,#cursor-dot,#subtitle").forEach(function(e){e.style.display="none";});return;}
+if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+let canvas = document.querySelector("#canvas");
+let ctx = canvas.getContext("2d");
+let cursorDot = document.querySelector("#cursor-dot");
+let subtitle = document.querySelector("#subtitle");
+if (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) {
+  subtitle.textContent = "手指滑动有拖尾";
+}
+let width = 0;
+let height = 0;
+let particlesArr = [];
+let poolArr = [];
+let wavesArr = [];
+let maxParticles = 2500;
+let time = 0;
+let hasMoved = false;
+// Parameters fixed by the owner (his screenshot, 2026-12-11): Amount 4, Size 1, Gravity 1, Trail 24, palette sand.
+let settings = { amount: 4, size: 1, gravity: 0.03, trail: 0.24, palette: "sand" };
+let mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2, prevX: 0, prevY: 0, isDown: false };
+let ghost = { x: mouse.x, y: mouse.y };
+// Hue for each palette: s = speed (0 slow, 1 fast), t = time
+let palettesObj = {
+  mint: (s, t) => 160 + s * 140,
+  sand: (s, t) => 38 + s * 12,
+  ice: (s, t) => 185 + s * 45,
+  neon: (s, t) => 300 - s * 120,
+  rainbow: (s, t) => (t * 40 + s * 120) % 360
+};
+// Canvas size (sharp on retina)
+let resize = () => {
+  let dpr = Math.min(window.devicePixelRatio || 1, 2);
+  width = window.innerWidth;
+  height = window.innerHeight;
+  canvas.width = width * dpr;
+  canvas.height = height * dpr;
+  canvas.style.width = width + "px";
+  canvas.style.height = height + "px";
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+};
+// Particles come from a pool, so nothing is created or garbage collected while moving
+let spawn = (x, y, vx, vy, speedNorm, sizeMult = 1) => {
+  if (particlesArr.length >= maxParticles) return;
+  let p = poolArr.pop() || {};
+  p.x = x;
+  p.y = y;
+  p.vx = vx;
+  p.vy = vy;
+  p.maxLife = 50 + Math.random() * 60;
+  p.life = p.maxLife;
+  p.size = (0.5 + Math.random()) * settings.size * sizeMult;
+  p.hue = palettesObj[settings.palette](speedNorm, time) + (Math.random() * 30 - 15);
+  p.wobble = Math.random() * Math.PI * 2;
+  particlesArr.push(p);
+};
+// Trail: particles inherit the speed and direction of the mouse
+let emitTrail = (x, y, vx, vy) => {
+  let speed = Math.hypot(vx, vy);
+  let speedNorm = Math.min(speed / 40, 1);
+  let count = Math.round(settings.amount * (1 + speedNorm * 3));
+  for (let i = 0; i < count; i++) {
+    let angle = Math.random() * Math.PI * 2;
+    let spread = 0.4 + Math.random() * 1.4 + speedNorm * 2;
+    let k = Math.random();
+    spawn(
+      x - vx * k,
+      y - vy * k,
+      vx * 0.12 + Math.cos(angle) * spread,
+      vy * 0.12 + Math.sin(angle) * spread,
+      speedNorm
+    );
+  }
+};
+// Click: ring of particles and a shockwave
+let burst = (x, y) => {
+  let count = 50 + settings.amount * 12;
+  for (let i = 0; i < count; i++) {
+    let angle = (i / count) * Math.PI * 2 + Math.random() * 0.2;
+    let force = 4 + Math.random() * 8;
+    spawn(x, y, Math.cos(angle) * force, Math.sin(angle) * force, Math.random(), 1.2);
+  }
+  wavesArr.push({ x, y, r: 4, alpha: 1, hue: palettesObj[settings.palette](0.5, time) });
+};
+let drawParticles = () => {
+  for (let i = particlesArr.length - 1; i >= 0; i--) {
+    let p = particlesArr[i];
+    p.life--;
+    if (p.life <= 0) {
+      particlesArr[i] = particlesArr[particlesArr.length - 1];
+      particlesArr.pop();
+      poolArr.push(p);
+      continue;
+    }
+    p.vx *= 0.96;
+    p.vy *= 0.96;
+    p.vy += settings.gravity;
+    p.wobble += 0.1;
+    p.x += p.vx + Math.sin(p.wobble) * 0.3;
+    p.y += p.vy;
+    let progress = p.life / p.maxLife;
+    let r = p.size * progress;
+    // soft glow (additive, as in the pen)
+    ctx.globalCompositeOperation = "lighter";
+    ctx.fillStyle = `hsla(${p.hue}, 90%, 52%, ${progress * 0.16})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r * 2.6, 0, Math.PI * 2);
+    ctx.fill();
+    // core (opaque, so it stays visible on this light page)
+    ctx.globalCompositeOperation = "source-over";
+    ctx.fillStyle = `hsla(${p.hue}, 95%, 58%, ${progress})`;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+};
+let drawWaves = () => {
+  ctx.globalCompositeOperation = "source-over";
+  for (let i = wavesArr.length - 1; i >= 0; i--) {
+    let w = wavesArr[i];
+    w.r += (230 - w.r) * 0.08;
+    w.alpha -= 0.025;
+    if (w.alpha <= 0) {
+      wavesArr.splice(i, 1);
+      continue;
+    }
+    ctx.strokeStyle = `hsla(${w.hue}, 90%, 55%, ${w.alpha})`;
+    ctx.lineWidth = 2.5 * w.alpha + 0.5;
+    ctx.beginPath();
+    ctx.arc(w.x, w.y, w.r, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+};
+// Before the first move, a ghost cursor draws on its own
+let runGhost = () => {
+  let nextX = width / 2 + Math.cos(time * 1.1) * width * 0.3;
+  let nextY = height / 2 + Math.sin(time * 1.9) * height * 0.25;
+  emitTrail(nextX, nextY, nextX - ghost.x, nextY - ghost.y);
+  ghost.x = nextX;
+  ghost.y = nextY;
+  mouse.x = nextX;
+  mouse.y = nextY;
+};
+let updateCursor = () => {
+  cursorDot.style.transform = `translate(${mouse.x}px, ${mouse.y}px) translate(-50%, -50%)`;
+  let hue = palettesObj[settings.palette](0, time);
+  document.documentElement.style.setProperty("--hue", Math.round(hue));
+};
+let loop = () => {
+  time += 1 / 60;
+  // Fade old frame (keeps the canvas transparent over the background)
+  ctx.globalCompositeOperation = "destination-out";
+  ctx.fillStyle = `rgba(0, 0, 0, ${1 - settings.trail})`;
+  ctx.fillRect(0, 0, width, height);
+  // Overlapping particles add up into a glow
+  ctx.globalCompositeOperation = "lighter";
+  if (!hasMoved) runGhost();
+  drawParticles();
+  drawWaves();
+  updateCursor();
+  requestAnimationFrame(loop);
+};
+// Mouse and touch
+window.addEventListener("pointermove", (e) => {
+  // touch is handled by the touchmove listener below, so the trail survives page scrolling
+  if (e.pointerType === "touch") return;
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = e.clientX;
+    mouse.prevY = e.clientY;
+  }
+  mouse.x = e.clientX;
+  mouse.y = e.clientY;
+  emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+});
+// Touch: keep drawing the trail while the finger slides, even while the page scrolls.
+  // (Once scrolling starts the browser cancels pointermove, but touchmove keeps firing.)
+  window.addEventListener("touchmove", (e) => {
+  let t = e.touches[0];
+  if (!t) return;
+  if (!hasMoved) {
+    hasMoved = true;
+    mouse.prevX = t.clientX;
+    mouse.prevY = t.clientY;
+  }
+  mouse.x = t.clientX;
+  mouse.y = t.clientY;
+  emitTrail(mouse.x, mouse.y, mouse.x - mouse.prevX, mouse.y - mouse.prevY);
+  mouse.prevX = mouse.x;
+  mouse.prevY = mouse.y;
+}, { passive: true });
+window.addEventListener("pointerdown", (e) => {
+  mouse.isDown = true;
+  hasMoved = true;
+  mouse.x = mouse.prevX = e.clientX;
+  mouse.y = mouse.prevY = e.clientY;
+  if (e.pointerType === "touch") {
+    // mobile: no explosion on tap, just a gentle puff; sliding draws the smooth trail
+    emitTrail(e.clientX, e.clientY, 0, 0);
+  } else {
+    burst(e.clientX, e.clientY);
+  }
+  subtitle.classList.add("hidden");
+});
+window.addEventListener("pointerup", () => (mouse.isDown = false));
+window.addEventListener("pointercancel", () => (mouse.isDown = false));
+window.addEventListener("resize", resize);
+resize();
+loop();
+})();
+</script>
+
+
+<script>
+(function(){
+  var btn=document.getElementById('libMenuBtn'),drawer=document.getElementById('libDrawer'),backdrop=document.getElementById('libBackdrop'),closeBtn=document.getElementById('libCloseBtn');
+  if(!btn||!drawer||!backdrop||!closeBtn)return;
+  var lastFocus=null,isOpen=false,closeTimer=null;
+  function openMenu(){
+    if(isOpen)return;isOpen=true;if(closeTimer){clearTimeout(closeTimer);closeTimer=null;}
+    lastFocus=document.activeElement;
+    backdrop.hidden=false;drawer.hidden=false;
+    requestAnimationFrame(function(){drawer.classList.add('open');});
+    btn.setAttribute('aria-expanded','true');
+    document.body.classList.add('lib-open');
+    closeBtn.focus();
+  }
+  function closeMenu(){
+    if(!isOpen)return;isOpen=false;
+    drawer.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');
+    document.body.classList.remove('lib-open');
+    closeTimer=setTimeout(function(){if(!isOpen){drawer.hidden=true;backdrop.hidden=true;}},280);
+    if(lastFocus&&lastFocus.focus&&lastFocus!==document.body)lastFocus.focus();else btn.focus();
+  }
+  btn.addEventListener('click',function(){isOpen?closeMenu():openMenu();});
+  closeBtn.addEventListener('click',closeMenu);
+  backdrop.addEventListener('click',closeMenu);
+  drawer.addEventListener('click',function(e){if(e.target.closest('a.lib-item'))closeMenu();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&isOpen)closeMenu();
+    if(e.key==='Tab'&&isOpen){
+      var f=drawer.querySelectorAll('a[href],button:not([disabled])');
+      if(!f.length)return;
+      var first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+    }
+  });
+})();
+</script>
+<script>(function(){try{var payload=JSON.stringify({path:location.pathname,referrer:document.referrer});if(navigator.sendBeacon){navigator.sendBeacon("https://travel-visits.zhangchenyu8888.workers.dev/collect",new Blob([payload],{type:"text/plain"}));}else{fetch("https://travel-visits.zhangchenyu8888.workers.dev/collect",{method:"POST",body:payload,keepalive:true});}}catch(e){}})();</script>
+</body>
+</html>
