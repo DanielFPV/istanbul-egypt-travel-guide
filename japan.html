@@ -1465,7 +1465,7 @@ function renderDays(){
         <span class="wchip">${esc(typeof D.w==="function"?D.w(c):D.w)}</span>
       </div>
       <div class="daybody">${items}</div>
-      <div class="advice"><span class="lab">旅行社批注</span><b>我的建议 · </b>${esc(D.advice)}</div>
+      <div class="advice"><b>我的建议 · </b>${esc(D.advice)}</div>
       ${altH}
     </article>`;
   }).join("");
@@ -1572,7 +1572,7 @@ function buildICS(){
     out.push("BEGIN:VEVENT","UID:trip-"+stamp(dt)+"-d"+D.n+"@travel-guide","DTSTAMP:"+stamp(iso(new Date()))+"T000000Z",
       "DTSTART;VALUE=DATE:"+stamp(dt),"DTEND;VALUE=DATE:"+stamp(next(dt)),
       "SUMMARY:"+escapeICS("D"+D.n+" "+D.city+"｜"+D.title),
-      "DESCRIPTION:"+escapeICS(body+stayTxt)+"\\n\\n旅行社批注："+escapeICS(D.advice),
+      "DESCRIPTION:"+escapeICS(body+stayTxt)+"\\n\\n我的建议："+escapeICS(D.advice),
       "LOCATION:"+escapeICS(D.city),"END:VEVENT");
     D.items.forEach((i,idx)=>{
       const m=String(i.t).match(/^(\d{1,2}):(\d{2})(?:\s*[–-]\s*(\d{1,2}):(\d{2}))?/);

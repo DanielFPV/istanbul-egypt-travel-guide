@@ -927,7 +927,7 @@ function renderDays(){
         <span class="wchip">${esc(typeof D.w==="function"?D.w(c):D.w)}</span>
       </div>
       <div class="daybody">${items}</div>
-      <div class="advice"><span class="lab">旅行社批注</span><b>我的建议 · </b>${esc(D.advice)}${closureHint(D)}</div>
+      <div class="advice"><b>我的建议 · </b>${esc(D.advice)}${closureHint(D)}</div>
       ${altH}
     </article>`;
   }).join("");
