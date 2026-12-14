@@ -437,8 +437,9 @@ body.lib-open{overflow:hidden}
   #canvas,#cursor-dot,#subtitle{display:none}
 }
 </style>
+<script>/* 首帧前按系统深浅色定底色，避免闪烁 */try{var __d=matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.style.background=__d?"#17140f":"#faf7f0";document.documentElement.style.colorScheme=__d?"dark":"light"}catch(e){}</script>
 </head>
-<body>
+<body><script>try{document.body.classList.toggle("light",matchMedia("(prefers-color-scheme: dark)").matches)}catch(e){}</script>
 <a href="#main" class="skip-link">跳转到正文</a>
 <!-- 世界旅行计划库 · 大洲菜单（排序规则：土耳其×埃及固定置顶第一，日本归亚洲，其余按大洲；此规则只写在代码里，界面不展示） -->
 <button type="button" id="libMenuBtn" class="lib-menu-btn" aria-label="打开世界旅行计划库菜单" aria-expanded="false" aria-controls="libDrawer"><span></span><span></span><span></span></button>
@@ -472,7 +473,6 @@ body.lib-open{overflow:hidden}
         <button class="primary" onclick="downloadICS()">加入日历（.ics）</button>
         <button onclick="copyICS()">复制 .ics 文本</button>
         <button onclick="copyAll()">复制全文行程</button>
-        <button onclick="toggleTheme()">切换浅色 / 深色</button>
         <button onclick="window.print()">打印 / 存 PDF</button>
         <button onclick="resetChecks()">清空勾选记录</button>
         <button onclick="clearLocal()">清除本地设置</button>
@@ -681,15 +681,16 @@ try{checks=JSON.parse(localStorage.getItem("belarus_checks_v1")||"{}")}catch(e){
 try{const s=JSON.parse(localStorage.getItem("belarus_cfg_v1")||"null");if(s)C=Object.assign(C,s)}catch(e){}
 /* 出发城市列表更新迁移：旧保存的已移除预设城市转自定义机场并保留代码，不静默沿用已移除预设 */
 if(C.from&&!CITIES.some(v=>v[0]===C.from)){C.custom=String(C.from).toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);C.from=C.custom.length===3?"custom":"";}
-/* 主题：用户手动选择优先，否则跟随系统 prefers-color-scheme，并同步地址栏 theme-color */
-function applyTheme(t,persist){
-  const light=t==="light";
-  document.body.classList.toggle("light",light);
+/* 主题：全站只跟随系统深浅色（prefers-color-scheme），不提供手动切换；body.light 为历史类名，实际是深色配色 */
+function applySystemTheme(){
+  const dark=matchMedia("(prefers-color-scheme: dark)").matches;
+  document.body.classList.toggle("light",dark);
   const m=document.getElementById("themeColor");
-  if(m)m.setAttribute("content",light?"#17140f":"#faf7f0");
-  if(persist){try{localStorage.setItem("belarus_theme_v1",light?"light":"dark")}catch(e){}}
+  if(m)m.setAttribute("content",dark?"#17140f":"#faf7f0");
 }
-try{let t=localStorage.getItem("belarus_theme_v1");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"dark":"light";applyTheme(t,false)}catch(e){}
+try{["trip_theme_v1","belarus_theme_v1","france_theme_v1","germany_theme_v1","japan_theme_v1","kenya_theme_v1","russia_classic_theme_v1","thailand_theme_v1","xinjiang_theme_v1"].forEach(k=>localStorage.removeItem(k))}catch(e){}
+applySystemTheme();
+try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applySystemTheme)}catch(e){}
 /* 不再预设、不自动顺延任何日期：打开页面时日期框为空，完全由使用者自己选择 */
 function save(){
   localStorage.setItem("belarus_cfg_v1",JSON.stringify(C));
@@ -1105,7 +1106,6 @@ function copyAll(){
   lines.push("","免责声明：通用模板，票价/开放/班次核实于 2026-12-13，以出行前官网为准；酒店评分来自公开页交叉核对，非携程实测；价格为参考区间，不构成报价承诺。");
   copy(lines.join("\n"),"全文行程 + 全部链接已复制");
 }
-function toggleTheme(){const on=!document.body.classList.contains("light");applyTheme(on?"light":"dark",true);toast(on?"已切深色":"已切浅色");}
 function resetChecks(){checks={};save();renderChecks();toast("勾选记录已清空");}
 function clearLocal(){try{localStorage.removeItem("belarus_cfg_v1");localStorage.removeItem("belarus_checks_v1");localStorage.removeItem("belarus_theme_v1");}catch(e){} C={from:"",custom:"",pax:"",rooms:"",start:"",tier:""};checks={};$("#start").value="";$("#fromCustom").value="";syncDatePh();$("#from").value=C.from;$("#pax").value="";$("#rooms").value="";$("#tier").value="";syncCustom();renderAll();toast("本地设置已清除");}
 
