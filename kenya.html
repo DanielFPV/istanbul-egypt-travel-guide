@@ -1467,5 +1467,6 @@ loop();
 })();
 </script>
 <script>(function(){try{var payload=JSON.stringify({path:location.pathname,referrer:document.referrer});if(navigator.sendBeacon){navigator.sendBeacon("https://travel-visits.zhangchenyu8888.workers.dev/collect",new Blob([payload],{type:"text/plain"}));}else{fetch("https://travel-visits.zhangchenyu8888.workers.dev/collect",{method:"POST",body:payload,keepalive:true});}}catch(e){}})();</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>

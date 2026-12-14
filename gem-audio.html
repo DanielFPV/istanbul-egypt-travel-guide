@@ -160,6 +160,11 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 <button type="button" data-dl="2h">下载两小时版<br><small>32 站 · 113 分钟</small></button>
 </div>
 <p id="dl-status" role="status"></p>
+<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+<h2>缓存全部讲解到本机（推荐）</h2>
+<p>有网时点一次，把三个版本全部 69 站音频（约 46 MB）存进浏览器。之后断网也能从桌面图标进首页、点「下载讲解」进本页、逐站播放，不用再找下载文件。建议在 Wi-Fi 下操作，缓存时保持页面打开。</p>
+<div class="row"><button type="button" id="cache-all">缓存全部讲解<br><small>69 站 · 约 46 MB</small></button></div>
+<p id="cache-status" role="status"></p>
 </section>
 <div class="switch" role="group" aria-label="讲解版本"></div>
 <div class="flowbar">
@@ -400,6 +405,64 @@ async function downloadOffline(verKey, btn){
 
 document.addEventListener("click",e=>{const b=e.target.closest("[data-dl]");if(b)downloadOffline(b.getAttribute("data-dl"),b);});
 
+// ---- 缓存全部讲解：逐站抓取音频数据，service worker 拦截并存入本机 ----
+async function cachedAudioCount(){
+  try{
+    const names=await caches.keys();
+    let n=0;
+    for(const name of names){if(name.startsWith("travel-audio-")){const c=await caches.open(name);n+=(await c.keys()).length;}}
+    return n;
+  }catch(e){return 0;}
+}
+async function refreshCacheStatus(){
+  const el=document.getElementById("cache-status");if(!el)return;
+  if(!("serviceWorker" in navigator)||!("caches" in window)){
+    el.textContent="这个浏览器不支持离线缓存，请用上面的下载离线版。";return;
+  }
+  const n=await cachedAudioCount();
+  el.textContent=n>=69?"全部 69 站已缓存到本机，断网也能进本页逐站播放。":(n>0?`已缓存 ${n}/69 站，点上面按钮补齐全部。`:"尚未缓存全部讲解。");
+}
+async function cacheAllAudio(btn){
+  const status=document.getElementById("cache-status");
+  if(!("serviceWorker" in navigator)){status.textContent="这个浏览器不支持离线缓存，请用上面的下载离线版。";return;}
+  btn.disabled=true;
+  try{
+    await navigator.serviceWorker.ready;
+    const keys=[];
+    for(const vk of Object.keys(GEM_AUDIO)){
+      for(let i=0;i<GEM_AUDIO[vk].items.length;i++)keys.push(vk+"-"+String(i+1).padStart(2,"0"));
+    }
+    let done=0,failed=0;
+    const queue=keys.slice();
+    async function worker(){
+      while(queue.length){
+        const key=queue.shift();
+        try{
+          const r=await fetch("assets/gem-audio-data/"+key+".js");
+          if(!r.ok)throw 0;
+          await r.text();
+        }catch(e){failed++;}
+        done++;
+        status.textContent=`正在缓存全部讲解：第 ${done}/${keys.length} 站…请保持页面打开`;
+      }
+    }
+    await Promise.all([worker(),worker(),worker(),worker()]);
+    // 站点图片一并缓存（失败不影响音频）
+    try{
+      const imgs=[...new Set(Object.values(IMG).map(im=>im[0]))];
+      await Promise.all(imgs.map(u=>fetch(u,{mode:"no-cors"}).catch(()=>null)));
+    }catch(e){}
+    const n=await cachedAudioCount();
+    status.textContent=failed===0&&n>=69
+      ?"缓存完成：全部 69 站已存到本机。现在开飞行模式，从桌面图标进首页、点「下载讲解」、播任意一站试试。"
+      :`缓存了 ${n}/69 站，${failed} 站失败。请检查网络后点按钮重试，已缓存的不会重复下载。`;
+  }catch(err){
+    status.textContent="缓存失败（"+err.message+"）。请刷新页面后重试，或用上面的下载离线版。";
+  }finally{btn.disabled=false;}
+}
+document.getElementById("cache-all")?.addEventListener("click",e=>cacheAllAudio(e.currentTarget));
+refreshCacheStatus();
+
 function markCurrent(i){
   document.querySelectorAll(".stop.current").forEach(el=>el.classList.remove("current"));
   const card=document.getElementById("stop-"+i);
@@ -460,5 +523,6 @@ if(location.hash==="#offline"){
 }
 </script>
 <script>(function(){try{var payload=JSON.stringify({path:location.pathname,referrer:document.referrer});if(navigator.sendBeacon){navigator.sendBeacon("https://travel-visits.zhangchenyu8888.workers.dev/collect",new Blob([payload],{type:"text/plain"}));}else{fetch("https://travel-visits.zhangchenyu8888.workers.dev/collect",{method:"POST",body:payload,keepalive:true});}}catch(e){}})();</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>

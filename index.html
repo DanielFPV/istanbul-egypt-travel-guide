@@ -488,7 +488,7 @@ body.lib-open{overflow:hidden}
         <button onclick="window.print()">打印 / 存 PDF</button>
         <button onclick="clearLocal()">清除本地设置</button>
       </div>
-      <p class="hint" style="margin:12px 2px 0">通用模板说明：本页不含任何一次具体出行的航班号、出发日期与人数。上面的设置只保存在本机浏览器（localStorage），不会上传；共用电脑时别人能看到填写内容，清浏览器数据会丢失，换设备不会同步。点「清除本地设置」可一键删掉本页保存的全部内容。</p>
+      <p class="hint" style="margin:12px 2px 0">通用模板说明：本页不含任何一次具体出行的航班号、出发日期与人数。上面的设置只保存在本机浏览器（localStorage），不会上传；共用电脑时别人能看到填写内容，清浏览器数据会丢失，换设备不会同步。点「清除本地设置」可一键删掉本页保存的全部内容。离线讲解：有网时点「下载讲解」进讲解页，点一次「缓存全部讲解」，之后断网也能从桌面图标进首页、再点进讲解页逐站播放。</p>
     </div>
   </div>
 </div>
@@ -2295,5 +2295,6 @@ loop();
 })();
 </script>
 <script>(function(){try{var payload=JSON.stringify({path:location.pathname,referrer:document.referrer});if(navigator.sendBeacon){navigator.sendBeacon("https://travel-visits.zhangchenyu8888.workers.dev/collect",new Blob([payload],{type:"text/plain"}));}else{fetch("https://travel-visits.zhangchenyu8888.workers.dev/collect",{method:"POST",body:payload,keepalive:true});}}catch(e){}})();</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>
