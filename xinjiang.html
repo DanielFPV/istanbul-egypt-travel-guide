@@ -797,11 +797,11 @@ const stayLinks=(h,s,c)=>{
   const spans=staySpans(s),out=[];
   spans.forEach(([ci,co])=>{
     const lab=spans.length>1?spanLabel(ci,co)+" · ":"";
-    out.push(L(lab+"Booking 查这间","hotel",cc=>bk(h.n,cc.d(ci),cc.d(co),cc.pax),cc=>h.n+"，入住 "+(cc.d(ci)||"待选")+"，退房 "+(cc.d(co)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
-    out.push(L(lab+"携程 · 搜这间","hotel",cc=>ctripByName(s.key,h.cn,cc.d(ci),cc.d(co),cc.pax),cc=>h.cn+" / "+h.n+"，入住 "+(cc.d(ci)||"待选")+"，退房 "+(cc.d(co)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
+    out.push(L(lab+(h.site?"Booking 查这间":"OTA 预订 · Booking 查这间（无官网兜底）"),"hotel",cc=>bk(h.n,cc.d(ci),cc.d(co),cc.pax),cc=>h.n+"，入住 "+(cc.d(ci)||"待选")+"，退房 "+(cc.d(co)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
+    out.push(L(lab+(h.site?"携程 · 搜这间":"OTA 预订 · 携程搜这间（无官网兜底）"),"hotel",cc=>ctripByName(s.key,h.cn,cc.d(ci),cc.d(co),cc.pax),cc=>h.cn+" / "+h.n+"，入住 "+(cc.d(ci)||"待选")+"，退房 "+(cc.d(co)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间，双床房"));
   });
   const [ci0,co0]=spans[0];
-  out.push(L("Agoda 比价","hotel",cc=>ag(h.n,cc.d(ci0),cc.d(co0),cc.pax),cc=>h.n+"，"+cc.pax+" 人 / "+cc.rooms+" 间"));
+  out.push(L(h.site?"Agoda 比价":"OTA 预订 · Agoda 比价（无官网兜底）","hotel",cc=>ag(h.n,cc.d(ci0),cc.d(co0),cc.pax),cc=>h.n+"，"+cc.pax+" 人 / "+cc.rooms+" 间"));
   out.push(L("携程 · 本城房源","hotel",cc=>ctripCity(s.key,cc.d(ci0),cc.d(co0),cc.pax),cc=>s.city+"，入住 "+(cc.d(ci0)||"待选")+"，退房 "+(cc.d(co0)||"待选")+"，"+cc.pax+" 人 / "+cc.rooms+" 间"));
   out.push(L("同程比价","hotel",cc=>lyCity(cc.d(ci0),cc.d(co0),cc.pax),cc=>h.cn+" / "+h.n));
   out.push(L("去哪儿比价","hotel",()=>qunarHome(),cc=>h.cn+" / "+h.n));
@@ -878,7 +878,7 @@ function renderStays(){
           <div class="hrow"><span>体验</span><div>${esc(h.exp)}</div></div>
           <div class="hrow"><span>适合</span><div>${esc(h.fit)}</div></div>
           <div class="hrow risk"><span>注意</span><div>${esc(h.risk)}</div></div>
-          <div class="hrow"><span>官网</span><div>${h.site?esc(h.site):"未核实到可直订的酒店官网（不编链接）；用上方平台下单，入住前电话确认双床、含早与取消截止"}</div></div>
+          <div class="hrow"><span>官网</span><div>${h.site?esc(h.site):"未核实到可直订的酒店官网（不编链接）；请用上方标注「OTA 预订（无官网兜底）」的 Booking / 携程 / Agoda 按钮下单，入住前电话确认双床、含早与取消截止"}</div></div>
           <div class="hlinks">${lh}</div>
         </div>`;
       }).join("");
