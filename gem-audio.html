@@ -60,7 +60,7 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 .dl button small{color:var(--tx2);font-size:12px}
 .dl button:active{background:var(--gold);color:#fff}
 .dl button:disabled{opacity:.5}
-#dl-status,#cache-status{font-size:13.5px;color:var(--gold2);margin:14px 0 0;min-height:1.4em}
+#cache-status{font-size:13.5px;color:var(--gold2);margin:14px 0 0;min-height:1.4em}
 .stop.current{border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
 .nextbtn{margin-top:14px;width:100%;min-height:54px;border:0;border-radius:4px;background:var(--tx);color:var(--bg);font-size:16px;font-weight:600;letter-spacing:.04em;cursor:pointer}
 .flowbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 0;margin:0 0 20px;border-bottom:1px solid var(--line);font-size:14.5px}
@@ -153,18 +153,9 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 </svg>
 
 <p>可<a href="assets/gem-route-map.svg" download>下载路线图</a>存到手机，馆内没信号也能看。</p></details>
-<section class="dl" id="offline" aria-label="下载离线版">
-<h2>下载离线版（馆内没信号也能听）</h2>
-<p>选一个版本，整版一次下载成单个文件：全部站点音频、讲解词和路线图都装在里面。存到手机后，没信号也能逐站点开播放。建议在酒店 Wi-Fi 下提前下好。</p>
-<div class="row">
-<button type="button" data-dl="short">下载精华版<br><small>15 站 · 26 分钟</small></button>
-<button type="button" data-dl="1h">下载一小时版<br><small>22 站 · 59 分钟</small></button>
-<button type="button" data-dl="2h">下载两小时版<br><small>32 站 · 113 分钟</small></button>
-</div>
-<p id="dl-status" role="status"></p>
-<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
-<h2>缓存全部讲解到本机（推荐）</h2>
-<p>有网时点一次，把三个版本全部 69 站音频（约 46 MB）存进浏览器。之后断网也能从桌面图标进首页、点「下载讲解」进本页、逐站播放，不用再找下载文件。建议在 Wi-Fi 下操作，缓存时保持页面打开。</p>
+<section class="dl" id="offline" aria-label="缓存全部讲解">
+<h2>缓存全部讲解（馆内没信号也能听）</h2>
+<p>有网时点一次，把精华版、一小时版、两小时版全部 69 站音频（总共约 46 MB）存进本机。之后断网也能从桌面图标进首页、点「下载讲解」进本页、逐站播放。建议在 Wi-Fi 下操作，缓存时保持页面打开。</p>
 <div class="row"><button type="button" id="cache-all">缓存全部讲解<br><small>69 站 · 约 46 MB</small></button></div>
 <p id="cache-status" role="status"></p>
 </section>
@@ -337,92 +328,6 @@ document.addEventListener("toggle",e=>{
     .catch(()=>{body.textContent="讲解词加载失败，请用页脚下载链接。";});
 },true);
 
-// ---- 一键下载离线版：浏览器端组装单文件 HTML ----
-function buildOfflineHTML(verKey, audios, transcriptText, routeSvg){
-  const V=GEM_AUDIO[verKey];
-  const secs=(transcriptText||"").split(/\n## /).slice(1);
-  const cards=V.items.map((it,i)=>{
-    const im=imgFor(it[0]);
-    const fig=im?`<figure><img src="${im[0]}" alt="${esc(im[1])}" loading="lazy" style="object-position:${im[4]||'50% 50%'}" onerror="this.closest('.stop').classList.add('noimg');this.closest('figure').remove()"><figcaption>${esc(im[1])}</figcaption></figure>`:"";
-    let narr="";
-    if(secs[i]){narr=(secs[i].split("讲解：")[1]||"").split(/\n下一站：/)[0].trim();}
-    const paras=narr?narr.split(/\n\s*\n/).filter(Boolean).map(p=>"<p>"+esc(p.trim())+"</p>").join(""):"";
-    return `<article class="stop${im?"":" noimg"}" id="stop-${i}"><div><h2>${esc(it[0])} <span class="dur">${fmt(it[1])}</span></h2>
-<p class="line"><b>站位：</b>${esc(it[2])}</p><p class="line"><b>看点：</b>${esc(it[3])}</p>
-<audio controls preload="metadata" src="data:audio/mpeg;base64,${audios[i]}"></audio>
-${paras?`<details><summary>讲解词全文（点开）</summary>${paras}</details>`:""}</div>${fig}</article>`;
-  }).join("\n");
-  return `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>大埃及博物馆 · 中文语音讲解（${esc(V.label)} · 离线版）</title>
-<style>:root{--bg:#f7f2e7;--card:#fffdf8;--tx:#2b2620;--tx2:#574c3d;--line:#e0d4bd;--gold:#966f27;--gold2:#75531c;--serif:"Songti SC","STSong","Noto Serif SC",serif}
-@media(prefers-color-scheme:dark){:root{--bg:#171410;--card:#211b14;--tx:#f0e8da;--tx2:#c9bda6;--line:#3a332a;--gold:#e0b25e;--gold2:#e8c078}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
-.wrap{max-width:780px;margin:0 auto;padding:28px 20px 56px}
-.eyebrow{font-size:11px;letter-spacing:.34em;color:var(--gold);margin:8px 0 10px;text-transform:uppercase}
-h1{font-family:var(--serif);font-size:29px;font-weight:600;margin:0 0 12px;line-height:1.3}.sub{color:var(--tx2);font-size:14.5px;margin:0 0 24px}
-.stop{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px;margin:0 0 14px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:stretch}
-.stop.noimg{grid-template-columns:minmax(0,1fr)}
-.stop h2{font-family:var(--serif);font-size:18.5px;font-weight:600;margin:0 0 8px;line-height:1.45}
-.dur{color:var(--gold);font-size:13px;font-weight:400;margin-left:6px;white-space:nowrap}
-.line{font-size:14px;color:var(--tx2);margin:5px 0}.line b{color:var(--tx)}
-audio{width:100%;margin-top:14px}
-.stop figure{margin:0;display:flex;flex-direction:column;align-self:start}.stop figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;display:block;background:var(--line)}
-.stop figcaption{font-size:11px;color:var(--tx2);margin-top:8px;line-height:1.5}
-details{margin-top:14px;font-size:14.5px;border-top:1px solid var(--line);padding-top:10px}
-summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
-.route{margin:0 0 28px}.route summary{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--tx)}
-.route svg{width:100%;height:auto;display:block;margin-top:14px;border:1px solid var(--line);border-radius:4px}
-.route p{font-size:13px;color:var(--tx2)}.route .f-tx{fill:var(--tx)}.route .f-tx2{fill:var(--tx2)}.route .f-gold{fill:var(--gold)}.route .f-gold2{fill:var(--gold2)}.route .f-card{fill:var(--card)}.route .s-gold{stroke:var(--gold)}.route .s-line{stroke:var(--line)}.route .s-line2{stroke:var(--gold);opacity:.55}
-@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:25px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1;min-height:0}.stop figure img{flex:none;min-height:0;aspect-ratio:16/10}}</style>
-</head><body><div class="wrap">
-<p class="eyebrow">Grand Egyptian Museum · Audio Guide</p>
-<h1>大埃及博物馆 · 中文语音讲解</h1>
-<p class="sub">${esc(V.label)} · 共 ${V.stops} 站 · ${esc(V.total)} · 离线版：音频已全部装进这个文件，没信号也能逐站点开听。图片需联网，离线自动隐藏。带耳机和充电宝；内容如与馆内标识出入，以馆内为准。</p>
-<hr class="rule">
-<details class="route" open><summary>导览路线</summary>${routeSvg||""}<p>示意图，非官方平面图，现场以馆内指示为准。</p></details>
-${cards}
-<details><summary>图片来源</summary><ul>${Object.values(IMG).filter((im,ix,arr)=>arr.findIndex(x=>x[0]===im[0])===ix).map(im=>`<li>${esc(im[1])} — ${esc(im[2])}（Wikimedia Commons，图片需联网加载，离线自动隐藏）</li>`).join("")}</ul></details>
-</div><script>document.addEventListener("play",e=>{document.querySelectorAll("audio").forEach(a=>{if(a!==e.target)a.pause();});},true);<\/script>
-</body></html>`;
-}
-async function downloadOffline(verKey, btn){
-  const V=GEM_AUDIO[verKey];
-  const status=document.getElementById("dl-status");
-  const allBtns=document.querySelectorAll("[data-dl]");
-  allBtns.forEach(b=>b.disabled=true);
-  try{
-    const audios=[];
-    for(let i=0;i<V.items.length;i++){
-      status.textContent=`正在打包${V.label}：第 ${i+1}/${V.items.length} 站…请保持页面打开`;
-      const key=verKey+"-"+String(i+1).padStart(2,"0");
-      const r=await fetch("assets/gem-audio-data/"+key+".js");
-      if(!r.ok)throw new Error(key+" HTTP "+r.status);
-      const txt=await r.text();
-      const m=txt.match(/__GEM_B64__\s*=\s*"([A-Za-z0-9+/=]+)"/);
-      if(!m)throw new Error(key+" 数据格式异常");
-      audios.push(m[1]);
-    }
-    status.textContent="正在打包讲解词与路线图…";
-    let transcript="";
-    try{const tr=await fetch(V.transcript);if(tr.ok)transcript=await tr.text();}catch(e){}
-    const routeEl=document.querySelector(".route svg");
-    const routeSvg=routeEl?routeEl.outerHTML:"";
-    const html=buildOfflineHTML(verKey,audios,transcript,routeSvg);
-    const blob=new Blob([html],{type:"text/html;charset=utf-8"});
-    const names={short:"大埃及博物馆中文语音讲解-精华版-离线.html","1h":"大埃及博物馆中文语音讲解-一小时版-离线.html","2h":"大埃及博物馆中文语音讲解-两小时版-离线.html"};
-    const a=document.createElement("a");
-    a.href=URL.createObjectURL(blob);a.download=names[verKey]||"gem-audio-offline.html";
-    document.body.appendChild(a);a.click();a.remove();
-    setTimeout(()=>URL.revokeObjectURL(a.href),60000);
-    status.textContent=`已生成${V.label}离线版（约 ${(blob.size/1048576).toFixed(1)} MB，共 ${V.items.length} 站）。iPhone 上请在 Safari 下载列表里找到它，存到「文件」App，之后没信号也能打开逐站听。`;
-  }catch(err){
-    status.textContent="打包失败（"+err.message+"）。请检查网络后点同一按钮重试，已下载的站不会重复收费，只是重新打包。";
-  }finally{allBtns.forEach(b=>b.disabled=false);}
-}
-
-document.addEventListener("click",e=>{const b=e.target.closest("[data-dl]");if(b)downloadOffline(b.getAttribute("data-dl"),b);});
-
 // ---- 缓存全部讲解：逐站抓取音频数据，service worker 拦截并存入本机 ----
 async function cachedAudioCount(){
   try{
@@ -435,14 +340,14 @@ async function cachedAudioCount(){
 async function refreshCacheStatus(){
   const el=document.getElementById("cache-status");if(!el)return;
   if(!("serviceWorker" in navigator)||!("caches" in window)){
-    el.textContent="这个浏览器不支持离线缓存，请用上面的下载离线版。";return;
+    el.textContent="这个浏览器不支持离线缓存，请换 Safari 或 Chrome 打开本页再缓存。";return;
   }
   const n=await cachedAudioCount();
   el.textContent=n>=69?"全部 69 站已缓存到本机，断网也能进本页逐站播放。":(n>0?`已缓存 ${n}/69 站，点上面按钮补齐全部。`:"尚未缓存全部讲解。");
 }
 async function cacheAllAudio(btn){
   const status=document.getElementById("cache-status");
-  if(!("serviceWorker" in navigator)){status.textContent="这个浏览器不支持离线缓存，请用上面的下载离线版。";return;}
+  if(!("serviceWorker" in navigator)){status.textContent="这个浏览器不支持离线缓存，请换 Safari 或 Chrome 打开本页再缓存。";return;}
   btn.disabled=true;
   try{
     await navigator.serviceWorker.ready;
@@ -475,7 +380,7 @@ async function cacheAllAudio(btn){
       ?"缓存完成：全部 69 站已存到本机。现在开飞行模式，从桌面图标进首页、点「下载讲解」、播任意一站试试。"
       :`缓存了 ${n}/69 站，${failed} 站失败。请检查网络后点按钮重试，已缓存的不会重复下载。`;
   }catch(err){
-    status.textContent="缓存失败（"+err.message+"）。请刷新页面后重试，或用上面的下载离线版。";
+    status.textContent="缓存失败（"+err.message+"）。请检查网络，刷新页面后重试。";
   }finally{btn.disabled=false;}
 }
 document.getElementById("cache-all")?.addEventListener("click",e=>cacheAllAudio(e.currentTarget));
