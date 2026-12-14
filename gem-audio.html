@@ -46,10 +46,10 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 .route p{font-size:13px;color:var(--tx2);margin:10px 0 0}
 .route p a{color:var(--gold2)}
 .stop figure{margin:0;display:flex;flex-direction:column;align-self:start}
-.stop figure img{width:100%;height:auto;max-height:440px;object-fit:contain;border-radius:3px;display:block;background:linear-gradient(180deg,#efe7d6,#e6dcc4)}
+.stop figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;display:block;background:var(--line)}
 .stop figcaption{font-size:11px;color:var(--tx2);margin-top:8px;line-height:1.5}
 .stop figcaption a{color:var(--tx2)}
-@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:26px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1;min-height:0}.stop figure img{flex:none;min-height:0;max-height:72vh}}
+@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:26px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1;min-height:0}.stop figure img{flex:none;min-height:0;aspect-ratio:16/10}}
 .dl{scroll-margin-top:18px;border-top:1px solid var(--gold);border-bottom:1px solid var(--line);padding:20px 0 22px;margin:0 0 30px}
 .dl h2{font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 6px}
 .dl p{font-size:13.5px;color:var(--tx2);margin:0 0 16px;max-width:42em}
@@ -184,32 +184,32 @@ const fmt=sec=>Math.floor(sec/60)+":"+String(sec%60).padStart(2,"0");
 const cache={};let textCache={};
 
 const IMG={
- obelisk:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Hanging_Obelisk_outside_the_Grand_Egyptian_Museum.jpg/500px-Hanging_Obelisk_outside_the_Grand_Egyptian_Museum.jpg","入口广场悬空方尖碑","Slyronit · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Hanging_Obelisk_outside_the_Grand_Egyptian_Museum.jpg"],
- exterior:["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Grand_Egyptian_Museum.jpg/500px-Grand_Egyptian_Museum.jpg","大埃及博物馆外观","Mohamed abdelzaher · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum.jpg"],
- entrance:["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Entrance_Grand_Egyptian_museum.jpg/500px-Entrance_Grand_Egyptian_museum.jpg","大埃及博物馆入口","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Entrance_Grand_Egyptian_museum.jpg"],
- ramesses:["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg/500px-Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg","大厅拉美西斯二世巨像","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg"],
- hall:["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Grand_Hall_%28Atrium%29.jpg/500px-Grand_Hall_%28Atrium%29.jpg","大厅与拉美西斯二世巨像","Richard Mortel · CC BY 2.0","https://commons.wikimedia.org/wiki/File:Grand_Hall_(Atrium).jpg"],
- stairs:["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Grand_Staircase_%28GEM%29.jpg/500px-Grand_Staircase_%28GEM%29.jpg","大阶梯","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Grand_Staircase_(GEM).jpg"],
- stairsHat:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Grand_Staircase_in_GEM.jpg/500px-Grand_Staircase_in_GEM.jpg","大阶梯上的哈特谢普苏特像","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Grand_Staircase_in_GEM.jpg"],
- stairsGod:["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Grand_Staircase_in_%28GEM%29.jpg/500px-Grand_Staircase_in_%28GEM%29.jpg","大阶梯上的神像","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Grand_Staircase_in_(GEM).jpg"],
- temple:["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Temple_fragment%2C_Grand_Staircase_in_Grand_Egyptian_Museum.jpg/500px-Temple_fragment%2C_Grand_Staircase_in_Grand_Egyptian_Museum.jpg","大阶梯神庙残件","Richard Mortel · CC BY 2.0","https://commons.wikimedia.org/wiki/File:Temple_fragment,_Grand_Staircase_in_Grand_Egyptian_Museum.jpg"],
- akhenaten:["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Head_of_King_Akhenaten%2C_ca._1353-1336_BCE%3B_Grand_Egyptian_Museum%2C_Grand_Staircase.jpg/500px-Head_of_King_Akhenaten%2C_ca._1353-1336_BCE%3B_Grand_Egyptian_Museum%2C_Grand_Staircase.jpg","大阶梯阿肯那顿头像","Wikimedia Commons","https://commons.wikimedia.org/wiki/Category:Statues_of_pharaohs_in_Egypt"],
- pyramids:["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/500px-All_Gizah_Pyramids.jpg","吉萨金字塔群","Ricardo Liberato · CC BY-SA","https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"],
- narmer:["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/NarmerPalette_ROM-gamma.jpg/500px-NarmerPalette_ROM-gamma.jpg","纳尔迈调色板","Captmondo · 公共领域","https://commons.wikimedia.org/wiki/File:NarmerPalette_ROM-gamma.jpg"],
- hunefer:["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/BD_Hunefer.jpg/500px-BD_Hunefer.jpg","亡灵书心脏称量图","Jon Bodsworth · 免费使用","https://commons.wikimedia.org/wiki/File:BD_Hunefer.jpg"],
- mask:["https://upload.wikimedia.org/wikipedia/commons/2/2d/Tutmask.jpg","图坦卡蒙黄金面具","Jon Bodsworth · 免费使用","https://commons.wikimedia.org/wiki/File:Tutmask.jpg"],
- boat:["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Barque_Solaire4.JPG/500px-Barque_Solaire4.JPG","胡夫太阳船","Alex Lbh / Bradipus · CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Barque_Solaire4.JPG"],
- canopic:["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Vallei_der_Koningen._Tombe_van_Toetanchamon_Canopenschrijn_De_vier_beschermgodinnen_van_de_schrijn%2C_GDE002120.jpg/500px-Vallei_der_Koningen._Tombe_van_Toetanchamon_Canopenschrijn_De_vier_beschermgodinnen_van_de_schrijn%2C_GDE002120.jpg","内脏箱四位守护女神","Wikimedia Commons","https://commons.wikimedia.org/wiki/Category:Tutankhamun_tomb_photographs"],
- throne:["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tutankhamun_throne_2.jpg/500px-Tutankhamun_throne_2.jpg","图坦卡蒙宝座","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Tutankhamun_throne_2.jpg"],
- soldiers:["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Grand_Egyptian_Museum_-_Wooden_model_of_soldiers_%281%29.jpg/960px-Grand_Egyptian_Museum_-_Wooden_model_of_soldiers_%281%29.jpg","中王国彩绘木俑士兵","Alena Belova for Exhibo · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_-_Wooden_model_of_soldiers_(1).jpg"],
- bes:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Statue_of_the_god_Bes%2C_Gregorian_Egyptian_Museum%2C_Vatican_Museums.jpg/960px-Statue_of_the_god_Bes%2C_Gregorian_Egyptian_Museum%2C_Vatican_Museums.jpg","贝斯神像","Wilfredo Rodríguez · CC0","https://commons.wikimedia.org/wiki/File:Statue_of_the_god_Bes,_Gregorian_Egyptian_Museum,_Vatican_Museums.jpg"],
- shrines:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Replica_of_Tutankhamun%E2%80%99s_gilded_shrines_%282012a_view%29.jpg/960px-Replica_of_Tutankhamun%E2%80%99s_gilded_shrines_%282012a_view%29.jpg","图坦卡蒙贴金神龛（复制品）","Carsten Frenzl · CC BY 2.0","https://commons.wikimedia.org/wiki/File:Replica_of_Tutankhamun%E2%80%99s_gilded_shrines_(2012a_view).jpg"],
- scribe:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg/960px-Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg","盘腿书吏像","Shonagon · CC0","https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg"],
- chariot:["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chariot_of_Tutankhamun.jpg/960px-Chariot_of_Tutankhamun.jpg","图坦卡蒙战车","Heidi Kontkanen · CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Chariot_of_Tutankhamun.jpg"],
- canopicJars:["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Canopic_jars_KV55.jpg/960px-Canopic_jars_KV55.jpg","内脏罐","Merytat3n · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Canopic_jars_KV55.jpg"],
- taharqa:["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Taharqa%2C_Louvre_Museum.jpg/960px-Taharqa%2C_Louvre_Museum.jpg","努比亚国王塔哈尔卡像","Tangopaso · 公共领域","https://commons.wikimedia.org/wiki/File:Taharqa,_Louvre_Museum.jpg"],
- cleopatra:["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Statue_of_a_Ptolemaic_Queen%2C_perhaps_Cleopatra_VII_MET_DT10854.jpg/960px-Statue_of_a_Ptolemaic_Queen%2C_perhaps_Cleopatra_VII_MET_DT10854.jpg","托勒密女王像（或为克娄巴特拉七世）","大都会艺术博物馆 · CC0","https://commons.wikimedia.org/wiki/File:Statue_of_a_Ptolemaic_Queen,_perhaps_Cleopatra_VII_MET_DT10854.jpg"],
- ostracon:["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Drawing_on_ostracon_fragment_-_Deir_el-Medina_04.jpg/960px-Drawing_on_ostracon_fragment_-_Deir_el-Medina_04.jpg","工匠村陶片草图","Hanay · CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Drawing_on_ostracon_fragment_-_Deir_el-Medina_04.jpg"]
+ obelisk:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Hanging_Obelisk_outside_the_Grand_Egyptian_Museum.jpg/500px-Hanging_Obelisk_outside_the_Grand_Egyptian_Museum.jpg","入口广场悬空方尖碑","Slyronit · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Hanging_Obelisk_outside_the_Grand_Egyptian_Museum.jpg","50% 30%"],
+ exterior:["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Grand_Egyptian_Museum.jpg/500px-Grand_Egyptian_Museum.jpg","大埃及博物馆外观","Mohamed abdelzaher · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum.jpg","50% 45%"],
+ entrance:["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Entrance_Grand_Egyptian_museum.jpg/500px-Entrance_Grand_Egyptian_museum.jpg","大埃及博物馆入口","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Entrance_Grand_Egyptian_museum.jpg","50% 40%"],
+ ramesses:["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg/500px-Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg","大厅拉美西斯二世巨像","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Statue_of_Ramesses_II_at_the_Grand_Egyptian_Museum.jpg","50% 22%"],
+ hall:["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Grand_Hall_%28Atrium%29.jpg/500px-Grand_Hall_%28Atrium%29.jpg","大厅与拉美西斯二世巨像","Richard Mortel · CC BY 2.0","https://commons.wikimedia.org/wiki/File:Grand_Hall_(Atrium).jpg","50% 38%"],
+ stairs:["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Grand_Staircase_%28GEM%29.jpg/500px-Grand_Staircase_%28GEM%29.jpg","大阶梯","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Grand_Staircase_(GEM).jpg","50% 45%"],
+ stairsHat:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Grand_Staircase_in_GEM.jpg/500px-Grand_Staircase_in_GEM.jpg","大阶梯上的哈特谢普苏特像","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Grand_Staircase_in_GEM.jpg","50% 32%"],
+ stairsGod:["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Grand_Staircase_in_%28GEM%29.jpg/500px-Grand_Staircase_in_%28GEM%29.jpg","大阶梯上的神像","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Grand_Staircase_in_(GEM).jpg","50% 32%"],
+ temple:["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Temple_fragment%2C_Grand_Staircase_in_Grand_Egyptian_Museum.jpg/500px-Temple_fragment%2C_Grand_Staircase_in_Grand_Egyptian_Museum.jpg","大阶梯神庙残件","Richard Mortel · CC BY 2.0","https://commons.wikimedia.org/wiki/File:Temple_fragment,_Grand_Staircase_in_Grand_Egyptian_Museum.jpg","50% 45%"],
+ akhenaten:["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Head_of_King_Akhenaten%2C_ca._1353-1336_BCE%3B_Grand_Egyptian_Museum%2C_Grand_Staircase.jpg/500px-Head_of_King_Akhenaten%2C_ca._1353-1336_BCE%3B_Grand_Egyptian_Museum%2C_Grand_Staircase.jpg","大阶梯阿肯那顿头像","Wikimedia Commons","https://commons.wikimedia.org/wiki/Category:Statues_of_pharaohs_in_Egypt","50% 32%"],
+ pyramids:["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/500px-All_Gizah_Pyramids.jpg","吉萨金字塔群","Ricardo Liberato · CC BY-SA","https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg","50% 55%"],
+ narmer:["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/NarmerPalette_ROM-gamma.jpg/500px-NarmerPalette_ROM-gamma.jpg","纳尔迈调色板","Captmondo · 公共领域","https://commons.wikimedia.org/wiki/File:NarmerPalette_ROM-gamma.jpg","50% 45%"],
+ hunefer:["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/BD_Hunefer.jpg/500px-BD_Hunefer.jpg","亡灵书心脏称量图","Jon Bodsworth · 免费使用","https://commons.wikimedia.org/wiki/File:BD_Hunefer.jpg","50% 45%"],
+ mask:["https://upload.wikimedia.org/wikipedia/commons/2/2d/Tutmask.jpg","图坦卡蒙黄金面具","Jon Bodsworth · 免费使用","https://commons.wikimedia.org/wiki/File:Tutmask.jpg","50% 30%"],
+ boat:["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Barque_Solaire4.JPG/500px-Barque_Solaire4.JPG","胡夫太阳船","Alex Lbh / Bradipus · CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Barque_Solaire4.JPG","50% 50%"],
+ canopic:["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Vallei_der_Koningen._Tombe_van_Toetanchamon_Canopenschrijn_De_vier_beschermgodinnen_van_de_schrijn%2C_GDE002120.jpg/500px-Vallei_der_Koningen._Tombe_van_Toetanchamon_Canopenschrijn_De_vier_beschermgodinnen_van_de_schrijn%2C_GDE002120.jpg","内脏箱四位守护女神","Wikimedia Commons","https://commons.wikimedia.org/wiki/Category:Tutankhamun_tomb_photographs","50% 40%"],
+ throne:["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tutankhamun_throne_2.jpg/500px-Tutankhamun_throne_2.jpg","图坦卡蒙宝座","Wikimedia Commons","https://commons.wikimedia.org/wiki/File:Tutankhamun_throne_2.jpg","50% 45%"],
+ soldiers:["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Grand_Egyptian_Museum_-_Wooden_model_of_soldiers_%281%29.jpg/960px-Grand_Egyptian_Museum_-_Wooden_model_of_soldiers_%281%29.jpg","中王国彩绘木俑士兵","Alena Belova for Exhibo · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_-_Wooden_model_of_soldiers_(1).jpg","50% 50%"],
+ bes:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Statue_of_the_god_Bes%2C_Gregorian_Egyptian_Museum%2C_Vatican_Museums.jpg/960px-Statue_of_the_god_Bes%2C_Gregorian_Egyptian_Museum%2C_Vatican_Museums.jpg","贝斯神像","Wilfredo Rodríguez · CC0","https://commons.wikimedia.org/wiki/File:Statue_of_the_god_Bes,_Gregorian_Egyptian_Museum,_Vatican_Museums.jpg","50% 28%"],
+ shrines:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Replica_of_Tutankhamun%E2%80%99s_gilded_shrines_%282012a_view%29.jpg/960px-Replica_of_Tutankhamun%E2%80%99s_gilded_shrines_%282012a_view%29.jpg","图坦卡蒙贴金神龛（复制品）","Carsten Frenzl · CC BY 2.0","https://commons.wikimedia.org/wiki/File:Replica_of_Tutankhamun%E2%80%99s_gilded_shrines_(2012a_view).jpg","50% 45%"],
+ scribe:["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg/960px-Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg","盘腿书吏像","Shonagon · CC0","https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg","50% 30%"],
+ chariot:["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chariot_of_Tutankhamun.jpg/960px-Chariot_of_Tutankhamun.jpg","图坦卡蒙战车","Heidi Kontkanen · CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Chariot_of_Tutankhamun.jpg","50% 50%"],
+ canopicJars:["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Canopic_jars_KV55.jpg/960px-Canopic_jars_KV55.jpg","内脏罐","Merytat3n · CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Canopic_jars_KV55.jpg","50% 40%"],
+ taharqa:["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Taharqa%2C_Louvre_Museum.jpg/960px-Taharqa%2C_Louvre_Museum.jpg","努比亚国王塔哈尔卡像","Tangopaso · 公共领域","https://commons.wikimedia.org/wiki/File:Taharqa,_Louvre_Museum.jpg","50% 25%"],
+ cleopatra:["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Statue_of_a_Ptolemaic_Queen%2C_perhaps_Cleopatra_VII_MET_DT10854.jpg/960px-Statue_of_a_Ptolemaic_Queen%2C_perhaps_Cleopatra_VII_MET_DT10854.jpg","托勒密女王像（或为克娄巴特拉七世）","大都会艺术博物馆 · CC0","https://commons.wikimedia.org/wiki/File:Statue_of_a_Ptolemaic_Queen,_perhaps_Cleopatra_VII_MET_DT10854.jpg","50% 25%"],
+ ostracon:["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Drawing_on_ostracon_fragment_-_Deir_el-Medina_04.jpg/960px-Drawing_on_ostracon_fragment_-_Deir_el-Medina_04.jpg","工匠村陶片草图","Hanay · CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Drawing_on_ostracon_fragment_-_Deir_el-Medina_04.jpg","50% 50%"]
 };
 function imgFor(title){
   const t=title;
@@ -255,7 +255,7 @@ function renderCards(){
   const V=GEM_AUDIO[ver];
   document.getElementById("cards").innerHTML=V.items.map((it,i)=>{
     const im=imgFor(it[0]);
-    const fig=im?`<figure><img src="${im[0]}" alt="${esc(im[1])}" loading="lazy" onerror="this.closest('.stop').classList.add('noimg');this.closest('figure').remove()"><figcaption>${esc(im[1])}</figcaption></figure>`:"";
+    const fig=im?`<figure><img src="${im[0]}" alt="${esc(im[1])}" loading="lazy" style="object-position:${im[4]||'50% 50%'}" onerror="this.closest('.stop').classList.add('noimg');this.closest('figure').remove()"><figcaption>${esc(im[1])}</figcaption></figure>`:"";
     return `
   <article class="stop${im?"":" noimg"}" id="stop-${i}">
     <div>
@@ -325,7 +325,7 @@ function buildOfflineHTML(verKey, audios, transcriptText, routeSvg){
   const secs=(transcriptText||"").split(/\n## /).slice(1);
   const cards=V.items.map((it,i)=>{
     const im=imgFor(it[0]);
-    const fig=im?`<figure><img src="${im[0]}" alt="${esc(im[1])}" loading="lazy" onerror="this.closest('.stop').classList.add('noimg');this.closest('figure').remove()"><figcaption>${esc(im[1])}</figcaption></figure>`:"";
+    const fig=im?`<figure><img src="${im[0]}" alt="${esc(im[1])}" loading="lazy" style="object-position:${im[4]||'50% 50%'}" onerror="this.closest('.stop').classList.add('noimg');this.closest('figure').remove()"><figcaption>${esc(im[1])}</figcaption></figure>`:"";
     let narr="";
     if(secs[i]){narr=(secs[i].split("讲解：")[1]||"").split(/\n下一站：/)[0].trim();}
     const paras=narr?narr.split(/\n\s*\n/).filter(Boolean).map(p=>"<p>"+esc(p.trim())+"</p>").join(""):"";
@@ -349,14 +349,14 @@ h1{font-family:var(--serif);font-size:29px;font-weight:600;margin:0 0 12px;line-
 .dur{color:var(--gold);font-size:13px;font-weight:400;margin-left:6px;white-space:nowrap}
 .line{font-size:14px;color:var(--tx2);margin:5px 0}.line b{color:var(--tx)}
 audio{width:100%;margin-top:14px}
-.stop figure{margin:0;display:flex;flex-direction:column;align-self:start}.stop figure img{width:100%;height:auto;max-height:440px;object-fit:contain;border-radius:3px;display:block;background:linear-gradient(180deg,#efe7d6,#e6dcc4)}
+.stop figure{margin:0;display:flex;flex-direction:column;align-self:start}.stop figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;display:block;background:var(--line)}
 .stop figcaption{font-size:11px;color:var(--tx2);margin-top:8px;line-height:1.5}
 details{margin-top:14px;font-size:14.5px;border-top:1px solid var(--line);padding-top:10px}
 summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 .route{margin:0 0 28px}.route summary{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--tx)}
 .route svg{width:100%;height:auto;display:block;margin-top:14px;border:1px solid var(--line);border-radius:4px}
 .route p{font-size:13px;color:var(--tx2)}
-@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:25px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1;min-height:0}.stop figure img{flex:none;min-height:0;max-height:72vh}}</style>
+@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:25px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1;min-height:0}.stop figure img{flex:none;min-height:0;aspect-ratio:16/10}}</style>
 </head><body><div class="wrap">
 <p class="eyebrow">Grand Egyptian Museum · Audio Guide</p>
 <h1>大埃及博物馆 · 中文语音讲解</h1>
