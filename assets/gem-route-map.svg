@@ -1,73 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 988" width="720" height="988" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="大埃及博物馆导览路线示意图">
-<rect width="720" height="988" fill="#f7f2e7"/>
-<text x="48" y="64" font-size="13" letter-spacing="4" fill="#a97c2f">GRAND EGYPTIAN MUSEUM</text>
-<text x="48" y="104" font-size="30" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">导览路线</text>
-<text x="48" y="134" font-size="15" fill="#6f6455">按讲解的步行顺序排列，右侧为各版本对应的站点编号。</text>
-<line x1="48" y1="156" x2="688" y2="156" stroke="#a97c2f" stroke-width="1"/>
-<text x="520" y="182" text-anchor="middle" font-size="13" letter-spacing="2" fill="#8a6524">精华</text>
-<text x="590" y="182" text-anchor="middle" font-size="13" letter-spacing="2" fill="#8a6524">一小时</text>
-<text x="660" y="182" text-anchor="middle" font-size="13" letter-spacing="2" fill="#8a6524">两小时</text>
-<line x1="92" y1="247" x2="92" y2="317" stroke="#c9b896" stroke-width="1"/>
-<circle cx="92" cy="230" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
-<text x="92" y="235" text-anchor="middle" font-size="14" fill="#8a6524">1</text>
-<text x="132" y="228" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">入口广场</text>
-<text x="132" y="254" font-size="15" fill="#6f6455">悬空方尖碑 · 过安检后，先在广场停留</text>
-<text x="520" y="234" text-anchor="middle" font-size="16" fill="#2b2620">1</text>
-<text x="590" y="234" text-anchor="middle" font-size="16" fill="#2b2620">1</text>
-<text x="660" y="234" text-anchor="middle" font-size="16" fill="#2b2620">1–2</text>
-<line x1="132" y1="274" x2="688" y2="274" stroke="#e3d9c8" stroke-width="1"/>
-<line x1="92" y1="351" x2="92" y2="421" stroke="#c9b896" stroke-width="1"/>
-<circle cx="92" cy="334" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
-<text x="92" y="339" text-anchor="middle" font-size="14" fill="#8a6524">2</text>
-<text x="132" y="332" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">大中庭</text>
-<text x="132" y="358" font-size="15" fill="#6f6455">拉美西斯二世巨像 · 进门先看全貌，再走近</text>
-<text x="520" y="338" text-anchor="middle" font-size="16" fill="#2b2620">2</text>
-<text x="590" y="338" text-anchor="middle" font-size="16" fill="#2b2620">2–3</text>
-<text x="660" y="338" text-anchor="middle" font-size="16" fill="#2b2620">3–5</text>
-<line x1="132" y1="378" x2="688" y2="378" stroke="#e3d9c8" stroke-width="1"/>
-<line x1="92" y1="455" x2="92" y2="525" stroke="#c9b896" stroke-width="1"/>
-<circle cx="92" cy="438" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
-<text x="92" y="443" text-anchor="middle" font-size="14" fill="#8a6524">3</text>
-<text x="132" y="436" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">大阶梯</text>
-<text x="132" y="462" font-size="15" fill="#6f6455">王、神与石棺 · 边上楼边听，顶层看窗外</text>
-<text x="520" y="442" text-anchor="middle" font-size="16" fill="#2b2620">3–5</text>
-<text x="590" y="442" text-anchor="middle" font-size="16" fill="#2b2620">4–7</text>
-<text x="660" y="442" text-anchor="middle" font-size="16" fill="#2b2620">6–11</text>
-<line x1="132" y1="482" x2="688" y2="482" stroke="#e3d9c8" stroke-width="1"/>
-<line x1="92" y1="559" x2="92" y2="629" stroke="#c9b896" stroke-width="1"/>
-<circle cx="92" cy="542" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
-<text x="92" y="547" text-anchor="middle" font-size="14" fill="#8a6524">4</text>
-<text x="132" y="540" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">主展厅</text>
-<text x="132" y="566" font-size="15" fill="#6f6455">四个时代 · 早期 → 中王国 → 新王国 → 末期</text>
-<text x="520" y="546" text-anchor="middle" font-size="16" fill="#2b2620">6–9</text>
-<text x="590" y="546" text-anchor="middle" font-size="16" fill="#2b2620">8–15</text>
-<text x="660" y="546" text-anchor="middle" font-size="16" fill="#2b2620">12–26</text>
-<line x1="132" y1="586" x2="688" y2="586" stroke="#e3d9c8" stroke-width="1"/>
-<line x1="92" y1="663" x2="92" y2="733" stroke="#c9b896" stroke-width="1"/>
-<circle cx="92" cy="646" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
-<text x="92" y="651" text-anchor="middle" font-size="14" fill="#8a6524">5</text>
-<text x="132" y="644" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">图坦卡蒙展厅</text>
-<text x="132" y="670" font-size="15" fill="#6f6455">黄金面具与神龛 · 全馆高潮，预留排队时间</text>
-<text x="520" y="650" text-anchor="middle" font-size="16" fill="#2b2620">10–13</text>
-<text x="590" y="650" text-anchor="middle" font-size="16" fill="#2b2620">16–20</text>
-<text x="660" y="650" text-anchor="middle" font-size="16" fill="#2b2620">27–31</text>
-<line x1="132" y1="690" x2="688" y2="690" stroke="#e3d9c8" stroke-width="1"/>
-<line x1="92" y1="767" x2="92" y2="837" stroke="#c9b896" stroke-width="1"/>
-<circle cx="92" cy="750" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
-<text x="92" y="755" text-anchor="middle" font-size="14" fill="#8a6524">6</text>
-<text x="132" y="748" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">胡夫太阳船</text>
-<text x="132" y="774" font-size="15" fill="#6f6455">四千五百年的木船 · 沿船身一侧慢慢走</text>
-<text x="520" y="754" text-anchor="middle" font-size="16" fill="#2b2620">14</text>
-<text x="590" y="754" text-anchor="middle" font-size="16" fill="#2b2620">21</text>
-<text x="660" y="754" text-anchor="middle" font-size="16" fill="#2b2620">32</text>
-<line x1="132" y1="794" x2="688" y2="794" stroke="#e3d9c8" stroke-width="1"/>
-<circle cx="92" cy="854" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
-<text x="92" y="859" text-anchor="middle" font-size="14" fill="#8a6524">7</text>
-<text x="132" y="852" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">出口广场</text>
-<text x="132" y="878" font-size="15" fill="#6f6455">收尾 · 回望立面与方尖碑</text>
-<text x="520" y="858" text-anchor="middle" font-size="16" fill="#2b2620">15</text>
-<text x="590" y="858" text-anchor="middle" font-size="16" fill="#2b2620">22</text>
-<text x="660" y="858" text-anchor="middle" font-size="16" fill="#2b2620">32*</text>
-<line x1="132" y1="898" x2="688" y2="898" stroke="#e3d9c8" stroke-width="1"/>
-<text x="48" y="952" font-size="13.5" fill="#6f6455">* 两小时版第 32 站含胡夫太阳船与广场收尾。示意图，非官方平面图，现场以馆内指示为准。</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 988" width="720" height="988" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="大埃及博物馆导览路线示意图"><style>:root{--tx:#2b2620;--tx2:#574c3d;--gold:#966f27;--gold2:#75531c;--card:#fffdf8;--line:#e0d4bd}@media(prefers-color-scheme:dark){:root{--tx:#f0e8da;--tx2:#c9bda6;--gold:#e0b25e;--gold2:#e8c078;--card:#211b14;--line:#3a332a}}.f-tx{fill:var(--tx)}.f-tx2{fill:var(--tx2)}.f-gold{fill:var(--gold)}.f-gold2{fill:var(--gold2)}.f-card{fill:var(--card)}.s-gold{stroke:var(--gold)}.s-line{stroke:var(--line)}.s-line2{stroke:var(--gold);opacity:.55}</style>
+<rect width="720" height="988" class="f-card"/>
+<text x="48" y="64" font-size="13" letter-spacing="4" class="f-gold">GRAND EGYPTIAN MUSEUM</text>
+<text x="48" y="104" font-size="30" font-weight="600" class="f-tx" font-family="'Songti SC','Noto Serif SC',serif">导览路线</text>
+<text x="48" y="134" font-size="15" class="f-tx2">按讲解的步行顺序排列，右侧为各版本对应的站点编号。</text>
+<line x1="48" y1="156" x2="688" y2="156" class="s-gold" stroke-width="1"/>
+<text x="520" y="182" text-anchor="middle" font-size="14" font-weight="600" letter-spacing="2" class="f-gold2">精华</text>
+<text x="590" y="182" text-anchor="middle" font-size="14" font-weight="600" letter-spacing="2" class="f-gold2">一小时</text>
+<text x="660" y="182" text-anchor="middle" font-size="14" font-weight="600" letter-spacing="2" class="f-gold2">两小时</text>
+<line x1="92" y1="247" x2="92" y2="317" class="s-line2" stroke-width="1"/>
+<circle cx="92" cy="230" r="16" class="f-card" class="s-gold" stroke-width="1"/>
+<text x="92" y="235" text-anchor="middle" font-size="14" class="f-gold2">1</text>
+<text x="132" y="228" font-size="23" font-weight="600" class="f-tx" font-family="'Songti SC','Noto Serif SC',serif">入口广场</text>
+<text x="132" y="254" font-size="15" class="f-tx2">悬空方尖碑 · 过安检后，先在广场停留</text>
+<text x="520" y="234" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">1</text>
+<text x="590" y="234" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">1</text>
+<text x="660" y="234" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">1–2</text>
+<line x1="132" y1="274" x2="688" y2="274" class="s-line" stroke-width="1"/>
+<line x1="92" y1="351" x2="92" y2="421" class="s-line2" stroke-width="1"/>
+<circle cx="92" cy="334" r="16" class="f-card" class="s-gold" stroke-width="1"/>
+<text x="92" y="339" text-anchor="middle" font-size="14" class="f-gold2">2</text>
+<text x="132" y="332" font-size="23" font-weight="600" class="f-tx" font-family="'Songti SC','Noto Serif SC',serif">大中庭</text>
+<text x="132" y="358" font-size="15" class="f-tx2">拉美西斯二世巨像 · 进门先看全貌，再走近</text>
+<text x="520" y="338" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">2</text>
+<text x="590" y="338" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">2–3</text>
+<text x="660" y="338" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">3–5</text>
+<line x1="132" y1="378" x2="688" y2="378" class="s-line" stroke-width="1"/>
+<line x1="92" y1="455" x2="92" y2="525" class="s-line2" stroke-width="1"/>
+<circle cx="92" cy="438" r="16" class="f-card" class="s-gold" stroke-width="1"/>
+<text x="92" y="443" text-anchor="middle" font-size="14" class="f-gold2">3</text>
+<text x="132" y="436" font-size="23" font-weight="600" class="f-tx" font-family="'Songti SC','Noto Serif SC',serif">大阶梯</text>
+<text x="132" y="462" font-size="15" class="f-tx2">王、神与石棺 · 边上楼边听，顶层看窗外</text>
+<text x="520" y="442" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">3–5</text>
+<text x="590" y="442" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">4–7</text>
+<text x="660" y="442" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">6–11</text>
+<line x1="132" y1="482" x2="688" y2="482" class="s-line" stroke-width="1"/>
+<line x1="92" y1="559" x2="92" y2="629" class="s-line2" stroke-width="1"/>
+<circle cx="92" cy="542" r="16" class="f-card" class="s-gold" stroke-width="1"/>
+<text x="92" y="547" text-anchor="middle" font-size="14" class="f-gold2">4</text>
+<text x="132" y="540" font-size="23" font-weight="600" class="f-tx" font-family="'Songti SC','Noto Serif SC',serif">主展厅</text>
+<text x="132" y="566" font-size="15" class="f-tx2">四个时代 · 早期 → 中王国 → 新王国 → 末期</text>
+<text x="520" y="546" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">6–9</text>
+<text x="590" y="546" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">8–15</text>
+<text x="660" y="546" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">12–26</text>
+<line x1="132" y1="586" x2="688" y2="586" class="s-line" stroke-width="1"/>
+<line x1="92" y1="663" x2="92" y2="733" class="s-line2" stroke-width="1"/>
+<circle cx="92" cy="646" r="16" class="f-card" class="s-gold" stroke-width="1"/>
+<text x="92" y="651" text-anchor="middle" font-size="14" class="f-gold2">5</text>
+<text x="132" y="644" font-size="23" font-weight="600" class="f-tx" font-family="'Songti SC','Noto Serif SC',serif">图坦卡蒙展厅</text>
+<text x="132" y="670" font-size="15" class="f-tx2">黄金面具与神龛 · 全馆高潮，预留排队时间</text>
+<text x="520" y="650" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">10–13</text>
+<text x="590" y="650" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">16–20</text>
+<text x="660" y="650" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">27–31</text>
+<line x1="132" y1="690" x2="688" y2="690" class="s-line" stroke-width="1"/>
+<line x1="92" y1="767" x2="92" y2="837" class="s-line2" stroke-width="1"/>
+<circle cx="92" cy="750" r="16" class="f-card" class="s-gold" stroke-width="1"/>
+<text x="92" y="755" text-anchor="middle" font-size="14" class="f-gold2">6</text>
+<text x="132" y="748" font-size="23" font-weight="600" class="f-tx" font-family="'Songti SC','Noto Serif SC',serif">胡夫太阳船</text>
+<text x="132" y="774" font-size="15" class="f-tx2">四千五百年的木船 · 沿船身一侧慢慢走</text>
+<text x="520" y="754" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">14</text>
+<text x="590" y="754" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">21</text>
+<text x="660" y="754" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">32</text>
+<line x1="132" y1="794" x2="688" y2="794" class="s-line" stroke-width="1"/>
+<circle cx="92" cy="854" r="16" class="f-card" class="s-gold" stroke-width="1"/>
+<text x="92" y="859" text-anchor="middle" font-size="14" class="f-gold2">7</text>
+<text x="132" y="852" font-size="23" font-weight="600" class="f-tx" font-family="'Songti SC','Noto Serif SC',serif">出口广场</text>
+<text x="132" y="878" font-size="15" class="f-tx2">收尾 · 回望立面与方尖碑</text>
+<text x="520" y="858" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">15</text>
+<text x="590" y="858" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">22</text>
+<text x="660" y="858" text-anchor="middle" font-size="17" font-weight="600" class="f-tx">32*</text>
+<line x1="132" y1="898" x2="688" y2="898" class="s-line" stroke-width="1"/>
+<text x="48" y="952" font-size="13.5" class="f-tx2">* 两小时版第 32 站含胡夫太阳船与广场收尾。示意图，非官方平面图，现场以馆内指示为准。</text>
 </svg>
