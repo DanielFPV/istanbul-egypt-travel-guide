@@ -1,6 +1,6 @@
 // 世界旅行计划库 · 离线缓存
 // 作用：在线打开过一次后，断网也能从桌面图标进首页、点进讲解页、逐站播放已缓存音频。
-const VERSION = "v16";
+const VERSION = "v17";
 const SHELL_CACHE = "travel-shell-" + VERSION;
 const RUNTIME_CACHE = "travel-runtime-" + VERSION;
 const AUDIO_CACHE = "travel-audio-v2"; // 换声音/文案时升版，清除旧音频缓存
@@ -116,8 +116,8 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // 讲解音频数据：缓存优先，听过/缓存过的站断网可播
-  if (url.pathname.includes("/assets/gem-audio-data/")) {
+  // 讲解音频与背景音乐数据：缓存优先，听过/缓存过的站断网可播
+  if (url.pathname.includes("/assets/gem-audio-data/") || url.pathname.includes("/assets/gem-bgm-data/")) {
     event.respondWith(cacheFirst(request, AUDIO_CACHE));
     return;
   }
