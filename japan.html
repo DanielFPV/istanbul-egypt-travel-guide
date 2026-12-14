@@ -1193,6 +1193,7 @@ function fallback(text,cb){const ta=document.createElement("textarea");ta.value=
 function linkHTML(l,c){
   let url="";try{url=typeof l.url==="function"?l.url(c):l.url}catch(e){url=""}
   if(!url)return "";
+  if(/oneway-(?:-|[a-z]{3}-\?)|\/flights\/(?:\/|[a-z]{3}\/\/)/.test(url))return "";
   const cp=l.copy?`<button class="cp" data-copy="${esc(typeof l.copy==="function"?l.copy(c):l.copy)}">复制条件</button>`:"";
   return `<a class="lnk ${l.kind||"info"}" href="${esc(url)}" rel="noopener noreferrer"><span class="dot"></span>${esc(l.label)}</a>${cp}`;
 }

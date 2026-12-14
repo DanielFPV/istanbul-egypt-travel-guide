@@ -543,7 +543,7 @@ body.lib-open{overflow:hidden}
     <h2 class="sec-h">出发前必读</h2>
     <p class="sec-p">下面是季节分工、边防证、独库规则、景区预约、高原反应等最容易踩坑的细节；改动记录见本页末尾「更新日志」。</p>
     <div class="note-grid" id="notes"></div>
-    <details class="changelog"><summary>更新日志 · 2026-12-13 修订（点开查看）</summary><div class="log-body"><b>2026-12-14 修订：</b>出行须知扩写至与参考页同量级；页脚补访客记录隐私说明；分享图独立。<br><b>修订：</b>乌鲁木齐与喀什改为两次入住分段订房（D1–D2+D8、D9–D10+D12），12 晚全部可订；每日条目、备选与出行须知加深，动态预订链接与复制条件补齐到每一天；酒店补品牌/运营方官网（未核实者诚实标注不编链接）；官方源去重为各厅局与属地政府真实入口。价格与预约规则核验于 2026-12-13，暑期旺季以预订当日为准。</div></details>
+    <details class="changelog"><summary>更新日志 · 2026-12-13 修订（点开查看）</summary><div class="log-body"><b>2026-12-14 修订：</b>出行须知扩写；页脚补访客记录隐私说明；Agoda 链接带房间数；分享图独立。<br><b>修订：</b>乌鲁木齐与喀什改为两次入住分段订房（D1–D2+D8、D9–D10+D12），12 晚全部可订；每日条目、备选与出行须知加深，动态预订链接与复制条件补齐到每一天；酒店补品牌/运营方官网（未核实者诚实标注不编链接）；官方源去重为各厅局与属地政府真实入口。价格与预约规则核验于 2026-12-13，暑期旺季以预订当日为准。</div></details>
   </section>
 
   <section class="pane" id="p-src">
@@ -789,6 +789,7 @@ function fallback(text,cb){const ta=document.createElement("textarea");ta.value=
 function linkHTML(l,c){
   let url="";try{url=typeof l.url==="function"?l.url(c):l.url}catch(e){url=""}
   if(!url)return "";
+  if(/oneway-(?:-|[a-z]{3}-\?)|\/flights\/(?:\/|[a-z]{3}\/\/)/.test(url))return "";
   const cp=l.copy?`<button class="cp" data-copy="${esc(typeof l.copy==="function"?l.copy(c):l.copy)}">复制条件</button>`:"";
   return `<a class="lnk ${l.kind||"info"}" href="${esc(url)}" rel="noopener noreferrer"><span class="dot"></span>${esc(l.label)}</a>${cp}`;
 }

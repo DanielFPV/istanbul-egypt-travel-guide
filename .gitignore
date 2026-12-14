@@ -11,3 +11,6 @@ Desktop.ini
 
 # Logs
 *.log
+
+# Local fix intermediates (not published)
+.fix-work/
