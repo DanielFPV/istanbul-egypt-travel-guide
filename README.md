@@ -12,7 +12,7 @@
 6. **俄罗斯·经典线 9 天**（`russia-classic.html`）：莫斯科进、圣彼得堡出，覆盖红场、克里姆林宫、特列季亚科夫、冬宫、夏宫、皇村。在线预览：https://danielfpv.github.io/istanbul-egypt-travel-guide/russia-classic.html
 7. **白俄罗斯 8 天**（`belarus.html`）：明斯克进出，覆盖独立大街、卫国战争博物馆、涅斯维日与米尔双城堡、布列斯特要塞、别洛韦日森林、格罗德诺。在线预览：https://danielfpv.github.io/istanbul-egypt-travel-guide/belarus.html
 8. **肯尼亚 9 天**（`kenya.html`）：Nairobi 进出，覆盖 Nairobi National Park、Amboseli、Lake Naivasha、Maasai Mara。在线预览：https://danielfpv.github.io/istanbul-egypt-travel-guide/kenya.html
-9. **德国 12 天**（`germany.html`）：柏林进、慕尼黑出，覆盖柏林、沃尔夫斯堡、科隆、纽博格林、法兰克福中转、斯图加特、慕尼黑，汽车文化与啤酒文化双主线。在线预览：https://danielfpv.github.io/istanbul-egypt-travel-guide/germany.html
+9. **德国 12 天**（`germany.html`）：柏林进、慕尼黑出，覆盖柏林、沃尔夫斯堡、科隆、纽博格林、法兰克福中转、斯图加特、慕尼黑，汽车文化与啤酒文化双主线；另附简单刺激版 8 天备选路线（慕尼黑→斯图加特→科隆，全程火车、Ring Taxi 副驾，不租车不抢工厂团）。在线预览：https://danielfpv.github.io/istanbul-egypt-travel-guide/germany.html
 
 ## 大洲菜单
 
