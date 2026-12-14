@@ -36,6 +36,7 @@ details{margin-top:10px;font-size:14px}summary{color:var(--gold);cursor:pointer}
 .stop figcaption{font-size:11px;color:var(--tx2);margin-top:6px;line-height:1.5}
 .stop figcaption a{color:var(--tx2)}
 @media(max-width:640px){.stop{grid-template-columns:minmax(0,1fr)}.stop figure{order:-1}.stop figure img{height:190px}}
+.dl{background:var(--card);border:1px solid var(--gold);border-radius:12px;padding:16px;margin:0 0 18px}.dl h2{font-size:17px;margin:0 0 6px}.dl p{font-size:13.5px;color:var(--tx2);margin:0 0 12px}.dl .row{display:flex;gap:8px;flex-wrap:wrap}.dl button{flex:1;min-width:100px;padding:12px 8px;border:0;border-radius:10px;background:var(--gold);color:#fff;font-size:15px;cursor:pointer}.dl button:disabled{opacity:.55}#dl-status{font-size:13.5px;color:var(--gold);margin:12px 0 0;min-height:1.4em}
 .foot{color:var(--tx2);font-size:12.5px;margin-top:24px;line-height:1.9}
 </style>
 </head>
@@ -112,6 +113,16 @@ details{margin-top:10px;font-size:14px}summary{color:var(--gold);cursor:pointer}
 </svg>
 
 <p>示意图，非官方平面图，现场以馆内指示为准。可<a href="assets/gem-route-map.svg" download>下载路线图</a>存到手机，馆内没信号也能看。</p></details>
+<section class="dl" aria-label="下载离线版">
+<h2>下载离线版（馆内没信号也能听）</h2>
+<p>选一个版本，整版一次下载成单个文件：全部站点音频、讲解词和路线图都装在里面。存到手机后，没信号也能逐站点开播放。建议在酒店 Wi-Fi 下提前下好。</p>
+<div class="row">
+<button type="button" data-dl="short">下载精华版<br><small>15 站 · 26 分钟</small></button>
+<button type="button" data-dl="1h">下载一小时版<br><small>22 站 · 59 分钟</small></button>
+<button type="button" data-dl="2h">下载两小时版<br><small>32 站 · 113 分钟</small></button>
+</div>
+<p id="dl-status" role="status"></p>
+</section>
 <div class="switch" role="group" aria-label="讲解版本"></div>
 <div id="cards"></div>
 <p class="foot">可选：讲解词文字版下载——<a href="assets/gem-audio/transcript-short.md" download>精华版</a> · <a href="assets/gem-audio/transcript-1h.md" download>一小时版</a> · <a href="assets/gem-audio/transcript-2h.md" download>两小时版</a>。馆内官方语音导览约 250 EGP（约 ¥37），已确认阿拉伯语、英语、日语，中文未确认，以馆方当日说明为准。别和解放广场的老埃及博物馆混淆，这里讲的是吉萨的大埃及博物馆 GEM。<br>本站记录访问 IP、城市与页面用于统计，保留 90 天。</p>
@@ -236,6 +247,82 @@ document.addEventListener("toggle",e=>{
     .then(t=>{textCache[ver]=t;fill(t);})
     .catch(()=>{body.textContent="讲解词加载失败，请用页脚下载链接。";});
 },true);
+
+// ---- 一键下载离线版：浏览器端组装单文件 HTML ----
+function buildOfflineHTML(verKey, audios, transcriptText, routeSvg){
+  const V=GEM_AUDIO[verKey];
+  const secs=(transcriptText||"").split(/\n## /).slice(1);
+  const cards=V.items.map((it,i)=>{
+    const im=imgFor(it[0]);
+    const fig=im?`<figure><img src="${im[0]}" alt="${esc(im[1])}" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(im[1])} · 图：${esc(im[2])}（图片需联网加载，离线时自动隐藏）</figcaption></figure>`:"";
+    let narr="";
+    if(secs[i]){narr=(secs[i].split("讲解：")[1]||"").split(/\n下一站：/)[0].trim();}
+    const paras=narr?narr.split(/\n\s*\n/).filter(Boolean).map(p=>"<p>"+esc(p.trim())+"</p>").join(""):"";
+    return `<article class="stop${im?"":" noimg"}"><div><h2>${esc(it[0])} <span class="dur">${fmt(it[1])}</span></h2>
+<p class="line"><b>站位：</b>${esc(it[2])}</p><p class="line"><b>看点：</b>${esc(it[3])}</p>
+<audio controls preload="metadata" src="data:audio/mpeg;base64,${audios[i]}"></audio>
+${paras?`<details><summary>讲解词全文（点开）</summary>${paras}</details>`:""}</div>${fig}</article>`;
+  }).join("\n");
+  return `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>大埃及博物馆 · 中文语音讲解（${esc(V.label)} · 离线版）</title>
+<style>:root{--bg:#faf7f0;--card:#fff;--tx:#2b2620;--tx2:#6f6455;--line:#e3d9c8;--gold:#a97c2f}
+@media(prefers-color-scheme:dark){:root{--bg:#171410;--card:#221d17;--tx:#f0e8da;--tx2:#b3a68f;--line:#3a332a;--gold:#d9a94e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}h1{font-size:24px;margin:14px 0 6px}.sub{color:var(--tx2);font-size:14px}
+.stop{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 12px;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:16px}
+.stop.noimg{grid-template-columns:minmax(0,1fr)}.stop h2{font-size:17px;margin:0 0 6px}.dur{color:var(--gold);font-size:13px}
+.line{font-size:14px;color:var(--tx2);margin:4px 0}audio{width:100%;margin-top:12px}
+.stop figure{margin:0}.stop figure img{width:100%;height:220px;object-fit:cover;border-radius:10px;display:block}
+.stop figcaption{font-size:11px;color:var(--tx2);margin-top:6px;line-height:1.5}
+details{margin-top:10px;font-size:14px}summary{color:var(--gold);cursor:pointer}
+.route{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 18px}
+.route svg{width:100%;height:auto;display:block;margin-top:10px;border-radius:8px}
+@media(max-width:640px){.stop{grid-template-columns:minmax(0,1fr)}.stop figure{order:-1}.stop figure img{height:190px}}</style>
+</head><body><div class="wrap">
+<h1>大埃及博物馆 · 中文语音讲解</h1>
+<p class="sub">${esc(V.label)} · 共 ${V.stops} 站 · ${esc(V.total)} · 离线版：音频已全部装进这个文件，没信号也能逐站点开听。图片需联网，离线自动隐藏。带耳机和充电宝；内容如与馆内标识出入，以馆内为准。</p>
+<details class="route" open><summary>导览路线图（点开/收起）</summary>${routeSvg||""}<p>示意图，非官方平面图，现场以馆内指示为准。</p></details>
+${cards}
+</div><script>document.addEventListener("play",e=>{document.querySelectorAll("audio").forEach(a=>{if(a!==e.target)a.pause();});},true);<\/script>
+</body></html>`;
+}
+async function downloadOffline(verKey, btn){
+  const V=GEM_AUDIO[verKey];
+  const status=document.getElementById("dl-status");
+  const allBtns=document.querySelectorAll("[data-dl]");
+  allBtns.forEach(b=>b.disabled=true);
+  try{
+    const audios=[];
+    for(let i=0;i<V.items.length;i++){
+      status.textContent=`正在打包${V.label}：第 ${i+1}/${V.items.length} 站…请保持页面打开`;
+      const key=verKey+"-"+String(i+1).padStart(2,"0");
+      const r=await fetch("assets/gem-audio-data/"+key+".js");
+      if(!r.ok)throw new Error(key+" HTTP "+r.status);
+      const txt=await r.text();
+      const m=txt.match(/__GEM_B64__\s*=\s*"([A-Za-z0-9+/=]+)"/);
+      if(!m)throw new Error(key+" 数据格式异常");
+      audios.push(m[1]);
+    }
+    status.textContent="正在打包讲解词与路线图…";
+    let transcript="";
+    try{const tr=await fetch(V.transcript);if(tr.ok)transcript=await tr.text();}catch(e){}
+    const routeEl=document.querySelector(".route svg");
+    const routeSvg=routeEl?routeEl.outerHTML:"";
+    const html=buildOfflineHTML(verKey,audios,transcript,routeSvg);
+    const blob=new Blob([html],{type:"text/html;charset=utf-8"});
+    const names={short:"大埃及博物馆中文语音讲解-精华版-离线.html","1h":"大埃及博物馆中文语音讲解-一小时版-离线.html","2h":"大埃及博物馆中文语音讲解-两小时版-离线.html"};
+    const a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);a.download=names[verKey]||"gem-audio-offline.html";
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+    status.textContent=`已生成${V.label}离线版（约 ${(blob.size/1048576).toFixed(1)} MB，共 ${V.items.length} 站）。iPhone 上请在 Safari 下载列表里找到它，存到「文件」App，之后没信号也能打开逐站听。`;
+  }catch(err){
+    status.textContent="打包失败（"+err.message+"）。请检查网络后点同一按钮重试，已下载的站不会重复收费，只是重新打包。";
+  }finally{allBtns.forEach(b=>b.disabled=false);}
+}
+
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dl]");if(b)downloadOffline(b.getAttribute("data-dl"),b);});
 renderSwitch();renderCards();
 </script>
 <script>(function(){try{var payload=JSON.stringify({path:location.pathname,referrer:document.referrer});if(navigator.sendBeacon){navigator.sendBeacon("https://travel-visits.zhangchenyu8888.workers.dev/collect",new Blob([payload],{type:"text/plain"}));}else{fetch("https://travel-visits.zhangchenyu8888.workers.dev/collect",{method:"POST",body:payload,keepalive:true});}}catch(e){}})();</script>
