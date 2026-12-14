@@ -45,11 +45,11 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 .route svg{width:100%;height:auto;display:block;margin-top:14px;border:1px solid var(--line);border-radius:4px}
 .route p{font-size:13px;color:var(--tx2);margin:10px 0 0}
 .route p a{color:var(--gold2)}
-.stop figure{margin:0;display:flex;flex-direction:column;min-height:100%}
-.stop figure img{width:100%;flex:1 1 auto;min-height:232px;object-fit:cover;border-radius:3px;display:block;background:var(--line)}
+.stop figure{margin:0;display:flex;flex-direction:column;align-self:start}
+.stop figure img{width:100%;height:auto;max-height:440px;object-fit:contain;border-radius:3px;display:block;background:linear-gradient(180deg,#efe7d6,#e6dcc4)}
 .stop figcaption{font-size:11px;color:var(--tx2);margin-top:8px;line-height:1.5}
 .stop figcaption a{color:var(--tx2)}
-@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:26px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1;min-height:0}.stop figure img{flex:none;min-height:0;aspect-ratio:16/9}}
+@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:26px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1;min-height:0}.stop figure img{flex:none;min-height:0;max-height:72vh}}
 .dl{scroll-margin-top:18px;border-top:1px solid var(--gold);border-bottom:1px solid var(--line);padding:20px 0 22px;margin:0 0 30px}
 .dl h2{font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 6px}
 .dl p{font-size:13.5px;color:var(--tx2);margin:0 0 16px;max-width:42em}
@@ -349,14 +349,14 @@ h1{font-family:var(--serif);font-size:29px;font-weight:600;margin:0 0 12px;line-
 .dur{color:var(--gold);font-size:13px;font-weight:400;margin-left:6px;white-space:nowrap}
 .line{font-size:14px;color:var(--tx2);margin:5px 0}.line b{color:var(--tx)}
 audio{width:100%;margin-top:14px}
-.stop figure{margin:0;display:flex;flex-direction:column;min-height:100%}.stop figure img{width:100%;flex:1 1 auto;min-height:232px;object-fit:cover;border-radius:3px;display:block;background:var(--line)}
+.stop figure{margin:0;display:flex;flex-direction:column;align-self:start}.stop figure img{width:100%;height:auto;max-height:440px;object-fit:contain;border-radius:3px;display:block;background:linear-gradient(180deg,#efe7d6,#e6dcc4)}
 .stop figcaption{font-size:11px;color:var(--tx2);margin-top:8px;line-height:1.5}
 details{margin-top:14px;font-size:14.5px;border-top:1px solid var(--line);padding-top:10px}
 summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 .route{margin:0 0 28px}.route summary{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--tx)}
 .route svg{width:100%;height:auto;display:block;margin-top:14px;border:1px solid var(--line);border-radius:4px}
 .route p{font-size:13px;color:var(--tx2)}
-@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:25px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1;min-height:0}.stop figure img{flex:none;min-height:0;aspect-ratio:16/9}}</style>
+@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:25px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1;min-height:0}.stop figure img{flex:none;min-height:0;max-height:72vh}}</style>
 </head><body><div class="wrap">
 <p class="eyebrow">Grand Egyptian Museum · Audio Guide</p>
 <h1>大埃及博物馆 · 中文语音讲解</h1>
