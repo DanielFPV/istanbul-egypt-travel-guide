@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1160" width="720" height="1160" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="720" height="1160" fill="#faf7f0"/>
+  <text x="60" y="62" font-size="34" font-weight="700" fill="#2b2620">大埃及博物馆 · 导览路线图</text>
+  <text x="60" y="100" font-size="20" fill="#6f6455">按讲解步行顺序 · 右侧数字为各版本站点编号</text>
+  <path d="M620 36 L660 96 L580 96 Z" fill="none" stroke="#a97c2f" stroke-width="3"/>
+  <text x="620" y="82" text-anchor="middle" font-size="16" fill="#a97c2f">金字塔方向</text>
+  
+  <circle cx="86" cy="194" r="27" fill="#b98a3e"/>
+  <text x="86" y="203" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">1</text>
+  <rect x="140" y="150" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
+  <text x="166" y="188" font-size="26" font-weight="700" fill="#2b2620">入口广场 · 悬空方尖碑</text>
+  <text x="166" y="220" font-size="19" fill="#6f6455">过安检后先停这里</text>
+  <text x="636" y="188" text-anchor="end" font-size="17" fill="#a97c2f">精华 1</text>
+  <text x="636" y="212" text-anchor="end" font-size="17" fill="#6f6455">一小时 1</text>
+  <text x="636" y="236" text-anchor="end" font-size="17" fill="#6f6455">两小时 1–2</text><path d="M86 224 L86 278" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 268 L86 284 L98 268" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="86" cy="332" r="27" fill="#a97c2f"/>
+  <text x="86" y="341" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">2</text>
+  <rect x="140" y="288" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
+  <text x="166" y="326" font-size="26" font-weight="700" fill="#2b2620">大厅 · 拉美西斯二世巨像</text>
+  <text x="166" y="358" font-size="19" fill="#6f6455">进门大中庭，先看全貌</text>
+  <text x="636" y="326" text-anchor="end" font-size="17" fill="#a97c2f">精华 2</text>
+  <text x="636" y="350" text-anchor="end" font-size="17" fill="#6f6455">一小时 2–3</text>
+  <text x="636" y="374" text-anchor="end" font-size="17" fill="#6f6455">两小时 3–5</text><path d="M86 362 L86 416" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 406 L86 422 L98 406" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="86" cy="470" r="27" fill="#96702c"/>
+  <text x="86" y="479" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">3</text>
+  <rect x="140" y="426" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
+  <text x="166" y="464" font-size="26" font-weight="700" fill="#2b2620">大阶梯</text>
+  <text x="166" y="496" font-size="19" fill="#6f6455">边上楼边听，顶层看金字塔窗</text>
+  <text x="636" y="464" text-anchor="end" font-size="17" fill="#a97c2f">精华 3–5</text>
+  <text x="636" y="488" text-anchor="end" font-size="17" fill="#6f6455">一小时 4–7</text>
+  <text x="636" y="512" text-anchor="end" font-size="17" fill="#6f6455">两小时 6–11</text><path d="M86 500 L86 554" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 544 L86 560 L98 544" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="86" cy="608" r="27" fill="#85652a"/>
+  <text x="86" y="617" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">4</text>
+  <rect x="140" y="564" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
+  <text x="166" y="602" font-size="26" font-weight="700" fill="#2b2620">主展厅</text>
+  <text x="166" y="634" font-size="19" fill="#6f6455">按时代走：早期→中王国→新王国→末期</text>
+  <text x="636" y="602" text-anchor="end" font-size="17" fill="#a97c2f">精华 6–9</text>
+  <text x="636" y="626" text-anchor="end" font-size="17" fill="#6f6455">一小时 8–15</text>
+  <text x="636" y="650" text-anchor="end" font-size="17" fill="#6f6455">两小时 12–26</text><path d="M86 638 L86 692" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 682 L86 698 L98 682" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="86" cy="746" r="27" fill="#c19a3f"/>
+  <text x="86" y="755" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">5</text>
+  <rect x="140" y="702" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
+  <text x="166" y="740" font-size="26" font-weight="700" fill="#2b2620">图坦卡蒙展厅</text>
+  <text x="166" y="772" font-size="19" fill="#6f6455">神龛、黄金面具、内脏箱、宝座战车</text>
+  <text x="636" y="740" text-anchor="end" font-size="17" fill="#a97c2f">精华 10–13</text>
+  <text x="636" y="764" text-anchor="end" font-size="17" fill="#6f6455">一小时 16–20</text>
+  <text x="636" y="788" text-anchor="end" font-size="17" fill="#6f6455">两小时 27–31</text><path d="M86 776 L86 830" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 820 L86 836 L98 820" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="86" cy="884" r="27" fill="#755a26"/>
+  <text x="86" y="893" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">6</text>
+  <rect x="140" y="840" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
+  <text x="166" y="878" font-size="26" font-weight="700" fill="#2b2620">胡夫太阳船</text>
+  <text x="166" y="910" font-size="19" fill="#6f6455">沿船身一侧慢慢走</text>
+  <text x="636" y="878" text-anchor="end" font-size="17" fill="#a97c2f">精华 14</text>
+  <text x="636" y="902" text-anchor="end" font-size="17" fill="#6f6455">一小时 21</text>
+  <text x="636" y="926" text-anchor="end" font-size="17" fill="#6f6455">两小时 32</text><path d="M86 914 L86 968" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 958 L86 974 L98 958" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="86" cy="1022" r="27" fill="#6f6455"/>
+  <text x="86" y="1031" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">7</text>
+  <rect x="140" y="978" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
+  <text x="166" y="1016" font-size="26" font-weight="700" fill="#2b2620">出口 · 广场收尾</text>
+  <text x="166" y="1048" font-size="19" fill="#6f6455">回望立面与方尖碑</text>
+  <text x="636" y="1016" text-anchor="end" font-size="17" fill="#a97c2f">精华 15</text>
+  <text x="636" y="1040" text-anchor="end" font-size="17" fill="#6f6455">一小时 22</text>
+  <text x="636" y="1064" text-anchor="end" font-size="17" fill="#6f6455">两小时 32*</text>
+  <text x="60" y="1108" font-size="18" fill="#6f6455">* 两小时版第 32 站含胡夫太阳船与广场收尾。</text>
+  <text x="60" y="1138" font-size="18" font-weight="700" fill="#a97c2f">示意图，非官方平面图，现场以馆内指示为准。</text>
+</svg>
