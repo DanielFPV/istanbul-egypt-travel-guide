@@ -460,11 +460,8 @@ body.lib-open{overflow:hidden}
         <div class="fld"><label for="tier">预算档位</label><select id="tier"><option value="1">经济档</option><option value="2" selected>舒适档</option></select></div>
       </div>
       <div class="tools">
-        <button class="primary" onclick="downloadICS()">加入日历（.ics）</button>
-        <button onclick="copyICS()">复制 .ics 文本</button>
-        <button onclick="copyAll()">复制全文行程</button>
+        <button class="primary" onclick="copyAll()">复制全文行程</button>
         <button onclick="window.print()">打印 / 存 PDF</button>
-        <button onclick="resetChecks()">清空勾选记录</button>
         <button onclick="clearLocal()">清除本地设置</button>
       </div>
       <p class="hint" style="margin:12px 2px 0">通用模板说明：本页不含任何一次具体出行的航班号、出发日期与人数。上面的设置只保存在本机浏览器（localStorage），不会上传；共用电脑时别人能看到填写内容，清浏览器数据会丢失，换设备不会同步。点「清除本地设置」可一键删掉本页保存的全部内容。</p>
