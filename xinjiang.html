@@ -958,20 +958,47 @@ function locHTML(loc){
   const rtl=/[\u0600-\u06FF]/.test(loc.l);
   return `<span class="loc-row"><button type="button" class="speak-btn" data-speak="${esc(loc.l)}" data-lang="zh-CN" title="点一下，听当地语言念这个地名" aria-label="听当地语言发音">\u{1F50A}</button><a class="it-loc" href="${mapsUrl(loc.q,"")}" target="_blank" rel="noopener" title="点开在谷歌地图查看位置（给司机看当地语言名）"><span lang="zh-CN"${rtl?' dir="rtl"':''}>${esc(loc.l)}</span><span class="loc-go">\u{1F4CD} 地图</span></a></span>`;
 }
+/* 当地语言朗读（小喇叭）：iOS Safari 注意——语音列表异步加载需预热；
+   cancel() 后立刻 speak() 会被系统吞掉需延时；合成器可能处于 paused 需 resume；
+   无对应语言语音/静音时系统不报错也不出声，需看门狗检测并给用户提示。 */
+let _ttsVoices=[];
+function _ttsLoadVoices(){try{_ttsVoices=("speechSynthesis" in window)?window.speechSynthesis.getVoices():[];}catch(e){_ttsVoices=[];}}
+if("speechSynthesis" in window){_ttsLoadVoices();if(window.speechSynthesis.addEventListener)window.speechSynthesis.addEventListener("voiceschanged",_ttsLoadVoices);else window.speechSynthesis.onvoiceschanged=_ttsLoadVoices;}
+let _ttsUtter=null,_ttsWatch=null;
 function speakText(btn){
   if(!("speechSynthesis" in window)){toast("这台设备不支持语音朗读");return;}
+  const synth=window.speechSynthesis;
   const txt=btn.dataset.speak,lang=btn.dataset.lang||"ar-EG";
-  if(window.speechSynthesis.speaking){
-    window.speechSynthesis.cancel();
+  const wasBusy=synth.speaking||synth.pending;
+  if(wasBusy){
+    synth.cancel();
     document.querySelectorAll(".speak-btn.playing").forEach(b=>b.classList.remove("playing"));
     if(speakText._last===txt){speakText._last="";return;}
   }
-  const u=new SpeechSynthesisUtterance(txt);u.lang=lang;u.rate=.85;
-  const v=window.speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().indexOf(lang.slice(0,2))===0);
-  if(v)u.voice=v;
-  speakText._last=txt;btn.classList.add("playing");
-  u.onend=u.onerror=()=>{btn.classList.remove("playing");speakText._last="";};
-  window.speechSynthesis.speak(u);
+  _ttsLoadVoices();
+  toast("正在朗读当地语言…");
+  const start=retry=>{
+    const u=new SpeechSynthesisUtterance(txt);u.lang=lang;u.rate=.85;u.volume=1;
+    const norm=s=>(s||"").toLowerCase().replace(/_/g,"-");
+    const vs=_ttsVoices.length?_ttsVoices:synth.getVoices();
+    const v=vs.find(v=>norm(v.lang)===norm(lang))||vs.find(v=>norm(v.lang).indexOf(norm(lang).slice(0,2))===0);
+    if(v)u.voice=v;
+    _ttsUtter=u;speakText._last=txt;btn.classList.add("playing");
+    let started=false;
+    const done=()=>{clearTimeout(_ttsWatch);btn.classList.remove("playing");if(speakText._last===txt)speakText._last="";};
+    u.onstart=()=>{started=true;};
+    u.onend=done;
+    u.onerror=e=>{const err=e&&e.error;done();if(err&&err!=="canceled"&&err!=="interrupted")toast("朗读失败：请检查手机静音开关与音量，或在系统设置里下载该语言语音后重试");};
+    try{synth.resume();}catch(e){}
+    synth.speak(u);
+    clearTimeout(_ttsWatch);
+    _ttsWatch=setTimeout(()=>{
+      if(started||synth.speaking)return;
+      if(!retry){try{synth.cancel();synth.resume();}catch(e){}setTimeout(()=>start(true),150);}
+      else{done();toast("没能朗读：请确认没开静音、音量已打开，并已下载该语言语音（设置→辅助功能→朗读内容→声音）");}
+    },1500);
+  };
+  if(wasBusy)setTimeout(()=>start(false),150);else start(false);
 }
 document.addEventListener("click",e=>{const b=e.target.closest(".speak-btn");if(!b)return;e.preventDefault();e.stopPropagation();speakText(b);});
 function renderDays(){
