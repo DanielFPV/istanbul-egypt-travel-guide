@@ -867,7 +867,7 @@ const DAYS=[{n:1,city:"伊斯坦布尔",tag:"15:00 落地 · 老城初见",title
    desc:"埃及旅游与文物部决定自 2026 年 11 月 1 日起外国成人票涨到 1,830 EGP（按埃镑计价、刷卡结算；美元与人民币换算随汇率浮动，以 tickets.gem.eg 结算页为准），外国学生 / 6–25 岁 920 EGP，6 岁以下免费；一票含图坦卡蒙展厅、大楼梯、胡夫太阳船、主展厅，不再单独加收图坦卡蒙。官方售票站首页明确写着「这是唯一官方售票网站，其他平台购票本馆概不负责」；自 2025 年 12 月 1 日起现场售票柜台已停售，必须提前网上选入场时段，热门时段会售罄。",
    cost:()=>"1,830 EGP（约 ¥275）/ 外国成人（2026-11-01 起，按埃镑计价，以结算页为准）；学生 / 6–25 岁 920 EGP（约 ¥138）；6 岁以下免费；官方语音导览约 250 EGP（约 ¥37），中文讲解见下方免费板块",
    links:()=>[L("GEM 官方唯一售票站","ticket",()=>"https://tickets.gem.eg/"),L("GEM 官方售票站（visit-gem 已跳转至此）","info",()=>"https://tickets.gem.eg/"),L("官方涨价公告 · Ahram","info",()=>"https://english.ahram.org.eg/NewsClubWorldCup2025/2025/580158.aspx"),L("中文深度讲解（不含门票）","ticket",()=>klook("大埃及博物馆 中文讲解"))],
-   tip:"官网开放时间：展厅 09:00 开始（建筑群 08:30），常规日展厅 18:00 关，周三 / 周六延长到 21:00（建筑群 22:00），闭馆前 1 小时停止入场。审订后订 12:00 或 13:00 的入场窗口，最晚 17:00 入场（常规日展厅 18:00 关、闭馆前 1 小时停止入场；周三 / 六展厅 21:00 关、20:00 停止入场）：图坦卡蒙展厅 + 大楼梯 + 主展厅 + 胡夫太阳船至少要 4 小时，原来 09:00 进、13:00 赶去萨卡拉是砍掉了半个馆。类别选 foreigners / 非埃及籍；只收 Visa / Mastercard，不接受 American Express；票不退不改、日期时段写死，别买错。visit-gem.com 已跳转至 tickets.gem.eg，认准 tickets.gem.eg，警惕其他仿冒售票域名；外卡偶尔被拒，多试一张 Visa 或让持牌地接代订。讲解：馆内官方语音导览约 250 EGP（约 ¥37），有手机 App 与手持设备两种形式；已确认语种为阿拉伯语、英语、日语，中文是否提供尚未确认，以馆方当日说明为准——所以条目下方附了免费中文语音讲解，点开讲解页逐站播放即可，带耳机和充电宝。注意别和解放广场（Tahrir）的老埃及博物馆混淆：老馆不在本行程主线内，D3 去的是吉萨的大埃及博物馆 GEM。",tipC:"gold",
+   tip:"官网开放时间：展厅 09:00 开始（建筑群 08:30），常规日展厅 18:00 关，周三 / 周六延长到 21:00（建筑群 22:00），闭馆前 1 小时停止入场。审订后订 12:00 或 13:00 的入场窗口，最晚 17:00 入场（常规日展厅 18:00 关、闭馆前 1 小时停止入场；周三 / 六展厅 21:00 关、20:00 停止入场）：图坦卡蒙展厅 + 大楼梯 + 主展厅 + 胡夫太阳船至少要 4 小时，原来 09:00 进、13:00 赶去萨卡拉是砍掉了半个馆。类别选 foreigners / 非埃及籍；只收 Visa / Mastercard，不接受 American Express；票不退不改、日期时段写死，别买错。visit-gem.com 已跳转至 tickets.gem.eg，认准 tickets.gem.eg，警惕其他仿冒售票域名；外卡偶尔被拒，多试一张 Visa 或让持牌地接代订。讲解：馆内官方语音导览约 250 EGP（约 ¥37），有手机 App 与手持设备两种形式；已确认语种为阿拉伯语、英语、日语，中文是否提供尚未确认，以馆方当日说明为准——所以条目下方附了中文语音讲解，点开讲解页逐站播放即可，带耳机和充电宝。注意别和解放广场（Tahrir）的老埃及博物馆混淆：老馆不在本行程主线内，D3 去的是吉萨的大埃及博物馆 GEM。",tipC:"gold",
    dyn:c=>!c.start?null:((weekday(c.d(3))===3||weekday(c.d(3))===6)?"小彩蛋：你的 D3 是周三 / 周六，GEM 展厅延长到 21:00、建筑群到 22:00（最后入场 20:00），可以从容待到傍晚看夜景外立面。":null)},
   {t:"20:00",name:"固力宫 Tanoura 苏菲旋转舞（仅周三 / 周六）",loc:{l:"وكالة الغوري",q:"Wekalet El Ghouri, Cairo, Egypt"},badge:"可选 · 真文化",badgeC:"b-opt",
    desc:"Wekalet El Ghouri——16 世纪商队驿站改的石砌庭院里，埃及国家遗产舞蹈团现场奏乐、彩色裙摆连续旋转的 Tanoura，是苏菲传统在开罗最正宗也最便宜的现场。只有周三和周六晚演出，周二没有；20:00 前到场，官方票价外国人 90 EGP（≈ ¥11）/ 埃及人 15 EGP，现场现金购买、座位不对号，提前 45–60 分钟到。第三方含接送的打包票常报到 $15 以上，没必要。金字塔声光秀已直接取消，不再作为替换项。",
@@ -1263,7 +1263,7 @@ const CHECKS=[
   links:c=>{const s=STAYS.find(x=>x.key==="hrg");return [L(s.city+" · "+STAY_LABELS[C.tier],"hotel",cc=>bk(stayOf(s.key,C.tier)[0].n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>stayOf(s.key,C.tier)[0].n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人")]}},
  {id:"hotel5",p:2,name:"酒店⑤ 伊斯坦布尔返程 D9–D12（4晚）",when:"提前 3–4 周",why:"下单前核对房型：需要双床的别订成大床房，以订单页写的为准；选可免费取消的房；早到晚退和行李寄存提前跟酒店确认。两档备选对比在「住宿方案」页，下面是当前档位首推。",
   links:c=>{const s=STAYS.find(x=>x.key==="ist2");return [L(s.city+" · "+STAY_LABELS[C.tier],"hotel",cc=>bk(stayOf(s.key,C.tier)[0].n,cc.d(s.ci),cc.d(s.co),cc.pax),cc=>stayOf(s.key,C.tier)[0].n+"，入住 "+cc.d(s.ci)+"，退房 "+cc.d(s.co)+"，"+cc.pax+" 人")]}},
- {id:"gem",p:1,name:"大埃及博物馆 GEM 时段票 + 中文讲解点开即听",when:"提前 3–7 天",why:"现场售票柜台已停售、每日限流、票不可退改；只认 tickets.gem.eg 这一个域名。讲解提前准备：馆内官方语音导览约 250 EGP（约 ¥37，App / 手持设备），已确认阿拉伯语、英语、日语，中文未确认——D3 条目下方有免费中文语音讲解（精华 / 一小时 / 两小时三版），点开讲解页按步行顺序逐站播放，带耳机和充电宝。",
+ {id:"gem",p:1,name:"大埃及博物馆 GEM 时段票 + 中文讲解点开即听",when:"提前 3–7 天",why:"现场售票柜台已停售、每日限流、票不可退改；只认 tickets.gem.eg 这一个域名。讲解提前准备：馆内官方语音导览约 250 EGP（约 ¥37，App / 手持设备），已确认阿拉伯语、英语、日语，中文未确认——D3 条目下方有中文语音讲解（精华 / 一小时 / 两小时三版），点开讲解页按步行顺序逐站播放，带耳机和充电宝。",
   links:()=>[L("官方唯一售票站","ticket",()=>"https://tickets.gem.eg/"),L("官方涨价公告","info",()=>"https://english.ahram.org.eg/NewsClubWorldCup2025/2025/580158.aspx"),L("中文语音讲解 · 点开即听","info",()=>"gem-audio.html?v=1h")]},
  {id:"mon",p:2,name:"埃及古迹电子票（吉萨 / 帝王谷 / 卡纳克 / 卢克索神庙 / 哈特谢普苏特）",when:"提前 1–2 周",why:"官方站一次下单多个景点，邮件收一份含全部二维码的 PDF，手机扫码入园；景区已基本不收现金。",
   links:()=>[L("官方购票首页","ticket",()=>"https://egymonuments.com/"),L("官方景点总目录","ticket",()=>"https://egymonuments.com/locations"),L("吉萨高原","ticket",()=>"https://egymonuments.com/details/Pyramids"),L("帝王谷","ticket",()=>"https://egymonuments.com/details/ValleyOfKings"),L("卡纳克","ticket",()=>"https://egymonuments.com/details/KarnakTemple")]},
@@ -1710,7 +1710,7 @@ document.addEventListener("click",e=>{const b=e.target.closest(".speak-btn");if(
 function buildGemAudio(){
   const sec=document.createElement("section");
   sec.className="gem-audio";sec.id="gemAudio";sec.setAttribute("aria-label","大埃及博物馆中文语音讲解");
-  sec.innerHTML=`<h3>大埃及博物馆 · 中文语音讲解（免费）</h3>
+  sec.innerHTML=`<h3>大埃及博物馆 · 中文语音讲解</h3>
     <p class="gem-sub">馆内官方语音导览约 250 EGP（约 ¥37，手机 App / 手持设备），已确认阿拉伯语、英语、日语，<b>中文尚未确认</b>。下面是按实际步行顺序录制的原创中文讲解，三版任选，点开讲解页、走到哪一站就点哪一站播放，立刻开始听，不用下载。带耳机和充电宝；讲解时长不含走路、排队与拍照，馆内请给足 4–5 小时。内容如与馆内标识出入，以馆内为准。</p>
     <div class="gem-switch" role="group" aria-label="讲解版本">
       <a class="lnk info" href="gem-audio.html?v=short"><span class="dot"></span>▶ 精华版 · 15 站 · 26 分钟</a>
