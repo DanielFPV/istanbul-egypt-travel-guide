@@ -10,118 +10,148 @@
 <meta name="apple-mobile-web-app-title" content="旅行计划库">
 <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
 <style>
-:root{--bg:#faf7f0;--card:#fff;--tx:#2b2620;--tx2:#6f6455;--line:#e3d9c8;--gold:#a97c2f}
-@media(prefers-color-scheme:dark){:root{--bg:#171410;--card:#221d17;--tx:#f0e8da;--tx2:#b3a68f;--line:#3a332a;--gold:#d9a94e}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
-.wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}
-a.back{color:var(--gold);text-decoration:none;font-size:14px}
-h1{font-size:24px;margin:14px 0 6px} .sub{color:var(--tx2);font-size:14px;margin:0 0 18px}
-.switch{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
-.switch button{flex:1;min-width:100px;padding:12px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--tx);font-size:15px;cursor:pointer}
-.switch button.on{border-color:var(--gold);color:var(--gold);font-weight:700}
-.stop{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 12px}
-.stop h2{font-size:17px;margin:0 0 6px} .dur{color:var(--gold);font-size:13px;font-weight:400}
-.line{font-size:14px;color:var(--tx2);margin:4px 0}
-.play{margin-top:12px;display:flex;align-items:center;gap:10px}
-.play button{background:var(--gold);color:#fff;border:0;border-radius:999px;padding:12px 22px;font-size:16px;cursor:pointer;min-width:128px}
-.play button:disabled{opacity:.6}
-audio{width:100%}
-details{margin-top:10px;font-size:14px}summary{color:var(--gold);cursor:pointer}
-.route{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 18px}.route summary{font-size:16px;font-weight:700}.route svg{width:100%;height:auto;display:block;margin-top:10px;border-radius:8px}.route p{font-size:13px;color:var(--tx2);margin:8px 0 0}
-
-.stop{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:16px}
+:root{--bg:#f7f2e7;--card:#fffdf8;--tx:#2b2620;--tx2:#6f6455;--line:#e0d4bd;--gold:#a97c2f;--gold2:#8a6524;--serif:"Songti SC","STSong","Noto Serif SC",serif}
+@media(prefers-color-scheme:dark){:root{--bg:#171410;--card:#211b14;--tx:#f0e8da;--tx2:#b3a68f;--line:#3a332a;--gold:#d9a94e;--gold2:#d9a94e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 20px 56px}
+a.back{color:var(--tx2);text-decoration:none;font-size:13px;letter-spacing:.08em}
+.eyebrow{font-size:11px;letter-spacing:.34em;color:var(--gold);margin:30px 0 10px;text-transform:uppercase}
+h1{font-family:var(--serif);font-size:31px;font-weight:600;letter-spacing:.02em;margin:0 0 12px;line-height:1.3}
+.sub{color:var(--tx2);font-size:14.5px;margin:0 0 26px;max-width:42em}
+.rule{border:0;border-top:1px solid var(--gold);margin:0 0 26px;opacity:.55}
+h2.sec{font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 4px}
+.switch{display:flex;gap:0;margin:0 0 8px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+.switch button{flex:1;min-width:0;padding:13px 6px;border:0;border-right:1px solid var(--line);background:transparent;color:var(--tx2);font-size:15px;cursor:pointer;line-height:1.45}
+.switch button:last-child{border-right:0}
+.switch button small{font-size:12px;color:var(--tx2)}
+.switch button.on{background:var(--tx);color:var(--bg);font-weight:600}
+.switch button.on small{color:var(--bg);opacity:.75}
+.stop{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px 22px 18px;margin:0 0 14px;display:grid;grid-template-columns:minmax(0,1fr) 208px;gap:22px}
 .stop.noimg{grid-template-columns:minmax(0,1fr)}
+.stop h2{font-family:var(--serif);font-size:18.5px;font-weight:600;margin:0 0 8px;line-height:1.45}
+.dur{color:var(--gold);font-size:13px;font-weight:400;font-family:-apple-system,sans-serif;margin-left:6px;white-space:nowrap}
+.line{font-size:14px;color:var(--tx2);margin:5px 0}
+.line b{color:var(--tx);font-weight:600}
+.play{margin-top:16px}
+.play button{background:transparent;color:var(--gold2);border:1px solid var(--gold);border-radius:999px;padding:0 26px;min-height:50px;font-size:15.5px;letter-spacing:.06em;cursor:pointer}
+.play button:active{background:var(--gold);color:#fff}
+.play button:disabled{opacity:.55}
+audio{width:100%;margin-top:4px}
+details{margin-top:14px;font-size:14.5px;border-top:1px solid var(--line);padding-top:10px}
+summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
+.tb p{margin:10px 0}
+.route{margin:0 0 30px}
+.route summary{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--tx);letter-spacing:.02em}
+.route svg{width:100%;height:auto;display:block;margin-top:14px;border:1px solid var(--line);border-radius:4px}
+.route p{font-size:13px;color:var(--tx2);margin:10px 0 0}
+.route p a{color:var(--gold2)}
 .stop figure{margin:0}
-.stop figure img{width:100%;height:220px;object-fit:cover;border-radius:10px;display:block;background:var(--line)}
-.stop figcaption{font-size:11px;color:var(--tx2);margin-top:6px;line-height:1.5}
+.stop figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;display:block;background:var(--line)}
+.stop figcaption{font-size:11px;color:var(--tx2);margin-top:7px;line-height:1.55}
 .stop figcaption a{color:var(--tx2)}
-@media(max-width:640px){.stop{grid-template-columns:minmax(0,1fr)}.stop figure{order:-1}.stop figure img{height:190px}}
-.dl{background:var(--card);border:1px solid var(--gold);border-radius:12px;padding:16px;margin:0 0 18px}.dl h2{font-size:17px;margin:0 0 6px}.dl p{font-size:13.5px;color:var(--tx2);margin:0 0 12px}.dl .row{display:flex;gap:8px;flex-wrap:wrap}.dl button{flex:1;min-width:100px;padding:12px 8px;border:0;border-radius:10px;background:var(--gold);color:#fff;font-size:15px;cursor:pointer}.dl button:disabled{opacity:.55}#dl-status{font-size:13.5px;color:var(--gold);margin:12px 0 0;min-height:1.4em}
-
-.play button{min-height:54px;font-size:17px}
-.stop.current{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
-.nextbtn{margin-top:12px;width:100%;min-height:56px;border:0;border-radius:12px;background:var(--gold);color:#fff;font-size:17px;font-weight:700;cursor:pointer}
-.flowbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px;font-size:15px}
+@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:26px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1}.stop figure img{aspect-ratio:16/9}}
+.dl{border-top:1px solid var(--gold);border-bottom:1px solid var(--line);padding:20px 0 22px;margin:0 0 30px}
+.dl h2{font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 6px}
+.dl p{font-size:13.5px;color:var(--tx2);margin:0 0 16px;max-width:42em}
+.dl .row{display:flex;gap:10px;flex-wrap:wrap}
+.dl button{flex:1;min-width:104px;padding:13px 8px;border:1px solid var(--gold);border-radius:4px;background:transparent;color:var(--gold2);font-size:15px;cursor:pointer;line-height:1.5}
+.dl button small{color:var(--tx2);font-size:12px}
+.dl button:active{background:var(--gold);color:#fff}
+.dl button:disabled{opacity:.5}
+#dl-status{font-size:13.5px;color:var(--gold2);margin:14px 0 0;min-height:1.4em}
+.stop.current{border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
+.nextbtn{margin-top:14px;width:100%;min-height:54px;border:0;border-radius:4px;background:var(--tx);color:var(--bg);font-size:16px;font-weight:600;letter-spacing:.04em;cursor:pointer}
+.flowbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 0;margin:0 0 20px;border-bottom:1px solid var(--line);font-size:14.5px}
 .flowbar label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px}
-.flowbar input{width:22px;height:22px}
-#resume-btn{min-height:48px;border:1px solid var(--gold);background:transparent;color:var(--gold);border-radius:10px;padding:10px 16px;font-size:15px;font-weight:700;cursor:pointer}
-.foot{color:var(--tx2);font-size:12.5px;margin-top:24px;line-height:1.9}
+.flowbar input{width:20px;height:20px;accent-color:var(--gold)}
+#resume-btn{min-height:46px;border:1px solid var(--gold);background:transparent;color:var(--gold2);border-radius:999px;padding:8px 18px;font-size:14.5px;font-weight:600;cursor:pointer}
+.foot{color:var(--tx2);font-size:12.5px;margin-top:30px;line-height:1.9;border-top:1px solid var(--line);padding-top:16px}
+.foot a{color:var(--gold2)}
 </style>
 </head>
 <body><div class="wrap">
 <a class="back" href="index.html#day-3">← 返回土耳其 × 埃及手册 D3</a>
+<p class="eyebrow">Grand Egyptian Museum · Audio Guide</p>
 <h1>大埃及博物馆 · 中文语音讲解</h1>
 <p class="sub">原创讲解，按进馆步行顺序录制。选好版本，走到哪一站就点哪一站的播放，立刻开始听，不用下载。带耳机和充电宝；讲解时长不含走路与排队，馆内请给足 4–5 小时。内容如与馆内标识出入，以馆内为准。</p>
-<details class="route" open><summary>导览路线图（点开/收起）</summary>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1160" width="100%" role="img" aria-label="大埃及博物馆导览路线示意图" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
-  <rect width="100%" role="img" aria-label="大埃及博物馆导览路线示意图" fill="#faf7f0"/>
-  <text x="60" y="62" font-size="34" font-weight="700" fill="#2b2620">大埃及博物馆 · 导览路线图</text>
-  <text x="60" y="100" font-size="20" fill="#6f6455">按讲解步行顺序 · 右侧数字为各版本站点编号</text>
-  <path d="M620 36 L660 96 L580 96 Z" fill="none" stroke="#a97c2f" stroke-width="3"/>
-  <text x="620" y="82" text-anchor="middle" font-size="16" fill="#a97c2f">金字塔方向</text>
-  
-  <circle cx="86" cy="194" r="27" fill="#b98a3e"/>
-  <text x="86" y="203" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">1</text>
-  <rect x="140" y="150" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
-  <text x="166" y="188" font-size="26" font-weight="700" fill="#2b2620">入口广场 · 悬空方尖碑</text>
-  <text x="166" y="220" font-size="19" fill="#6f6455">过安检后先停这里</text>
-  <text x="636" y="188" text-anchor="end" font-size="17" fill="#a97c2f">精华 1</text>
-  <text x="636" y="212" text-anchor="end" font-size="17" fill="#6f6455">一小时 1</text>
-  <text x="636" y="236" text-anchor="end" font-size="17" fill="#6f6455">两小时 1–2</text><path d="M86 224 L86 278" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 268 L86 284 L98 268" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="86" cy="332" r="27" fill="#a97c2f"/>
-  <text x="86" y="341" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">2</text>
-  <rect x="140" y="288" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
-  <text x="166" y="326" font-size="26" font-weight="700" fill="#2b2620">大厅 · 拉美西斯二世巨像</text>
-  <text x="166" y="358" font-size="19" fill="#6f6455">进门大中庭，先看全貌</text>
-  <text x="636" y="326" text-anchor="end" font-size="17" fill="#a97c2f">精华 2</text>
-  <text x="636" y="350" text-anchor="end" font-size="17" fill="#6f6455">一小时 2–3</text>
-  <text x="636" y="374" text-anchor="end" font-size="17" fill="#6f6455">两小时 3–5</text><path d="M86 362 L86 416" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 406 L86 422 L98 406" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="86" cy="470" r="27" fill="#96702c"/>
-  <text x="86" y="479" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">3</text>
-  <rect x="140" y="426" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
-  <text x="166" y="464" font-size="26" font-weight="700" fill="#2b2620">大阶梯</text>
-  <text x="166" y="496" font-size="19" fill="#6f6455">边上楼边听，顶层看金字塔窗</text>
-  <text x="636" y="464" text-anchor="end" font-size="17" fill="#a97c2f">精华 3–5</text>
-  <text x="636" y="488" text-anchor="end" font-size="17" fill="#6f6455">一小时 4–7</text>
-  <text x="636" y="512" text-anchor="end" font-size="17" fill="#6f6455">两小时 6–11</text><path d="M86 500 L86 554" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 544 L86 560 L98 544" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="86" cy="608" r="27" fill="#85652a"/>
-  <text x="86" y="617" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">4</text>
-  <rect x="140" y="564" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
-  <text x="166" y="602" font-size="26" font-weight="700" fill="#2b2620">主展厅</text>
-  <text x="166" y="634" font-size="19" fill="#6f6455">按时代走：早期→中王国→新王国→末期</text>
-  <text x="636" y="602" text-anchor="end" font-size="17" fill="#a97c2f">精华 6–9</text>
-  <text x="636" y="626" text-anchor="end" font-size="17" fill="#6f6455">一小时 8–15</text>
-  <text x="636" y="650" text-anchor="end" font-size="17" fill="#6f6455">两小时 12–26</text><path d="M86 638 L86 692" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 682 L86 698 L98 682" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="86" cy="746" r="27" fill="#c19a3f"/>
-  <text x="86" y="755" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">5</text>
-  <rect x="140" y="702" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
-  <text x="166" y="740" font-size="26" font-weight="700" fill="#2b2620">图坦卡蒙展厅</text>
-  <text x="166" y="772" font-size="19" fill="#6f6455">神龛、黄金面具、内脏箱、宝座战车</text>
-  <text x="636" y="740" text-anchor="end" font-size="17" fill="#a97c2f">精华 10–13</text>
-  <text x="636" y="764" text-anchor="end" font-size="17" fill="#6f6455">一小时 16–20</text>
-  <text x="636" y="788" text-anchor="end" font-size="17" fill="#6f6455">两小时 27–31</text><path d="M86 776 L86 830" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 820 L86 836 L98 820" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="86" cy="884" r="27" fill="#755a26"/>
-  <text x="86" y="893" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">6</text>
-  <rect x="140" y="840" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
-  <text x="166" y="878" font-size="26" font-weight="700" fill="#2b2620">胡夫太阳船</text>
-  <text x="166" y="910" font-size="19" fill="#6f6455">沿船身一侧慢慢走</text>
-  <text x="636" y="878" text-anchor="end" font-size="17" fill="#a97c2f">精华 14</text>
-  <text x="636" y="902" text-anchor="end" font-size="17" fill="#6f6455">一小时 21</text>
-  <text x="636" y="926" text-anchor="end" font-size="17" fill="#6f6455">两小时 32</text><path d="M86 914 L86 968" stroke="#a97c2f" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><path d="M74 958 L86 974 L98 958" fill="none" stroke="#a97c2f" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="86" cy="1022" r="27" fill="#6f6455"/>
-  <text x="86" y="1031" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">7</text>
-  <rect x="140" y="978" width="520" height="92" rx="14" fill="#ffffff" stroke="#e3d9c8"/>
-  <text x="166" y="1016" font-size="26" font-weight="700" fill="#2b2620">出口 · 广场收尾</text>
-  <text x="166" y="1048" font-size="19" fill="#6f6455">回望立面与方尖碑</text>
-  <text x="636" y="1016" text-anchor="end" font-size="17" fill="#a97c2f">精华 15</text>
-  <text x="636" y="1040" text-anchor="end" font-size="17" fill="#6f6455">一小时 22</text>
-  <text x="636" y="1064" text-anchor="end" font-size="17" fill="#6f6455">两小时 32*</text>
-  <text x="60" y="1108" font-size="18" fill="#6f6455">* 两小时版第 32 站含胡夫太阳船与广场收尾。</text>
-  <text x="60" y="1138" font-size="18" font-weight="700" fill="#a97c2f">示意图，非官方平面图，现场以馆内指示为准。</text>
+<hr class="rule">
+<details class="route" open><summary>导览路线</summary>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 988" width="100%" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="大埃及博物馆导览路线示意图">
+<rect width="100%" fill="#f7f2e7"/>
+<text x="48" y="64" font-size="13" letter-spacing="4" fill="#a97c2f">GRAND EGYPTIAN MUSEUM</text>
+<text x="48" y="104" font-size="30" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">导览路线</text>
+<text x="48" y="134" font-size="15" fill="#6f6455">按讲解的步行顺序排列，右侧为各版本对应的站点编号。</text>
+<line x1="48" y1="156" x2="688" y2="156" stroke="#a97c2f" stroke-width="1"/>
+<text x="520" y="182" text-anchor="middle" font-size="13" letter-spacing="2" fill="#8a6524">精华</text>
+<text x="590" y="182" text-anchor="middle" font-size="13" letter-spacing="2" fill="#8a6524">一小时</text>
+<text x="660" y="182" text-anchor="middle" font-size="13" letter-spacing="2" fill="#8a6524">两小时</text>
+<line x1="92" y1="247" x2="92" y2="317" stroke="#c9b896" stroke-width="1"/>
+<circle cx="92" cy="230" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
+<text x="92" y="235" text-anchor="middle" font-size="14" fill="#8a6524">1</text>
+<text x="132" y="228" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">入口广场</text>
+<text x="132" y="254" font-size="15" fill="#6f6455">悬空方尖碑 · 过安检后，先在广场停留</text>
+<text x="520" y="234" text-anchor="middle" font-size="16" fill="#2b2620">1</text>
+<text x="590" y="234" text-anchor="middle" font-size="16" fill="#2b2620">1</text>
+<text x="660" y="234" text-anchor="middle" font-size="16" fill="#2b2620">1–2</text>
+<line x1="132" y1="274" x2="688" y2="274" stroke="#e3d9c8" stroke-width="1"/>
+<line x1="92" y1="351" x2="92" y2="421" stroke="#c9b896" stroke-width="1"/>
+<circle cx="92" cy="334" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
+<text x="92" y="339" text-anchor="middle" font-size="14" fill="#8a6524">2</text>
+<text x="132" y="332" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">大中庭</text>
+<text x="132" y="358" font-size="15" fill="#6f6455">拉美西斯二世巨像 · 进门先看全貌，再走近</text>
+<text x="520" y="338" text-anchor="middle" font-size="16" fill="#2b2620">2</text>
+<text x="590" y="338" text-anchor="middle" font-size="16" fill="#2b2620">2–3</text>
+<text x="660" y="338" text-anchor="middle" font-size="16" fill="#2b2620">3–5</text>
+<line x1="132" y1="378" x2="688" y2="378" stroke="#e3d9c8" stroke-width="1"/>
+<line x1="92" y1="455" x2="92" y2="525" stroke="#c9b896" stroke-width="1"/>
+<circle cx="92" cy="438" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
+<text x="92" y="443" text-anchor="middle" font-size="14" fill="#8a6524">3</text>
+<text x="132" y="436" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">大阶梯</text>
+<text x="132" y="462" font-size="15" fill="#6f6455">王、神与石棺 · 边上楼边听，顶层看窗外</text>
+<text x="520" y="442" text-anchor="middle" font-size="16" fill="#2b2620">3–5</text>
+<text x="590" y="442" text-anchor="middle" font-size="16" fill="#2b2620">4–7</text>
+<text x="660" y="442" text-anchor="middle" font-size="16" fill="#2b2620">6–11</text>
+<line x1="132" y1="482" x2="688" y2="482" stroke="#e3d9c8" stroke-width="1"/>
+<line x1="92" y1="559" x2="92" y2="629" stroke="#c9b896" stroke-width="1"/>
+<circle cx="92" cy="542" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
+<text x="92" y="547" text-anchor="middle" font-size="14" fill="#8a6524">4</text>
+<text x="132" y="540" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">主展厅</text>
+<text x="132" y="566" font-size="15" fill="#6f6455">四个时代 · 早期 → 中王国 → 新王国 → 末期</text>
+<text x="520" y="546" text-anchor="middle" font-size="16" fill="#2b2620">6–9</text>
+<text x="590" y="546" text-anchor="middle" font-size="16" fill="#2b2620">8–15</text>
+<text x="660" y="546" text-anchor="middle" font-size="16" fill="#2b2620">12–26</text>
+<line x1="132" y1="586" x2="688" y2="586" stroke="#e3d9c8" stroke-width="1"/>
+<line x1="92" y1="663" x2="92" y2="733" stroke="#c9b896" stroke-width="1"/>
+<circle cx="92" cy="646" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
+<text x="92" y="651" text-anchor="middle" font-size="14" fill="#8a6524">5</text>
+<text x="132" y="644" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">图坦卡蒙展厅</text>
+<text x="132" y="670" font-size="15" fill="#6f6455">黄金面具与神龛 · 全馆高潮，预留排队时间</text>
+<text x="520" y="650" text-anchor="middle" font-size="16" fill="#2b2620">10–13</text>
+<text x="590" y="650" text-anchor="middle" font-size="16" fill="#2b2620">16–20</text>
+<text x="660" y="650" text-anchor="middle" font-size="16" fill="#2b2620">27–31</text>
+<line x1="132" y1="690" x2="688" y2="690" stroke="#e3d9c8" stroke-width="1"/>
+<line x1="92" y1="767" x2="92" y2="837" stroke="#c9b896" stroke-width="1"/>
+<circle cx="92" cy="750" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
+<text x="92" y="755" text-anchor="middle" font-size="14" fill="#8a6524">6</text>
+<text x="132" y="748" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">胡夫太阳船</text>
+<text x="132" y="774" font-size="15" fill="#6f6455">四千五百年的木船 · 沿船身一侧慢慢走</text>
+<text x="520" y="754" text-anchor="middle" font-size="16" fill="#2b2620">14</text>
+<text x="590" y="754" text-anchor="middle" font-size="16" fill="#2b2620">21</text>
+<text x="660" y="754" text-anchor="middle" font-size="16" fill="#2b2620">32</text>
+<line x1="132" y1="794" x2="688" y2="794" stroke="#e3d9c8" stroke-width="1"/>
+<circle cx="92" cy="854" r="16" fill="#f7f2e7" stroke="#a97c2f" stroke-width="1"/>
+<text x="92" y="859" text-anchor="middle" font-size="14" fill="#8a6524">7</text>
+<text x="132" y="852" font-size="23" font-weight="600" fill="#2b2620" font-family="'Songti SC','Noto Serif SC',serif">出口广场</text>
+<text x="132" y="878" font-size="15" fill="#6f6455">收尾 · 回望立面与方尖碑</text>
+<text x="520" y="858" text-anchor="middle" font-size="16" fill="#2b2620">15</text>
+<text x="590" y="858" text-anchor="middle" font-size="16" fill="#2b2620">22</text>
+<text x="660" y="858" text-anchor="middle" font-size="16" fill="#2b2620">32*</text>
+<line x1="132" y1="898" x2="688" y2="898" stroke="#e3d9c8" stroke-width="1"/>
+<text x="48" y="952" font-size="13.5" fill="#6f6455">* 两小时版第 32 站含胡夫太阳船与广场收尾。示意图，非官方平面图，现场以馆内指示为准。</text>
 </svg>
 
-<p>示意图，非官方平面图，现场以馆内指示为准。可<a href="assets/gem-route-map.svg" download>下载路线图</a>存到手机，馆内没信号也能看。</p></details>
-<section class="dl" aria-label="下载离线版">
+<p>可<a href="assets/gem-route-map.svg" download>下载路线图</a>存到手机，馆内没信号也能看。</p></details>
+<section class="dl" id="offline" aria-label="下载离线版">
 <h2>下载离线版（馆内没信号也能听）</h2>
 <p>选一个版本，整版一次下载成单个文件：全部站点音频、讲解词和路线图都装在里面。存到手机后，没信号也能逐站点开播放。建议在酒店 Wi-Fi 下提前下好。</p>
 <div class="row">
@@ -284,23 +314,32 @@ ${paras?`<details><summary>讲解词全文（点开）</summary>${paras}</detail
   return `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>大埃及博物馆 · 中文语音讲解（${esc(V.label)} · 离线版）</title>
-<style>:root{--bg:#faf7f0;--card:#fff;--tx:#2b2620;--tx2:#6f6455;--line:#e3d9c8;--gold:#a97c2f}
-@media(prefers-color-scheme:dark){:root{--bg:#171410;--card:#221d17;--tx:#f0e8da;--tx2:#b3a68f;--line:#3a332a;--gold:#d9a94e}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
-.wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}h1{font-size:24px;margin:14px 0 6px}.sub{color:var(--tx2);font-size:14px}
-.stop{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 12px;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:16px}
-.stop.noimg{grid-template-columns:minmax(0,1fr)}.stop h2{font-size:17px;margin:0 0 6px}.dur{color:var(--gold);font-size:13px}
-.line{font-size:14px;color:var(--tx2);margin:4px 0}audio{width:100%;margin-top:12px}
-.stop figure{margin:0}.stop figure img{width:100%;height:220px;object-fit:cover;border-radius:10px;display:block}
-.stop figcaption{font-size:11px;color:var(--tx2);margin-top:6px;line-height:1.5}
-details{margin-top:10px;font-size:14px}summary{color:var(--gold);cursor:pointer}
-.route{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 18px}
-.route svg{width:100%;height:auto;display:block;margin-top:10px;border-radius:8px}
-@media(max-width:640px){.stop{grid-template-columns:minmax(0,1fr)}.stop figure{order:-1}.stop figure img{height:190px}}</style>
+<style>:root{--bg:#f7f2e7;--card:#fffdf8;--tx:#2b2620;--tx2:#6f6455;--line:#e0d4bd;--gold:#a97c2f;--serif:"Songti SC","STSong","Noto Serif SC",serif}
+@media(prefers-color-scheme:dark){:root{--bg:#171410;--card:#211b14;--tx:#f0e8da;--tx2:#b3a68f;--line:#3a332a;--gold:#d9a94e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:780px;margin:0 auto;padding:28px 20px 56px}
+.eyebrow{font-size:11px;letter-spacing:.34em;color:var(--gold);margin:8px 0 10px;text-transform:uppercase}
+h1{font-family:var(--serif);font-size:29px;font-weight:600;margin:0 0 12px;line-height:1.3}.sub{color:var(--tx2);font-size:14.5px;margin:0 0 24px}
+.stop{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px;margin:0 0 14px;display:grid;grid-template-columns:minmax(0,1fr) 208px;gap:22px}
+.stop.noimg{grid-template-columns:minmax(0,1fr)}
+.stop h2{font-family:var(--serif);font-size:18.5px;font-weight:600;margin:0 0 8px;line-height:1.45}
+.dur{color:var(--gold);font-size:13px;font-weight:400;margin-left:6px;white-space:nowrap}
+.line{font-size:14px;color:var(--tx2);margin:5px 0}.line b{color:var(--tx)}
+audio{width:100%;margin-top:14px}
+.stop figure{margin:0}.stop figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;display:block;background:var(--line)}
+.stop figcaption{font-size:11px;color:var(--tx2);margin-top:7px;line-height:1.55}
+details{margin-top:14px;font-size:14.5px;border-top:1px solid var(--line);padding-top:10px}
+summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
+.route{margin:0 0 28px}.route summary{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--tx)}
+.route svg{width:100%;height:auto;display:block;margin-top:14px;border:1px solid var(--line);border-radius:4px}
+.route p{font-size:13px;color:var(--tx2)}
+@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:25px}.stop{grid-template-columns:minmax(0,1fr);gap:16px;padding:18px}.stop figure{order:-1}.stop figure img{aspect-ratio:16/9}}</style>
 </head><body><div class="wrap">
+<p class="eyebrow">Grand Egyptian Museum · Audio Guide</p>
 <h1>大埃及博物馆 · 中文语音讲解</h1>
 <p class="sub">${esc(V.label)} · 共 ${V.stops} 站 · ${esc(V.total)} · 离线版：音频已全部装进这个文件，没信号也能逐站点开听。图片需联网，离线自动隐藏。带耳机和充电宝；内容如与馆内标识出入，以馆内为准。</p>
-<details class="route" open><summary>导览路线图（点开/收起）</summary>${routeSvg||""}<p>示意图，非官方平面图，现场以馆内指示为准。</p></details>
+<hr class="rule">
+<details class="route" open><summary>导览路线</summary>${routeSvg||""}<p>示意图，非官方平面图，现场以馆内指示为准。</p></details>
 ${cards}
 </div><script>document.addEventListener("play",e=>{document.querySelectorAll("audio").forEach(a=>{if(a!==e.target)a.pause();});},true);<\/script>
 </body></html>`;
