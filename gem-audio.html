@@ -58,7 +58,7 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 .dl button small{color:var(--tx2);font-size:12px}
 .dl button:active{background:var(--gold);color:#fff}
 .dl button:disabled{opacity:.5}
-#dl-status{font-size:13.5px;color:var(--gold2);margin:14px 0 0;min-height:1.4em}
+#dl-status,#cache-status{font-size:13.5px;color:var(--gold2);margin:14px 0 0;min-height:1.4em}
 .stop.current{border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
 .nextbtn{margin-top:14px;width:100%;min-height:54px;border:0;border-radius:4px;background:var(--tx);color:var(--bg);font-size:16px;font-weight:600;letter-spacing:.04em;cursor:pointer}
 .flowbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 0;margin:0 0 20px;border-bottom:1px solid var(--line);font-size:14.5px}
@@ -304,7 +304,7 @@ function loadAudio(i){
 }
 document.addEventListener("click",async e=>{
   const vb=e.target.closest("[data-v]");
-  if(vb){ver=vb.getAttribute("data-v");history.replaceState(null,"","gem-audio.html?v="+ver);renderSwitch();renderCards();window.scrollTo({top:0});return;}
+  if(vb){const y=window.scrollY;ver=vb.getAttribute("data-v");history.replaceState(null,"","gem-audio.html?v="+ver);renderSwitch();renderCards();window.scrollTo({top:y,behavior:"instant"});requestAnimationFrame(()=>window.scrollTo({top:y,behavior:"instant"}));const nb=document.querySelector("[data-v=\""+ver+"\"]");if(nb)nb.focus({preventScroll:true});return;}
   const b=e.target.closest("[data-play]");if(!b)return;
   const i=Number(b.getAttribute("data-play"));b.disabled=true;b.textContent="加载中…";
   try{
@@ -479,16 +479,17 @@ async function cacheAllAudio(btn){
 document.getElementById("cache-all")?.addEventListener("click",e=>cacheAllAudio(e.currentTarget));
 refreshCacheStatus();
 
-function markCurrent(i){
+function markCurrent(i,scroll){
   document.querySelectorAll(".stop.current").forEach(el=>el.classList.remove("current"));
   const card=document.getElementById("stop-"+i);
-  if(card){card.classList.add("current");card.scrollIntoView({behavior:"smooth",block:"start"});}
+  if(card){card.classList.add("current");if(scroll)card.scrollIntoView({behavior:"smooth",block:"start"});}
 }
-function playStop(i){
+function playStop(i,intentional){
   const card=document.getElementById("stop-"+i);if(!card)return;
+  if(intentional)markCurrent(i,true);
   const btn=card.querySelector("[data-play]");
   if(btn){btn.click();}
-  else{const a=card.querySelector("audio");if(a){markCurrent(i);a.currentTime=0;a.play();}}
+  else{const a=card.querySelector("audio");if(a){markCurrent(i,intentional);a.currentTime=0;a.play();}}
 }
 function onStopEnded(i){
   const V=GEM_AUDIO[ver];
@@ -498,15 +499,14 @@ function onStopEnded(i){
     return;
   }
   const auto=document.getElementById("auto-next");
-  if(auto&&auto.checked){playStop(i+1);return;}
+  if(auto&&auto.checked){playStop(i+1,true);return;}
   const slot=document.querySelector("#stop-"+i+" .nextslot");
   if(slot){
     slot.innerHTML="";
     const nb=document.createElement("button");nb.type="button";nb.className="nextbtn";
     nb.textContent="下一站："+V.items[i+1][0]+" ▶";
-    nb.addEventListener("click",()=>playStop(i+1));
+    nb.addEventListener("click",()=>playStop(i+1,true));
     slot.appendChild(nb);
-    nb.scrollIntoView({behavior:"smooth",block:"center"});
   }
 }
 function initResume(){
@@ -519,7 +519,7 @@ function initResume(){
     btn.textContent="继续上次："+GEM_AUDIO[last.ver].label.split("·")[0].trim()+" 第"+(last.idx+1)+"站";
     btn.addEventListener("click",()=>{
       if(ver!==last.ver){ver=last.ver;history.replaceState(null,"","gem-audio.html?v="+ver);renderSwitch();renderCards();}
-      markCurrent(last.idx);
+      markCurrent(last.idx,true);
     });
   }catch(e){}
 }

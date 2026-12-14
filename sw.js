@@ -1,6 +1,6 @@
 // 世界旅行计划库 · 离线缓存
 // 作用：在线打开过一次后，断网也能从桌面图标进首页、点进讲解页、逐站播放已缓存音频。
-const VERSION = "v3";
+const VERSION = "v4";
 const SHELL_CACHE = "travel-shell-" + VERSION;
 const RUNTIME_CACHE = "travel-runtime-" + VERSION;
 const AUDIO_CACHE = "travel-audio-v1"; // 固定名：页面更新时不丢已缓存音频
