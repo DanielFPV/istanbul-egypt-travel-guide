@@ -67,6 +67,14 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 .flowbar label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px}
 .flowbar input{width:20px;height:20px;accent-color:var(--gold)}
 #resume-btn{min-height:46px;border:1px solid var(--gold);background:transparent;color:var(--gold2);border-radius:999px;padding:8px 18px;font-size:14.5px;font-weight:600;cursor:pointer}
+.stop{scroll-margin-top:84px}
+.nowbar{position:fixed;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:8px;max-width:min(92vw,540px);min-height:48px;padding:10px 20px;border:1px solid var(--gold);border-radius:999px;background:var(--tx);color:var(--bg);font-size:14.5px;font-weight:600;letter-spacing:.03em;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.28);white-space:nowrap}
+.nowbar[hidden]{display:none}
+.nowbar.top{top:calc(env(safe-area-inset-top,0px) + 12px)}
+.nowbar.bottom{bottom:calc(env(safe-area-inset-bottom,0px) + 14px)}
+.nowbar .arrow{color:var(--gold);font-size:16px;line-height:1;flex:none}
+.nowbar .label{overflow:hidden;text-overflow:ellipsis}
+.nowbar:active{opacity:.85}
 .foot{color:var(--tx2);font-size:12.5px;margin-top:30px;line-height:1.9;border-top:1px solid var(--line);padding-top:16px}
 .foot a{color:var(--gold2)}
 </style>
@@ -166,6 +174,7 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 <span style="color:var(--tx2);font-size:13px">走到哪站点哪站；播完会出现「下一站」大按钮。无室内定位，靠你手动点站。</span>
 </div>
 <div id="cards"></div>
+<button type="button" id="now-playing" class="nowbar top" hidden aria-label="回到正在播放的站点"><span class="arrow" aria-hidden="true">↑</span><span class="label"></span></button>
 <p class="foot">可选：讲解词文字版下载——<a href="assets/gem-audio/transcript-short.md" download>精华版</a> · <a href="assets/gem-audio/transcript-1h.md" download>一小时版</a> · <a href="assets/gem-audio/transcript-2h.md" download>两小时版</a>。馆内官方语音导览约 250 EGP（约 ¥37），已确认阿拉伯语、英语、日语，中文未确认，以馆方当日说明为准。别和解放广场的老埃及博物馆混淆，这里讲的是吉萨的大埃及博物馆 GEM。<details style="margin-top:10px"><summary>图片来源</summary><ul id="img-credits" style="margin:8px 0 0;padding-left:18px"></ul></details><br>本站记录访问 IP、城市与页面用于统计，保留 90 天。</p>
 </div>
 <script>
@@ -297,7 +306,7 @@ function loadAudio(i){
 }
 document.addEventListener("click",async e=>{
   const vb=e.target.closest("[data-v]");
-  if(vb){const y=window.scrollY;ver=vb.getAttribute("data-v");history.replaceState(null,"","gem-audio.html?v="+ver);renderSwitch();renderCards();window.scrollTo({top:y,behavior:"instant"});requestAnimationFrame(()=>window.scrollTo({top:y,behavior:"instant"}));const nb=document.querySelector("[data-v=\""+ver+"\"]");if(nb)nb.focus({preventScroll:true});return;}
+  if(vb){const y=window.scrollY;activeAudio=null;activeIdx=null;activeVer=null;if(nowBtn)nowBtn.hidden=true;ver=vb.getAttribute("data-v");history.replaceState(null,"","gem-audio.html?v="+ver);renderSwitch();renderCards();window.scrollTo({top:y,behavior:"instant"});requestAnimationFrame(()=>window.scrollTo({top:y,behavior:"instant"}));const nb=document.querySelector("[data-v=\""+ver+"\"]");if(nb)nb.focus({preventScroll:true});return;}
   const b=e.target.closest("[data-play]");if(!b)return;
   const i=Number(b.getAttribute("data-play"));b.disabled=true;b.textContent="加载中…";
   try{
@@ -386,6 +395,40 @@ async function cacheAllAudio(btn){
 document.getElementById("cache-all")?.addEventListener("click",e=>cacheAllAudio(e.currentTarget));
 refreshCacheStatus();
 
+// ---- 回到正在播放：播放卡片滑出屏幕时，顶部/底部悬浮按钮一键跳回 ----
+let activeAudio=null,activeIdx=null,activeVer=null,nowRaf=0;
+const nowBtn=document.getElementById("now-playing");
+function updateNowBar(){
+  if(!nowBtn)return;
+  if(!activeAudio||activeAudio.paused||activeAudio.ended||activeVer!==ver||activeIdx===null){nowBtn.hidden=true;return;}
+  const card=document.getElementById("stop-"+activeIdx);
+  if(!card){nowBtn.hidden=true;return;}
+  const r=card.getBoundingClientRect();
+  const vh=window.innerHeight||document.documentElement.clientHeight;
+  if(r.bottom>0&&r.top<vh){nowBtn.hidden=true;return;}
+  const above=r.bottom<=0;
+  nowBtn.className="nowbar "+(above?"top":"bottom");
+  nowBtn.querySelector(".arrow").textContent=above?"↑":"↓";
+  nowBtn.querySelector(".label").textContent="回到正在播放 · "+GEM_AUDIO[activeVer].items[activeIdx][0];
+  nowBtn.hidden=false;
+}
+function scheduleNowBar(){if(nowRaf)return;nowRaf=requestAnimationFrame(()=>{nowRaf=0;updateNowBar();});}
+if(nowBtn)nowBtn.addEventListener("click",()=>{
+  const card=activeIdx===null?null:document.getElementById("stop-"+activeIdx);
+  if(card)card.scrollIntoView({behavior:"smooth",block:"start"});
+});
+window.addEventListener("scroll",scheduleNowBar,{passive:true});
+window.addEventListener("resize",scheduleNowBar);
+document.addEventListener("play",e=>{
+  if(!(e.target instanceof HTMLAudioElement))return;
+  const card=e.target.closest(".stop");
+  if(!card)return;
+  activeAudio=e.target;activeIdx=Number(card.id.replace("stop-",""));activeVer=ver;
+  scheduleNowBar();
+},true);
+["pause","ended"].forEach(ev=>document.addEventListener(ev,e=>{
+  if(e.target===activeAudio)scheduleNowBar();
+},true));
 function markCurrent(i,scroll){
   document.querySelectorAll(".stop.current").forEach(el=>el.classList.remove("current"));
   const card=document.getElementById("stop-"+i);
