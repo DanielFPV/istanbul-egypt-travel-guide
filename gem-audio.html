@@ -37,6 +37,14 @@ details{margin-top:10px;font-size:14px}summary{color:var(--gold);cursor:pointer}
 .stop figcaption a{color:var(--tx2)}
 @media(max-width:640px){.stop{grid-template-columns:minmax(0,1fr)}.stop figure{order:-1}.stop figure img{height:190px}}
 .dl{background:var(--card);border:1px solid var(--gold);border-radius:12px;padding:16px;margin:0 0 18px}.dl h2{font-size:17px;margin:0 0 6px}.dl p{font-size:13.5px;color:var(--tx2);margin:0 0 12px}.dl .row{display:flex;gap:8px;flex-wrap:wrap}.dl button{flex:1;min-width:100px;padding:12px 8px;border:0;border-radius:10px;background:var(--gold);color:#fff;font-size:15px;cursor:pointer}.dl button:disabled{opacity:.55}#dl-status{font-size:13.5px;color:var(--gold);margin:12px 0 0;min-height:1.4em}
+
+.play button{min-height:54px;font-size:17px}
+.stop.current{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.nextbtn{margin-top:12px;width:100%;min-height:56px;border:0;border-radius:12px;background:var(--gold);color:#fff;font-size:17px;font-weight:700;cursor:pointer}
+.flowbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px;font-size:15px}
+.flowbar label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px}
+.flowbar input{width:22px;height:22px}
+#resume-btn{min-height:48px;border:1px solid var(--gold);background:transparent;color:var(--gold);border-radius:10px;padding:10px 16px;font-size:15px;font-weight:700;cursor:pointer}
 .foot{color:var(--tx2);font-size:12.5px;margin-top:24px;line-height:1.9}
 </style>
 </head>
@@ -124,6 +132,11 @@ details{margin-top:10px;font-size:14px}summary{color:var(--gold);cursor:pointer}
 <p id="dl-status" role="status"></p>
 </section>
 <div class="switch" role="group" aria-label="讲解版本"></div>
+<div class="flowbar">
+<label><input type="checkbox" id="auto-next"> 播完自动放下一站</label>
+<button type="button" id="resume-btn" hidden></button>
+<span style="color:var(--tx2);font-size:13px">走到哪站点哪站；播完会出现「下一站」大按钮。无室内定位，靠你手动点站。</span>
+</div>
 <div id="cards"></div>
 <p class="foot">可选：讲解词文字版下载——<a href="assets/gem-audio/transcript-short.md" download>精华版</a> · <a href="assets/gem-audio/transcript-1h.md" download>一小时版</a> · <a href="assets/gem-audio/transcript-2h.md" download>两小时版</a>。馆内官方语音导览约 250 EGP（约 ¥37），已确认阿拉伯语、英语、日语，中文未确认，以馆方当日说明为准。别和解放广场的老埃及博物馆混淆，这里讲的是吉萨的大埃及博物馆 GEM。<br>本站记录访问 IP、城市与页面用于统计，保留 90 天。</p>
 </div>
@@ -191,12 +204,13 @@ function renderCards(){
     const im=imgFor(it[0]);
     const fig=im?`<figure><img src="${im[0]}" alt="${esc(im[1])}" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(im[1])} · 图：<a href="${im[3]}" target="_blank" rel="noopener">${esc(im[2])}</a></figcaption></figure>`:"";
     return `
-  <article class="stop${im?"":" noimg"}">
+  <article class="stop${im?"":" noimg"}" id="stop-${i}">
     <div>
     <h2>${esc(it[0])} <span class="dur">${fmt(it[1])}</span></h2>
     <p class="line"><b>站位：</b>${esc(it[2])}</p>
     <p class="line"><b>看点：</b>${esc(it[3])}</p>
     <div class="play"><button type="button" data-play="${i}">▶ 播放这一站</button></div>
+    <div class="nextslot"></div>
     <details data-idx="${i}"><summary>讲解词全文（点开）</summary><div class="tb">点开后加载…</div></details>
     </div>${fig}
   </article>`;}).join("");
@@ -228,7 +242,11 @@ document.addEventListener("click",async e=>{
     const url=await loadAudio(i);
     document.querySelectorAll("audio").forEach(a=>a.pause());
     const a=document.createElement("audio");a.controls=true;a.src=url;a.setAttribute("aria-label",GEM_AUDIO[ver].items[i][0]+" 语音讲解");
-    b.replaceWith(a);await a.play();
+    b.replaceWith(a);
+    markCurrent(i);
+    try{localStorage.setItem("gem-last",JSON.stringify({ver:ver,idx:i}));}catch(e){}
+    a.addEventListener("ended",()=>onStopEnded(i));
+    await a.play();
   }catch(err){b.disabled=false;b.textContent="▶ 重试播放";}
 });
 document.addEventListener("play",e=>{document.querySelectorAll("audio").forEach(a=>{if(a!==e.target)a.pause();});},true);
@@ -258,7 +276,7 @@ function buildOfflineHTML(verKey, audios, transcriptText, routeSvg){
     let narr="";
     if(secs[i]){narr=(secs[i].split("讲解：")[1]||"").split(/\n下一站：/)[0].trim();}
     const paras=narr?narr.split(/\n\s*\n/).filter(Boolean).map(p=>"<p>"+esc(p.trim())+"</p>").join(""):"";
-    return `<article class="stop${im?"":" noimg"}"><div><h2>${esc(it[0])} <span class="dur">${fmt(it[1])}</span></h2>
+    return `<article class="stop${im?"":" noimg"}" id="stop-${i}"><div><h2>${esc(it[0])} <span class="dur">${fmt(it[1])}</span></h2>
 <p class="line"><b>站位：</b>${esc(it[2])}</p><p class="line"><b>看点：</b>${esc(it[3])}</p>
 <audio controls preload="metadata" src="data:audio/mpeg;base64,${audios[i]}"></audio>
 ${paras?`<details><summary>讲解词全文（点开）</summary>${paras}</details>`:""}</div>${fig}</article>`;
@@ -323,7 +341,52 @@ async function downloadOffline(verKey, btn){
 }
 
 document.addEventListener("click",e=>{const b=e.target.closest("[data-dl]");if(b)downloadOffline(b.getAttribute("data-dl"),b);});
-renderSwitch();renderCards();
+
+function markCurrent(i){
+  document.querySelectorAll(".stop.current").forEach(el=>el.classList.remove("current"));
+  const card=document.getElementById("stop-"+i);
+  if(card){card.classList.add("current");card.scrollIntoView({behavior:"smooth",block:"start"});}
+}
+function playStop(i){
+  const card=document.getElementById("stop-"+i);if(!card)return;
+  const btn=card.querySelector("[data-play]");
+  if(btn){btn.click();}
+  else{const a=card.querySelector("audio");if(a){markCurrent(i);a.currentTime=0;a.play();}}
+}
+function onStopEnded(i){
+  const V=GEM_AUDIO[ver];
+  if(i+1>=V.items.length){
+    const slot=document.querySelector("#stop-"+i+" .nextslot");
+    if(slot)slot.innerHTML='<p style="color:var(--gold);font-weight:700;margin:12px 0 0">这一版听完了，慢慢逛，出口在广场方向。</p>';
+    return;
+  }
+  const auto=document.getElementById("auto-next");
+  if(auto&&auto.checked){playStop(i+1);return;}
+  const slot=document.querySelector("#stop-"+i+" .nextslot");
+  if(slot){
+    slot.innerHTML="";
+    const nb=document.createElement("button");nb.type="button";nb.className="nextbtn";
+    nb.textContent="下一站："+V.items[i+1][0]+" ▶";
+    nb.addEventListener("click",()=>playStop(i+1));
+    slot.appendChild(nb);
+    nb.scrollIntoView({behavior:"smooth",block:"center"});
+  }
+}
+function initResume(){
+  try{
+    const raw=localStorage.getItem("gem-last");if(!raw)return;
+    const last=JSON.parse(raw);
+    if(!GEM_AUDIO[last.ver]||typeof last.idx!=="number")return;
+    const btn=document.getElementById("resume-btn");if(!btn)return;
+    btn.hidden=false;
+    btn.textContent="继续上次："+GEM_AUDIO[last.ver].label.split("·")[0].trim()+" 第"+(last.idx+1)+"站";
+    btn.addEventListener("click",()=>{
+      if(ver!==last.ver){ver=last.ver;history.replaceState(null,"","gem-audio.html?v="+ver);renderSwitch();renderCards();}
+      markCurrent(last.idx);
+    });
+  }catch(e){}
+}
+renderSwitch();renderCards();initResume();
 </script>
 <script>(function(){try{var payload=JSON.stringify({path:location.pathname,referrer:document.referrer});if(navigator.sendBeacon){navigator.sendBeacon("https://travel-visits.zhangchenyu8888.workers.dev/collect",new Blob([payload],{type:"text/plain"}));}else{fetch("https://travel-visits.zhangchenyu8888.workers.dev/collect",{method:"POST",body:payload,keepalive:true});}}catch(e){}})();</script>
 </body>
