@@ -38,6 +38,10 @@ h2.sec{font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 4px}
 .play button:active{background:var(--gold);color:#fff}
 .play button:disabled{opacity:.55}
 audio{width:100%;margin-top:4px}
+.playstate{display:flex;align-items:center;gap:8px;color:var(--gold2);font-size:13.5px;font-weight:600;letter-spacing:.04em;margin:0 0 8px}
+.playstate .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);flex:none}
+.playstate.playing .dot{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.78)}}
 details{margin-top:14px;font-size:14.5px;border-top:1px solid var(--line);padding-top:10px}
 summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 .tb p{margin:10px 0}
@@ -304,21 +308,115 @@ function loadAudio(i){
     s.onerror=rej;document.head.appendChild(s);
   });
 }
+// ---- 播放状态同步：页面状态行 + 锁屏 MediaSession，避免 iOS 原生控件图标滞后 ----
+let mediaStop={ver:null,idx:null};
+function setPlayState(a,text,playing){
+  const card=a.closest(".stop");if(!card)return;
+  const el=card.querySelector(".playstate");if(!el)return;
+  el.className="playstate"+(playing?" playing":"");
+  el.querySelector(".ptext").textContent=text;
+}
+function updatePositionState(a){
+  try{
+    if(!("mediaSession" in navigator)||typeof navigator.mediaSession.setPositionState!=="function")return;
+    if(!a||!isFinite(a.duration)||a.duration<=0)return;
+    navigator.mediaSession.setPositionState({
+      duration:a.duration,
+      playbackRate:a.playbackRate||1,
+      position:Math.min(Math.max(a.currentTime||0,0),a.duration)
+    });
+  }catch(e){}
+}
+function syncMediaSession(a,i,state){
+  const title=GEM_AUDIO[ver].items[i][0];
+  mediaStop={ver:ver,idx:i};
+  try{
+    if("mediaSession" in navigator){
+      if(typeof MediaMetadata!=="undefined"){
+        navigator.mediaSession.metadata=new MediaMetadata({
+          title:title,
+          artist:"大埃及博物馆 · 中文语音讲解",
+          album:GEM_AUDIO[ver].label
+        });
+      }
+      navigator.mediaSession.playbackState=state;
+      const setHandler=(action,fn)=>{try{navigator.mediaSession.setActionHandler(action,fn);}catch(e){}};
+      setHandler("play",()=>{if(activeAudio)activeAudio.play();});
+      setHandler("pause",()=>{if(activeAudio)activeAudio.pause();});
+      setHandler("seekbackward",d=>{if(activeAudio)activeAudio.currentTime=Math.max(0,activeAudio.currentTime-((d&&d.seekOffset)||10));});
+      setHandler("seekforward",d=>{if(activeAudio&&isFinite(activeAudio.duration))activeAudio.currentTime=Math.min(activeAudio.duration,activeAudio.currentTime+((d&&d.seekOffset)||10));});
+      setHandler("seekto",d=>{if(activeAudio&&d&&typeof d.seekTime==="number")activeAudio.currentTime=d.seekTime;});
+      setHandler("previoustrack",()=>{if(mediaStop.idx>0)playStop(mediaStop.idx-1,true);});
+      setHandler("nexttrack",()=>{if(mediaStop.idx!==null&&mediaStop.idx+1<GEM_AUDIO[mediaStop.ver].items.length)playStop(mediaStop.idx+1,true);});
+    }
+  }catch(e){}
+  updatePositionState(a);
+}
+function bindAudioState(a,i){
+  if(a.dataset.stateBound)return;a.dataset.stateBound="1";
+  let lastPos=0;
+  const playing=()=>{
+    activeAudio=a;activeIdx=i;activeVer=ver;
+    setPlayState(a,"正在播放 · "+GEM_AUDIO[ver].items[i][0],true);
+    syncMediaSession(a,i,"playing");scheduleNowBar();
+  };
+  a.addEventListener("play",playing);
+  a.addEventListener("playing",playing);
+  a.addEventListener("pause",()=>{
+    if(a.ended)return;
+    setPlayState(a,"已暂停 · "+GEM_AUDIO[ver].items[i][0],false);
+    if(activeAudio===a)syncMediaSession(a,i,"paused");
+    scheduleNowBar();
+  });
+  a.addEventListener("waiting",()=>{
+    setPlayState(a,"加载中 · "+GEM_AUDIO[ver].items[i][0],false);
+  });
+  a.addEventListener("ended",()=>{
+    setPlayState(a,"已播完 · "+GEM_AUDIO[ver].items[i][0],false);
+    if(activeAudio===a)syncMediaSession(a,i,"none");
+    updatePositionState(a);scheduleNowBar();
+  });
+  ["loadedmetadata","durationchange","seeked","ratechange"].forEach(ev=>a.addEventListener(ev,()=>{
+    if(activeAudio===a)updatePositionState(a);
+  }));
+  a.addEventListener("timeupdate",()=>{
+    const now=Date.now();
+    if(activeAudio===a&&now-lastPos>1000){lastPos=now;updatePositionState(a);}
+  });
+}
 document.addEventListener("click",async e=>{
   const vb=e.target.closest("[data-v]");
-  if(vb){const y=window.scrollY;activeAudio=null;activeIdx=null;activeVer=null;if(nowBtn)nowBtn.hidden=true;ver=vb.getAttribute("data-v");history.replaceState(null,"","gem-audio.html?v="+ver);renderSwitch();renderCards();window.scrollTo({top:y,behavior:"instant"});requestAnimationFrame(()=>window.scrollTo({top:y,behavior:"instant"}));const nb=document.querySelector("[data-v=\""+ver+"\"]");if(nb)nb.focus({preventScroll:true});return;}
+  if(vb){const y=window.scrollY;document.querySelectorAll("audio").forEach(a=>a.pause());activeAudio=null;activeIdx=null;activeVer=null;mediaStop={ver:null,idx:null};try{if("mediaSession" in navigator){navigator.mediaSession.playbackState="none";navigator.mediaSession.metadata=null;}}catch(err){}if(nowBtn)nowBtn.hidden=true;ver=vb.getAttribute("data-v");history.replaceState(null,"","gem-audio.html?v="+ver);renderSwitch();renderCards();window.scrollTo({top:y,behavior:"instant"});requestAnimationFrame(()=>window.scrollTo({top:y,behavior:"instant"}));const nb=document.querySelector("[data-v=\""+ver+"\"]");if(nb)nb.focus({preventScroll:true});return;}
   const b=e.target.closest("[data-play]");if(!b)return;
   const i=Number(b.getAttribute("data-play"));b.disabled=true;b.textContent="加载中…";
   try{
     const url=await loadAudio(i);
     document.querySelectorAll("audio").forEach(a=>a.pause());
-    const a=document.createElement("audio");a.controls=true;a.src=url;a.setAttribute("aria-label",GEM_AUDIO[ver].items[i][0]+" 语音讲解");
-    b.replaceWith(a);
+    const wrap=document.createElement("div");
+    const state=document.createElement("p");state.className="playstate";
+    state.innerHTML='<span class="dot" aria-hidden="true"></span><span class="ptext"></span>';
+    state.querySelector(".ptext").textContent="正在播放 · "+GEM_AUDIO[ver].items[i][0];
+    const a=document.createElement("audio");a.controls=true;a.preload="auto";a.src=url;
+    a.setAttribute("aria-label",GEM_AUDIO[ver].items[i][0]+" 语音讲解");
+    wrap.append(state,a);b.replaceWith(wrap);
+    activeAudio=a;activeIdx=i;activeVer=ver;
+    bindAudioState(a,i);
     markCurrent(i);
     try{localStorage.setItem("gem-last",JSON.stringify({ver:ver,idx:i}));}catch(e){}
     a.addEventListener("ended",()=>onStopEnded(i));
+    syncMediaSession(a,i,"playing");
+    a.load();
+    await new Promise(r=>requestAnimationFrame(r));
     await a.play();
-  }catch(err){b.disabled=false;b.textContent="▶ 重试播放";}
+    setPlayState(a,"正在播放 · "+GEM_AUDIO[ver].items[i][0],true);
+    syncMediaSession(a,i,"playing");
+  }catch(err){
+    const card=document.getElementById("stop-"+i);
+    const st=card&&card.querySelector(".playstate .ptext");
+    if(st)st.textContent="播放失败，请点播放器重试";
+    try{if("mediaSession" in navigator)navigator.mediaSession.playbackState="paused";}catch(e){}
+    if(b.isConnected){b.disabled=false;b.textContent="▶ 重试播放";}
+  }
 });
 document.addEventListener("play",e=>{document.querySelectorAll("audio").forEach(a=>{if(a!==e.target)a.pause();});},true);
 document.addEventListener("toggle",e=>{
@@ -439,7 +537,7 @@ function playStop(i,intentional){
   if(intentional)markCurrent(i,true);
   const btn=card.querySelector("[data-play]");
   if(btn){btn.click();}
-  else{const a=card.querySelector("audio");if(a){markCurrent(i,intentional);a.currentTime=0;a.play();}}
+  else{const a=card.querySelector("audio");if(a){activeAudio=a;activeIdx=i;activeVer=ver;bindAudioState(a,i);markCurrent(i,intentional);a.currentTime=0;setPlayState(a,"正在播放 · "+GEM_AUDIO[ver].items[i][0],true);syncMediaSession(a,i,"playing");a.play().then(()=>syncMediaSession(a,i,"playing")).catch(()=>syncMediaSession(a,i,"paused"));}}
 }
 function onStopEnded(i){
   const V=GEM_AUDIO[ver];
