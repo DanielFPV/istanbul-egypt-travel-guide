@@ -457,7 +457,7 @@ body.lib-open{overflow:hidden}
       <div class="controls">
         <div class="fld"><label for="start">出发日期（D1）</label><div class="datewrap"><input type="date" id="start" value=""><span class="dateph" id="dateph">选择出发日期</span></div></div>
         <div class="fld"><label for="from">出发城市（当前所在地）</label><select id="from"></select></div>
-        <div class="fld" id="customFld" style="display:none"><label for="fromCustom">自定义机场 · IATA 三字码</label><input type="text" id="fromCustom" maxlength="3" placeholder="如 DXB / LHR / SIN" autocomplete="off"></div>
+        <div class="fld" id="customFld" style="display:none"><label for="fromCustom">自定义机场 · IATA 三字码</label><input type="text" id="fromCustom" maxlength="3" placeholder="输入三字码，如 ABC" autocomplete="off"></div>
         <div class="fld"><label for="pax">同行人数</label><input type="number" id="pax" min="1" max="12" value="" placeholder="填写人数"></div>
         <div class="fld"><label for="rooms">房间数</label><input type="number" id="rooms" min="1" max="12" value="" placeholder="填写间数"></div>
         <div class="fld"><label for="tier">预算档位</label><select id="tier"><option value="" selected>请选择档位</option><option value="1">经济档</option><option value="2">舒适档</option></select></div>
@@ -567,10 +567,10 @@ body.lib-open{overflow:hidden}
    工具函数
    ============================================================ */
 const CITIES=[
- ["pvg","上海 浦东 PVG"],["pek","北京 首都 PEK"],["can","广州 CAN"],["tfu","成都 天府 TFU"],["szx","深圳 SZX"],["hkg","中国香港 HKG"],["hgh","杭州 HGH"],["xiy","西安 XIY"],["ckg","重庆 CKG"],
- ["dxb","迪拜 DXB"],["auh","阿布扎比 AUH"],["doh","多哈 DOH"],["ruh","利雅得 RUH"],["jed","吉达 JED"],["sin","新加坡 SIN"],["bkk","曼谷 BKK"],["kul","吉隆坡 KUL"],["nrt","东京 成田 NRT"],["icn","首尔 仁川 ICN"],
- ["lhr","伦敦 LHR"],["cdg","巴黎 CDG"],["fra","法兰克福 FRA"],["ams","阿姆斯特丹 AMS"],["jfk","纽约 JFK"],["yyz","多伦多 YYZ"],["syd","悉尼 SYD"],
- ["custom","其他机场（手填 IATA 代码）"]
+ ["pek","北京 首都 PEK"], ["pvg","上海 浦东 PVG"], ["hkg","中国香港 HKG"], ["tna","济南 遥墙 TNA"],
+ ["ist","伊斯坦布尔 IST"], ["cai","开罗 CAI"], ["urc","乌鲁木齐 URC"], ["nrt","东京 成田 NRT"],
+ ["bkk","曼谷 BKK"], ["cdg","巴黎 CDG"], ["svo","莫斯科 谢列梅捷沃 SVO"], ["msq","明斯克 MSQ"],
+ ["nbo","内罗毕 NBO"], ["custom","其他机场（手填 IATA 代码）"]
 ];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -673,6 +673,8 @@ const EXTRAS=[{"g": "莫斯科", "name": "普希金造型艺术博物馆", "en":
 let checks={};
 try{checks=JSON.parse(localStorage.getItem("russia_classic_checks_v1")||"{}")}catch(e){checks={}}
 try{const s=JSON.parse(localStorage.getItem("russia_classic_cfg_v1")||"null");if(s)C=Object.assign(C,s)}catch(e){}
+/* 出发城市列表更新迁移：旧保存的已移除预设城市转自定义机场并保留代码，不静默沿用已移除预设 */
+if(C.from&&!CITIES.some(v=>v[0]===C.from)){C.custom=String(C.from).toUpperCase().replace(/[^A-Z]/g,"").slice(0,3);C.from=C.custom.length===3?"custom":"";}
 /* 主题：用户手动选择优先，否则跟随系统 prefers-color-scheme，并同步地址栏 theme-color */
 function applyTheme(t,persist){
   const light=t==="light";
