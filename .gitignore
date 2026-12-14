@@ -14,3 +14,6 @@ Desktop.ini
 
 # Local fix intermediates (not published)
 .fix-work/
+
+# GEM audio MP3s are binary; upload via GitHub web UI (snapshot push is UTF-8 only)
+assets/gem-audio/**/*.mp3
