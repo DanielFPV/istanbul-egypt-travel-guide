@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#182036"/><stop offset="1" stop-color="#0d0f16"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<circle cx="1000" cy="190" r="120" fill="#c68a3e" fill-opacity="0.85"/>
+<circle cx="1000" cy="190" r="80" fill="#fff0d2" fill-opacity="0.75"/>
+<line x1="0" y1="470" x2="1200" y2="400" stroke="#c68a3e" stroke-opacity="0.45" stroke-width="3"/><line x1="0" y1="504" x2="1200" y2="434" stroke="#c68a3e" stroke-opacity="0.38" stroke-width="3"/><line x1="0" y1="538" x2="1200" y2="468" stroke="#c68a3e" stroke-opacity="0.31" stroke-width="3"/><line x1="0" y1="572" x2="1200" y2="502" stroke="#c68a3e" stroke-opacity="0.24" stroke-width="3"/><line x1="0" y1="606" x2="1200" y2="536" stroke="#c68a3e" stroke-opacity="0.16999999999999998" stroke-width="3"/>
+<rect x="64" y="64" width="6" height="502" fill="#c68a3e"/>
+<text x="110" y="126" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="34" fill="#ebe6dc">世界旅行计划库</text>
+<text x="108" y="262" font-family="'Noto Serif CJK SC','Songti SC','SimSun',serif" font-weight="bold" font-size="96" fill="#fffcf5">土耳其 × 埃及</text>
+<text x="110" y="360" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="40" fill="#f0ebe1">13 天 · 伊斯坦布尔 / 开罗 / 卢克索 / 赫尔格达</text>
+<text x="110" y="498" font-family="sans-serif" font-size="28" letter-spacing="2" fill="#c68a3e">İSTANBUL · CAIRO · LUXOR · HURGHADA</text>
+<text x="110" y="550" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="30" fill="#d7d2c8">每日行程 · 住宿方案 · 预算 · 官方核验</text>
+</svg>
