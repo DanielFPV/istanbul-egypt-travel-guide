@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>同行分账 · 旅行计划库</title>
+<meta name="description" content="四人同行分账：记一笔立刻看谁垫多了、谁还欠多少，结算只需最少几笔转账。">
+<meta name="theme-color" content="#f7f2e7">
+<style>
+:root{--bg:#f7f2e7;--card:#fffdf8;--tx:#2b2620;--tx2:#574c3d;--line:#e0d4bd;--gold:#835a22;--gold2:#75531c;--serif:"Songti SC","STSong","Noto Serif SC",serif}
+@media(prefers-color-scheme:dark){:root{--bg:#171410;--card:#211b14;--tx:#f0e8da;--tx2:#c9bda6;--line:#3a332a;--gold:#e0b25e;--gold2:#e8c078}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:28px 20px 56px}
+a.back{color:var(--tx2);text-decoration:none;font-size:13px;letter-spacing:.08em}
+.eyebrow{font-size:11px;letter-spacing:.34em;color:var(--gold);margin:30px 0 10px;text-transform:uppercase}
+h1{font-family:var(--serif);font-size:31px;font-weight:600;letter-spacing:.02em;margin:0 0 12px;line-height:1.3}
+.sub{color:var(--tx2);font-size:14.5px;margin:0 0 26px;max-width:42em}
+.rule{border:0;border-top:1px solid var(--gold);margin:0 0 26px;opacity:.55}
+h2.sec{font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 4px}
+.secnote{color:var(--tx2);font-size:13.5px;margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px 22px 18px;margin:0 0 14px}
+.card.current{border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
+label.f{display:block;font-size:13px;color:var(--tx2);letter-spacing:.06em;margin:14px 0 6px}
+label.f:first-child{margin-top:0}
+input[type=text],input[type=number],select{width:100%;min-height:50px;padding:10px 14px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--tx);font-size:16px;font-family:inherit}
+input:focus,select:focus{outline:1px solid var(--gold);border-color:var(--gold)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.switch{display:flex;margin:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+.switch button{flex:1;min-width:0;padding:13px 6px;border:0;border-right:1px solid var(--line);background:transparent;color:var(--tx2);font-size:15px;cursor:pointer;line-height:1.45;font-family:inherit}
+.switch button:last-child{border-right:0}
+.switch button.on{background:var(--tx);color:var(--bg);font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:46px;padding:8px 20px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--tx2);font-size:15px;cursor:pointer;font-family:inherit}
+.chip.on{border-color:var(--gold);color:var(--gold2);font-weight:600;box-shadow:inset 0 0 0 1px var(--gold)}
+.bigbtn{margin-top:20px;width:100%;min-height:54px;border:0;border-radius:4px;background:var(--tx);color:var(--bg);font-size:16px;font-weight:600;letter-spacing:.04em;cursor:pointer;font-family:inherit}
+.bigbtn:active{opacity:.85}
+.pillbtn{min-height:46px;border:1px solid var(--gold);background:transparent;color:var(--gold2);border-radius:999px;padding:8px 18px;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit}
+.pillbtn:active{background:var(--gold);color:#fff}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.person{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.person:last-child{border-bottom:0}
+.person .nm{font-family:var(--serif);font-size:17px;font-weight:600}
+.person .meta{font-size:13px;color:var(--tx2)}
+.person .net{font-size:17px;font-weight:600;text-align:right;white-space:nowrap}
+.net.pos{color:var(--gold2)}
+.net.neg{color:var(--tx2)}
+.settle{list-style:none;margin:6px 0 0;padding:0}
+.settle li{display:flex;align-items:baseline;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.settle li:last-child{border-bottom:0}
+.settle .arrow{color:var(--gold);flex:none}
+.settle .amt{margin-left:auto;font-weight:600;white-space:nowrap}
+.exp{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 14px;padding:13px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.exp:last-child{border-bottom:0}
+.exp .t{font-size:15.5px}
+.exp .m{font-size:13px;color:var(--tx2)}
+.exp .a{font-weight:600;white-space:nowrap;text-align:right}
+.exp .del{border:0;background:transparent;color:var(--tx2);font-size:13px;cursor:pointer;padding:6px 2px;font-family:inherit}
+.empty{color:var(--tx2);font-size:14.5px;padding:8px 0}
+details{margin-top:6px;font-size:14.5px;border-top:1px solid var(--line);padding-top:10px}
+summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
+.rate{display:grid;grid-template-columns:90px 1fr;gap:12px;align-items:center;margin:10px 0}
+.rate span{font-size:14px;color:var(--tx2)}
+.rate input{min-height:44px}
+.names{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.names input{min-height:48px}
+.foot{color:var(--tx2);font-size:12.5px;margin-top:30px;border-top:1px solid var(--line);padding-top:14px}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:60;background:var(--tx);color:var(--bg);border-radius:999px;padding:10px 22px;font-size:14.5px;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .25s}
+#toast.show{opacity:1}
+@media(max-width:640px){.wrap{padding:22px 16px 48px}h1{font-size:26px}.card{padding:18px}.row2{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="#">← 旅行计划库</a>
+<p class="eyebrow">Split · 同行分账</p>
+<h1>同行分账</h1>
+<p class="sub">谁垫付了酒店、门票、吃饭，记一笔就能看清：谁垫多了、谁还欠多少。结算时只需最少几笔转账，不用等到最后对账。账目只存在这台手机里。</p>
+<hr class="rule">
+
+<h2 class="sec">记一笔</h2>
+<p class="secnote">付款人先垫，参与人平分。</p>
+<div class="card">
+<label class="f" for="title">花在什么上</label>
+<input type="text" id="title" placeholder="例如：机场接送 / 晚餐 / 门票">
+<label class="f">谁付的</label>
+<div class="switch" id="payer"></div>
+<div class="row2">
+<div><label class="f" for="amount">金额</label><input type="number" id="amount" inputmode="decimal" min="0" step="any" placeholder="0"></div>
+<div><label class="f" for="currency">币种</label>
+<select id="currency">
+<option value="CNY">人民币 CNY</option>
+<option value="USD">美元 USD</option>
+<option value="EUR">欧元 EUR</option>
+<option value="TRY">里拉 TRY</option>
+<option value="EGP">埃镑 EGP</option>
+</select></div>
+</div>
+<label class="f">谁参与平分</label>
+<div class="chips" id="parts"></div>
+<button class="bigbtn" id="add">记下这一笔</button>
+</div>
+
+<h2 class="sec">现在谁垫多了</h2>
+<p class="secnote">按人民币折算，实时更新。</p>
+<div class="card" id="balances"></div>
+
+<h2 class="sec">结算建议</h2>
+<p class="secnote">照这个转，最少笔数结清。</p>
+<div class="card">
+<div id="settlement"></div>
+<div class="btnrow">
+<button class="pillbtn" id="copy">复制结算单发群里</button>
+<button class="pillbtn" id="sample">载入示例账</button>
+<button class="pillbtn" id="clear">清空重记</button>
+</div>
+</div>
+
+<h2 class="sec">账目</h2>
+<p class="secnote" id="expnote"></p>
+<div class="card" id="expenses"></div>
+
+<details>
+<summary>同行的人与汇率（点开修改）</summary>
+<label class="f">四位同行者</label>
+<div class="names" id="names"></div>
+<label class="f">汇率（1 单位外币 = 多少人民币，记账时可改）</label>
+<div id="rates"></div>
+</details>
+
+<p class="foot">小样 · 设计与旅行手册一致，账目保存在本机浏览器，不上传。</p>
+</div>
+<div id="toast"></div>
+
+<script>
+var KEY="aa-sample-v2";
+var CUR={CNY:"¥",USD:"$",EUR:"€",TRY:"₺",EGP:"E£"};
+var state=load()||{names:["我","同行二","同行三","同行四"],rates:{USD:7.2,EUR:7.8,TRY:0.21,EGP:0.15},expenses:[]};
+var payer=0, parts=[true,true,true,true];
+function load(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function toast(t){var el=document.getElementById("toast");el.textContent=t;el.classList.add("show");setTimeout(function(){el.classList.remove("show")},1800)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fmt(n){return "¥"+(Math.round(n*100)/100).toLocaleString("zh-CN",{minimumFractionDigits:2,maximumFractionDigits:2})}
+function toCNY(e){return e.amount*(e.currency==="CNY"?1:(state.rates[e.currency]||1))}
+
+function renderPayer(){
+  document.getElementById("payer").innerHTML=state.names.map(function(n,i){
+    return '<button type="button" class="'+(i===payer?"on":"")+'" data-p="'+i+'">'+esc(n)+"</button>";
+  }).join("");
+  document.querySelectorAll("#payer button").forEach(function(b){b.onclick=function(){payer=+b.dataset.p;renderPayer()}});
+  document.getElementById("parts").innerHTML=state.names.map(function(n,i){
+    return '<button type="button" class="chip '+(parts[i]?"on":"")+'" data-p="'+i+'">'+esc(n)+"</button>";
+  }).join("");
+  document.querySelectorAll("#parts .chip").forEach(function(b){b.onclick=function(){parts[+b.dataset.p]=!parts[+b.dataset.p];renderPayer()}});
+}
+function balances(){
+  var paid=[0,0,0,0],share=[0,0,0,0];
+  state.expenses.forEach(function(e){
+    var c=toCNY(e);paid[e.payer]+=c;
+    var n=e.parts.filter(Boolean).length||1;
+    e.parts.forEach(function(on,i){if(on)share[i]+=c/n});
+  });
+  return state.names.map(function(n,i){return{name:n,paid:paid[i],share:share[i],net:paid[i]-share[i]}});
+}
+function transfers(bal){
+  var debtors=[],creditors=[];
+  bal.forEach(function(b,i){
+    if(b.net<-0.005)debtors.push({i:i,amt:-b.net});
+    if(b.net>0.005)creditors.push({i:i,amt:b.net});
+  });
+  debtors.sort(function(a,b){return b.amt-a.amt});
+  creditors.sort(function(a,b){return b.amt-a.amt});
+  var out=[],d=0,c=0;
+  while(d<debtors.length&&c<creditors.length){
+    var pay=Math.min(debtors[d].amt,creditors[c].amt);
+    if(pay>0.005)out.push({from:debtors[d].i,to:creditors[c].i,amt:pay});
+    debtors[d].amt-=pay;creditors[c].amt-=pay;
+    if(debtors[d].amt<0.005)d++;
+    if(creditors[c].amt<0.005)c++;
+  }
+  return out;
+}
+function render(){
+  renderPayer();
+  var bal=balances(),total=bal.reduce(function(s,b){return s+b.paid},0);
+  document.getElementById("balances").innerHTML=bal.map(function(b){
+    var cls=b.net>0.005?"pos":(b.net<-0.005?"neg":"");
+    var word=b.net>0.005?"垫多了，应收回":(b.net<-0.005?"还欠":"已结清");
+    return '<div class="person"><div><div class="nm">'+esc(b.name)+'</div><div class="meta">已垫 '+fmt(b.paid)+" · 应承担 "+fmt(b.share)+'</div></div><div class="net '+cls+'">'+word+"<br>"+fmt(Math.abs(b.net))+"</div></div>";
+  }).join("");
+  var tr=transfers(bal);
+  document.getElementById("settlement").innerHTML=tr.length?
+    '<ul class="settle">'+tr.map(function(t){
+      return "<li><span>"+esc(state.names[t.from])+'</span><span class="arrow">→</span><span>'+esc(state.names[t.to])+'</span><span class="amt">'+fmt(t.amt)+"</span></li>";
+    }).join("")+"</ul>"
+    :'<p class="empty">'+(state.expenses.length?"已经结清，不用转账。":"还没有账，记第一笔后这里给出结算建议。")+"</p>";
+  document.getElementById("expnote").textContent=state.expenses.length?
+    "共 "+state.expenses.length+" 笔，合计约 "+fmt(total)+"。":"还没有记录。";
+  document.getElementById("expenses").innerHTML=state.expenses.length?
+    state.expenses.slice().reverse().map(function(e){
+      var idx=state.expenses.indexOf(e);
+      var who=e.parts.map(function(on,i){return on?state.names[i]:null}).filter(Boolean).join("、");
+      return '<div class="exp"><div><div class="t">'+esc(e.title||"未命名")+'</div><div class="m">'+esc(state.names[e.payer])+" 付 · "+esc(who)+" 平分</div></div>"+
+      '<div class="a">'+CUR[e.currency]+e.amount.toLocaleString()+"<br><span class=\"m\">约 "+fmt(toCNY(e))+'</span></div>'+
+      '<button class="del" data-del="'+idx+'">删除</button></div>';
+    }).join("")
+    :'<p class="empty">空账。可以先载入示例账看看效果。</p>';
+  document.querySelectorAll("[data-del]").forEach(function(b){
+    b.onclick=function(){state.expenses.splice(+b.dataset.del,1);save();render();toast("已删除")};
+  });
+  document.getElementById("names").innerHTML=state.names.map(function(n,i){
+    return '<input type="text" value="'+esc(n)+'" data-name="'+i+'" aria-label="同行者'+(i+1)+'">';
+  }).join("");
+  document.querySelectorAll("[data-name]").forEach(function(inp){
+    inp.onchange=function(){state.names[+inp.dataset.name]=inp.value.trim()||state.names[+inp.dataset.name];save();render()};
+  });
+  document.getElementById("rates").innerHTML=Object.keys(state.rates).map(function(k){
+    return '<div class="rate"><span>1 '+k+" =</span><input type=\"number\" step=\"any\" min=\"0\" value=\""+state.rates[k]+'" data-rate="'+k+'"></div>';
+  }).join("");
+  document.querySelectorAll("[data-rate]").forEach(function(inp){
+    inp.onchange=function(){var v=parseFloat(inp.value);if(v>0){state.rates[inp.dataset.rate]=v;save();render()}};
+  });
+}
+document.getElementById("add").onclick=function(){
+  var amount=parseFloat(document.getElementById("amount").value);
+  if(!amount||amount<=0){toast("先填金额");return}
+  if(!parts.some(Boolean)){toast("至少选一位参与人");return}
+  state.expenses.push({
+    title:document.getElementById("title").value.trim(),
+    payer:payer,amount:amount,
+    currency:document.getElementById("currency").value,
+    parts:parts.slice()
+  });
+  save();
+  document.getElementById("title").value="";
+  document.getElementById("amount").value="";
+  render();toast("记下了");
+};
+document.getElementById("copy").onclick=function(){
+  var bal=balances(),tr=transfers(bal);
+  var lines=["同行分账结算单"];
+  bal.forEach(function(b){lines.push(b.name+"：已垫 "+fmt(b.paid)+"，应承担 "+fmt(b.share)+"，净额 "+(b.net>=0?"+":"−")+fmt(Math.abs(b.net)))});
+  lines.push(tr.length?"转账建议：":"已结清");
+  tr.forEach(function(t){lines.push(state.names[t.from]+" → "+state.names[t.to]+" "+fmt(t.amt))});
+  var text=lines.join("\n");
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){toast("已复制")},function(){toast("复制失败")});
+  }else toast("此浏览器不支持复制");
+};
+document.getElementById("sample").onclick=function(){
+  state.expenses=[
+    {title:"机场接送",payer:0,amount:380,currency:"CNY",parts:[true,true,true,true]},
+    {title:"酒店两晚",payer:1,amount:320,currency:"USD",parts:[true,true,true,true]},
+    {title:"晚餐",payer:2,amount:2400,currency:"TRY",parts:[true,true,true,false]},
+    {title:"博物馆门票",payer:3,amount:7320,currency:"EGP",parts:[true,true,true,true]}
+  ];
+  save();render();toast("示例账已载入");
+};
+document.getElementById("clear").onclick=function(){
+  if(!state.expenses.length){toast("已经是空账");return}
+  state.expenses=[];save();render();toast("已清空");
+};
+render();
+</script>
+</body>
+</html>
