@@ -330,35 +330,17 @@ const BGM_MAP={
  "1h":["desert-city","shores-of-avalon","ancient-rite","angevin","temple-of-the-manes","ossuary-6-air","ethereal-relaxation","healing","ancient-winds","gymnopedie-no-1","march-of-the-spoons","enchanted-valley","mystic-force","dark-walk","echoes-of-time","mystery-bazaar","rites","rites","meditation-impromptu-01","clash-defiant","on-the-shore","reawakening"],
  "2h":["desert-city","desert-city","shores-of-avalon","ancient-rite","majestic-hills","village-consort","angevin","temple-of-the-manes","shamanistic","ossuary-6-air","ethereal-relaxation","healing","ancient-winds","east-of-tunesia","gymnopedie-no-1","march-of-the-spoons","ossuary-1-a-beginning","darkling","enchanted-valley","sunset-at-glengorm","mystic-force","dark-walk","heroic-age","teller-of-the-tales","echoes-of-time","ascending-the-vale","mystery-bazaar","rites","rites","meditation-impromptu-01","clash-defiant","on-the-shore"]
 };
-const BGM_VOL=2/3; // iOS忽略el.volume、此前实际为单元素全音量1.0；降低三分之一=2/3（约-3.5dB），经GainNode真正生效
+// 单元素播放（去WebAudio GainNode：iOS上不可靠且会爆音；音量已烘焙进音乐文件，降三分之一）
 let bgmOn=true,bgmSlug=null,bgmToken=0;
 const bgmCache={};
-const bgmEls=[0,1].map(()=>{const a=new Audio();a.className="bgm-audio";a.loop=true;a.preload="auto";a.volume=0;a.setAttribute("aria-hidden","true");return a;});
-let bgmCur=0,bgmCtx=null,bgmStarting=null;
-// WebAudio增益：iOS Safari不允许脚本改el.volume，音量与淡入淡出必须走GainNode
-function bgmEnsureCtx(){
-  try{
-    if(!bgmCtx){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;
-      bgmCtx=new AC();
-      bgmEls.forEach(el=>{const src=bgmCtx.createMediaElementSource(el);const g=bgmCtx.createGain();g.gain.value=0;src.connect(g);g.connect(bgmCtx.destination);el._gain=g;});}
-    if(bgmCtx.state==="suspended")bgmCtx.resume();
-  }catch(e){}
-  return bgmCtx;
-}
-function bgmGainOf(el){return el._gain?el._gain.gain.value:el.volume;}
-function bgmSetGain(el,v){v=Math.max(0,Math.min(1,v));if(el._gain)el._gain.gain.value=v;else el.volume=v;}
-function bgmFade(el,to,ms,done){
-  const from=bgmGainOf(el),t0=performance.now();
-  if(el._fadeRaf)cancelAnimationFrame(el._fadeRaf);
-  const step=t=>{const k=ms?Math.min(1,(t-t0)/ms):1;bgmSetGain(el,from+(to-from)*k);
-    if(k<1)el._fadeRaf=requestAnimationFrame(step);else{el._fadeRaf=0;if(done)done();}};
-  el._fadeRaf=requestAnimationFrame(step);
-}
+const bgmEl=new Audio();bgmEl.className="bgm-audio";bgmEl.loop=true;bgmEl.preload="auto";bgmEl.setAttribute("aria-hidden","true");
+let bgmStarting=null;
+function bgmEnsureCtx(){}
 function loadBgm(slug){
   if(bgmCache[slug])return Promise.resolve(bgmCache[slug]);
   return new Promise((res,rej)=>{
     const s=document.createElement("script");
-    s.src="assets/gem-bgm-data/"+slug+".js";
+    s.src="assets/gem-bgm-data/"+slug+".js?v=2";
     s.onload=()=>{try{
       const bin=atob(window.__GEM_BGM_B64__);window.__GEM_BGM_B64__="";
       const bytes=new Uint8Array(bin.length);
@@ -372,47 +354,22 @@ function loadBgm(slug){
 async function bgmPlayFor(v,i){
   if(!bgmOn)return;
   const slug=(BGM_MAP[v]||[])[i];if(!slug)return;
-  if(bgmStarting===slug)return; // 启动锁：同一首启动中不重复启动，杜绝双元素叠播
-  bgmStarting=slug;
-  const token=++bgmToken;
-  try{await bgmPlayInner(slug,token);}finally{if(bgmStarting===slug)bgmStarting=null;}
-}
-async function bgmPlayInner(slug,token){
-  const cur=bgmEls[bgmCur],other=bgmEls[1-bgmCur];
-  // 当前元素装的就是目标曲（以元素自记 slug + src 校验）：讲解暂停再恢复时直接恢复它，
-  // 绝不切到装着上一首的另一元素。bgmSlug 仅作记录，不再单独决定切不切。
-  if(cur._bgmSlug===slug&&cur.src&&(!bgmCache[slug]||cur.src===bgmCache[slug])){
-    bgmSlug=slug;
-    if(!cur.paused){bgmFade(cur,BGM_VOL,900);}
-    else{
-      if(!activeAudio||activeAudio.paused||activeAudio.ended)return;
-      try{await cur.play();}catch(e){return;}
-      if(token!==bgmToken||!bgmOn){cur.pause();return;}
-      bgmFade(cur,BGM_VOL,900);
-    }
-    if(!other.paused)bgmFade(other,0,900,()=>other.pause());
-    return;
-  }
+  if(bgmStarting===slug)return;
+  bgmStarting=slug;const tok=bgmToken+1;bgmToken=tok;
   try{
+    if(bgmEl._bgmSlug===slug&&bgmEl.src){
+      if(bgmEl.paused&&activeAudio&&!activeAudio.paused&&!activeAudio.ended){await bgmEl.play().catch(()=>{});}
+      bgmSlug=slug;return;
+    }
     const url=await loadBgm(slug);
-    if(token!==bgmToken||!bgmOn)return;
+    if(tok!==bgmToken||!bgmOn)return;
     if(!activeAudio||activeAudio.paused||activeAudio.ended)return;
-    const old=bgmEls[bgmCur],next=bgmEls[1-bgmCur];
-    // 目标元素必须确认装的是目标曲才 play：slug 不符或 src 不符就重装
-    if(next._bgmSlug!==slug||next.src!==url){next.src=url;next._bgmSlug=slug;next.currentTime=0;}
-    bgmSetGain(next,0);
-    await next.play();
-    if(token!==bgmToken||!bgmOn){next.pause();return;}
-    bgmCur=1-bgmCur;bgmSlug=slug;
-    bgmFade(next,BGM_VOL,1400);
-    if(old!==next&&!old.paused)bgmFade(old,0,1400,()=>old.pause());
-  }catch(e){/* 音乐加载失败不影响讲解 */}
+    bgmEl.pause();bgmEl.src=url;bgmEl._bgmSlug=slug;bgmEl.currentTime=0;bgmSlug=slug;
+    await bgmEl.play().catch(()=>{});
+  }catch(e){}finally{if(bgmStarting===slug)bgmStarting=null;}
 }
-function bgmPause(fadeMs){
-  bgmToken++;
-  bgmEls.forEach(el=>{if(!el.paused)bgmFade(el,0,fadeMs==null?650:fadeMs,()=>el.pause());});
-}
-function bgmStopReset(){bgmPause(450);bgmSlug=null;}
+function bgmPause(){bgmToken++;bgmEl.pause();}
+function bgmStopReset(){bgmPause();bgmSlug=null;}
 const bgmBtn=document.getElementById("bgm-toggle");
 function bgmSyncBtn(){
   if(!bgmBtn)return;
@@ -423,7 +380,7 @@ function bgmSyncBtn(){
 }
 if(bgmBtn)bgmBtn.addEventListener("click",async()=>{
   bgmOn=!bgmOn;bgmSyncBtn();
-  if(!bgmOn){bgmPause(500);return;}
+  if(!bgmOn){bgmPause();return;}
   bgmEnsureCtx(); // 手势内恢复AudioContext，启动统一走bgmPlayFor
   if(activeAudio&&!activeAudio.paused&&!activeAudio.ended&&activeVer!==null&&activeIdx!==null)bgmPlayFor(activeVer,activeIdx);
 });
@@ -493,11 +450,11 @@ function bindAudioState(a,i){
     scheduleNowBar();
   });
   a.addEventListener("waiting",()=>{
-    setPlayState(a,"加载中 · "+GEM_AUDIO[ver].items[i][0],false);if(activeAudio===a)bgmPause(350);
+    setPlayState(a,"加载中 · "+GEM_AUDIO[ver].items[i][0],false);if(activeAudio===a)bgmPause();
   });
   a.addEventListener("ended",()=>{
     setPlayState(a,"已播完 · "+GEM_AUDIO[ver].items[i][0],false);
-    if(activeAudio===a){syncMediaSession(a,i,"none");bgmPause(900);}
+    if(activeAudio===a){syncMediaSession(a,i,"none");bgmPause();}
     updatePositionState(a);scheduleNowBar();
   });
   ["loadedmetadata","durationchange","seeked","ratechange"].forEach(ev=>a.addEventListener(ev,()=>{
