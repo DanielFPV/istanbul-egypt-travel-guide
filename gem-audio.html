@@ -379,9 +379,8 @@ async function bgmPlayFor(v,i){
   if(slug===bgmSlug){
     const el=bgmEls[bgmCur];
     if(el.paused&&activeAudio&&!activeAudio.paused&&!activeAudio.ended){
-      el.muted=false;try{await el.play();}catch(e){}
+      el.muted=false;el.volume=BGM_VOL;try{const p=el.play();if(p)p.catch(()=>{});}catch(e){}
     }
-    if(token===bgmToken&&!el.paused)bgmFade(el,BGM_VOL,900);
     return;
   }
   try{
@@ -399,9 +398,21 @@ async function bgmPlayFor(v,i){
     const nslug=(BGM_MAP[v]||[])[i+1];if(nslug&&nslug!==slug)loadBgm(nslug).catch(()=>{});
   }catch(e){/* 音乐加载失败不影响讲解 */}
 }
-function bgmPause(fadeMs){
+// 立即硬停：iOS 忽略 volume 淡出、锁屏后台定时器被节流，淡出再停会让 BGM 迟迟不停
+function bgmPause(){
   bgmToken++;
-  bgmEls.forEach(el=>{if(!el.paused){bgmFade(el,0,fadeMs==null?650:fadeMs,()=>el.pause());setTimeout(()=>{if(!bgmOn||!activeAudio||activeAudio.paused||activeAudio.ended)el.pause();},(fadeMs==null?650:fadeMs)+400);}});
+  bgmEls.forEach(el=>{if(el._fadeTimer){clearInterval(el._fadeTimer);el._fadeTimer=0;}try{el.pause();}catch(e){}});
+}
+// 同步启动当前站 BGM（必须在 MediaSession play handler 同步调用栈内，锁屏恢复才不被 iOS 挂起）
+function bgmResumeSync(){
+  if(!bgmOn||activeVer===null||activeIdx===null)return;
+  const slug=(BGM_MAP[activeVer]||[])[activeIdx];if(!slug)return;
+  if(slug===bgmSlug){
+    const el=bgmEls[bgmCur];
+    if(el._fadeTimer){clearInterval(el._fadeTimer);el._fadeTimer=0;}
+    el.muted=false;el.volume=BGM_VOL;
+    if(el.paused){try{const p=el.play();if(p)p.catch(()=>{});}catch(e){}}
+  }else{bgmPlayFor(activeVer,activeIdx);}
 }
 function bgmStopReset(){bgmPause(450);bgmSlug=null;}
 const bgmBtn=document.getElementById("bgm-toggle");
@@ -454,8 +465,8 @@ function syncMediaSession(a,i,state){
       }
       navigator.mediaSession.playbackState=state;
       const setHandler=(action,fn)=>{try{navigator.mediaSession.setActionHandler(action,fn);}catch(e){}};
-      setHandler("play",()=>{if(activeAudio)activeAudio.play();});
-      setHandler("pause",()=>{if(activeAudio)activeAudio.pause();});
+      setHandler("play",()=>{bgmResumeSync();if(activeAudio){try{const p=activeAudio.play();if(p)p.catch(()=>{});}catch(e){}}});
+      setHandler("pause",()=>{bgmPause();if(activeAudio)activeAudio.pause();});
       setHandler("seekbackward",d=>{if(activeAudio)activeAudio.currentTime=Math.max(0,activeAudio.currentTime-((d&&d.seekOffset)||10));});
       setHandler("seekforward",d=>{if(activeAudio&&isFinite(activeAudio.duration))activeAudio.currentTime=Math.min(activeAudio.duration,activeAudio.currentTime+((d&&d.seekOffset)||10));});
       setHandler("seekto",d=>{if(activeAudio&&d&&typeof d.seekTime==="number")activeAudio.currentTime=d.seekTime;});
