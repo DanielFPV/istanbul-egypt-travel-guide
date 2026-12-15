@@ -100,7 +100,7 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 <a class="back" href="index.html#day-3">← 返回土耳其 × 埃及手册 D3</a>
 <p class="eyebrow">Grand Egyptian Museum · Audio Guide</p>
 <h1>大埃及博物馆 · 中文语音讲解</h1>
-<p class="sub">原创讲解，按进馆步行顺序录制。选好版本；有网时先点一次「缓存全部讲解」，之后馆内没信号也能走到哪一站就点哪一站播放。带耳机和充电宝；右侧唱片按钮可一键开关背景音乐（默认关，跟着站点自动切换）；讲解时长不含走路与排队，馆内请给足 4–5 小时。内容如与馆内标识出入，以馆内为准。</p>
+<p class="sub">原创讲解，按进馆步行顺序录制。选好版本；有网时先点一次「缓存全部讲解」，之后馆内没信号也能走到哪一站就点哪一站播放。带耳机和充电宝；右侧唱片按钮可一键开关背景音乐（默认开，跟着站点自动切换）；讲解时长不含走路与排队，馆内请给足 4–5 小时。内容如与馆内标识出入，以馆内为准。</p>
 <hr class="rule">
 <details class="route" open><summary>导览路线</summary>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 988" width="100%" font-family="-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="大埃及博物馆导览路线示意图">
@@ -186,14 +186,14 @@ summary{color:var(--tx2);cursor:pointer;font-size:13.5px;letter-spacing:.06em}
 </section>
 <div class="switch" role="group" aria-label="讲解版本"></div>
 <div class="flowbar">
-<label><input type="checkbox" id="auto-next"> 播完自动放下一站</label>
+<label><input type="checkbox" id="auto-next" checked> 播完自动放下一站</label>
 <button type="button" id="resume-btn" hidden></button>
 <span style="color:var(--tx2);font-size:13px">走到哪站点哪站；播完会出现「下一站」大按钮。无室内定位，靠你手动点站。</span>
 </div>
 <div id="cards"></div>
-<button type="button" id="bgm-toggle" aria-pressed="false" aria-label="开启背景音乐" title="背景音乐（默认关）"><span class="disc" aria-hidden="true"><span class="note">♪</span></span><span class="bgm-label">音乐</span></button>
+<button type="button" id="bgm-toggle" aria-pressed="true" aria-label="关闭背景音乐" title="背景音乐（默认开）"><span class="disc" aria-hidden="true"><span class="note">♪</span></span><span class="bgm-label">音乐</span></button>
 <button type="button" id="now-playing" class="nowbar top" hidden aria-label="回到正在播放的站点"><span class="arrow" aria-hidden="true">↑</span><span class="label"></span></button>
-<p class="foot">可选：讲解词文字版下载——<a href="assets/gem-audio/transcript-short.md" download>精华版</a> · <a href="assets/gem-audio/transcript-1h.md" download>一小时版</a> · <a href="assets/gem-audio/transcript-2h.md" download>两小时版</a>。馆内官方语音导览约 250 EGP（约 ¥37），已确认阿拉伯语、英语、日语，中文未确认，以馆方当日说明为准。别和解放广场的老埃及博物馆混淆，这里讲的是吉萨的大埃及博物馆 GEM。<details style="margin-top:10px"><summary>图片来源</summary><ul id="img-credits" style="margin:8px 0 0;padding-left:18px"></ul></details><details style="margin-top:10px"><summary>背景音乐来源</summary><p style="margin:8px 0 0">背景音乐（右侧唱片按钮开关，默认关）：Kevin MacLeod（incompetech.com）作品，CC BY 4.0 授权。曲目：Desert City、Shores of Avalon、Ancient Rite、Angevin、Temple of the Manes、Ossuary 6 - Air、Ethereal Relaxation、Healing、Ancient Winds、Gymnopedie No 1、March of the Spoons、Enchanted Valley、Mystic Force、Dark Walk、Echoes of Time、Mystery Bazaar、Rites、Meditation Impromptu 01、Clash Defiant、On the Shore、Reawakening、Majestic Hills、Village Consort、Shamanistic、East of Tunesia、Ossuary 1 - A Beginning、Darkling、Sunset at Glengorm、Heroic Age、Teller of the Tales、Ascending the Vale。音乐为节选压缩并压低音量，循环播放。</p></details><br>本站记录访问 IP、城市与页面用于统计，保留 90 天。</p>
+<p class="foot">可选：讲解词文字版下载——<a href="assets/gem-audio/transcript-short.md" download>精华版</a> · <a href="assets/gem-audio/transcript-1h.md" download>一小时版</a> · <a href="assets/gem-audio/transcript-2h.md" download>两小时版</a>。馆内官方语音导览约 250 EGP（约 ¥37），已确认阿拉伯语、英语、日语，中文未确认，以馆方当日说明为准。别和解放广场的老埃及博物馆混淆，这里讲的是吉萨的大埃及博物馆 GEM。<details style="margin-top:10px"><summary>图片来源</summary><ul id="img-credits" style="margin:8px 0 0;padding-left:18px"></ul></details><details style="margin-top:10px"><summary>背景音乐来源</summary><p style="margin:8px 0 0">背景音乐（右侧唱片按钮开关，默认开）：Kevin MacLeod（incompetech.com）作品，CC BY 4.0 授权。曲目：Desert City、Shores of Avalon、Ancient Rite、Angevin、Temple of the Manes、Ossuary 6 - Air、Ethereal Relaxation、Healing、Ancient Winds、Gymnopedie No 1、March of the Spoons、Enchanted Valley、Mystic Force、Dark Walk、Echoes of Time、Mystery Bazaar、Rites、Meditation Impromptu 01、Clash Defiant、On the Shore、Reawakening、Majestic Hills、Village Consort、Shamanistic、East of Tunesia、Ossuary 1 - A Beginning、Darkling、Sunset at Glengorm、Heroic Age、Teller of the Tales、Ascending the Vale。音乐为节选压缩并压低音量，循环播放。</p></details><br>本站记录访问 IP、城市与页面用于统计，保留 90 天。</p>
 </div>
 <script>
 const GEM_AUDIO={"short": {"label": "精华版", "total": "26 分 15 秒", "stops": 15, "transcript": "assets/gem-audio/transcript-short.md", "items": [["第1站 入口广场与悬空方尖碑", 109, "过安检后站在入口广场，面朝博物馆斜长的石质立面。", "四根柱子托起的方尖碑、广场上的棕榈树、远处吉萨高原的方向。"], ["第2站 大中庭 拉美西斯二世巨像", 103, "进入大中庭，站在巨像正前方稍远处，先看全貌再走近。", "红色花岗岩、巨像腿边的小人物、头顶的王冠与假胡子。"], ["第3站 大阶梯 王的形象", 112, "站在大阶梯下半段，左右看两排国王雕像。", "左脚前迈的姿势、宽肩细腰、几乎相同的面孔。"], ["第4站 大阶梯 神的居所与通往永恒", 101, "阶梯上半段，留意神像、石棺与顶石。", "人形石棺、交叉的双臂、阶梯顶的金字塔形顶石。"], ["第5站 阶梯顶的窗 金字塔在眼前", 96, "站在阶梯顶平台，透过大窗向外看。", "吉萨金字塔群、博物馆与高原的高度关系。"], ["第6站 主展厅 最早的王与老百姓的饭碗", 100, "主展厅前段，留意墓葬模型、假门与供品铭文。", "酿酒烤面包小模型、假门、面包啤酒供品文字。"], ["第7站 主展厅 中王国 木头士兵", 102, "中王国展厅，站在两队彩绘木俑前。", "持矛士兵与弓箭手方阵、捧篮送粮的仆役俑。"], ["第8站 主展厅 新王国 女法老与狮头女神", 113, "新王国展厅，依次看哈特谢普苏特像、塞赫美特像与亡灵书纸莎草。", "女法老的假胡子、狮头女神、亡灵书上的心脏称量图。"], ["第9站 主展厅 末期与希腊罗马时代", 108, "主展厅末段及地下洞穴展厅入口附近。", "托勒密王朝文物、工匠村日常记录、贝斯小神像。"], ["第10站 图坦卡蒙展厅 一层套一层", 108, "图坦卡蒙展厅入口，先看四座贴金神龛的排列。", "四层神龛、石棺与三层人形棺、门口两尊黑色卫士像。"], ["第11站 图坦卡蒙 黄金面具", 116, "黄金面具展柜前，耐心等一个正面的位置。", "青金石眉眼、编织纹样的假胡子、面具背面的咒文。"], ["第12站 图坦卡蒙 内脏箱与四位女神", 109, "贴金小神龛前，绕一圈看四面女神。", "张开双臂的四位女神、雪花石膏箱、四口小金棺的说明。"], ["第13站 图坦卡蒙 宝座 战车与少年国王的日常", 105, "宝座与战车展区，留意椅背画面与战车轮辐。", "宝座椅背的王后涂油图、轻型战车、雪花石膏器皿与游戏棋盘。"], ["第14站 胡夫太阳船 四千五百年的木船", 104, "胡夫船博物馆内，沿船身一侧慢慢走。", "雪松木船板、绳索拼接、船头船尾高高翘起的形状。"], ["第15站 广场收尾 把博物馆带走", 89, "博物馆出口或广场，找个能同时看到立面与方尖碑的位置。", "悬空方尖碑、斜立面、远处金字塔方向。"]]}, "1h": {"label": "一小时版", "total": "57 分 52 秒", "stops": 22, "transcript": "assets/gem-audio/transcript-1h.md", "items": [["第1站 入口广场与悬空方尖碑", 165, "过安检后站在入口广场，面朝博物馆斜长的石质立面，先看方尖碑，再看建筑。", "四根柱子托起的方尖碑、碑底刻字、广场棕榈、远处吉萨高原方向。"], ["第2站 博物馆建筑与开馆故事", 168, "进入大厅后站在中庭边缘，先环顾四周，再抬头看屋顶与光线。", "斜切的立面、半透明石材、三角形母题、通向金字塔的视线轴。"], ["第3站 大中庭·拉美西斯二世巨像", 156, "站在巨像正前方稍远处先看全貌，再慢慢走近到腿边。", "红色花岗岩、腿边小人物、王冠与假胡子、年轻平静的面孔。"], ["第4站 大阶梯·王的形象", 154, "站在大阶梯下半段，左右看两排国王雕像，边走边听。", "左脚前迈、宽肩细腰、几乎相同的面孔、阿肯那顿的长脸头像。"], ["第5站 大阶梯·神的居所", 155, "阶梯中上段，留意神像、神龛与神庙柱头，找一尊神像停下看。", "狮头与鹰头神像、神庙柱头、国王与神并肩的雕像。"], ["第6站 大阶梯·通往永恒与石棺", 152, "阶梯上半段，留意人形石棺与顶石，站在石棺侧面看脸与双臂。", "人形石棺、交叉的双臂、棺盖面孔、金字塔形顶石。"], ["第7站 阶梯顶金字塔窗", 164, "站在阶梯顶平台，透过大窗向外看，把金字塔与阶梯雕像同框。", "吉萨金字塔群、博物馆与高原的高度关系、窗框构图。"], ["第8站 主展厅总览·十二厅四时代三主题", 170, "主展厅入口，找一面总览图或站在第一厅门口环顾。", "展厅编号、时代分段、社会王权信仰三条线索。"], ["第9站 早期王朝与纳尔迈调色板时代背景", 164, "主展厅前段，留意早期王权展品、假门与供品铭文。", "假门、面包啤酒供品文字、早期陶器与石器、王名圈、纳尔迈调色板（原件不在本馆）。"], ["第10站 古王国·金字塔时代与书吏", 157, "古王国展厅，留意书吏像、墓葬模型与工匠工具。", "盘腿书吏像、酿酒烤面包模型、石器与铜工具。"], ["第11站 中王国木俑士兵", 161, "中王国展厅，站在两队彩绘木俑前，先看方阵再看细节。", "持矛士兵与弓箭手方阵、捧篮送粮的仆役俑、彩绘保存。"], ["第12站 新王国·哈特谢普苏特女法老", 154, "新王国展厅，找跪姿或坐姿的哈特谢普苏特像，站在正面看胡子。", "女法老的假胡子、王冠、铭文、与男性法老相同的姿势。"], ["第13站 塞赫美特与神庙日常", 155, "新王国展厅，站在深色花岗闪长岩狮头女神像前，绕到侧面看鬃毛。", "狮头人身、花岗闪长岩、太阳圆盘、成排陈列的气势。"], ["第14站 亡灵书与心脏称重", 158, "亡灵书纸莎草展柜前，先找天平画面，再看两侧人物。", "心脏与羽毛的天平、怪兽阿米特、书记官托特、四十二条誓词。"], ["第15站 末期与希腊罗马", 155, "主展厅末段及地下洞穴展厅入口附近，留意托勒密与罗马时期展品。", "托勒密王朝文物、工匠村记录、贝斯小神像、融合风格面具。"], ["第16站 图坦卡蒙展厅总览与发现故事", 148, "图坦卡蒙展厅入口，先看整体布局，再找发现故事的图文。", "展厅动线、墓室复原示意、五千多件随葬品的规模感。"], ["第17站 四重神龛与石棺", 154, "站在四座贴金神龛前，先看排列，再看内壁绘画。", "四层神龛、石棺与三层人形棺、门口两尊黑色卫士像。"], ["第18站 黄金面具", 170, "黄金面具展柜前，耐心等一个正面位置，再侧身看背面说明。", "青金石眉眼、金质假胡子镶蓝玻璃、耳洞、面具背面的咒文。"], ["第19站 内脏箱与四女神", 151, "贴金小神龛前，绕一圈看四面女神，再看雪花石膏箱。", "张开双臂的四位女神、雪花石膏箱、四口小金棺的说明。"], ["第20站 宝座战车与守护像", 158, "宝座与战车展区，留意椅背画面、战车轮辐与守护像。", "宝座椅背的王后涂油图、轻型战车、雪花石膏器皿与游戏棋盘。"], ["第21站 胡夫太阳船", 157, "胡夫船博物馆内，沿船身一侧慢慢走，从船头走到船尾。", "雪松木船板、绳索拼接、高高翘起的船头船尾。"], ["第22站 广场收尾与参观建议", 146, "博物馆出口或广场，找个能同时看到立面与方尖碑的位置。", "悬空方尖碑、斜立面、远处金字塔方向、傍晚光线；官网 tickets.gem.eg（页面信息，不口播）。"]]}, "2h": {"label": "两小时版", "total": "118 分 0 秒", "stops": 32, "transcript": "assets/gem-audio/transcript-2h.md", "items": [["第1站 入口广场", 225, "过安检后站在入口广场，先停在棕榈树阵一侧，面朝博物馆斜长的石质立面。", "广场尺度、棕榈与石材的对照、远处吉萨高原的方向、立面上的三角纹样。"], ["第2站 悬空方尖碑与方尖碑的意义", 230, "走到方尖碑正下方，抬头看碑底，再退后几步看整根碑身。", "四根支柱、碑底刻字、碑身铭文、顶端的小金字塔尖。"], ["第3站 博物馆建筑与二十年建设", 232, "入口门廊附近，边走边看立面石材、玻璃幕墙与大厅的采光。", "斜立面、半透明石材、屋顶的折线、内部巨大的无柱空间。"], ["第4站 大中庭拉美西斯巨像", 224, "进入大中庭，站在巨像正前方稍远处先看全貌，再走近看腿边的小人物。", "红色花岗岩、巨像腿边的女儿像、头顶的王冠与假胡子、脚下的基座。"], ["第5站 拉美西斯二世的一生", 223, "巨像侧面或大中庭其他大型文物旁，边走边听。", "中庭里其他时代的巨型文物、王名框、雕像的材质差异。"], ["第6站 大阶梯总览", 222, "大阶梯底部中央，抬头看六层阶梯与两侧雕像，再看顶部的窗。", "六层爬升、数十件巨型文物、四个主题段、阶梯顶的光线。"], ["第7站 王的形象与雕像程式", 216, "大阶梯下半段，左右看两排国王雕像，找一尊左脚前迈的站像细看。", "左脚前迈、宽肩细腰、几乎相同的面孔、王冠与头巾的样式。"], ["第8站 神的居所与神庙日常", 218, "阶梯中段，留意神像、神庙柱头与石质神龛。", "柱头的植物纹样、神像的材质、神龛的门洞。"], ["第9站 王与神", 214, "阶梯上半段，找国王与神并肩或国王献供的雕像组。", "国王与神几乎同高、献供姿势、神的动物头形象。"], ["第10站 通往永恒·石棺与来世观", 209, "阶梯上段，留意人形石棺、棺盖浮雕与顶石。", "交叉的双臂、棺内壁的咒语与星图、金字塔形顶石。"], ["第11站 阶梯顶金字塔窗", 219, "站在阶梯顶平台，透过大窗向外看，把雕像与金字塔同框。", "吉萨金字塔群、博物馆与高原的高度关系、窗框的构图。"], ["第12站 主展厅结构总览", 225, "主展厅入口，找导览图或展厅说明牌前停留。", "十二个展厅的布局、四个时段、三个主题的交叉。"], ["第13站 史前与早期王朝", 220, "主展厅前段，留意陶器、石器、调色板与早期王名。", "黑顶红陶、石质调色板、象形文字的雏形、统一王权的标志。"], ["第14站 古王国·金字塔建造者", 213, "古王国展厅，留意国王雕像、贵族墓葬模型与工匠工具。", "国王像程式、抄写员坐像、面包啤酒模型、石器与铜工具。"], ["第15站 书吏与文字", 211, "书吏像与纸莎草、调色板展柜前。", "盘腿书吏像、纸莎草卷、芦苇笔与颜料、象形文字与僧侣体。"], ["第16站 中王国木俑与地方官", 204, "中王国展厅，站在两队彩绘木俑前。", "持矛士兵与弓箭手方阵、捧篮送粮的仆役俑、地方官的棺木。"], ["第17站 棺木文与来世民主化", 215, "彩绘棺木前，看棺内壁的文字与图画。", "棺内壁咒语、两条通往来世的路线图、奥西里斯形象。"], ["第18站 新王国帝国时代", 221, "新王国展厅入口，看战争浮雕复制品与帝国版图说明。", "战车部件、外国贡品形象、努比亚黄金、底比斯神庙模型。"], ["第19站 哈特谢普苏特", 214, "新王国展厅，哈特谢普苏特像前，留意假胡子与跪姿。", "女法老的假胡子、献供姿势、蓬特远征的故事说明。"], ["第20站 阿肯那顿与一神改革", 220, "阿玛尔纳时期展柜前，看长脸头像、太阳圆盘浮雕与王室亲情像。", "拉长的头颅、太阳圆盘伸出的手、王后纳芙蒂蒂形象。"], ["第21站 塞赫美特与瘟疫/医疗", 219, "塞赫美特像前，看狮头、太阳圆盘与深色石材。", "狮头人身、头顶圆盘、花岗闪长岩的质感与细腻雕工。"], ["第22站 亡灵书与审判", 223, "亡灵书展柜前，找心脏称量图。", "天平、羽毛、怪兽阿米特、书记官托特与四十二位判官。"], ["第23站 木乃伊制作（可跳过）", 232, "木乃伊与葬具展区，留意裹布、面具与防腐材料说明；不适可跳过本段音频。", "亚麻裹布、泡碱盐、护身符、内脏罐。"], ["第24站 末期埃及与外族统治", 200, "末期展厅，看风格复古的雕像与外族王朝文物。", "刻意模仿古王国的雕像、利比亚与努比亚统治者形象、青铜小神像。"], ["第25站 希腊罗马时期与克娄巴特拉", 228, "主展厅末段，看托勒密王朝雕像、木乃伊面具与罗马时期肖像。", "希腊式发型的神像、法老程式的托勒密国王、绘有真人面孔的木乃伊面具。"], ["第26站 洞穴展厅·工匠村（可跳过）", 207, "地下洞穴展厅，留意工匠村文物与亚历山大港海底雕像；时间紧可跳过本段。", "考勤记录、工匠的草图与信件、矮胖小神贝斯、海底打捞的雕像。"], ["第27站 图坦卡蒙发现史", 229, "图坦卡蒙展厅入口，先看墓室布局与发掘照片说明。", "帝王谷墓葬位置图、卡特与卡纳冯的发掘记录、随葬品编号系统。"], ["第28站 四重神龛", 216, "神龛展区，绕行看四座神龛的内外壁画。", "木胎贴金、内壁的太阳神故事、神龛门的封印痕迹。"], ["第29站 三层棺与黄金面具", 237, "黄金面具展柜前，耐心等一个正面的位置，再看三层人形棺。", "青金石眉眼、编织的假胡子、面具背面的咒文、最内层金棺。"], ["第30站 内脏箱四女神与护身符", 225, "贴金小神龛前，绕一圈看四面女神，再看护身符展柜。", "张开双臂的四位女神、雪花石膏箱、圣甲虫与生命符号护身符。"], ["第31站 宝座战车守护像与日常用品", 218, "宝座与战车展区，留意椅背画面、战车轮辐与日常用品展柜。", "宝座椅背的王后涂油图、轻型战车、雪花石膏器皿、游戏棋盘、凉鞋衣物。"], ["第32站 胡夫太阳船与收尾", 271, "胡夫船博物馆内，沿船身一侧慢慢走，最后回到广场或出口。", "雪松木船板、绳索拼接、船头船尾高高翘起的形状、第二座船坑说明。"]]}};
@@ -323,7 +323,7 @@ function loadAudio(i){
   });
 }
 
-// ---- 背景音乐：与讲解分开的第二音轨，右侧唱片开关，默认关 ----
+// ---- 背景音乐：与讲解分开的第二音轨，右侧唱片开关，默认开 ----
 // 讲解始终是主音频（锁屏/MediaSession 不变）；音乐只跟随讲解播放/暂停/切站。
 const BGM_MAP={
  short:["desert-city","ancient-rite","angevin","temple-of-the-manes","ethereal-relaxation","ancient-winds","march-of-the-spoons","enchanted-valley","echoes-of-time","rites","rites","meditation-impromptu-01","clash-defiant","on-the-shore","reawakening"],
@@ -331,7 +331,7 @@ const BGM_MAP={
  "2h":["desert-city","desert-city","shores-of-avalon","ancient-rite","majestic-hills","village-consort","angevin","temple-of-the-manes","shamanistic","ossuary-6-air","ethereal-relaxation","healing","ancient-winds","east-of-tunesia","gymnopedie-no-1","march-of-the-spoons","ossuary-1-a-beginning","darkling","enchanted-valley","sunset-at-glengorm","mystic-force","dark-walk","heroic-age","teller-of-the-tales","echoes-of-time","ascending-the-vale","mystery-bazaar","rites","rites","meditation-impromptu-01","clash-defiant","on-the-shore"]
 };
 const BGM_VOL=0.29;
-let bgmOn=false,bgmSlug=null,bgmToken=0;
+let bgmOn=true,bgmSlug=null,bgmToken=0;
 const bgmCache={};
 const bgmEls=[0,1].map(()=>{const a=new Audio();a.className="bgm-audio";a.loop=true;a.preload="auto";a.volume=0;a.setAttribute("aria-hidden","true");return a;});
 let bgmCur=0;
@@ -396,6 +396,14 @@ function bgmPause(fadeMs){
   bgmEls.forEach(el=>{if(!el.paused)bgmFade(el,0,fadeMs==null?650:fadeMs,()=>el.pause());});
 }
 function bgmStopReset(){bgmPause(450);bgmSlug=null;}
+function bgmPrewarm(v,i){
+  if(!bgmOn)return;
+  const slug=(BGM_MAP[v]||[])[i];if(!slug)return;
+  loadBgm(slug).then(url=>{const el=bgmEls[bgmCur];
+    if(el._bgmSlug!==slug||!el.src){el.src=url;el._bgmSlug=slug;bgmSlug=slug;}
+    el.volume=0;const p=el.play();if(p)p.then(()=>{if(!activeAudio||activeAudio.paused)el.pause();}).catch(()=>{});
+  }).catch(()=>{});
+}
 const bgmBtn=document.getElementById("bgm-toggle");
 function bgmSyncBtn(){
   if(!bgmBtn)return;
@@ -500,7 +508,7 @@ document.addEventListener("click",async e=>{
   const vb=e.target.closest("[data-v]");
   if(vb){const y=window.scrollY;document.querySelectorAll("audio:not(.bgm-audio)").forEach(a=>a.pause());bgmStopReset();activeAudio=null;activeIdx=null;activeVer=null;mediaStop={ver:null,idx:null};try{if("mediaSession" in navigator){navigator.mediaSession.playbackState="none";navigator.mediaSession.metadata=null;}}catch(err){}if(nowBtn)nowBtn.hidden=true;ver=vb.getAttribute("data-v");history.replaceState(null,"","gem-audio.html?v="+ver);renderSwitch();renderCards();window.scrollTo({top:y,behavior:"instant"});requestAnimationFrame(()=>window.scrollTo({top:y,behavior:"instant"}));const nb=document.querySelector("[data-v=\""+ver+"\"]");if(nb)nb.focus({preventScroll:true});return;}
   const b=e.target.closest("[data-play]");if(!b)return;
-  const i=Number(b.getAttribute("data-play"));b.disabled=true;b.textContent="加载中…";
+  const i=Number(b.getAttribute("data-play"));bgmPrewarm(ver,i);b.disabled=true;b.textContent="加载中…";
   try{
     const url=await loadAudio(i);
     document.querySelectorAll("audio:not(.bgm-audio)").forEach(a=>a.pause());
